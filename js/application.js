@@ -79,7 +79,7 @@ const q=state.items[state.index];el("p","Question "+(state.index+1)+" / "+state.
 let choice=null;const radios=[];for(const option of q.options){const label=el("label","",field);label.className="choice";const radio=el("input","",label);radio.type="radio";radio.name="quiz-"+m.id;radio.value=option;radios.push(radio);el("span",option,label);radio.onchange=()=>{choice=option;validate.disabled=false}}
 const feedback=el("div","",content);feedback.setAttribute("role","status");const validate=el("button","Valider ma réponse",content);validate.disabled=true;
 function reveal(a){for(const radio of radios){radio.disabled=true;radio.checked=radio.value===a.choice}validate.remove();el("p",a.correct?"Bonne réponse !":"Réponse incorrecte. Bonne réponse : "+q.answer,feedback);el("p",q.explanation,feedback);const next=el("button",state.index===state.items.length-1?"Voir mon résultat":"Question suivante",content);next.onclick=()=>{state.index++;save();show()}}
-validate.onclick=()=>{if(choice===null||state.answers[state.index])return;const a={id:q.id,prompt:q.prompt,choice,correct:choice===q.answer,explanation:q.explanation};state.answers.push(a);const h=history.get(q.id)||{attempts:0,correct:0};history.set(q.id,{attempts:h.attempts+1,correct:h.correct+Number(a.correct),lastCorrect:a.correct});save();reveal(a)};
+validate.onclick=()=>{if(choice===null||state.answers[state.index])return;const a={id:q.id,prompt:q.prompt,choice,correct:choice===q.answer,explanation:q.explanation};state.answers.push(a);const h=history.get(q.id)||{attempts:0,correct:0};history.set(q.id,{attempts:h.attempts+1,correct:h.correct+Number(a.correct),lastCorrect:a.correct});save();const plan=document.getElementById("preview");if(plan)renderDashboard(modules.filter(m=>selected.has(m.id)),plan);reveal(a)};
 if(state.answers[state.index])reveal(state.answers[state.index]);
 }
 function begin(){assessments.set(m.id,{index:0,items:shuffle(m.questions).sort((a,b)=>priority(a)-priority(b)).slice(0,5).map(q=>({...q,options:shuffle([q.answer,...q.distractors])})),answers:[]});save();show()}
@@ -106,6 +106,22 @@ const resources=tasks.filter(t=>t.url);if(resources.length){el("h3","Ressources 
 el("p","La progression est déclarative ; le bilan détaillé présente le dernier mini-test. Les entraînements suivants tiennent compte de l’historique des réponses.",report);report.scrollIntoView({block:"start"});print.focus();
 }
 
+function renderDashboard(chosen,p){
+const old=p.querySelector(".knowledge-dashboard");if(old)old.remove();
+const panel=document.createElement("section");panel.className="knowledge-dashboard";p.insertBefore(panel,p.querySelector(".revision-step")||null);
+el("h3","Mes connaissances et mes priorités",panel);
+el("p","Bilan fondé sur les dernières réponses à chaque question, et non sur les activités cochées.",panel);
+const stats=chosen.map(m=>{const seen=m.questions.filter(q=>history.has(q.id));const right=seen.filter(q=>history.get(q.id).lastCorrect).length;return {m,seen:seen.length,right,errors:seen.length-right,total:m.questions.length}});
+const tested=stats.filter(x=>x.seen>0).length;
+el("p",tested+" / "+stats.length+" notions évaluées",panel);
+for(const x of [...stats].sort((a,b)=>b.errors-a.errors||a.seen-b.seen)){
+const item=el("article","",panel);item.className="knowledge-item";el("h4",x.m.title,item);
+const status=!x.seen?"À découvrir":x.errors?"À retravailler":x.seen<x.total?"À consolider":"Toutes les questions réussies au dernier essai";
+el("p",status+" — "+x.right+" / "+x.seen+" réponses justes parmi les questions vues ; "+x.seen+" / "+x.total+" questions découvertes.",item);
+const bar=el("progress","",item);bar.max=x.total;bar.value=x.right;bar.setAttribute("aria-label",x.m.title+" : questions réussies au dernier essai");
+const go=el("button",x.errors?"Retravailler cette notion":"Continuer cette notion",item);go.onclick=()=>{const target=document.getElementById("revision-"+x.m.id);target?.scrollIntoView({block:"start"});target?.querySelector(".assessment button")?.focus()};
+}
+}
 function renderPlan(){
 if(!selected.size)return;
 planOpen=true;save();
@@ -116,13 +132,13 @@ const progressText=el("p","",p);const progress=el("progress","",p);progress.setA
 const tasks=chosen.flatMap(m=>(m.tasks||[{id:"cours",title:"Relire le cours"},{id:"exercices",title:"Faire les exercices"},{id:"synthese",title:"Reformuler les points essentiels"}]).map(t=>({...t,module:m.id})));
 function update(){const count=tasks.filter(t=>completed.has(t.module+"|"+t.id)).length;progress.max=tasks.length||1;progress.value=count;progressText.textContent=count+" / "+tasks.length+" activités déclarées réalisées ("+Math.round(100*count/(tasks.length||1))+" %)";}
 for(const [i,m] of chosen.entries()){
-const article=el("article","",p);article.className="revision-step";el("h3",(i+1)+". "+m.title,article);el("p",m.objective||"Objectif : revoir les connaissances essentielles de cette notion.",article);
+const article=el("article","",p);article.className="revision-step";article.id="revision-"+m.id;el("h3",(i+1)+". "+m.title,article);el("p",m.objective||"Objectif : revoir les connaissances essentielles de cette notion.",article);
 if(m.status==="preview")el("p","Ressources en préparation : les activités ci-dessous sont une liste de travail provisoire.",article);
 for(const t of tasks.filter(t=>t.module===m.id)){const label=el("label","",article);label.className="choice";const c=el("input","",label);c.type="checkbox";const key=m.id+"|"+t.id;c.checked=completed.has(key);el("span",t.title,label);c.onchange=()=>{if(c.checked)completed.add(key);else completed.delete(key);update();save()};if(t.url){const url=new URL(t.url,location.href);if(url.protocol==="https:"||url.protocol==="http:"){const a=el("a","Accéder à la ressource",article);a.href=url.href;a.target="_blank";a.rel="noopener noreferrer"}}}
 if(Array.isArray(m.questions)&&m.questions.length>=5)renderAssessment(m,article);else el("p","Évaluation des connaissances : à venir.",article);
 }
 const reportButton=el("button","Créer ma fiche de révision imprimable",p);reportButton.id="report-button";reportButton.onclick=renderReport;
-update();el("p","La progression indique les activités cochées, pas la maîtrise des connaissances. Elle est sauvegardée automatiquement dans ce navigateur lorsque le stockage local est disponible.",p);const back=el("button","Modifier ma sélection",p);back.onclick=()=>search.focus();p.scrollIntoView({block:"start"});
+renderDashboard(chosen,p);update();el("p","La progression indique les activités cochées, pas la maîtrise des connaissances. Elle est sauvegardée automatiquement dans ce navigateur lorsque le stockage local est disponible.",p);const back=el("button","Modifier ma sélection",p);back.onclick=()=>search.focus();p.scrollIntoView({block:"start"});
 }
 
 function renderResults(){results.replaceChildren();const visible=modules.filter(m=>(level==="Tous les niveaux"||m.levels?.includes(level))&&(category==="Toutes"||m.category===category)&&normalize(m.title+" "+m.group).includes(normalize(query)));if(!visible.length)el("p","Aucune notion trouvée.",results);for(const group of new Set(visible.map(m=>m.category+" — "+m.group))){const field=el("fieldset","",results);el("legend",group,field);for(const m of visible.filter(m=>m.category+" — "+m.group===group)){const label=el("label","",field);label.className="choice";const c=el("input","",label);c.type="checkbox";c.checked=selected.has(m.id);el("span",m.title,label);if(m.levels)el("small"," — "+m.levels.join(" / "),label);c.onchange=()=>{if(c.checked)selected.add(m.id);else selected.delete(m.id);planTitle="";renderSummary()}}}}
