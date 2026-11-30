@@ -1139,12 +1139,13 @@
         },
         {
           "id": "exercices",
-          "title": "Appliquer les notions à partir des ressources",
-          "url": "https://missionbacfrancais.fr/le-classicisme-cours/"
+          "title": "Faire les cinq exercices sur les règles classiques avec justification",
+          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/#exercice-regles-classiques"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la définition et justifier une analyse à partir du texte"
+          "title": "Rédiger une synthèse argumentée à partir des situations et comparer avec les corrections",
+          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/#exercice-regles-classiques"
         }
       ],
       "questions": [
@@ -6928,7 +6929,8 @@
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Analyser les correspondances, la musicalité et la suggestion dans les extraits de Baudelaire et Verlaine",
+          "url": "https://missionbacfrancais.fr/le-symbolisme-cours/#exercice-symbolisme"
         },
         {
           "id": "synthese",
@@ -7059,7 +7061,8 @@
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Analyser le blocage de l’action et les répétitions dans les extraits de Beckett et Ionesco",
+          "url": "https://missionbacfrancais.fr/le-theatre-de-l-absurde-cours/#exercice-theatre-absurde"
         },
         {
           "id": "synthese",
