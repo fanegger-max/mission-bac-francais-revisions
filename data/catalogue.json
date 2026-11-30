@@ -4984,11 +4984,11 @@
         {
           "id": "la-tonalite-comique-1",
           "prompt": "Dans L’Avare, Harpagon demande à La Flèche de montrer ses mains, puis « Les autres ». Pourquoi cette demande est-elle comique ?",
-          "answer": "Un comique de mots qui révèle sa méfiance excessive",
+          "answer": "Un jeu de mots qui révèle sa méfiance excessive",
           "distractors": [
-            "Un comique de situation fondé sur un déguisement",
-            "Un comique de gestes fondé sur une chute",
-            "Un effet pathétique lié à la pauvreté"
+            "Un geste maladroit qui révèle sa peur du valet",
+            "Un quiproquo sur l’identité de son interlocuteur",
+            "Une imitation qui tourne en ridicule son interlocuteur"
           ],
           "explanation": "La demande est absurde : La Flèche ne possède que deux mains. Elle montre à quel point Harpagon a peur d’être volé."
         },
@@ -5039,33 +5039,33 @@
         {
           "id": "la-tonalite-comique-6",
           "prompt": "Dans Tartuffe, que cherche Molière à dénoncer en faisant rire le spectateur ?",
-          "answer": "Il dénonce l’hypocrisie religieuse",
+          "answer": "L’hypocrisie de ceux qui feignent la dévotion",
           "distractors": [
-            "Il condamne toute croyance",
-            "Il valorise la dévotion de Tartuffe",
-            "Il réduit la pièce à une farce sans critique"
+            "La crédulité de ceux qui refusent toute religion",
+            "La pratique religieuse en elle-même",
+            "La générosité excessive envers les pauvres"
           ],
           "explanation": "Tartuffe tient des discours religieux, mais agit dans son propre intérêt. Molière dénonce ainsi l’hypocrisie religieuse."
         },
         {
           "id": "la-tonalite-comique-7",
           "prompt": "Dans Les Fourberies de Scapin, quel effet produit la répétition de « Que diable allait-il faire dans cette galère ? » ?",
-          "answer": "Elle souligne la préoccupation excessive de Géronte",
+          "answer": "Elle souligne l’obsession de Géronte pour son argent",
           "distractors": [
-            "Elle résout le malentendu",
-            "Elle manifeste sa générosité croissante",
-            "Elle efface le contraste entre Géronte et Scapin"
+            "Elle souligne son inquiétude croissante pour son fils",
+            "Elle montre qu’il commence à comprendre la ruse",
+            "Elle traduit son admiration pour le courage de Scapin"
           ],
           "explanation": "Géronte répète la même question au lieu de réagir à la ruse de Scapin. Cette répétition fait rire."
         },
         {
           "id": "la-tonalite-comique-8",
           "prompt": "Pourquoi peut-on trouver du comique et du tragique dans On ne badine pas avec l’amour ?",
-          "answer": "La pièce mêle des scènes amusantes et des scènes graves",
+          "answer": "Les scènes amusantes côtoient un conflit amoureux grave",
           "distractors": [
-            "Le dénouement annule tout effet comique",
-            "Le comique définit la pièce comme une farce",
-            "Le tragique exige des scènes toutes solennelles"
+            "Les scènes amusantes rendent le dénouement heureux",
+            "Les scènes graves servent uniquement à préparer les plaisanteries",
+            "Les scènes comiques disparaissent dès le début du conflit"
           ],
           "explanation": "Musset mêle des scènes comiques à un conflit amoureux qui se termine tragiquement."
         }
@@ -5104,33 +5104,33 @@
         {
           "id": "la-tonalite-tragique-1",
           "prompt": "Quel indice permet de distinguer le tragique de la simple tristesse ?",
-          "answer": "Un personnage se trouve dans une situation sans issue",
+          "answer": "Une situation qui paraît sans issue",
           "distractors": [
-            "Une description de la douleur",
-            "Le regret d’un bonheur ancien",
-            "L’indignation contre une injustice"
+            "Une souffrance qui suscite la compassion",
+            "Un bonheur passé que le personnage regrette",
+            "Une injustice que le personnage dénonce"
           ],
           "explanation": "Le tragique montre un personnage qui ne peut échapper à son destin ou résoudre un conflit."
         },
         {
           "id": "la-tonalite-tragique-2",
           "prompt": "Dans Le Cid, Rodrigue hésite entre son amour et son honneur. À quelle situation est-il confronté ?",
-          "answer": "Un dilemme : un choix difficile entre deux valeurs opposées",
+          "answer": "Un dilemme entre deux valeurs opposées",
           "distractors": [
-            "Une hésitation sur les moyens de réussir",
-            "Une rivalité comique",
-            "Une plainte nostalgique"
+            "Un obstacle matériel à son projet amoureux",
+            "Une rivalité entre deux prétendants amoureux",
+            "Une hésitation entre deux moyens de se venger"
           ],
           "explanation": "Venger son père menace son amour ; y renoncer compromet son honneur."
         },
         {
           "id": "la-tonalite-tragique-3",
           "prompt": "Dans Phèdre, « Je le vis, je rougis, je pâlis à sa vue » : que révèlent ces réactions dans le contexte de la pièce ?",
-          "answer": "Une passion que Phèdre ne maîtrise pas et qui s’oppose à son devoir",
+          "answer": "Une passion incontrôlable qui s’oppose à son devoir",
           "distractors": [
-            "Une passion entièrement maîtrisée",
-            "Une victoire amoureuse célébrée",
-            "Une simple description médicale"
+            "Une passion qu’elle parvient à maîtriser par la raison",
+            "Une joie amoureuse qui efface ses scrupules moraux",
+            "Une honte liée uniquement au regard des autres"
           ],
           "explanation": "Les réactions physiques de Phèdre montrent qu’elle ne contrôle pas sa passion interdite."
         },
@@ -5159,11 +5159,11 @@
         {
           "id": "la-tonalite-tragique-6",
           "prompt": "Un roman présente un héros qui ne peut échapper à un destin destructeur. Peut-on parler de tonalité tragique ?",
-          "answer": "Oui, la tonalité tragique existe aussi dans les romans",
+          "answer": "Oui, un roman peut produire un effet tragique",
           "distractors": [
-            "Tout roman comportant une mort est une tragédie",
-            "La narration exclut le tragique",
-            "Le tragique exige des vers"
+            "Non, seul le genre théâtral peut produire cet effet",
+            "Oui, mais seulement si le roman se termine par une mort",
+            "Non, un récit en prose produit plutôt un effet pathétique"
           ],
           "explanation": "La tragédie est un genre théâtral. La tonalité tragique peut apparaître dans différents genres littéraires."
         },
@@ -5172,20 +5172,20 @@
           "prompt": "Dans Œdipe roi, les spectateurs connaissent l’identité du coupable, mais Œdipe l’ignore. Comment appelle-t-on ce décalage ?",
           "answer": "Ironie tragique",
           "distractors": [
-            "Quiproquo nécessairement comique",
-            "Focalisation externe romanesque",
-            "Chute sans indice préalable"
+            "Quiproquo comique",
+            "Retournement de situation",
+            "Suspense narratif"
           ],
           "explanation": "Le public comprend le sens inquiétant des paroles d’Œdipe alors que celui-ci ignore encore la vérité."
         },
         {
           "id": "la-tonalite-tragique-8",
           "prompt": "Un personnage ne peut échapper à son destin et sa souffrance émeut le lecteur. Quelles tonalités peut-on reconnaître ?",
-          "answer": "Tragique et pathétique peuvent se combiner",
+          "answer": "Tragique et pathétique",
           "distractors": [
-            "Le pathétique exclut le tragique",
-            "La compassion démontre à elle seule la fatalité",
-            "La fatalité empêche la compassion"
+            "Tragique et polémique",
+            "Pathétique et élégiaque",
+            "Pathétique et fantastique"
           ],
           "explanation": "La situation sans issue relève du tragique. La souffrance qui suscite la compassion relève du pathétique."
         }
@@ -5224,11 +5224,11 @@
         {
           "id": "la-tonalite-fantastique-1",
           "prompt": "Un narrateur voit un objet bouger seul, mais pense qu’il a peut-être mal vu. Quel indice permet de reconnaître le fantastique ?",
-          "answer": "L’hésitation entre illusion et phénomène inexplicable",
+          "answer": "Le doute entre illusion et phénomène inexplicable",
           "distractors": [
-            "La présence d’un objet familier",
-            "La seule peur du narrateur",
-            "La précision de la description"
+            "La peur provoquée par un danger bien identifié",
+            "La présence d’un objet décrit avec précision",
+            "L’acceptation d’un événement surnaturel comme normal"
           ],
           "explanation": "Le narrateur hésite entre une explication rationnelle et un phénomène surnaturel."
         },
@@ -5248,64 +5248,64 @@
           "prompt": "Dans un récit inquiétant, quel effet produit l’expression « il me sembla » ?",
           "answer": "La modalisation exprime le doute",
           "distractors": [
-            "La modalisation confirme le phénomène",
-            "Le passé simple garantit la vérité",
-            "Le pronom prouve une hallucination"
+            "La modalisation exprime la certitude",
+            "Le verbe introduit une explication confirmée",
+            "Le verbe exprime un jugement moral"
           ],
           "explanation": "Le verbe sembler montre que le narrateur n’est pas certain de ce qu’il a vu. C’est un indice de modalisation."
         },
         {
           "id": "la-tonalite-fantastique-4",
           "prompt": "Pourquoi placer un événement inexplicable dans un lieu de la vie quotidienne ?",
-          "answer": "Le contraste entre le lieu familier et l’événement étrange renforce l’inquiétude",
+          "answer": "Le contraste entre le familier et l’étrange renforce l’inquiétude",
           "distractors": [
-            "Le cadre garantit une explication rationnelle",
-            "La description exclut le surnaturel",
-            "Le lieu rend le phénomène comique"
+            "Le cadre quotidien permet de confirmer une explication rationnelle",
+            "Le contraste rend le surnaturel habituel aux yeux du personnage",
+            "Le cadre familier permet au lecteur de prévoir la résolution"
           ],
           "explanation": "Un événement étrange paraît encore plus inquiétant lorsqu’il survient dans un cadre habituel."
         },
         {
           "id": "la-tonalite-fantastique-5",
           "prompt": "Dans Le Horla de 1887, pourquoi le journal intime renforce-t-il le fantastique ?",
-          "answer": "Le lecteur ne connaît que ce que le narrateur perçoit",
+          "answer": "Le lecteur partage les perceptions limitées du narrateur",
           "distractors": [
-            "Le journal fournit un savoir omniscient",
-            "Les dates prouvent le surnaturel",
-            "La première personne exclut le doute"
+            "Le lecteur dispose de témoignages indépendants du narrateur",
+            "Le lecteur connaît les causes des événements avant le narrateur",
+            "Le lecteur reçoit une explication certaine de chaque événement"
           ],
           "explanation": "Le lecteur ne peut pas vérifier si les observations du narrateur correspondent à la réalité."
         },
         {
           "id": "la-tonalite-fantastique-6",
           "prompt": "Un événement effrayant reçoit finalement une explication rationnelle. Le récit a-t-il pu créer un effet fantastique ?",
-          "answer": "Oui, si le récit a fait hésiter le lecteur entre deux explications",
+          "answer": "Oui, si le doute a été entretenu pendant le récit",
           "distractors": [
-            "Toute peur relève du fantastique",
-            "Une résolution rationnelle exclut tout effet fantastique antérieur",
-            "Toute ignorance du danger constitue du fantastique"
+            "Non, si le phénomène reçoit une explication rationnelle",
+            "Oui, dès qu’un personnage éprouve une peur intense",
+            "Non, sauf si le narrateur affirme croire au surnaturel"
           ],
           "explanation": "Un récit peut faire naître le doute entre une explication rationnelle et surnaturelle avant de le résoudre."
         },
         {
           "id": "la-tonalite-fantastique-7",
           "prompt": "Dans Le Horla, quelle manière de raconter les événements entretient le doute ?",
-          "answer": "Le récit est limité à ce que le narrateur perçoit",
+          "answer": "Un récit limité aux perceptions du narrateur",
           "distractors": [
-            "Une explication exhaustive du phénomène",
-            "Un narrateur omniscient confirmant les hypothèses",
-            "Une morale expliquant chaque événement"
+            "Un récit qui confirme les hypothèses du narrateur",
+            "Un récit qui révèle les pensées de tous les personnages",
+            "Un récit qui explique les causes de chaque événement"
           ],
           "explanation": "Le lecteur ne dispose pas d’un autre point de vue pour vérifier les perceptions du narrateur."
         },
         {
           "id": "la-tonalite-fantastique-8",
           "prompt": "« Était-ce un rêve ? » Dans un récit étrange, quel effet produit cette interrogation ?",
-          "answer": "Elle propose une explication rationnelle sans la confirmer",
+          "answer": "Elle envisage une explication sans la confirmer",
           "distractors": [
-            "Elle prouve le surnaturel",
-            "Elle confirme que tout est un rêve",
-            "Elle supprime l’incertitude"
+            "Elle confirme que le phénomène était imaginaire",
+            "Elle écarte la possibilité d’une illusion",
+            "Elle présente le surnaturel comme une certitude"
           ],
           "explanation": "La question propose une explication sans la confirmer. Exemple construit."
         }
@@ -5346,9 +5346,9 @@
           "prompt": "Quel sentiment caractérise particulièrement la tonalité élégiaque ?",
           "answer": "Le regret d’un être ou d’un bonheur perdu",
           "distractors": [
-            "La dénonciation d’un adversaire",
-            "Un conflit insoluble",
-            "Un exploit collectif"
+            "La compassion pour un être qui souffre",
+            "L’angoisse devant un destin sans issue",
+            "L’admiration pour un exploit exceptionnel"
           ],
           "explanation": "La tonalité élégiaque exprime des sentiments liés à la perte, à l’absence ou au regret."
         },
@@ -5357,9 +5357,9 @@
           "prompt": "Dans Le Lac, « Ô temps ! suspends ton vol » : quel désir le poète exprime-t-il ?",
           "answer": "Retenir un bonheur menacé par le temps",
           "distractors": [
-            "Célébrer la puissance héroïque du temps",
-            "Démontrer une théorie de la durée",
-            "Dénoncer un adversaire politique"
+            "Retrouver un bonheur en accélérant le temps",
+            "Oublier les souvenirs d’une relation passée",
+            "Accepter sereinement la disparition du bonheur"
           ],
           "explanation": "Le poète s’adresse au temps (apostrophe) et lui demande de s’arrêter (impératif). Il souhaite prolonger son bonheur."
         },
@@ -5368,31 +5368,31 @@
           "prompt": "Dans Heureux qui, comme Ulysse, quel sentiment donne au sonnet une tonalité élégiaque ?",
           "answer": "La nostalgie du pays natal",
           "distractors": [
-            "La célébration exclusive des exploits d’Ulysse",
-            "La condamnation de tout voyage",
-            "La description objective de Rome"
+            "L’admiration pour la grandeur de Rome",
+            "La joie de découvrir des paysages nouveaux",
+            "Le désir de gloire comparable à celui d’Ulysse"
           ],
           "explanation": "Le contraste entre l’ailleurs et le foyer exprime le désir du retour."
         },
         {
           "id": "la-tonalite-elegiaque-4",
           "prompt": "Dans Le Lac, quel rôle joue l’apostrophe « Ô lac ! » ?",
-          "answer": "Faire du lieu le témoin d’un bonheur passé",
+          "answer": "Faire du lac le témoin d’un bonheur passé",
           "distractors": [
-            "Transformer le lac en adversaire",
-            "Prouver que le lac parle réellement",
-            "Décrire les dimensions du paysage"
+            "Présenter le lac comme la cause de la séparation",
+            "Exprimer le désir de découvrir un nouveau paysage",
+            "Célébrer la beauté du lac indépendamment des souvenirs"
           ],
           "explanation": "En s’adressant au lac, le poète fait revivre le souvenir des moments heureux passés auprès de lui."
         },
         {
           "id": "la-tonalite-elegiaque-5",
           "prompt": "Dans Demain, dès l’aube, « Je ne puis demeurer loin de toi plus longtemps » : que comprend-on à la fin du poème ?",
-          "answer": "Le poète se rend sur la tombe d’un être aimé",
+          "answer": "Il se rend sur la tombe d’un être aimé",
           "distractors": [
-            "Le trajet annonce des retrouvailles heureuses",
-            "Le voyage célèbre un exploit physique",
-            "Le locuteur cherche à réfuter un adversaire"
+            "Il retrouve un être aimé après une séparation",
+            "Il quitte définitivement un lieu associé à son enfance",
+            "Il accomplit un voyage pour oublier un amour perdu"
           ],
           "explanation": "La mention de la tombe à la fin du poème permet de comprendre que le voyage exprime le deuil."
         },
@@ -5401,20 +5401,20 @@
           "prompt": "Un exilé regrette son pays sans évoquer la mort d’un proche. Peut-on parler de tonalité élégiaque ?",
           "answer": "Oui, le regret d’un lieu aimé peut être élégiaque",
           "distractors": [
-            "Seule la mort permet une élégie",
-            "L’exil relève toujours du polémique",
-            "L’élégiaque exige des alexandrins"
+            "Non, la plainte élégiaque concerne seulement le deuil",
+            "Oui, mais uniquement si le retour au pays est impossible",
+            "Non, le regret du pays natal relève seulement du pathétique"
           ],
           "explanation": "La tonalité élégiaque peut exprimer le regret d’un lieu, d’une personne ou d’une époque passée."
         },
         {
           "id": "la-tonalite-elegiaque-7",
           "prompt": "Un poète emploie l’imparfait pour évoquer son bonheur passé et le présent pour évoquer sa solitude. Quel effet ?",
-          "answer": "Le contraste entre passé et présent souligne la perte",
+          "answer": "Le contraste souligne la perte du bonheur passé",
           "distractors": [
-            "Les temps rendent le récit fantastique",
-            "Le présent annule le souvenir",
-            "L’imparfait transforme le souvenir en exploit"
+            "Le contraste montre que la solitude appartient au passé",
+            "Le présent exprime le retour du bonheur autrefois perdu",
+            "L’imparfait montre que le bonheur se poursuit dans le présent"
           ],
           "explanation": "L’opposition des temps montre que le bonheur appartient désormais au passé. Exemple construit."
         },
@@ -5475,11 +5475,11 @@
         {
           "id": "la-tonalite-pathetique-2",
           "prompt": "Dans Melancholia, « Ces doux êtres pensifs que la fièvre maigrit » : quel effet produit cette description ?",
-          "answer": "La fragilité des enfants rend leur souffrance émouvante",
+          "answer": "Elle rend émouvantes la fragilité et la souffrance des enfants",
           "distractors": [
-            "La fièvre devient une preuve de courage héroïque",
-            "La maigreur ridiculise les enfants",
-            "La description établit un phénomène surnaturel"
+            "Elle met en valeur le courage héroïque des enfants malades",
+            "Elle souligne la nostalgie des enfants pour leur bonheur passé",
+            "Elle présente leur souffrance comme un destin inévitable"
           ],
           "explanation": "L’adjectif doux présente les enfants de manière positive. Les mots fièvre et maigrit insistent sur leur souffrance et leur fragilité."
         },
@@ -5499,20 +5499,20 @@
           "prompt": "Dans Le Dormeur du val, « Nature, berce-le chaudement : il a froid. » Comment comprend-on ces mots après avoir lu le dernier vers ?",
           "answer": "La demande de protection devient douloureuse face à la mort",
           "distractors": [
-            "L’impératif prouve que la nature a tué le soldat",
-            "La personnification garantit sa guérison",
-            "Le contraste rend le soldat comique"
+            "La demande de protection annonce une guérison prochaine",
+            "La demande exprime surtout la peur du soldat devant la nature",
+            "La demande souligne la responsabilité de la nature dans sa mort"
           ],
           "explanation": "Le poète demande à la nature de protéger le soldat comme une mère protège son enfant. La découverte de sa mort rend cet appel particulièrement émouvant."
         },
         {
           "id": "la-tonalite-pathetique-5",
           "prompt": "Pourquoi raconter une scène du point de vue d’une victime ?",
-          "answer": "Pour faire comprendre sa souffrance et susciter la compassion",
+          "answer": "Pour faire partager sa souffrance et susciter la compassion",
           "distractors": [
-            "Pour garantir l’exactitude de ses perceptions",
-            "Pour prouver la fatalité de son destin",
-            "Pour supprimer toute interprétation"
+            "Pour expliquer les causes du conflit avec un regard extérieur",
+            "Pour mettre en valeur ses exploits et susciter l’admiration",
+            "Pour présenter ses souvenirs heureux et susciter la nostalgie"
           ],
           "explanation": "Le lecteur découvre ce que la victime ressent et peut ainsi mieux comprendre sa souffrance."
         },
@@ -5521,9 +5521,9 @@
           "prompt": "Comment la tonalité pathétique aide-t-elle Hugo à dénoncer le travail des enfants dans Melancholia ?",
           "answer": "La souffrance des enfants sensibilise à l’injustice",
           "distractors": [
-            "L’émotion supprime la critique",
-            "Le poète raconte seulement un souvenir personnel",
-            "La description justifie le travail des enfants"
+            "La description de leur courage valorise leur travail",
+            "Le souvenir de leur enfance exprime une nostalgie personnelle",
+            "La description de leur destin présente le travail comme inévitable"
           ],
           "explanation": "En émouvant le lecteur, Hugo l’invite à prendre conscience de l’injustice du travail des enfants."
         },
@@ -5532,20 +5532,20 @@
           "prompt": "Quel contraste renforce directement la compassion ?",
           "answer": "L’innocence de la victime et la violence subie",
           "distractors": [
-            "L’habileté de deux adversaires",
-            "La grandeur d’un héros et de son armée",
-            "La beauté d’un souvenir et la nostalgie"
+            "La grandeur du héros et la puissance de son adversaire",
+            "Le bonheur passé et la solitude du poète dans le présent",
+            "La prétention du personnage et le ridicule de ses actes"
           ],
           "explanation": "Le contraste entre la fragilité de la victime et la violence qu’elle subit souligne l’injustice."
         },
         {
           "id": "la-tonalite-pathetique-8",
           "prompt": "Un lecteur ne pleure pas devant la détresse d’un enfant. Peut-on parler de pathétique ?",
-          "answer": "Oui, on analyse les procédés et l’effet recherché",
+          "answer": "Oui, la tonalité dépend de l’effet recherché par le texte",
           "distractors": [
-            "Non, la réaction individuelle définit la tonalité",
-            "Oui, seulement si le récit est autobiographique",
-            "Non, sauf si l’enfant meurt"
+            "Non, elle dépend uniquement de la réaction réelle du lecteur",
+            "Oui, à condition que la souffrance racontée soit réelle",
+            "Non, si le texte ne raconte pas la mort du personnage"
           ],
           "explanation": "On reconnaît une tonalité grâce aux procédés du texte et à l’effet recherché, même si tous les lecteurs ne réagissent pas de la même façon."
         }
@@ -5586,9 +5586,9 @@
           "prompt": "Quel effet distingue principalement l’épique ?",
           "answer": "Donner une grandeur exceptionnelle à une action",
           "distractors": [
-            "Susciter la compassion pour une victime",
-            "Exprimer la nostalgie d’un bonheur",
-            "Ridiculiser un comportement"
+            "Susciter la compassion pour un personnage en difficulté",
+            "Exprimer le regret d’une époque heureuse disparue",
+            "Dénoncer un comportement en le rendant ridicule"
           ],
           "explanation": "Les procédés d’amplification, comme l’hyperbole, donnent une dimension extraordinaire à l’action."
         },
@@ -5597,9 +5597,9 @@
           "prompt": "Dans L’Expiation, « Waterloo ! Waterloo ! Waterloo ! morne plaine ! » : quel effet produit la répétition ?",
           "answer": "Elle donne une dimension impressionnante à l’événement",
           "distractors": [
-            "Une atténuation de son importance",
-            "Un quiproquo sur le lieu",
-            "Une description géographique neutre"
+            "Elle souligne principalement le caractère comique de la défaite",
+            "Elle réduit la bataille à un souvenir personnel du poète",
+            "Elle présente la bataille comme un événement sans importance"
           ],
           "explanation": "La répétition et les exclamations soulignent l’importance et la gravité de la défaite."
         },
@@ -5608,53 +5608,53 @@
           "prompt": "Un roman compare une foule en lutte à des forces de la nature. Pourquoi cette description peut-elle être épique ?",
           "answer": "Elle donne une puissance extraordinaire à la foule",
           "distractors": [
-            "L’épique exige un héros antique et des vers",
-            "Une foule exclut l’épique",
-            "Seule une victoire peut être épique"
+            "Elle souligne surtout la fragilité individuelle des combattants",
+            "Elle transforme la lutte en événement surnaturel inexpliqué",
+            "Elle présente la foule comme un groupe ridicule et désordonné"
           ],
           "explanation": "La tonalité épique peut apparaître dans un roman et mettre en valeur une action collective."
         },
         {
           "id": "la-tonalite-epique-4",
           "prompt": "« Ils courent, bondissent, franchissent les remparts » : quel effet possible ?",
-          "answer": "L’accumulation des verbes donne du rythme et de l’ampleur à l’action",
+          "answer": "Les verbes accumulés donnent du rythme et de l’ampleur à l’action",
           "distractors": [
-            "L’accumulation suspend l’action",
-            "Elle atténue les gestes",
-            "Elle exprime nécessairement une plainte"
+            "Les verbes accumulés ralentissent le récit pour décrire le décor",
+            "Les verbes accumulés soulignent l’immobilité des personnages",
+            "Les verbes accumulés mettent surtout en valeur leurs hésitations"
           ],
           "explanation": "Les verbes d’action successifs créent un rythme dynamique. Exemple construit."
         },
         {
           "id": "la-tonalite-epique-5",
           "prompt": "Dans La Chanson de Roland, pourquoi le combat de Roland ne concerne-t-il pas seulement son propre destin ?",
-          "answer": "Il défend aussi sa communauté et ses valeurs",
+          "answer": "Il défend sa communauté et les valeurs qu’elle partage",
           "distractors": [
-            "Il se réduit à une rivalité amoureuse",
-            "Il vise exclusivement la description des armes",
-            "Il efface toute dimension collective"
+            "Il cherche avant tout à obtenir une récompense personnelle",
+            "Il cherche surtout à résoudre un conflit amoureux",
+            "Il combat pour échapper à une faute commise dans le passé"
           ],
           "explanation": "Les exploits du héros concernent le destin de toute une communauté."
         },
         {
           "id": "la-tonalite-epique-6",
           "prompt": "Deux récits décrivent une bataille, l’un sobrement, l’autre avec des hyperboles. Pourquoi le second peut-il être épique ?",
-          "answer": "Les hyperboles donnent une dimension extraordinaire à la bataille",
+          "answer": "Les hyperboles amplifient la grandeur de la bataille",
           "distractors": [
-            "Le sujet impose une tonalité identique",
-            "Le nombre de personnages suffit",
-            "La sobriété est nécessairement plus héroïque"
+            "Les hyperboles rendent la description plus exacte historiquement",
+            "Les hyperboles expriment surtout le doute sur la réalité du combat",
+            "Les hyperboles réduisent la bataille à la souffrance d’un individu"
           ],
           "explanation": "Le sujet ne suffit pas à reconnaître la tonalité. Il faut aussi étudier la manière dont l’événement est raconté."
         },
         {
           "id": "la-tonalite-epique-7",
           "prompt": "Une armée est comparée à une vague immense. Quel effet possible ?",
-          "answer": "Elle souligne la puissance du mouvement de l’armée",
+          "answer": "Elle souligne la puissance du mouvement collectif",
           "distractors": [
-            "Prouver que l’armée est surnaturelle",
-            "Réduire le combat à une expérience intime",
-            "Transformer nécessairement la scène en satire"
+            "Elle souligne surtout la fragilité des soldats isolés",
+            "Elle insiste sur la lenteur et l’immobilité de l’armée",
+            "Elle exprime le doute sur l’existence réelle de l’armée"
           ],
           "explanation": "La comparaison avec une force naturelle donne une impression de puissance exceptionnelle. Exemple construit."
         },
@@ -5704,11 +5704,11 @@
         {
           "id": "la-tonalite-satirique-1",
           "prompt": "Quel objectif distingue la satire du simple divertissement ?",
-          "answer": "Critiquer une personne, un groupe ou un comportement en le ridiculisant",
+          "answer": "Critiquer un comportement en le rendant ridicule",
           "distractors": [
-            "Faire rire sans enjeu critique",
-            "Réfuter sans recourir au ridicule",
-            "Susciter la compassion"
+            "Faire rire le lecteur sans chercher à critiquer",
+            "Combattre une idée par une démonstration logique",
+            "Émouvoir le lecteur en décrivant une souffrance"
           ],
           "explanation": "Le ridicule devient un moyen de critique."
         },
@@ -5726,33 +5726,33 @@
         {
           "id": "la-tonalite-satirique-3",
           "prompt": "Pourquoi le personnage ridicule d’Harpagon permet-il à Molière de faire une satire ?",
-          "answer": "Son ridicule critique l’avarice",
+          "answer": "Le ridicule d’Harpagon permet de critiquer l’avarice",
           "distractors": [
-            "Il condamne nécessairement toute richesse",
-            "Il présente Harpagon comme un modèle",
-            "Il exclut les autres formes de comique"
+            "Le ridicule d’Harpagon permet de condamner toute richesse",
+            "Le ridicule d’Harpagon permet de valoriser sa prudence",
+            "Le ridicule d’Harpagon permet de dénoncer la pauvreté"
           ],
           "explanation": "L’obsession de l’argent dégrade les relations humaines."
         },
         {
           "id": "la-tonalite-satirique-4",
           "prompt": "Dans À la musique, « Tous les bourgeois poussifs qu’étranglent les chaleurs » : quel effet produit cette description ?",
-          "answer": "Elle donne une image ridicule de la bourgeoisie",
+          "answer": "Elle ridiculise les bourgeois par leur portrait physique",
           "distractors": [
-            "Compassion devant leur fragilité",
-            "Célébration de la convivialité",
-            "Nostalgie d’un bonheur disparu"
+            "Elle suscite la compassion devant leur fragilité physique",
+            "Elle valorise leur aisance et leur position dans la société",
+            "Elle exprime le regret d’une époque bourgeoise disparue"
           ],
           "explanation": "Les mots poussifs et étranglent donnent une image peu flatteuse des bourgeois et contribuent à les ridiculiser."
         },
         {
           "id": "la-tonalite-satirique-5",
           "prompt": "Dans Candide, les armées sont « si belles, si lestes, si brillantes, si bien ordonnées ». Quel effet produit cet éloge lorsqu’on découvre les horreurs de la guerre ?",
-          "answer": "Une ironie qui dénonce la beauté trompeuse de la guerre",
+          "answer": "Un éloge ironique qui dénonce les apparences de la guerre",
           "distractors": [
-            "Une célébration sans réserve de la guerre",
-            "Une plainte nostalgique sur les armées",
-            "Une description neutre des uniformes"
+            "Un éloge sincère qui valorise la grandeur des combats",
+            "Une description pathétique qui insiste sur la souffrance des soldats",
+            "Une évocation nostalgique de la beauté des anciennes armées"
           ],
           "explanation": "Voltaire oppose la beauté apparente des armées aux horreurs de la guerre. Ce contraste permet de dénoncer la guerre par l’ironie."
         },
@@ -5761,20 +5761,20 @@
           "prompt": "Pourquoi identifier la cible de la satire dans À la musique ?",
           "answer": "Pour relier les caricatures à la critique sociale",
           "distractors": [
-            "Pour réduire le poème à un portrait individuel",
-            "Pour prouver que toute description est satirique",
-            "Pour remplacer l’analyse par la biographie"
+            "Pour limiter la critique à une seule personne réelle",
+            "Pour déterminer si chaque détail du portrait est historiquement exact",
+            "Pour expliquer les sentiments amoureux du poète"
           ],
           "explanation": "Pour comprendre la satire, il faut identifier les personnes ou les comportements que l’auteur critique en les ridiculisant."
         },
         {
           "id": "la-tonalite-satirique-7",
           "prompt": "Un personnage inventé rassemble les défauts d’un groupe social. Quel peut être le but de l’auteur ?",
-          "answer": "Critiquer tout un groupe social à travers ce personnage",
+          "answer": "Critiquer un groupe social à travers un personnage représentatif",
           "distractors": [
-            "La fiction interdit toute critique sociale",
-            "La satire exige un portrait réel fidèle",
-            "Il relève nécessairement de l’allégorie abstraite"
+            "Présenter un individu sans établir de lien avec son milieu",
+            "Défendre les valeurs du groupe en exagérant ses qualités",
+            "Susciter la compassion pour les difficultés de ce groupe"
           ],
           "explanation": "Un personnage fictif peut représenter les défauts d’un groupe que l’auteur souhaite dénoncer."
         },
@@ -5826,9 +5826,9 @@
           "prompt": "Quel est le but principal de la tonalité polémique, par opposition à la tonalité didactique ?",
           "answer": "Combattre vivement une idée ou une position adverse",
           "distractors": [
-            "Transmettre des connaissances",
-            "Exprimer une expérience affective",
-            "Construire une description objective"
+            "Transmettre des connaissances de manière claire et organisée",
+            "Exprimer des sentiments personnels à travers des images",
+            "Faire admirer une action en lui donnant une grandeur exceptionnelle"
           ],
           "explanation": "La tonalité polémique cherche à dénoncer ou à combattre une idée, tandis que la tonalité didactique cherche à instruire."
         },
@@ -5837,20 +5837,20 @@
           "prompt": "Dans J’accuse…!, Zola s’adresse au président de la République. Quel effet produit cette lettre ouverte ?",
           "answer": "Elle rend publique la dénonciation de Zola",
           "distractors": [
-            "Le texte devient une confidence privée",
-            "L’adresse supprime l’argumentation",
-            "Le texte devient une description neutre"
+            "Elle réserve la dénonciation au seul président",
+            "Elle transforme l’accusation en récit autobiographique",
+            "Elle présente les faits sans prendre position"
           ],
           "explanation": "Zola interpelle le président, mais sa lettre s’adresse aussi à l’ensemble des lecteurs."
         },
         {
           "id": "la-tonalite-polemique-3",
           "prompt": "La reprise de « J’accuse » au début de plusieurs paragraphes produit quel effet ?",
-          "answer": "Une anaphore intensifiant la dénonciation",
+          "answer": "Une anaphore qui intensifie la dénonciation",
           "distractors": [
-            "Une épiphore atténuant les responsabilités",
-            "Une comparaison neutralisant le conflit",
-            "Une litote évitant de désigner les responsables"
+            "Une épiphore qui intensifie la dénonciation",
+            "Une gradation qui atténue les accusations",
+            "Une litote qui suggère les accusations sans les formuler"
           ],
           "explanation": "La répétition de J’accuse au début des paragraphes (anaphore) insiste sur les accusations de Zola."
         },
@@ -5868,11 +5868,11 @@
         {
           "id": "la-tonalite-polemique-5",
           "prompt": "Un texte ridiculise un adversaire et cherche à montrer que ses arguments sont faux. Quelles tonalités reconnaît-on ?",
-          "answer": "Satirique et polémique peuvent se combiner",
+          "answer": "Satirique et polémique",
           "distractors": [
-            "La satire exclut la réfutation",
-            "Le polémique exclut l’humour",
-            "Le ridicule rend le texte uniquement comique"
+            "Satirique et pathétique",
+            "Polémique et élégiaque",
+            "Didactique et épique"
           ],
           "explanation": "Le ridicule relève de la satire. L’attaque des arguments de l’adversaire relève de la tonalité polémique."
         },
@@ -5881,31 +5881,31 @@
           "prompt": "« Comment pourrait-on accepter une telle injustice ? » Quel effet produit cette question ?",
           "answer": "Elle invite le lecteur à rejeter cette injustice",
           "distractors": [
-            "Demander seulement une information",
-            "Manifester une approbation",
-            "Suspendre tout jugement"
+            "Elle demande au lecteur une explication objective des faits",
+            "Elle invite le lecteur à accepter la situation dénoncée",
+            "Elle exprime une hésitation sur la gravité de l’injustice"
           ],
           "explanation": "Cette interrogation rhétorique n’attend pas de réponse : elle suggère que personne ne devrait accepter cette injustice. Exemple construit."
         },
         {
           "id": "la-tonalite-polemique-7",
           "prompt": "Comment analyser un passage dans lequel l’auteur combat vivement les idées d’un adversaire ?",
-          "answer": "Identifier les idées combattues et expliquer les procédés utilisés pour les critiquer",
+          "answer": "Identifier la cible et expliquer les procédés de dénonciation",
           "distractors": [
-            "Relever les termes négatifs sans leur cible",
-            "Résumer seulement la thèse de l’auteur",
-            "Compter les interrogations sans les interpréter"
+            "Relever les termes négatifs sans préciser ce qu’ils visent",
+            "Résumer la position de l’auteur sans étudier son écriture",
+            "Étudier les interrogations sans les relier aux idées combattues"
           ],
           "explanation": "Il faut montrer comment les mots et les procédés du texte permettent à l’auteur de s’opposer aux idées de son adversaire."
         },
         {
           "id": "la-tonalite-polemique-8",
           "prompt": "Un texte compare calmement deux hypothèses. Pourquoi n’est-il pas forcément polémique ?",
-          "answer": "Comparer des idées ne signifie pas forcément les combattre vivement",
+          "answer": "Comparer des idées ne signifie pas les combattre vivement",
           "distractors": [
-            "Toute comparaison constitue une attaque personnelle",
-            "La science interdit toute polémique",
-            "Le calme exclut toute argumentation"
+            "Comparer des idées revient toujours à attaquer un adversaire",
+            "Un ton calme empêche de défendre une position personnelle",
+            "Une comparaison entre hypothèses relève forcément de la satire"
           ],
           "explanation": "Un texte argumentatif peut expliquer ou démontrer une idée sans adopter une tonalité polémique."
         }
