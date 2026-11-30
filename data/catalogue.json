@@ -427,9 +427,11 @@
             "Une allitération en [t] évoquant principalement le sifflement",
             "Une assonance en [s] évoquant le sifflement"
           ],
-          "explanation": "Le son consonantique [s] se répète dans sont, ces, serpents, sifflent et sur. Il peut évoquer le sifflement des serpents. Référence : Jean Racine, Andromaque, acte V, scène 5, v. 1638.",
+          "explanation": "Le son consonantique [s] se répète dans sont, ces, serpents, sifflent et sur. Il peut évoquer le sifflement des serpents. Cette allitération renforce l’horreur de la vision d’Oreste. Référence : Jean Racine, Andromaque, V, 5, v. 1638, édition Mesnard, 1865.",
           "source": {
-            "reference": "Jean Racine, Andromaque, acte V, scène 5, v. 1638."
+            "reference": "Jean Racine, Andromaque, V, 5, v. 1638, édition Mesnard, 1865.",
+            "url": "https://fr.wikisource.org/wiki/Andromaque/%C3%89dition_Mesnard%2C_1865/Acte_V",
+            "verified": true
           }
         },
         {
@@ -5957,16 +5959,18 @@
         },
         {
           "id": "la-tonalite-satirique-5",
-          "prompt": "Dans Candide, les armées sont « si belles, si lestes, si brillantes, si bien ordonnées ». Quel effet produit cet éloge lorsqu’on découvre les horreurs de la guerre ?",
+          "prompt": "Dans Candide, le narrateur affirme : « Rien n’était si beau, si leste, si brillant, si bien ordonné que les deux armées. » Quel effet produit cet éloge lorsqu’on découvre les horreurs de la guerre ?",
           "answer": "Un éloge ironique qui dénonce les apparences de la guerre",
           "distractors": [
             "Un éloge sincère qui valorise la grandeur des combats",
             "Une description pathétique qui insiste sur la souffrance des soldats",
             "Une évocation nostalgique de la beauté des anciennes armées"
           ],
-          "explanation": "Voltaire oppose la beauté apparente des armées aux horreurs de la guerre. Ce contraste permet de dénoncer la guerre par l’ironie. Référence : Voltaire, Candide ou l’Optimisme, chapitre III.",
+          "explanation": "Voltaire oppose la beauté apparente des armées aux horreurs de la guerre. Ce contraste permet de dénoncer la guerre par l’ironie. Référence : Voltaire, Candide ou l’Optimisme, chapitre III, édition Garnier, 1877.",
           "source": {
-            "reference": "Voltaire, Candide ou l’Optimisme, chapitre III."
+            "reference": "Voltaire, Candide ou l’Optimisme, chapitre III, édition Garnier, 1877.",
+            "url": "https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Chapitre_3",
+            "verified": true
           }
         },
         {
