@@ -4126,7 +4126,8 @@
       "tasks": [
         {
           "id": "cours",
-          "title": "Relire ses notes de cours sur l’œuvre (fiche du site à compléter)"
+          "title": "Revoir le cours sur l’œuvre",
+          "url": "https://missionbacfrancais.fr/pour-un-oui-pour-un-non-cours-et-explications/"
         },
         {
           "id": "exercices",
