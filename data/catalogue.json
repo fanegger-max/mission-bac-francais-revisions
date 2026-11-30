@@ -1768,11 +1768,12 @@
         {
           "id": "exercices",
           "title": "Faire les exercices interactifs",
-          "url": "https://missionbacfrancais.fr/entrainement-types-et-formes-de-phrase/"
+          "url": "https://missionbacfrancais.fr/entrainement-types-et-formes-de-phrase/#types"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la règle et justifier une analyse"
+          "title": "Reformuler la règle de mémoire, puis vérifier sa réponse dans le cours",
+          "url": "https://missionbacfrancais.fr/la-grammaire-au-lycee/#types-et-formes-de-phrase"
         }
       ],
       "questions": [
@@ -1884,16 +1885,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/#phrase-complexe"
         },
         {
           "id": "exercices",
           "title": "Faire les exercices interactifs",
-          "url": "https://missionbacfrancais.fr/entrainement-la-phrase-complexe-seconde/"
+          "url": "https://missionbacfrancais.fr/entrainement-la-phrase-complexe-seconde/#pc-fiche1"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la règle et justifier une analyse"
+          "title": "Reformuler la règle de mémoire, puis vérifier sa réponse dans le cours",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/#phrase-complexe"
         }
       ],
       "questions": [
@@ -2005,21 +2007,22 @@
         {
           "id": "cours",
           "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/#relative"
         },
         {
           "id": "exercices",
           "title": "Faire les exercices interactifs",
-          "url": "https://missionbacfrancais.fr/entrainement-la-subordonnee-relative/"
+          "url": "https://missionbacfrancais.fr/entrainement-la-subordonnee-relative/#exercices"
         },
         {
           "id": "oral",
-          "title": "S’entraîner à la question de grammaire du bac",
-          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/"
+          "title": "Dans la banque interactive, choisir la notion : La subordonnée relative",
+          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/#revision-notion"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la règle et justifier une analyse"
+          "title": "Reformuler la règle de mémoire, puis vérifier sa réponse dans le cours",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/#relative"
         }
       ],
       "questions": [
@@ -2131,21 +2134,22 @@
         {
           "id": "cours",
           "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/#circonstancielle"
         },
         {
           "id": "exercices",
           "title": "Faire les exercices interactifs",
-          "url": "https://missionbacfrancais.fr/entrainement-la-subordonnee-circonstancielle/"
+          "url": "https://missionbacfrancais.fr/entrainement-la-subordonnee-circonstancielle/#exercices"
         },
         {
           "id": "oral",
-          "title": "S’entraîner à la question de grammaire du bac",
-          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/"
+          "title": "Dans la banque interactive, choisir la notion : La subordonnée circonstancielle",
+          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/#revision-notion"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la règle et justifier une analyse"
+          "title": "Reformuler la règle de mémoire, puis vérifier sa réponse dans le cours",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/#circonstancielle"
         }
       ],
       "questions": [
@@ -2257,21 +2261,22 @@
         {
           "id": "cours",
           "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/galerie/#negation"
+          "url": "https://missionbacfrancais.fr/galerie/#methode-negation"
         },
         {
           "id": "exercices",
-          "title": "Faire les exercices interactifs",
-          "url": "https://missionbacfrancais.fr/entrainement-la-negation/"
+          "title": "Analyser la négation dans les extraits littéraires proposés",
+          "url": "https://missionbacfrancais.fr/entrainement-la-negation/#applications"
         },
         {
           "id": "oral",
-          "title": "S’entraîner à la question de grammaire du bac",
-          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/"
+          "title": "Dans la banque interactive, choisir la notion : La négation",
+          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/#revision-notion"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la règle et justifier une analyse"
+          "title": "Reformuler la règle de mémoire, puis vérifier sa réponse dans le cours",
+          "url": "https://missionbacfrancais.fr/galerie/#methode-negation"
         }
       ],
       "questions": [
@@ -2383,21 +2388,22 @@
         {
           "id": "cours",
           "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/parcours-linterrogation/"
+          "url": "https://missionbacfrancais.fr/parcours-linterrogation/#analyse"
         },
         {
           "id": "exercices",
           "title": "Faire les exercices interactifs",
-          "url": "https://missionbacfrancais.fr/entrainement-l-interrogation/"
+          "url": "https://missionbacfrancais.fr/entrainement-l-interrogation/#interrogation-exercice1"
         },
         {
           "id": "oral",
-          "title": "S’entraîner à la question de grammaire du bac",
-          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/"
+          "title": "Dans la banque interactive, choisir la notion : L’interrogation",
+          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/#revision-notion"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la règle et justifier une analyse"
+          "title": "Reformuler la règle de mémoire, puis vérifier sa réponse dans le cours",
+          "url": "https://missionbacfrancais.fr/parcours-linterrogation/#analyse"
         }
       ],
       "questions": [
@@ -2509,16 +2515,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/les-fonctions-grammaticales/"
+          "url": "https://missionbacfrancais.fr/les-fonctions-grammaticales/#verbe"
         },
         {
           "id": "exercices",
           "title": "Faire les exercices interactifs",
-          "url": "https://missionbacfrancais.fr/entrainement-nature-et-fonctions/"
+          "url": "https://missionbacfrancais.fr/entrainement-nature-et-fonctions/#fonctions-verbe"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la règle et justifier une analyse"
+          "title": "Reformuler la règle de mémoire, puis vérifier sa réponse dans le cours",
+          "url": "https://missionbacfrancais.fr/les-fonctions-grammaticales/#verbe"
         }
       ],
       "questions": [
@@ -5125,11 +5132,12 @@
         {
           "id": "exercices",
           "title": "S’entraîner à partir des ressources",
-          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/"
+          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/#revision-notion"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les étapes de la méthode et les appliquer"
+          "title": "Reformuler les étapes de la méthode et les appliquer",
+          "url": "https://missionbacfrancais.fr/methode-question-grammaire-oral/"
         }
       ],
       "questions": [
