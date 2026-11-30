@@ -846,11 +846,11 @@
             "Une énumération d’émotions sans progression de leur intensité",
             "Une antithèse qui oppose la peur et le sentiment de sécurité"
           ],
-          "explanation": "Les trois verbes expriment une émotion de plus en plus forte. Le dernier, m’épouvante, traduit une peur intense. La Marquise exprime son effroi devant l’immensité de l’univers. Référence : Fontenelle, Entretiens sur la pluralité des mondes, Cinquième soir.",
+          "explanation": "Les verbes « confond », « trouble » et « épouvante » forment une gradation : l’émotion devient de plus en plus intense. La Marquise éprouve de la peur face à l’immensité de l’univers. Référence : Fontenelle, Entretiens sur la pluralité des mondes, Cinquième soir, transcription en ligne (édition non confirmée).",
           "source": {
-            "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Cinquième soir.",
-            "url": "https://www.mediaclasse.fr/lectures/4045",
-            "verified": true
+            "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Cinquième soir, transcription en ligne (édition non confirmée).",
+            "url": "https://lebacparpatrick.fr/dossiers/fontenelle/texte-integral/",
+            "verified": false
           }
         },
         {
@@ -862,11 +862,11 @@
             "Anaphore stricte",
             "Oxymore"
           ],
-          "explanation": "Les deux groupes suivent le même ordre nom + si + adjectif. Ce parallélisme souligne aussi l’antithèse folles/sages. Le philosophe souligne les contradictions du genre humain. Référence : Fontenelle, Entretiens sur la pluralité des mondes, Second soir, édition Leroy, 1820, p. 62.",
+          "explanation": "Les deux groupes suivent la même construction : nom + si + adjectif. Ce parallélisme met en valeur l’opposition entre les passions déraisonnables et la capacité de réflexion des humains. Référence : Fontenelle, Entretiens sur la pluralité des mondes, Second soir, transcription en ligne (édition non confirmée).",
           "source": {
-            "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Second soir, édition Leroy, 1820, p. 62.",
-            "url": "https://fr.wikisource.org/wiki/Page:Fontenelle_-_Entretiens_sur_la_pluralit%C3%A9_des_mondes,_Leroy,_1820.djvu/62",
-            "verified": true
+            "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Second soir, transcription en ligne (édition non confirmée).",
+            "url": "https://lebacparpatrick.fr/dossiers/fontenelle/texte-integral/",
+            "verified": false
           }
         },
         {
@@ -921,11 +921,11 @@
             "Gradation ascendante",
             "Euphémisme"
           ],
-          "explanation": "Folles et sages s’opposent dans deux groupes distincts, et non dans un même groupe nominal. Le parallélisme renforce le contraste. Le philosophe souligne les contradictions du genre humain. Référence : Fontenelle, Entretiens sur la pluralité des mondes, Second soir, édition Leroy, 1820, p. 62.",
+          "explanation": "Les adjectifs « folles » et « sages » expriment des idées opposées dans deux groupes distincts : c’est une antithèse. Elle souligne les contradictions du genre humain. Référence : Fontenelle, Entretiens sur la pluralité des mondes, Second soir, transcription en ligne (édition non confirmée).",
           "source": {
-            "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Second soir, édition Leroy, 1820, p. 62.",
-            "url": "https://fr.wikisource.org/wiki/Page:Fontenelle_-_Entretiens_sur_la_pluralit%C3%A9_des_mondes,_Leroy,_1820.djvu/62",
-            "verified": true
+            "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Second soir, transcription en ligne (édition non confirmée).",
+            "url": "https://lebacparpatrick.fr/dossiers/fontenelle/texte-integral/",
+            "verified": false
           }
         },
         {
@@ -1645,11 +1645,11 @@
             "Il laisse Pangloss réfuter lui-même sa théorie",
             "Il expose directement sa propre théorie sans utiliser le récit"
           ],
-          "explanation": "La guerre et le tremblement de terre confrontent les idées de Pangloss à la souffrance réelle. Au chapitre VI, Candide commence à mettre en doute cet optimisme. Référence : Voltaire, Candide, chap. III–VI, Garnier, 1877.",
+          "explanation": "Les malheurs vécus par Candide, notamment la guerre et le tremblement de terre, mettent à l’épreuve la théorie optimiste de Pangloss. Le récit invite le lecteur à remettre cette théorie en question. Référence : Voltaire, Candide, chap. III–VI, Garnier, 1877.",
           "source": {
             "url": "https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Texte_entier",
             "reference": "Voltaire, Candide, chap. III–VI, Garnier, 1877.",
-            "verified": true
+            "verified": false
           }
         },
         {
@@ -1683,11 +1683,11 @@
             "Oui, ses paroles ne sont jamais contredites dans le récit",
             "Non, les personnages de fiction ne peuvent défendre aucune idée"
           ],
-          "explanation": "Pangloss défend une théorie que le récit tourne en dérision. Ses raisonnements absurdes au chapitre I et les malheurs du héros empêchent de confondre sa pensée avec celle de Voltaire. Référence : Voltaire, Candide, chap. I et VI, Garnier, 1877.",
+          "explanation": "Pangloss est un personnage fictif : ses paroles ne sont pas directement celles de Voltaire. Le décalage entre ses raisonnements optimistes et les malheurs racontés permet de critiquer sa doctrine. Référence : Voltaire, Candide, chap. I et VI, Garnier, 1877.",
           "source": {
-            "url": "https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Chapitre_1",
+            "url": "https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Texte_entier",
             "reference": "Voltaire, Candide, chap. I et VI, Garnier, 1877.",
-            "verified": true
+            "verified": false
           }
         },
         {
@@ -3524,11 +3524,11 @@
             "Expliquer les malheurs par le milieu et l’hérédité",
             "Défendre une théorie en s’appuyant sur la tradition"
           ],
-          "explanation": "La confrontation des idées de Pangloss aux événements invite le lecteur à exercer son esprit critique au lieu d’accepter une théorie sans examen. Référence : Voltaire, Candide, chap. III–VI, Garnier, 1877.",
+          "explanation": "Le contraste entre la théorie de Pangloss et les événements pousse le lecteur à examiner les idées à la lumière des faits : il exerce ainsi son esprit critique. Référence : Voltaire, Candide, chap. III–VI, Garnier, 1877.",
           "source": {
             "url": "https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Texte_entier",
             "reference": "Voltaire, Candide, chap. III–VI, Garnier, 1877.",
-            "verified": true
+            "verified": false
           }
         },
         {
@@ -6114,9 +6114,9 @@
             "Une description pathétique qui insiste sur la souffrance des soldats",
             "Une évocation nostalgique de la beauté des anciennes armées"
           ],
-          "explanation": "Voltaire oppose la beauté apparente des armées aux horreurs de la guerre. Ce contraste permet de dénoncer la guerre par l’ironie. Référence : Voltaire, Candide ou l’Optimisme, chapitre III, édition Garnier, 1877.",
+          "explanation": "L’accumulation de termes élogieux présente d’abord les armées comme un beau spectacle. Le récit des violences qui suit révèle le caractère ironique de cet éloge : Voltaire dénonce la guerre. Référence : Voltaire, Candide, chapitre III, Garnier, 1877, t. 21, p. 141–143.",
           "source": {
-            "reference": "Voltaire, Candide ou l’Optimisme, chapitre III, édition Garnier, 1877.",
+            "reference": "Voltaire, Candide, chapitre III, Garnier, 1877, t. 21, p. 141–143.",
             "url": "https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Chapitre_3",
             "verified": true
           }
@@ -6227,7 +6227,7 @@
             "Une gradation qui atténue les accusations",
             "Une litote qui suggère les accusations sans les formuler"
           ],
-          "explanation": "La répétition de J’accuse au début des paragraphes (anaphore) insiste sur les accusations de Zola. Référence : Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
+          "explanation": "La reprise de « J’accuse » au début de plusieurs paragraphes constitue une anaphore. Elle donne du rythme au réquisitoire, insiste sur les responsabilités dénoncées et renforce la tonalité polémique. Référence : Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
           "source": {
             "reference": "Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
             "url": "https://fr.wikisource.org/wiki/J%E2%80%99accuse%E2%80%A6%21",
