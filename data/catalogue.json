@@ -5731,7 +5731,7 @@
           ],
           "explanation": "La tombe mentionnée au vers 11 révèle que le voyageur s’adresse à une personne morte ; le déplacement exprime son deuil. Référence : Victor Hugo, Les Contemplations, livre IV, XIV, v. 4 et 11–12, Nelson, 1911, p. 253.",
           "source": {
-            "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain%2C_d%C3%A8s_l%E2%80%99aube",
+            "url": "https://fr.wikisource.org/wiki/Les_Contemplations/%C2%AB_Demain%2C_d%C3%A8s_l%E2%80%99aube%2C_%C3%A0_l%E2%80%99heure_o%C3%B9_blanchit_la_campagne_%C2%BB",
             "reference": "Victor Hugo, Les Contemplations, livre IV, XIV, v. 4 et 11–12, Nelson, 1911, p. 253.",
             "verified": true
           }
@@ -6738,14 +6738,14 @@
         },
         {
           "id": "le-symbolisme-6",
-          "prompt": "Dans Correspondances, « Les parfums, les couleurs et les sons se répondent ». Quel procédé éclaire cet héritage ?",
+          "prompt": "Dans « Les parfums, les couleurs et les sons se répondent » (Baudelaire), quel rapprochement annonce l’esthétique symboliste ?",
           "answer": "Les correspondances entre différentes sensations",
           "distractors": [
             "L’opposition entre plaisir et déplaisir",
             "La description réaliste d’un paysage",
             "La gradation de sensations classées par intensité"
           ],
-          "explanation": "Le rapprochement de sensations relevant de l’odorat, de la vue et de l’ouïe constitue une synesthésie. Le poète suggère des liens entre les différents sens. Référence : Charles Baudelaire, Les Fleurs du mal, « Correspondances », v. 8 (Poulet-Malassis et de Broise, 1857, p. 19–20).",
+          "explanation": "Les parfums renvoient à l’odorat, les couleurs à la vue et les sons à l’ouïe. Baudelaire rapproche ces sensations : ce principe de correspondance entre les sens est appelé synesthésie. Référence : Charles Baudelaire, Les Fleurs du mal, « Correspondances », v. 8 (Poulet-Malassis et de Broise, 1857, p. 19–20).",
           "source": {
             "reference": "Charles Baudelaire, Les Fleurs du mal, « Correspondances », v. 8 (Poulet-Malassis et de Broise, 1857, p. 19–20).",
             "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(%C3%A9d._1857)/Correspondances",
