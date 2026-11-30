@@ -1503,12 +1503,13 @@
         },
         {
           "id": "exercices",
-          "title": "Appliquer les notions à partir des ressources",
-          "url": "https://missionbacfrancais.fr/entrainement-la-litterature-d-idees/"
+          "title": "Identifier le thème, la thèse et les arguments dans le texte de Rousseau (questions 1 et 2, puis les arguments)",
+          "url": "https://missionbacfrancais.fr/entrainement-la-litterature-d-idees/#application-rousseau"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la définition et justifier une analyse à partir du texte"
+          "title": "Reformuler la thèse de Rousseau et comparer avec la correction de la question 2",
+          "url": "https://missionbacfrancais.fr/entrainement-la-litterature-d-idees/#application-rousseau"
         }
       ],
       "questions": [
@@ -1624,12 +1625,13 @@
         },
         {
           "id": "exercices",
-          "title": "Appliquer les notions à partir des ressources",
-          "url": "https://missionbacfrancais.fr/entrainement-la-litterature-d-idees/"
+          "title": "Identifier la démarche argumentative et dégager la thèse implicite (questions 1 et 2)",
+          "url": "https://missionbacfrancais.fr/entrainement-la-litterature-d-idees/#application-indirecte"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la définition et justifier une analyse à partir du texte"
+          "title": "Transformer le récit en argumentation directe et comparer les démarches (question 3)",
+          "url": "https://missionbacfrancais.fr/entrainement-la-litterature-d-idees/#application-indirecte"
         }
       ],
       "questions": [
