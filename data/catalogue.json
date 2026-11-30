@@ -4950,6 +4950,1566 @@
           "explanation": "La relecture contrôle le fond et les contraintes."
         }
       ]
+    },
+    {
+      "id": "la-tonalite-comique",
+      "title": "La tonalité comique",
+      "category": "Notions littéraires",
+      "group": "Tonalités",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "Le comique cherche à faire rire ou sourire par les mots, gestes, situations, caractères ou répétitions. Il peut aussi critiquer les comportements.",
+      "example": "Dans L’Avare, l’obsession d’Harpagon pour son argent devient ridicule.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/la-tonalite-comique/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-tonalite-comique-1",
+          "prompt": "Un personnage répond à une question qu’il a mal comprise. Quel ressort domine ?",
+          "answer": "Le quiproquo",
+          "distractors": [
+            "La litote",
+            "Le registre épique",
+            "La pause descriptive"
+          ],
+          "explanation": "Le malentendu crée un décalage comique."
+        },
+        {
+          "id": "la-tonalite-comique-2",
+          "prompt": "Harpagon soupçonne chacun de vouloir lui voler son argent. Quel comique domine ?",
+          "answer": "De caractère",
+          "distractors": [
+            "De gestes",
+            "De mots uniquement",
+            "De situation uniquement"
+          ],
+          "explanation": "Son avarice obsessionnelle constitue un trait de caractère ridicule."
+        },
+        {
+          "id": "la-tonalite-comique-3",
+          "prompt": "Un acteur tombe trois fois de la même façon. Quel ressort ?",
+          "answer": "Gestes et répétition",
+          "distractors": [
+            "Ironie tragique",
+            "Éloge épique",
+            "Élégie"
+          ],
+          "explanation": "Le mouvement répété provoque le rire."
+        },
+        {
+          "id": "la-tonalite-comique-4",
+          "prompt": "Un jeu sur deux sens d’un mot relève surtout de quel comique ?",
+          "answer": "De mots",
+          "distractors": [
+            "De caractère",
+            "De gestes",
+            "De situation sans parole"
+          ],
+          "explanation": "La polysémie produit le décalage."
+        },
+        {
+          "id": "la-tonalite-comique-5",
+          "prompt": "Deux personnages se cachent l’un de l’autre sans le savoir. Quel ressort ?",
+          "answer": "Comique de situation",
+          "distractors": [
+            "Comique de caractère uniquement",
+            "Comique de mots uniquement",
+            "Tonalité pathétique"
+          ],
+          "explanation": "La disposition des personnages crée une situation inattendue."
+        },
+        {
+          "id": "la-tonalite-comique-6",
+          "prompt": "Le comique peut-il dénoncer un défaut social ?",
+          "answer": "Oui, notamment par la satire",
+          "distractors": [
+            "Non, il exclut toute critique",
+            "Seulement dans une tragédie",
+            "Seulement par des gestes"
+          ],
+          "explanation": "Le rire peut servir la critique."
+        },
+        {
+          "id": "la-tonalite-comique-7",
+          "prompt": "Pourquoi une répétition peut-elle faire rire ?",
+          "answer": "Elle rend un comportement mécanique ou excessif",
+          "distractors": [
+            "Elle produit toujours une plainte",
+            "Elle garantit la vraisemblance",
+            "Elle rend toujours le discours solennel"
+          ],
+          "explanation": "La répétition crée une attente et un effet de décalage."
+        },
+        {
+          "id": "la-tonalite-comique-8",
+          "prompt": "Une scène comique exclut-elle une issue tragique ?",
+          "answer": "Non, les tonalités peuvent se succéder",
+          "distractors": [
+            "Oui, dans toute pièce",
+            "Oui, si elle contient un quiproquo",
+            "Non, mais seulement dans un roman"
+          ],
+          "explanation": "Musset mêle notamment comique et tragique."
+        }
+      ]
+    },
+    {
+      "id": "la-tonalite-tragique",
+      "title": "La tonalité tragique",
+      "category": "Notions littéraires",
+      "group": "Tonalités",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "Le tragique fait sentir la puissance d’une fatalité, d’un conflit insoluble ou d’une nécessité qui menace la liberté du personnage. Il peut susciter terreur et pitié.",
+      "example": "Dans Phèdre, passion, devoir et culpabilité enferment l’héroïne dans un conflit destructeur.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/la-tonalite-tragique/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-tonalite-tragique-1",
+          "prompt": "Quel indice distingue le tragique d’une simple tristesse ?",
+          "answer": "Une impasse ou une nécessité destructrice",
+          "distractors": [
+            "La présence d’un souvenir heureux",
+            "Une description réaliste",
+            "Une plainte sans conflit"
+          ],
+          "explanation": "Le tragique met en jeu les limites de la liberté."
+        },
+        {
+          "id": "la-tonalite-tragique-2",
+          "prompt": "Un héros doit choisir entre deux devoirs incompatibles. Quel effet possible ?",
+          "answer": "Tragique",
+          "distractors": [
+            "Comique de mots",
+            "Épique nécessairement",
+            "Satirique nécessairement"
+          ],
+          "explanation": "Le dilemme peut constituer une impasse."
+        },
+        {
+          "id": "la-tonalite-tragique-3",
+          "prompt": "Dans Phèdre, quel conflit nourrit le tragique ?",
+          "answer": "Passion et devoir",
+          "distractors": [
+            "Richesse et pauvreté uniquement",
+            "Savoir et ignorance astronomique",
+            "Rire et jeu de mots"
+          ],
+          "explanation": "La passion interdite entre en conflit avec les exigences morales."
+        },
+        {
+          "id": "la-tonalite-tragique-4",
+          "prompt": "La mort suffit-elle à définir le tragique ?",
+          "answer": "Non, il faut examiner la nécessité et le conflit",
+          "distractors": [
+            "Oui, quelle que soit sa représentation",
+            "Oui, si elle est racontée",
+            "Non, car le tragique exclut la mort"
+          ],
+          "explanation": "La mort peut relever de plusieurs tonalités."
+        },
+        {
+          "id": "la-tonalite-tragique-5",
+          "prompt": "Quel effet la tragédie classique cherche-t-elle notamment à susciter ?",
+          "answer": "Terreur et pitié",
+          "distractors": [
+            "Rire et dérision exclusivement",
+            "Admiration guerrière exclusivement",
+            "Curiosité scientifique"
+          ],
+          "explanation": "Ces émotions sont associées à la tradition aristotélicienne."
+        },
+        {
+          "id": "la-tonalite-tragique-6",
+          "prompt": "Le tragique est-il réservé au théâtre ?",
+          "answer": "Non, il peut apparaître dans tout genre",
+          "distractors": [
+            "Oui, uniquement en vers",
+            "Oui, uniquement au XVIIe siècle",
+            "Non, mais seulement en poésie"
+          ],
+          "explanation": "Une tonalité traverse les genres."
+        },
+        {
+          "id": "la-tonalite-tragique-7",
+          "prompt": "Quel rôle peut jouer l’ironie tragique ?",
+          "answer": "Le public comprend un danger ignoré du personnage",
+          "distractors": [
+            "Le personnage fait un jeu de mots",
+            "Le narrateur résume une année",
+            "Le public ignore tout enjeu"
+          ],
+          "explanation": "Le décalage de savoir renforce la menace."
+        },
+        {
+          "id": "la-tonalite-tragique-8",
+          "prompt": "Quel lien entre tragique et pathétique ?",
+          "answer": "Ils peuvent coexister sans être synonymes",
+          "distractors": [
+            "Ils sont toujours identiques",
+            "Ils s’excluent nécessairement",
+            "Le pathétique implique toujours une fatalité"
+          ],
+          "explanation": "Le pathétique suscite la compassion, le tragique souligne une impasse."
+        }
+      ]
+    },
+    {
+      "id": "la-tonalite-fantastique",
+      "title": "La tonalité fantastique",
+      "category": "Notions littéraires",
+      "group": "Tonalités",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "Le fantastique introduit un événement inquiétant et apparemment inexplicable dans un univers familier. L’incertitude entre explication rationnelle et surnaturelle est un indice majeur.",
+      "example": "Dans Le Horla de Maupassant, le narrateur hésite sur la nature de la présence qui le tourmente.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/la-tonalite-fantastique/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-tonalite-fantastique-1",
+          "prompt": "Un narrateur croit voir un objet bouger seul mais doute de sa perception. Quelle tonalité ?",
+          "answer": "Fantastique",
+          "distractors": [
+            "Merveilleuse",
+            "Épique",
+            "Satirique"
+          ],
+          "explanation": "Le doute sur l’explication de l’événement nourrit le fantastique."
+        },
+        {
+          "id": "la-tonalite-fantastique-2",
+          "prompt": "Dans un conte, les fées sont admises sans étonnement. Quel univers ?",
+          "answer": "Merveilleux",
+          "distractors": [
+            "Fantastique nécessairement",
+            "Réaliste",
+            "Polémique"
+          ],
+          "explanation": "Le surnaturel accepté distingue le merveilleux du fantastique."
+        },
+        {
+          "id": "la-tonalite-fantastique-3",
+          "prompt": "Quel effet produit « il me sembla » dans un récit inquiétant ?",
+          "answer": "Il marque l’incertitude perceptive",
+          "distractors": [
+            "Il confirme une preuve scientifique",
+            "Il garantit l’omniscience",
+            "Il annonce une ellipse"
+          ],
+          "explanation": "La modalisation fragilise la certitude."
+        },
+        {
+          "id": "la-tonalite-fantastique-4",
+          "prompt": "Pourquoi un cadre quotidien est-il utile ?",
+          "answer": "Il rend l’irruption de l’étrange plus troublante",
+          "distractors": [
+            "Il exclut toute inquiétude",
+            "Il transforme le récit en fable",
+            "Il garantit une explication rationnelle"
+          ],
+          "explanation": "Le contraste entre familier et inexplicable crée le trouble."
+        },
+        {
+          "id": "la-tonalite-fantastique-5",
+          "prompt": "Quel auteur a écrit Le Horla ?",
+          "answer": "Maupassant",
+          "distractors": [
+            "Racine",
+            "Rabelais",
+            "Boileau"
+          ],
+          "explanation": "Maupassant explore le doute et l’angoisse."
+        },
+        {
+          "id": "la-tonalite-fantastique-6",
+          "prompt": "Un récit effrayant est-il forcément fantastique ?",
+          "answer": "Non, la peur peut avoir une cause entièrement rationnelle",
+          "distractors": [
+            "Oui, dès qu’un personnage tremble",
+            "Oui, s’il se déroule la nuit",
+            "Non, car le fantastique exclut la peur"
+          ],
+          "explanation": "La peur seule ne suffit pas."
+        },
+        {
+          "id": "la-tonalite-fantastique-7",
+          "prompt": "Quel point de vue peut renforcer l’incertitude ?",
+          "answer": "Une focalisation interne limitée",
+          "distractors": [
+            "Un savoir omniscient expliquant tout",
+            "Un résumé historique objectif",
+            "Une liste de personnages"
+          ],
+          "explanation": "Le lecteur partage les limites de la perception."
+        },
+        {
+          "id": "la-tonalite-fantastique-8",
+          "prompt": "Quel indice est particulièrement pertinent ?",
+          "answer": "Des interrogations sur la réalité d’un phénomène",
+          "distractors": [
+            "Des hyperboles guerrières seules",
+            "Une morale explicite",
+            "Une description sans anomalie"
+          ],
+          "explanation": "Les interrogations mettent en scène l’hésitation."
+        }
+      ]
+    },
+    {
+      "id": "la-tonalite-elegiaque",
+      "title": "La tonalité élégiaque",
+      "category": "Notions littéraires",
+      "group": "Tonalités",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "L’élégiaque exprime une plainte lyrique liée notamment à la perte, au deuil, à l’absence ou à la fuite du temps.",
+      "example": "Dans Le Lac, Lamartine médite sur le bonheur passé et le temps qui l’emporte.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/la-tonalite-elegiaque/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-tonalite-elegiaque-1",
+          "prompt": "Quel thème est particulièrement élégiaque ?",
+          "answer": "Le regret d’un bonheur disparu",
+          "distractors": [
+            "L’admiration d’un exploit militaire",
+            "La dénonciation d’un adversaire",
+            "Le quiproquo amoureux"
+          ],
+          "explanation": "La perte et le regret nourrissent la plainte."
+        },
+        {
+          "id": "la-tonalite-elegiaque-2",
+          "prompt": "Quel rapport unit lyrique et élégiaque ?",
+          "answer": "L’élégiaque est une forme de lyrisme plaintif",
+          "distractors": [
+            "Tout lyrisme est élégiaque",
+            "Ils sont incompatibles",
+            "L’élégiaque exclut les sentiments"
+          ],
+          "explanation": "Le lyrisme peut aussi exprimer la joie."
+        },
+        {
+          "id": "la-tonalite-elegiaque-3",
+          "prompt": "Une évocation nostalgique de l’enfance relève de quelle tonalité possible ?",
+          "answer": "Élégiaque",
+          "distractors": [
+            "Polémique",
+            "Épique",
+            "Comique de gestes"
+          ],
+          "explanation": "Le souvenir douloureux peut susciter la plainte."
+        },
+        {
+          "id": "la-tonalite-elegiaque-4",
+          "prompt": "Quel procédé renforce une plainte adressée à un absent ?",
+          "answer": "L’apostrophe",
+          "distractors": [
+            "Le quiproquo",
+            "L’ellipse grammaticale seule",
+            "Le discours indirect libre nécessairement"
+          ],
+          "explanation": "L’adresse rend sensible l’absence."
+        },
+        {
+          "id": "la-tonalite-elegiaque-5",
+          "prompt": "Quel poète a écrit Le Lac ?",
+          "answer": "Lamartine",
+          "distractors": [
+            "Boileau",
+            "Racine",
+            "La Fontaine"
+          ],
+          "explanation": "Le poème médite sur la fuite du temps."
+        },
+        {
+          "id": "la-tonalite-elegiaque-6",
+          "prompt": "La tonalité élégiaque exige-t-elle un décès ?",
+          "answer": "Non, toute perte ou absence peut nourrir la plainte",
+          "distractors": [
+            "Oui, toujours",
+            "Oui, sauf dans un sonnet",
+            "Non, car elle exclut le deuil"
+          ],
+          "explanation": "La perte peut être affective ou temporelle."
+        },
+        {
+          "id": "la-tonalite-elegiaque-7",
+          "prompt": "Quel contraste renforce souvent l’élégie ?",
+          "answer": "Le bonheur passé et la souffrance présente",
+          "distractors": [
+            "Le héros et son armée victorieuse",
+            "Le sens propre et figuré d’un calembour",
+            "Deux arguments scientifiques"
+          ],
+          "explanation": "Le contraste temporel rend la perte sensible."
+        },
+        {
+          "id": "la-tonalite-elegiaque-8",
+          "prompt": "Quel effet domine dans une plainte sur le temps irréversible ?",
+          "answer": "La mélancolie",
+          "distractors": [
+            "La dérision",
+            "L’exaltation guerrière",
+            "L’indignation polémique"
+          ],
+          "explanation": "La fuite du temps suscite le regret."
+        }
+      ]
+    },
+    {
+      "id": "la-tonalite-pathetique",
+      "title": "La tonalité pathétique",
+      "category": "Notions littéraires",
+      "group": "Tonalités",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "Le pathétique cherche à émouvoir et à susciter la compassion devant la souffrance ou la vulnérabilité.",
+      "example": "Dans Les Misérables, la détresse de Fantine invite le lecteur à éprouver de la compassion.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/la-tonalite-pathetique/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-tonalite-pathetique-1",
+          "prompt": "Quel effet vise principalement le pathétique ?",
+          "answer": "La compassion",
+          "distractors": [
+            "L’admiration héroïque",
+            "Le doute surnaturel",
+            "La dérision"
+          ],
+          "explanation": "La souffrance représentée sollicite la sensibilité."
+        },
+        {
+          "id": "la-tonalite-pathetique-2",
+          "prompt": "Quel personnage favorise un effet pathétique ?",
+          "answer": "Un enfant vulnérable confronté à l’injustice",
+          "distractors": [
+            "Un héros célébré pour sa victoire",
+            "Un avare ridiculisé",
+            "Un savant exposant une théorie neutre"
+          ],
+          "explanation": "La vulnérabilité suscite la compassion."
+        },
+        {
+          "id": "la-tonalite-pathetique-3",
+          "prompt": "Le pathétique implique-t-il une fatalité ?",
+          "answer": "Non, contrairement à un indice fréquent du tragique",
+          "distractors": [
+            "Oui, dans tous les cas",
+            "Oui, seulement en prose",
+            "Non, car il exclut la souffrance"
+          ],
+          "explanation": "La compassion peut naître d’une souffrance évitable."
+        },
+        {
+          "id": "la-tonalite-pathetique-4",
+          "prompt": "Quel procédé peut intensifier l’émotion ?",
+          "answer": "Une accumulation de détails douloureux",
+          "distractors": [
+            "Une définition technique neutre",
+            "Une simple date",
+            "Une liste alphabétique"
+          ],
+          "explanation": "Les détails rendent la détresse sensible."
+        },
+        {
+          "id": "la-tonalite-pathetique-5",
+          "prompt": "Pourquoi donner accès aux pensées d’une victime ?",
+          "answer": "Pour rapprocher le lecteur de son expérience",
+          "distractors": [
+            "Pour supprimer toute émotion",
+            "Pour garantir une distance ironique",
+            "Pour prouver une fatalité"
+          ],
+          "explanation": "La focalisation interne peut favoriser l’empathie."
+        },
+        {
+          "id": "la-tonalite-pathetique-6",
+          "prompt": "Le pathétique peut-il servir une argumentation ?",
+          "answer": "Oui, en sensibilisant à une injustice",
+          "distractors": [
+            "Non, jamais",
+            "Seulement dans une fable animale",
+            "Seulement dans une dissertation"
+          ],
+          "explanation": "L’émotion peut soutenir une dénonciation."
+        },
+        {
+          "id": "la-tonalite-pathetique-7",
+          "prompt": "Quel contraste accentue la compassion ?",
+          "answer": "L’innocence d’une victime et la violence subie",
+          "distractors": [
+            "Deux exploits également glorieux",
+            "Deux définitions équivalentes",
+            "Deux jeux de mots"
+          ],
+          "explanation": "Le contraste souligne l’injustice."
+        },
+        {
+          "id": "la-tonalite-pathetique-8",
+          "prompt": "Un passage pathétique doit-il faire pleurer chaque lecteur ?",
+          "answer": "Non, on analyse les effets recherchés par le texte",
+          "distractors": [
+            "Oui, sinon il est comique",
+            "Oui, si le narrateur est interne",
+            "Non, car il vise uniquement le rire"
+          ],
+          "explanation": "La tonalité désigne une stratégie d’écriture."
+        }
+      ]
+    },
+    {
+      "id": "la-tonalite-epique",
+      "title": "La tonalité épique",
+      "category": "Notions littéraires",
+      "group": "Tonalités",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "L’épique amplifie des actions et des figures héroïques, souvent collectives, par des hyperboles, accumulations, comparaisons et rythmes puissants.",
+      "example": "Dans La Chanson de Roland, les combats prennent une dimension héroïque.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/la-tonalite-epique/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-tonalite-epique-1",
+          "prompt": "Quel effet vise fréquemment l’épique ?",
+          "answer": "L’admiration devant des actions extraordinaires",
+          "distractors": [
+            "La compassion seule",
+            "Le doute perceptif",
+            "La dérision seule"
+          ],
+          "explanation": "L’amplification donne une grandeur exceptionnelle."
+        },
+        {
+          "id": "la-tonalite-epique-2",
+          "prompt": "Quel procédé amplifie un combat ?",
+          "answer": "L’hyperbole",
+          "distractors": [
+            "L’euphémisme systématique",
+            "La litote uniquement",
+            "Le discours indirect uniquement"
+          ],
+          "explanation": "L’hyperbole agrandit l’action."
+        },
+        {
+          "id": "la-tonalite-epique-3",
+          "prompt": "L’épique est-il réservé aux épopées ?",
+          "answer": "Non, il peut apparaître dans un roman ou un poème",
+          "distractors": [
+            "Oui, uniquement au Moyen Âge",
+            "Oui, uniquement en vers",
+            "Non, mais seulement au théâtre"
+          ],
+          "explanation": "La tonalité se distingue du genre."
+        },
+        {
+          "id": "la-tonalite-epique-4",
+          "prompt": "Quel effet produit une accumulation de verbes d’action ?",
+          "answer": "Elle peut donner ampleur et dynamisme",
+          "distractors": [
+            "Elle crée toujours une pause",
+            "Elle garantit une plainte élégiaque",
+            "Elle supprime toute action"
+          ],
+          "explanation": "Le rythme peut amplifier l’exploit."
+        },
+        {
+          "id": "la-tonalite-epique-5",
+          "prompt": "Quel enjeu collectif peut caractériser l’épique ?",
+          "answer": "Le destin d’un peuple",
+          "distractors": [
+            "Une hésitation grammaticale",
+            "Un souvenir intime uniquement",
+            "Un jeu de mots"
+          ],
+          "explanation": "L’action individuelle peut engager une communauté."
+        },
+        {
+          "id": "la-tonalite-epique-6",
+          "prompt": "Une bataille décrite sobrement est-elle nécessairement épique ?",
+          "answer": "Non, l’écriture doit produire un effet d’amplification",
+          "distractors": [
+            "Oui, toute bataille est épique",
+            "Oui, si elle est historique",
+            "Non, car l’épique exclut les combats"
+          ],
+          "explanation": "Le sujet seul ne détermine pas la tonalité."
+        },
+        {
+          "id": "la-tonalite-epique-7",
+          "prompt": "Une comparaison avec une tempête peut-elle contribuer à l’épique ?",
+          "answer": "Oui, si elle grandit la puissance de l’action",
+          "distractors": [
+            "Non, toute comparaison est lyrique",
+            "Oui, mais seulement dans un sonnet",
+            "Non, elle relève toujours du fantastique"
+          ],
+          "explanation": "L’image peut donner une dimension démesurée."
+        },
+        {
+          "id": "la-tonalite-epique-8",
+          "prompt": "Une amplification héroïque détournée pour ridiculiser un personnage relève de quoi ?",
+          "answer": "Du burlesque ou de l’héroï-comique selon le procédé",
+          "distractors": [
+            "Du tragique nécessairement",
+            "Du fantastique",
+            "De l’élégiaque"
+          ],
+          "explanation": "Le contraste entre grandeur du style et sujet trivial peut faire rire."
+        }
+      ]
+    },
+    {
+      "id": "la-tonalite-satirique",
+      "title": "La tonalité satirique",
+      "category": "Notions littéraires",
+      "group": "Tonalités",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "La satire dénonce des défauts, comportements ou institutions en les ridiculisant, notamment par l’ironie, la caricature et l’exagération.",
+      "example": "Dans À la musique, Rimbaud caricature la bourgeoisie provinciale.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/la-tonalite-satirique/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-tonalite-satirique-1",
+          "prompt": "Quel objectif caractérise la satire ?",
+          "answer": "Critiquer en ridiculisant",
+          "distractors": [
+            "Émouvoir par une plainte intime",
+            "Magnifier un exploit",
+            "Entretenir un doute surnaturel"
+          ],
+          "explanation": "Le ridicule sert la dénonciation."
+        },
+        {
+          "id": "la-tonalite-satirique-2",
+          "prompt": "Quel procédé grossit les défauts d’un personnage ?",
+          "answer": "La caricature",
+          "distractors": [
+            "La pause narrative",
+            "La diérèse",
+            "L’ellipse temporelle"
+          ],
+          "explanation": "La caricature accentue les traits critiqués."
+        },
+        {
+          "id": "la-tonalite-satirique-3",
+          "prompt": "Quel lien entre comique et satire ?",
+          "answer": "Le comique peut devenir un moyen de critique",
+          "distractors": [
+            "Tout comique est satirique",
+            "La satire exclut le rire",
+            "Ils sont deux genres identiques"
+          ],
+          "explanation": "La satire se distingue par sa visée critique."
+        },
+        {
+          "id": "la-tonalite-satirique-4",
+          "prompt": "Que vise Rimbaud dans À la musique ?",
+          "answer": "Les attitudes de la bourgeoisie provinciale",
+          "distractors": [
+            "La science astronomique",
+            "Les règles du sonnet uniquement",
+            "La nature sauvage"
+          ],
+          "explanation": "La description caricaturale dénonce un milieu."
+        },
+        {
+          "id": "la-tonalite-satirique-5",
+          "prompt": "Un éloge apparent contredit par le contexte peut relever de quoi ?",
+          "answer": "De l’ironie",
+          "distractors": [
+            "De la focalisation zéro nécessairement",
+            "De l’élégie",
+            "De la contraction"
+          ],
+          "explanation": "Le décalage invite à comprendre une critique implicite."
+        },
+        {
+          "id": "la-tonalite-satirique-6",
+          "prompt": "Pourquoi identifier la cible d’une satire ?",
+          "answer": "Pour expliquer ce que le ridicule dénonce",
+          "distractors": [
+            "Pour compter les personnages",
+            "Pour remplacer toute analyse",
+            "Pour prouver que le texte est en vers"
+          ],
+          "explanation": "La cible donne son sens à la stratégie critique."
+        },
+        {
+          "id": "la-tonalite-satirique-7",
+          "prompt": "Une satire doit-elle viser une personne réelle ?",
+          "answer": "Non, un type social ou une institution peut être visé",
+          "distractors": [
+            "Oui, toujours",
+            "Oui, sauf au théâtre",
+            "Non, car elle exclut les personnes"
+          ],
+          "explanation": "La satire peut viser des comportements collectifs."
+        },
+        {
+          "id": "la-tonalite-satirique-8",
+          "prompt": "Une critique sérieuse sans ridicule est-elle nécessairement satirique ?",
+          "answer": "Non, elle peut notamment être polémique",
+          "distractors": [
+            "Oui, toute critique est satire",
+            "Oui, si elle est argumentée",
+            "Non, car la satire exclut la critique"
+          ],
+          "explanation": "La satire repose notamment sur la ridiculisation."
+        }
+      ]
+    },
+    {
+      "id": "la-tonalite-polemique",
+      "title": "La tonalité polémique",
+      "category": "Notions littéraires",
+      "group": "Tonalités",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "Le polémique attaque vivement une idée, une position ou un adversaire. Il mobilise notamment le lexique dépréciatif, les réfutations, les apostrophes et les interrogations rhétoriques.",
+      "example": "Dans J’accuse…!, Zola dénonce publiquement les injustices de l’affaire Dreyfus.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/la-tonalite-polemique/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-tonalite-polemique-1",
+          "prompt": "Quel objectif domine dans un texte polémique ?",
+          "answer": "Combattre une position adverse",
+          "distractors": [
+            "Exprimer uniquement un regret",
+            "Créer un univers merveilleux",
+            "Célébrer un exploit"
+          ],
+          "explanation": "La polémique organise une confrontation."
+        },
+        {
+          "id": "la-tonalite-polemique-2",
+          "prompt": "Quel procédé interpelle directement l’adversaire ?",
+          "answer": "L’apostrophe",
+          "distractors": [
+            "La diérèse",
+            "Le sommaire",
+            "La césure"
+          ],
+          "explanation": "L’apostrophe rend l’affrontement explicite."
+        },
+        {
+          "id": "la-tonalite-polemique-3",
+          "prompt": "Quel auteur a écrit J’accuse…! ?",
+          "answer": "Zola",
+          "distractors": [
+            "Racine",
+            "Lamartine",
+            "Rabelais"
+          ],
+          "explanation": "Zola intervient publiquement dans l’affaire Dreyfus."
+        },
+        {
+          "id": "la-tonalite-polemique-4",
+          "prompt": "Quel lexique peut renforcer une attaque ?",
+          "answer": "Un lexique dépréciatif",
+          "distractors": [
+            "Un lexique neutre uniquement",
+            "Un lexique pastoral nécessairement",
+            "Un lexique métrique uniquement"
+          ],
+          "explanation": "Les termes évaluatifs disqualifient la position attaquée."
+        },
+        {
+          "id": "la-tonalite-polemique-5",
+          "prompt": "Quel rapport entre satire et polémique ?",
+          "answer": "Elles peuvent coexister, mais le ridicule n’est pas indispensable à la polémique",
+          "distractors": [
+            "Elles sont toujours synonymes",
+            "Elles s’excluent",
+            "La polémique est toujours comique"
+          ],
+          "explanation": "La polémique privilégie la confrontation."
+        },
+        {
+          "id": "la-tonalite-polemique-6",
+          "prompt": "Une interrogation rhétorique peut-elle servir la polémique ?",
+          "answer": "Oui, en mettant en cause une affirmation",
+          "distractors": [
+            "Non, elle demande toujours une information",
+            "Oui, uniquement en poésie",
+            "Non, elle est toujours neutre"
+          ],
+          "explanation": "Elle peut imposer une réponse implicite."
+        },
+        {
+          "id": "la-tonalite-polemique-7",
+          "prompt": "Que faut-il identifier pour analyser une réfutation ?",
+          "answer": "La thèse adverse et les arguments qui la contestent",
+          "distractors": [
+            "Seulement le nombre de phrases",
+            "Uniquement le temps des verbes",
+            "Le genre du titre uniquement"
+          ],
+          "explanation": "La réfutation répond à une position."
+        },
+        {
+          "id": "la-tonalite-polemique-8",
+          "prompt": "Une argumentation calme est-elle forcément polémique ?",
+          "answer": "Non, la tonalité dépend notamment de la vigueur de l’affrontement",
+          "distractors": [
+            "Oui, toute argumentation l’est",
+            "Oui, dès qu’une thèse apparaît",
+            "Non, car la polémique exclut les arguments"
+          ],
+          "explanation": "La confrontation vive distingue la tonalité."
+        }
+      ]
+    },
+    {
+      "id": "les-paroles-rapportees",
+      "title": "Les paroles rapportées",
+      "category": "Notions littéraires",
+      "group": "Récit",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "Le discours direct restitue les paroles avec leur énonciation ; l’indirect les intègre à la phrase rapportante ; l’indirect libre mêle voix du personnage et narration sans subordination explicite.",
+      "example": "Exemple construit : Elle demanda : « Viendras-tu ? » devient Elle demanda s’il viendrait.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/les-paroles-rapportees/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "les-paroles-rapportees-1",
+          "prompt": "« Je partirai demain », dit-il. Quel discours ?",
+          "answer": "Direct",
+          "distractors": [
+            "Indirect",
+            "Indirect libre",
+            "Narrativisé"
+          ],
+          "explanation": "Les paroles sont présentées avec leur énonciation propre."
+        },
+        {
+          "id": "les-paroles-rapportees-2",
+          "prompt": "Il annonça qu’il partirait le lendemain. Quel discours ?",
+          "answer": "Indirect",
+          "distractors": [
+            "Direct",
+            "Indirect libre",
+            "Narrativisé"
+          ],
+          "explanation": "La complétive intègre les paroles à la narration."
+        },
+        {
+          "id": "les-paroles-rapportees-3",
+          "prompt": "Il regarda la porte. Pourquoi devait-il partir si tôt ? Quel discours possible ?",
+          "answer": "Indirect libre",
+          "distractors": [
+            "Direct explicitement cité",
+            "Indirect subordonné",
+            "Narrativisé uniquement"
+          ],
+          "explanation": "La question du personnage se mêle à la narration."
+        },
+        {
+          "id": "les-paroles-rapportees-4",
+          "prompt": "Elle lui raconta son voyage. Quel discours ?",
+          "answer": "Narrativisé",
+          "distractors": [
+            "Direct",
+            "Indirect libre",
+            "Indirect avec complétive"
+          ],
+          "explanation": "Le contenu est résumé comme un événement."
+        },
+        {
+          "id": "les-paroles-rapportees-5",
+          "prompt": "Il dit : « Je suis prêt. » Au discours indirect après un verbe au passé ?",
+          "answer": "Il dit qu’il était prêt.",
+          "distractors": [
+            "Il dit : il était prêt.",
+            "Il dit qu’il sera prêt.",
+            "Il dit si je suis prêt."
+          ],
+          "explanation": "La personne et le temps sont adaptés au contexte."
+        },
+        {
+          "id": "les-paroles-rapportees-6",
+          "prompt": "Quel changement peut affecter demain au discours indirect dans un récit au passé ?",
+          "answer": "Le lendemain",
+          "distractors": [
+            "Hier nécessairement",
+            "Aujourd’hui nécessairement",
+            "Jamais"
+          ],
+          "explanation": "Les repères temporels peuvent être transposés."
+        },
+        {
+          "id": "les-paroles-rapportees-7",
+          "prompt": "Pourquoi utiliser le discours direct ?",
+          "answer": "Pour rendre perceptible la voix du personnage",
+          "distractors": [
+            "Pour supprimer tout effet de présence",
+            "Pour résumer nécessairement les paroles",
+            "Pour garantir la vérité des propos"
+          ],
+          "explanation": "Il peut produire un effet de présence."
+        },
+        {
+          "id": "les-paroles-rapportees-8",
+          "prompt": "Quel indice distingue souvent l’indirect libre de l’indirect ?",
+          "answer": "L’absence de subordination explicite à un verbe de parole",
+          "distractors": [
+            "La présence obligatoire de guillemets",
+            "L’absence de toute subjectivité",
+            "L’emploi obligatoire du présent"
+          ],
+          "explanation": "L’indirect libre conserve des marques expressives dans la narration."
+        }
+      ]
+    },
+    {
+      "id": "les-personnages-du-recit",
+      "title": "Les personnages du récit",
+      "category": "Notions littéraires",
+      "group": "Récit",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "Le personnage se construit par son portrait physique, moral et social, ses actions, paroles, relations et les points de vue qui le présentent. Il peut évoluer au cours du récit.",
+      "example": "Dans Pot-Bouille, Octave Mouret permet d’explorer les ambitions et les relations sociales de l’immeuble.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/les-personnages-du-recit/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "les-personnages-du-recit-1",
+          "prompt": "Que révèle un portrait social ?",
+          "answer": "Le milieu, la position et les conditions de vie",
+          "distractors": [
+            "Uniquement la couleur des yeux",
+            "Uniquement les sentiments",
+            "Le nombre de chapitres"
+          ],
+          "explanation": "Le portrait social inscrit le personnage dans la société."
+        },
+        {
+          "id": "les-personnages-du-recit-2",
+          "prompt": "Un personnage aide un inconnu sans commentaire du narrateur. Quel procédé de caractérisation ?",
+          "answer": "Indirecte par les actions",
+          "distractors": [
+            "Portrait physique explicite",
+            "Portrait moral explicite",
+            "Ellipse nécessairement"
+          ],
+          "explanation": "Le lecteur déduit un trait de son comportement."
+        },
+        {
+          "id": "les-personnages-du-recit-3",
+          "prompt": "Pourquoi comparer deux portraits d’un même personnage ?",
+          "answer": "Pour observer une évolution ou des regards divergents",
+          "distractors": [
+            "Pour prouver qu’il s’agit de deux auteurs",
+            "Pour supprimer le contexte",
+            "Pour compter les adjectifs seulement"
+          ],
+          "explanation": "Les portraits peuvent varier selon le temps et le point de vue."
+        },
+        {
+          "id": "les-personnages-du-recit-4",
+          "prompt": "Le narrateur et le personnage principal sont-ils toujours identiques ?",
+          "answer": "Non, il faut distinguer leurs rôles",
+          "distractors": [
+            "Oui, dans tout roman",
+            "Oui, si le récit est au passé",
+            "Non, car aucun narrateur ne peut être personnage"
+          ],
+          "explanation": "Un narrateur peut être extérieur ou participer à l’histoire."
+        },
+        {
+          "id": "les-personnages-du-recit-5",
+          "prompt": "Quel élément peut révéler indirectement un milieu social ?",
+          "answer": "Les objets et le logement",
+          "distractors": [
+            "Le seul nombre de lignes",
+            "Le titre du chapitre uniquement",
+            "La ponctuation seule"
+          ],
+          "explanation": "Le cadre matériel peut caractériser les occupants."
+        },
+        {
+          "id": "les-personnages-du-recit-6",
+          "prompt": "Un personnage secondaire est-il nécessairement sans importance ?",
+          "answer": "Non, il peut éclairer le héros ou les enjeux",
+          "distractors": [
+            "Oui, par définition",
+            "Oui, sauf s’il parle",
+            "Non, car il est toujours le héros"
+          ],
+          "explanation": "Sa fonction narrative peut être essentielle."
+        },
+        {
+          "id": "les-personnages-du-recit-7",
+          "prompt": "Pourquoi étudier les paroles d’un personnage ?",
+          "answer": "Elles révèlent notamment ses valeurs et ses relations",
+          "distractors": [
+            "Elles garantissent sa sincérité",
+            "Elles remplacent toute étude des actions",
+            "Elles prouvent que le narrateur est omniscient"
+          ],
+          "explanation": "La parole participe à la caractérisation."
+        },
+        {
+          "id": "les-personnages-du-recit-8",
+          "prompt": "Comment analyser un personnage complexe ?",
+          "answer": "Confronter ses actes, ses paroles et les regards portés sur lui",
+          "distractors": [
+            "Retenir un seul adjectif",
+            "Confondre auteur et personnage",
+            "Résumer seulement son apparence"
+          ],
+          "explanation": "Les contradictions contribuent à sa construction."
+        }
+      ]
+    },
+    {
+      "id": "le-parnasse",
+      "title": "Le Parnasse",
+      "category": "Histoire littéraire",
+      "group": "Mouvements",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "Au XIXe siècle, le Parnasse valorise le travail formel, la beauté et la distance à l’égard de l’expression personnelle immédiate. Leconte de Lisle et Heredia en sont des représentants.",
+      "example": "Les Trophées de Heredia illustrent le travail du sonnet et l’évocation de scènes historiques.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/le-parnasse-cours/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "le-parnasse-1",
+          "prompt": "Quel idéal est associé au Parnasse ?",
+          "answer": "La recherche de la beauté et de la perfection formelle",
+          "distractors": [
+            "L’expression spontanée sans travail",
+            "L’expérimentation romanesque",
+            "La réfutation philosophique"
+          ],
+          "explanation": "Le travail du vers est central."
+        },
+        {
+          "id": "le-parnasse-2",
+          "prompt": "Quel auteur a écrit Les Trophées ?",
+          "answer": "José-Maria de Heredia",
+          "distractors": [
+            "Lamartine",
+            "Zola",
+            "Sarraute"
+          ],
+          "explanation": "Heredia est associé au Parnasse."
+        },
+        {
+          "id": "le-parnasse-3",
+          "prompt": "Quelle formule est associée à cet idéal esthétique ?",
+          "answer": "L’art pour l’art",
+          "distractors": [
+            "Le roman expérimental",
+            "Les trois unités",
+            "L’écriture automatique"
+          ],
+          "explanation": "La beauté artistique est valorisée pour elle-même."
+        },
+        {
+          "id": "le-parnasse-4",
+          "prompt": "Quel rapport au lyrisme romantique ?",
+          "answer": "Une prise de distance avec l’expression personnelle immédiate",
+          "distractors": [
+            "Une interdiction de toute émotion",
+            "Une imitation sans changement",
+            "Une absence de tout rapport historique"
+          ],
+          "explanation": "Le Parnasse privilégie la maîtrise et la distance."
+        },
+        {
+          "id": "le-parnasse-5",
+          "prompt": "Pourquoi travailler les sonorités et les rimes ?",
+          "answer": "Pour construire la beauté formelle du poème",
+          "distractors": [
+            "Pour supprimer tout sens",
+            "Pour prouver une théorie biologique",
+            "Pour imiter la conversation ordinaire"
+          ],
+          "explanation": "La forme participe à l’idéal esthétique."
+        },
+        {
+          "id": "le-parnasse-6",
+          "prompt": "Quel siècle correspond au Parnasse ?",
+          "answer": "XIXe",
+          "distractors": [
+            "XVIe",
+            "XVIIe",
+            "XVIIIe"
+          ],
+          "explanation": "Le mouvement s’affirme dans la seconde moitié du XIXe siècle."
+        },
+        {
+          "id": "le-parnasse-7",
+          "prompt": "Quel auteur est également associé au mouvement ?",
+          "answer": "Leconte de Lisle",
+          "distractors": [
+            "Molière",
+            "Montesquieu",
+            "Balzac"
+          ],
+          "explanation": "Leconte de Lisle est une figure majeure du Parnasse."
+        },
+        {
+          "id": "le-parnasse-8",
+          "prompt": "Rimbaud reprend-il parfois des formes héritées du Parnasse ?",
+          "answer": "Oui, tout en pouvant les détourner",
+          "distractors": [
+            "Non, il ignore le sonnet",
+            "Oui, sans aucune innovation",
+            "Non, le Parnasse ne pratique pas la poésie"
+          ],
+          "explanation": "Les héritages peuvent nourrir l’émancipation créatrice."
+        }
+      ]
+    },
+    {
+      "id": "le-symbolisme",
+      "title": "Le symbolisme",
+      "category": "Histoire littéraire",
+      "group": "Mouvements",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "À la fin du XIXe siècle, le symbolisme privilégie la suggestion, les correspondances, les images et la musicalité pour évoquer des réalités qui échappent à la description directe. Mallarmé et Verlaine sont des figures associées à cette esthétique.",
+      "example": "Dans Art poétique, Verlaine valorise la musicalité et la nuance.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/le-symbolisme-cours/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "le-symbolisme-1",
+          "prompt": "Quel principe caractérise l’esthétique symboliste ?",
+          "answer": "Suggérer plutôt que nommer directement",
+          "distractors": [
+            "Décrire exhaustivement les faits sociaux",
+            "Respecter les unités théâtrales",
+            "Démontrer expérimentalement une hypothèse"
+          ],
+          "explanation": "La suggestion ouvre plusieurs résonances."
+        },
+        {
+          "id": "le-symbolisme-2",
+          "prompt": "Quel rôle joue la musicalité ?",
+          "answer": "Elle contribue à évoquer des impressions",
+          "distractors": [
+            "Elle remplace nécessairement tout sens",
+            "Elle sert uniquement à compter les vers",
+            "Elle interdit les images"
+          ],
+          "explanation": "Les sonorités participent à la suggestion."
+        },
+        {
+          "id": "le-symbolisme-3",
+          "prompt": "Quel poète est associé au symbolisme ?",
+          "answer": "Mallarmé",
+          "distractors": [
+            "Rabelais",
+            "Racine",
+            "Balzac"
+          ],
+          "explanation": "Mallarmé explore les pouvoirs suggestifs du langage."
+        },
+        {
+          "id": "le-symbolisme-4",
+          "prompt": "Quel rapport entre symbole et sens ?",
+          "answer": "Le symbole peut évoquer une réalité au-delà de son sens immédiat",
+          "distractors": [
+            "Le symbole a toujours un seul sens fixé",
+            "Le symbole exclut toute interprétation",
+            "Le symbole est uniquement une rime"
+          ],
+          "explanation": "Le symbole appelle une interprétation contextualisée."
+        },
+        {
+          "id": "le-symbolisme-5",
+          "prompt": "Quel siècle voit émerger le symbolisme ?",
+          "answer": "XIXe",
+          "distractors": [
+            "XVIe",
+            "XVIIe",
+            "XVIIIe"
+          ],
+          "explanation": "Il se développe à la fin du XIXe siècle."
+        },
+        {
+          "id": "le-symbolisme-6",
+          "prompt": "Une association entre parfum et couleur peut relever de quoi ?",
+          "answer": "D’une correspondance sensorielle",
+          "distractors": [
+            "D’une ellipse narrative",
+            "D’une réfutation",
+            "D’une unité de lieu"
+          ],
+          "explanation": "Le rapprochement des sensations favorise la suggestion."
+        },
+        {
+          "id": "le-symbolisme-7",
+          "prompt": "Quel auteur a écrit Art poétique, qui commence par « De la musique avant toute chose » ?",
+          "answer": "Verlaine",
+          "distractors": [
+            "Boileau",
+            "Hugo",
+            "Heredia"
+          ],
+          "explanation": "Verlaine privilégie la musicalité et la nuance."
+        },
+        {
+          "id": "le-symbolisme-8",
+          "prompt": "Comment analyser une image symbolique ?",
+          "answer": "Étudier ses résonances dans le contexte du poème",
+          "distractors": [
+            "Lui attribuer un sens universel sans preuve",
+            "La réduire à un décor",
+            "Compter seulement ses syllabes"
+          ],
+          "explanation": "Le contexte permet de justifier l’interprétation."
+        }
+      ]
+    },
+    {
+      "id": "le-theatre-de-l-absurde",
+      "title": "Le théâtre de l’absurde",
+      "category": "Histoire littéraire",
+      "group": "Mouvements",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
+      "summary": "Au milieu du XXe siècle, des dramaturges comme Beckett et Ionesco interrogent le sens de l’existence et les limites du langage par des situations répétitives, des dialogues déconcertants et la remise en cause des conventions dramatiques.",
+      "example": "Dans En attendant Godot, l’attente structure une action qui progresse peu.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours et ses exemples",
+          "url": "https://missionbacfrancais.fr/le-theatre-de-l-absurde-cours/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+        }
+      ],
+      "questions": [
+        {
+          "id": "le-theatre-de-l-absurde-1",
+          "prompt": "Quel enjeu caractérise souvent le théâtre de l’absurde ?",
+          "answer": "L’interrogation du sens de l’existence et du langage",
+          "distractors": [
+            "La reproduction stricte des unités classiques",
+            "L’étude scientifique de l’hérédité",
+            "La célébration de l’Antiquité"
+          ],
+          "explanation": "Les conventions dramatiques sont mises en question."
+        },
+        {
+          "id": "le-theatre-de-l-absurde-2",
+          "prompt": "Qui a écrit En attendant Godot ?",
+          "answer": "Samuel Beckett",
+          "distractors": [
+            "Eugène Ionesco",
+            "Jean Racine",
+            "Alfred de Musset"
+          ],
+          "explanation": "Beckett met en scène une attente indéfinie."
+        },
+        {
+          "id": "le-theatre-de-l-absurde-3",
+          "prompt": "Qui a écrit La Cantatrice chauve ?",
+          "answer": "Eugène Ionesco",
+          "distractors": [
+            "Samuel Beckett",
+            "Molière",
+            "Victor Hugo"
+          ],
+          "explanation": "Ionesco détourne notamment les automatismes du langage."
+        },
+        {
+          "id": "le-theatre-de-l-absurde-4",
+          "prompt": "Quel effet peuvent produire les répétitions de dialogues ?",
+          "answer": "Révéler la difficulté de communiquer",
+          "distractors": [
+            "Garantir la progression logique",
+            "Résoudre nécessairement le conflit",
+            "Imposer une morale explicite"
+          ],
+          "explanation": "La répétition peut rendre la parole mécanique."
+        },
+        {
+          "id": "le-theatre-de-l-absurde-5",
+          "prompt": "Pourquoi une action qui avance peu peut-elle être significative ?",
+          "answer": "Elle interroge l’attente et les habitudes dramatiques",
+          "distractors": [
+            "Elle prouve l’absence de toute intention artistique",
+            "Elle respecte nécessairement la tragédie classique",
+            "Elle transforme la pièce en roman"
+          ],
+          "explanation": "La stagnation devient un enjeu dramatique."
+        },
+        {
+          "id": "le-theatre-de-l-absurde-6",
+          "prompt": "Le théâtre de l’absurde exclut-il le comique ?",
+          "answer": "Non, le rire peut accompagner l’inquiétude",
+          "distractors": [
+            "Oui, toujours",
+            "Oui, sauf au dénouement",
+            "Non, car il ne traite que de sujets légers"
+          ],
+          "explanation": "Comique et inquiétude peuvent coexister."
+        },
+        {
+          "id": "le-theatre-de-l-absurde-7",
+          "prompt": "Quelle période est particulièrement associée à ce théâtre ?",
+          "answer": "Le milieu du XXe siècle",
+          "distractors": [
+            "La Renaissance",
+            "Le règne de Louis XIV",
+            "Le début du XVIIIe siècle"
+          ],
+          "explanation": "Il s’affirme notamment après la Seconde Guerre mondiale."
+        },
+        {
+          "id": "le-theatre-de-l-absurde-8",
+          "prompt": "Faut-il assimiler automatiquement Sarraute au théâtre de l’absurde ?",
+          "answer": "Non, on peut comparer les enjeux du langage sans confondre les démarches",
+          "distractors": [
+            "Oui, toute dispute est absurde",
+            "Oui, tous les dramaturges du XXe siècle en relèvent",
+            "Non, car Sarraute ne s’intéresse pas au langage"
+          ],
+          "explanation": "Les rapprochements doivent respecter la singularité des œuvres."
+        }
+      ]
     }
   ]
 }
