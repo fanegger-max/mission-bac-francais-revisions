@@ -6,28 +6,150 @@
       "title": "Le sonnet",
       "category": "Notions littéraires",
       "group": "Poésie",
-      "status": "preview"
+      "status": "ready",
+      "objective": "Reconnaître la structure du sonnet, ses rimes, sa volta et sa pointe ; expliquer leurs effets.",
+      "summary": "Forme fixe de 14 vers : deux quatrains et deux tercets. Traditionnellement ABBA ABBA puis CCD EED ou CCD EDE. La volta marque un changement de perspective ; la pointe peut produire un effet final.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Relire le cours sur le sonnet",
+          "url": "https://missionbacfrancais.fr/la-versification/#sonnet"
+        },
+        {
+          "id": "video",
+          "title": "Regarder la vidéo sur le sonnet",
+          "url": "https://youtu.be/dikk7_8Xzmc"
+        },
+        {
+          "id": "exercices",
+          "title": "Faire l’exercice sur le sonnet",
+          "url": "https://learningapps.org/view36577427"
+        },
+        {
+          "id": "synthese",
+          "title": "Restituer de mémoire la structure et les schémas de rimes"
+        }
+      ],
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ]
     },
     {
       "id": "la-versification",
       "title": "La versification",
       "category": "Notions littéraires",
       "group": "Poésie",
-      "status": "preview"
+      "status": "ready",
+      "objective": "Compter les syllabes, identifier les strophes, analyser les rimes, le rythme et les sonorités.",
+      "summary": "Vers : unité rythmique ; strophe : groupe de vers. Octosyllabe 8, décasyllabe 10, alexandrin 12. E muet compté devant consonne ou h aspiré à l’intérieur du vers, non compté devant voyelle, h muet ou en fin de vers. Rimes AABB plates, ABAB croisées, ABBA embrassées ; richesse : 1, 2, 3 sons ou plus. Césure classique 6/6 ; enjambement, rejet, contre-rejet ; diérèse, allitération et assonance.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Réviser vers, strophes et e muet",
+          "url": "https://missionbacfrancais.fr/la-versification/#v0"
+        },
+        {
+          "id": "rimes",
+          "title": "Réviser disposition, genre et richesse des rimes",
+          "url": "https://missionbacfrancais.fr/la-versification/#v3"
+        },
+        {
+          "id": "rythme",
+          "title": "Réviser césure, enjambement et sonorités",
+          "url": "https://missionbacfrancais.fr/la-versification/#v4"
+        },
+        {
+          "id": "exercices",
+          "title": "Faire le bilan interactif de 24 questions",
+          "url": "https://missionbacfrancais.fr/la-versification/#me-tester"
+        },
+        {
+          "id": "synthese",
+          "title": "Restituer les règles essentielles sans le cours"
+        }
+      ],
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ]
     },
     {
       "id": "le-lyrisme",
       "title": "Le lyrisme",
       "category": "Notions littéraires",
       "group": "Poésie",
-      "status": "preview"
+      "status": "ready",
+      "objective": "Identifier l’expression lyrique et justifier son analyse par des procédés précis.",
+      "summary": "La tonalité lyrique exprime des sentiments personnels heureux ou douloureux, avec une place importante accordée à la musicalité. Indices : je, subjectivité, lexique des sentiments, rythme et images.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Relire le cours sur la tonalité lyrique",
+          "url": "https://missionbacfrancais.fr/la-tonalite-lyrique/#cours"
+        },
+        {
+          "id": "video",
+          "title": "Regarder la vidéo",
+          "url": "https://missionbacfrancais.fr/la-tonalite-lyrique/#video"
+        },
+        {
+          "id": "exercices",
+          "title": "Répondre aux quatre questions du cours",
+          "url": "https://missionbacfrancais.fr/la-tonalite-lyrique/#exercices"
+        },
+        {
+          "id": "synthese",
+          "title": "Restituer la définition et cinq indices"
+        }
+      ],
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ]
     },
     {
       "id": "les-figures-de-style",
       "title": "Les figures de style",
       "category": "Notions littéraires",
       "group": "Poésie",
-      "status": "preview"
+      "status": "ready",
+      "objective": "Identifier, citer et interpréter les figures de style dans un texte.",
+      "summary": "Construction : antithèse, parallélisme, chiasme, anaphore, répétition, énumération, gradation. Mots : hyperbole, oxymore. Images : comparaison (avec outil), métaphore (sans outil), personnification, allégorie. Atténuation : litote et euphémisme. Toujours citer le procédé et expliquer son effet dans le contexte.",
+      "tasks": [
+        {
+          "id": "construction",
+          "title": "Réviser les figures de construction et faire les exercices",
+          "url": "https://missionbacfrancais.fr/les-figures-de-style/#construction"
+        },
+        {
+          "id": "mots",
+          "title": "Réviser les figures de mots et faire les exercices",
+          "url": "https://missionbacfrancais.fr/les-figures-de-style/#mots"
+        },
+        {
+          "id": "images",
+          "title": "Réviser les images et faire les exercices",
+          "url": "https://missionbacfrancais.fr/les-figures-de-style/#images"
+        },
+        {
+          "id": "attenuation",
+          "title": "Réviser les figures de l’atténuation et faire les exercices",
+          "url": "https://missionbacfrancais.fr/les-figures-de-style/#attenuation"
+        },
+        {
+          "id": "synthese",
+          "title": "Restituer les définitions et expliquer les effets sur des exemples"
+        }
+      ],
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ]
     },
     {
       "id": "la-double-enonciation",
