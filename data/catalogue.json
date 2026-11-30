@@ -1216,14 +1216,14 @@
         },
         {
           "id": "le-narrateur-et-la-focalisation-5",
-          "prompt": "Un récit à la troisième personne rapporte uniquement les pensées de Thérèse. Quelle focalisation peut-on reconnaître ?",
+          "prompt": "Situation construite pour l’exercice : Un récit à la troisième personne rapporte uniquement les pensées de Thérèse. Quelle focalisation peut-on reconnaître ?",
           "answer": "Focalisation interne centrée sur Thérèse",
           "distractors": [
             "Focalisation zéro",
             "Focalisation externe centrée sur ses gestes",
             "Focalisation interne centrée sur le narrateur"
           ],
-          "explanation": "Un récit à la troisième personne peut adopter le point de vue interne d’un personnage. Il ne faut pas confondre la personne grammaticale et la focalisation."
+          "explanation": "Un récit à la troisième personne peut adopter le point de vue interne d’un personnage. Il ne faut pas confondre la personne grammaticale et la focalisation. Cet exemple illustre la notion ; il ne constitue pas une citation du roman."
         },
         {
           "id": "le-narrateur-et-la-focalisation-6",
@@ -1249,14 +1249,14 @@
         },
         {
           "id": "le-narrateur-et-la-focalisation-8",
-          "prompt": "Un chapitre suit les pensées de Thérèse, un autre celles de Laurent. Quelle analyse est possible ?",
+          "prompt": "Situation construite pour l’exercice : Un chapitre suit les pensées de Thérèse, un autre celles de Laurent. Quelle analyse est possible ?",
           "answer": "Une focalisation interne variable",
           "distractors": [
             "Une focalisation externe constante",
             "Deux narrateurs nécessairement distincts",
             "Une focalisation interne fixe"
           ],
-          "explanation": "Le récit peut adopter successivement le point de vue de plusieurs personnages sans changer de narrateur."
+          "explanation": "Le récit peut adopter successivement le point de vue de plusieurs personnages sans changer de narrateur. Cet exemple illustre la notion ; il ne constitue pas une citation du roman."
         }
       ]
     },
@@ -3631,7 +3631,10 @@
             "Étudier principalement les effets de l’hérédité selon un modèle expérimental",
             "Reconstituer la société antique à partir de personnages historiques"
           ],
-          "explanation": "Balzac étudie les personnages, leurs ambitions et leur place dans la société."
+          "explanation": "Balzac étudie les personnages, leurs ambitions et leur place dans la société. Référence : Honoré de Balzac, La Comédie humaine, Avant-propos (1842).",
+          "source": {
+            "reference": "Honoré de Balzac, La Comédie humaine, Avant-propos (1842)."
+          }
         },
         {
           "id": "le-realisme-3",
@@ -3653,7 +3656,10 @@
             "La description d’une vie idéale éloignée des contraintes matérielles",
             "L’étude de l’hérédité d’Emma selon un protocole expérimental"
           ],
-          "explanation": "Flaubert montre le décalage entre les rêves nourris par les lectures d’Emma et la réalité de sa vie."
+          "explanation": "Flaubert montre le décalage entre les rêves nourris par les lectures d’Emma et la réalité de sa vie. Référence : Gustave Flaubert, Madame Bovary, première partie, chapitre VI (lectures d’Emma).",
+          "source": {
+            "reference": "Gustave Flaubert, Madame Bovary, première partie, chapitre VI (lectures d’Emma)."
+          }
         },
         {
           "id": "le-realisme-5",
@@ -3741,7 +3747,10 @@
             "Étudier les passions selon les règles de la tragédie classique",
             "Remplacer la fiction par un rapport de laboratoire"
           ],
-          "explanation": "Zola s’inspire des méthodes scientifiques de son époque pour construire ses romans."
+          "explanation": "Zola s’inspire des méthodes scientifiques de son époque pour construire ses romans. Référence : Émile Zola, Le Roman expérimental (1880), essai liminaire.",
+          "source": {
+            "reference": "Émile Zola, Le Roman expérimental (1880), essai liminaire."
+          }
         },
         {
           "id": "le-naturalisme-2",
@@ -3774,7 +3783,10 @@
             "Décrire les réactions physiques sans les relier aux conséquences du crime",
             "Présenter les réactions des amants comme des résultats médicaux vérifiés"
           ],
-          "explanation": "Dans sa préface, Zola annonce son projet d’étudier les tempéraments. Les réactions physiques des personnages après le crime participent à ce projet."
+          "explanation": "Dans sa préface, Zola annonce son projet d’étudier les tempéraments. Les réactions physiques des personnages après le crime participent à ce projet. Référence : Émile Zola, Thérèse Raquin, préface de la deuxième édition (1868).",
+          "source": {
+            "reference": "Émile Zola, Thérèse Raquin, préface de la deuxième édition (1868)."
+          }
         },
         {
           "id": "le-naturalisme-5",
@@ -4357,7 +4369,10 @@
             "Son parcours permet de raconter l’histoire à la première personne",
             "Son parcours le maintient à l’écart des relations entre les habitants"
           ],
-          "explanation": "Octave participe aux intrigues et permet au lecteur de découvrir le milieu bourgeois."
+          "explanation": "Octave participe aux intrigues et permet au lecteur de découvrir le milieu bourgeois. Référence : Émile Zola, Pot-Bouille (1882), chapitre I.",
+          "source": {
+            "reference": "Émile Zola, Pot-Bouille (1882), chapitre I."
+          }
         },
         {
           "id": "pot-bouille-2",
@@ -4379,7 +4394,10 @@
             "Il raconte la vie des mineurs dans un cycle consacré aux milieux populaires",
             "Il présente les souvenirs personnels de Zola sous forme autobiographique"
           ],
-          "explanation": "Les Rougon-Macquart suivent les membres d’une famille dans différents milieux sociaux sous le Second Empire."
+          "explanation": "Les Rougon-Macquart suivent les membres d’une famille dans différents milieux sociaux sous le Second Empire. Référence : Émile Zola, Pot-Bouille (1882), dixième roman des Rougon-Macquart.",
+          "source": {
+            "reference": "Émile Zola, Pot-Bouille (1882), dixième roman des Rougon-Macquart."
+          }
         },
         {
           "id": "pot-bouille-4",
@@ -4476,7 +4494,10 @@
             "Une existence indépendante à l’abri des contraintes familiales",
             "Une existence marquée par une rivalité entre Camille et Laurent"
           ],
-          "explanation": "Sa vie familiale et conjugale l’empêche de s’épanouir."
+          "explanation": "Sa vie familiale et conjugale l’empêche de s’épanouir. Référence : Émile Zola, Thérèse Raquin (1867), chapitre II.",
+          "source": {
+            "reference": "Émile Zola, Thérèse Raquin (1867), chapitre II."
+          }
         },
         {
           "id": "therese-raquin-2",
@@ -4487,7 +4508,10 @@
             "Elle lui permet de quitter définitivement le milieu familial",
             "Elle rétablit l’équilibre de sa relation avec Camille"
           ],
-          "explanation": "La passion pour Laurent bouleverse la vie monotone de Thérèse."
+          "explanation": "La passion pour Laurent bouleverse la vie monotone de Thérèse. Référence : Émile Zola, Thérèse Raquin (1867), chapitres V à VII.",
+          "source": {
+            "reference": "Émile Zola, Thérèse Raquin (1867), chapitres V à VII."
+          }
         },
         {
           "id": "therese-raquin-3",
@@ -4509,7 +4533,10 @@
             "Présenter des personnages qui servent de modèles moraux",
             "Rapporter les résultats d’une expérience réellement menée"
           ],
-          "explanation": "Zola cherche à étudier les tempéraments, c’est-à-dire notamment les dispositions physiques et nerveuses qui influencent les comportements."
+          "explanation": "Zola cherche à étudier les tempéraments, c’est-à-dire notamment les dispositions physiques et nerveuses qui influencent les comportements. Référence : Émile Zola, Thérèse Raquin, préface de la deuxième édition (1868).",
+          "source": {
+            "reference": "Émile Zola, Thérèse Raquin, préface de la deuxième édition (1868)."
+          }
         },
         {
           "id": "therese-raquin-5",
