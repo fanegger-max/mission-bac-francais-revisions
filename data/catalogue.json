@@ -391,16 +391,16 @@
         },
         {
           "id": "la-versification-11",
-          "prompt": "« Le buffet est ouvert, / et verse dans son ombre » (Rimbaud) : que marque la barre ?",
+          "prompt": "« Le buffet est ouvert, et verse dans son ombre / Comme un flot de vin vieux » (Rimbaud) : que marque la barre ?",
           "answer": "La césure après six syllabes",
           "distractors": [
             "Un enjambement entre deux vers",
             "Une diérèse après ouvert",
             "Une coupe après quatre syllabes"
           ],
-          "explanation": "Le(1) buf(2) fet(3) est(4) ou(5) vert(6) ; et(1) ver(2) se(3) dans(4) son(5) ombre(6). La césure sépare les deux moitiés de six syllabes, appelées hémistiches. Référence : Arthur Rimbaud, « Le Buffet », v. 3, éd. Hartmann, 1958.",
+          "explanation": "Le(1) buf(2) fet(3) est(4) ou(5) vert(6) ; et(1) ver(2) se(3) dans(4) son(5) ombre(6). La césure sépare les deux moitiés de six syllabes, appelées hémistiches. Référence : Arthur Rimbaud, « Le Buffet », v. 3, éd. Hartmann, 1958, p. 57.",
           "source": {
-            "reference": "Arthur Rimbaud, « Le Buffet », v. 3, éd. Hartmann, 1958.",
+            "reference": "Arthur Rimbaud, « Le Buffet », v. 3–4, éd. Hartmann, 1958, p. 57.",
             "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Le_Buffet",
             "verified": true
           }
@@ -414,9 +414,9 @@
             "Un enjambement sans mise en valeur particulière",
             "Une césure entre les deux groupes de mots"
           ],
-          "explanation": "Le complément D’ail dépend du nom gousse, placé à la fin du vers précédent. Ce bref groupe rejeté au début du vers suivant attire l’attention sur un détail concret du repas. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958.",
+          "explanation": "Le complément D’ail dépend du nom gousse, placé à la fin du vers précédent. Ce bref groupe rejeté au début du vers suivant attire l’attention sur un détail concret du repas. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958, p. 54.",
           "source": {
-            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958.",
+            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958, p. 54.",
             "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Au_Cabaret-vert",
             "verified": true
           }
@@ -538,9 +538,9 @@
             "La terreur devant une fatalité",
             "La compassion envers une victime"
           ],
-          "explanation": "Le futur et la répétition de loin expriment le désir de partir librement. Référence : Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958.",
+          "explanation": "Le futur et la répétition de loin expriment le désir de partir librement. Référence : Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958, p. 13.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958.",
+            "reference": "Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958, p. 13.",
             "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
             "verified": true
           }
@@ -630,9 +630,9 @@
             "Elle marque un retour nostalgique vers le passé",
             "Elle introduit une hésitation sur le trajet"
           ],
-          "explanation": "La reprise renforcée par bien amplifie l’élan vers un espace ouvert et une vie libre. Référence : Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958.",
+          "explanation": "La reprise renforcée par bien amplifie l’élan vers un espace ouvert et une vie libre. Référence : Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958, p. 13.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958.",
+            "reference": "Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958, p. 13.",
             "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
             "verified": true
           }
@@ -668,9 +668,9 @@
             "Le poète exprime sa volonté de renoncer à toute sensation physique",
             "Le poète exprime son refus de communiquer avec les autres hommes"
           ],
-          "explanation": "Les deux négations montrent que le poète souhaite cesser de parler et de penser pour profiter pleinement de la nature. Référence : Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958.",
+          "explanation": "Les deux négations montrent que le poète souhaite cesser de parler et de penser pour profiter pleinement de la nature. Référence : Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958, p. 13.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958.",
+            "reference": "Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958, p. 13.",
             "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
             "verified": true
           }
@@ -2904,9 +2904,9 @@
             "Étudier la valeur du futur sans examiner les mots répétés",
             "Relier la citation à la biographie sans analyser son écriture"
           ],
-          "explanation": "La répétition, renforcée par bien, insiste sur le désir de partir du poète. Référence : Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958.",
+          "explanation": "La répétition, renforcée par bien, insiste sur le désir de partir du poète. Référence : Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958, p. 13.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958.",
+            "reference": "Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958, p. 13.",
             "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
             "verified": true
           }
@@ -3019,11 +3019,11 @@
             "Lire les deux vers comme de la prose sans faire entendre leur rythme",
             "Accentuer la rime en négligeant le lien grammatical entre les mots"
           ],
-          "explanation": "Fais entendre le rejet sans séparer complètement le nom gousse de son complément D’ail. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958.",
+          "explanation": "Fais entendre le rejet sans séparer complètement le nom gousse de son complément D’ail. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958, p. 54.",
           "source": {
-            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958.",
+            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958, p. 54.",
             "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Au_Cabaret-vert",
-            "verified": false
+            "verified": true
           }
         },
         {
@@ -4079,9 +4079,9 @@
             "Il permet de s’affranchir de toute règle de versification",
             "Il garantit une rupture complète avec les modèles anciens"
           ],
-          "explanation": "Rimbaud conserve les quatorze vers du sonnet mais y évoque un repas ordinaire et les sensations qu’il procure. Il renouvelle ainsi les sujets de la poésie. Référence : Arthur Rimbaud, « Au Cabaret-Vert », v. 3–4 et 10–14, édition Hartmann, 1958.",
+          "explanation": "Rimbaud conserve les quatorze vers du sonnet mais y évoque un repas ordinaire et les sensations qu’il procure. Il renouvelle ainsi les sujets de la poésie. Référence : Arthur Rimbaud, « Au Cabaret-Vert », v. 3–4 et 10–14, édition Hartmann, 1958, p. 54.",
           "source": {
-            "reference": "Arthur Rimbaud, « Au Cabaret-Vert », v. 3–4 et 10–14, édition Hartmann, 1958.",
+            "reference": "Arthur Rimbaud, « Au Cabaret-Vert », v. 3–4 et 10–14, édition Hartmann, 1958, p. 54.",
             "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Au_Cabaret-vert",
             "verified": true
           }
@@ -4932,11 +4932,11 @@
             "Identifier les types de propositions sans relever les marques négatives",
             "Expliquer le sens du passage sans analyser les constructions grammaticales"
           ],
-          "explanation": "La définition introduit la notion ; l’analyse distingue ensuite les marques et la portée de chaque négation. Référence : Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958.",
+          "explanation": "La définition introduit la notion ; l’analyse distingue ensuite les marques et la portée de chaque négation. Référence : Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958, p. 13.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958.",
+            "reference": "Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958, p. 13.",
             "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
-            "verified": false
+            "verified": true
           }
         },
         {
@@ -5729,10 +5729,10 @@
             "Il quitte définitivement un lieu de son enfance",
             "Il voyage pour oublier un amour perdu"
           ],
-          "explanation": "La tombe mentionnée au vers 11 révèle que le voyageur s’adresse à une personne morte ; le déplacement exprime son deuil. Référence : Victor Hugo, Les Contemplations, livre IV, XIV, v. 4 et 11–12, Nelson, 1911.",
+          "explanation": "La tombe mentionnée au vers 11 révèle que le voyageur s’adresse à une personne morte ; le déplacement exprime son deuil. Référence : Victor Hugo, Les Contemplations, livre IV, XIV, v. 4 et 11–12, Nelson, 1911, p. 253.",
           "source": {
             "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain%2C_d%C3%A8s_l%E2%80%99aube",
-            "reference": "Victor Hugo, Les Contemplations, livre IV, XIV, v. 4 et 11–12, Nelson, 1911.",
+            "reference": "Victor Hugo, Les Contemplations, livre IV, XIV, v. 4 et 11–12, Nelson, 1911, p. 253.",
             "verified": true
           }
         },
