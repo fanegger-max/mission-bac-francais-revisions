@@ -981,16 +981,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/"
+          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/#double-enonciation"
         },
         {
           "id": "exercices",
-          "title": "Appliquer les notions à partir des ressources",
-          "url": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+          "title": "Identifier les deux situations d’énonciation dans une scène",
+          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/#exercice-double-enonciation"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la définition et justifier une analyse à partir du texte"
+          "title": "Rédiger une définition et la justifier à partir de la scène, puis comparer avec le bilan corrigé",
+          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/#exercice-double-enonciation"
         }
       ],
       "questions": [
@@ -1018,22 +1019,22 @@
         },
         {
           "id": "la-double-enonciation-3",
-          "prompt": "Dans Tartuffe, Orgon écoute sous la table les avances de Tartuffe à Elmire. Que sait le public que Tartuffe ignore ?",
-          "answer": "Orgon entend les paroles de Tartuffe sous la table",
+          "prompt": "Un personnage caché sous une table écoute une conversation à l’insu de celui qui parle. Le public voit le personnage caché. Quelle information possède-t-il que celui qui parle ignore ?",
+          "answer": "La conversation est entendue par le personnage caché",
           "distractors": [
-            "Orgon est parti sans entendre les paroles de Tartuffe",
-            "Tartuffe a demandé à Orgon de se cacher sous la table",
-            "Elmire ignore qu’Orgon écoute leur conversation"
+            "Le personnage caché a quitté la scène",
+            "Celui qui parle a demandé à être écouté",
+            "Personne ne peut entendre la conversation"
           ],
-          "explanation": "Le public sait qu’Orgon écoute Tartuffe à son insu. Cette situation permet de révéler son hypocrisie."
+          "explanation": "Le public voit le personnage caché et sait qu’il entend la conversation, contrairement à celui qui parle. Ce décalage d’information peut créer du suspense ou un effet comique."
         },
         {
           "id": "la-double-enonciation-4",
-          "prompt": "Dans Le Cid, Rodrigue parle seul sur scène et hésite entre amour et honneur. Comment appelle-t-on cette prise de parole ?",
+          "prompt": "Un personnage seul sur scène hésite à partir ou à rester et expose à voix haute les raisons de son hésitation. Comment appelle-t-on cette prise de parole ?",
           "answer": "Un monologue délibératif",
           "distractors": [
             "Un dialogue argumentatif",
-            "Un aparté adressé à Chimène",
+            "Un aparté adressé à un autre personnage",
             "Un récit de messager"
           ],
           "explanation": "Le monologue délibératif permet au public de suivre la réflexion d’un personnage qui hésite avant de prendre une décision."
@@ -1085,7 +1086,30 @@
             "reference": "Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 3, édition Clarendon Press, 1884, acte III, p. 74–92.",
             "url": "https://fr.wikisource.org/wiki/On_ne_badine_pas_avec_l%E2%80%99amour_%281884%29/Acte_III",
             "verified": true
-          }
+          },
+          "requiresModule": "on-ne-badine-pas-avec-l-amour"
+        },
+        {
+          "id": "la-double-enonciation-9",
+          "prompt": "Dans un dialogue entre Lina et Paul, qui communique avec qui dans la deuxième situation d’énonciation ?",
+          "answer": "Le dramaturge communique avec le public par les paroles des personnages",
+          "distractors": [
+            "Lina communique uniquement avec Paul",
+            "Paul communique avec Lina sans que le public reçoive d’information",
+            "Le public communique directement avec les personnages"
+          ],
+          "explanation": "La première situation concerne les personnages dans la fiction ; la deuxième concerne la communication du dramaturge avec les spectateurs par la représentation."
+        },
+        {
+          "id": "la-double-enonciation-10",
+          "prompt": "Un personnage dit à son frère : « Ne révèle pas notre secret. » Quel effet cette réplique peut-elle produire dans la deuxième situation d’énonciation ?",
+          "answer": "Le public découvre l’existence d’un secret et peut attendre sa révélation",
+          "distractors": [
+            "Le public apprend nécessairement le contenu exact du secret",
+            "Le frère apprend que les spectateurs connaissent déjà le secret",
+            "Le dramaturge demande au public de quitter la salle"
+          ],
+          "explanation": "La réplique transmet une information aux spectateurs : un secret existe. Elle peut créer du suspense sans que le public connaisse encore son contenu."
         }
       ]
     },
