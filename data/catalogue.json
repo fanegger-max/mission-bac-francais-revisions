@@ -416,7 +416,7 @@
       "id": "le-lyrisme",
       "title": "Le lyrisme",
       "category": "Notions littéraires",
-      "group": "Poésie",
+      "group": "Tonalités",
       "status": "ready",
       "objective": "Identifier l’expression lyrique et justifier son analyse par des procédés précis.",
       "summary": "La tonalité lyrique exprime des sentiments personnels heureux ou douloureux, avec une place importante accordée à la musicalité. Indices : je, subjectivité, lexique des sentiments, rythme et images.",
@@ -619,7 +619,7 @@
       "id": "les-figures-de-style",
       "title": "Les figures de style",
       "category": "Notions littéraires",
-      "group": "Poésie",
+      "group": "Procédés littéraires",
       "status": "ready",
       "objective": "Identifier, citer et interpréter les figures de style dans un texte.",
       "summary": "Construction : antithèse, parallélisme, chiasme, anaphore, répétition, énumération, gradation. Mots : hyperbole, oxymore. Images : comparaison (avec outil), métaphore (sans outil), personnification, allégorie. Atténuation : litote et euphémisme. Toujours citer le procédé et expliquer son effet dans le contexte.",
@@ -1109,14 +1109,14 @@
         },
         {
           "id": "le-narrateur-et-la-focalisation-2",
-          "prompt": "« Paul ignorait ce que Léa préparait ; elle avait peur de sa réaction. » Quel indice de focalisation zéro ?",
-          "answer": "Accès au savoir et aux pensées de plusieurs personnages",
+          "prompt": "Dans « Paul ignorait ce que Léa préparait ; elle avait peur de sa réaction », quel indice suggère une focalisation zéro ?",
+          "answer": "Le narrateur révèle simultanément l’ignorance de Paul et la peur de Léa",
           "distractors": [
-            "Présence du passé",
-            "Absence de dialogue",
-            "Description de deux gestes"
+            "Le récit est écrit à la troisième personne",
+            "Le narrateur décrit uniquement les gestes de Léa",
+            "Le lecteur ne connaît que les perceptions de Paul"
           ],
-          "explanation": "Le narrateur dispose d’un savoir étendu."
+          "explanation": "L’accès simultané à des informations que Paul ignore suggère ici un savoir narratorial élargi ; il faut toutefois examiner le passage entier pour distinguer focalisation zéro et focalisations internes successives."
         },
         {
           "id": "le-narrateur-et-la-focalisation-3",
@@ -2125,14 +2125,14 @@
         },
         {
           "id": "la-negation-5",
-          "prompt": "« Je crains qu’il ne vienne » : valeur de ne ?",
+          "prompt": "Dans « Je crains qu’il ne vienne », quel rôle joue ne ?",
           "answer": "Explétive",
           "distractors": [
-            "Totale",
-            "Partielle",
-            "Restrictive"
+            "Négation totale",
+            "Négation restrictive",
+            "Négation partielle"
           ],
-          "explanation": "La phrase signifie que je crains sa venue."
+          "explanation": "Après le verbe craindre, ne est explétif : sa suppression ne change pas le sens. Le locuteur craint la venue, et non l’absence de venue."
         },
         {
           "id": "la-negation-6",
@@ -2601,14 +2601,14 @@
         },
         {
           "id": "la-dissertation-4",
-          "prompt": "Un plan dialectique est-il toujours obligatoire ?",
-          "answer": "Non, le plan dépend du sujet",
+          "prompt": "Un sujet demande : « En quoi les Cahiers de Douai témoignent-ils d’une émancipation créatrice ? » Quel plan est le plus pertinent ?",
+          "answer": "Étudier les formes de liberté, les révoltes et le renouvellement de l’écriture",
           "distractors": [
-            "Oui, même pour une question ouverte",
-            "Oui, avec trois parties identiques",
-            "Non, aucun plan n’est nécessaire"
+            "Opposer systématiquement émancipation et absence d’émancipation avant une synthèse",
+            "Présenter successivement les deux liasses puis la biographie du poète",
+            "Classer les poèmes selon leur longueur puis leur schéma de rimes"
           ],
-          "explanation": "Le plan doit répondre à la question."
+          "explanation": "La formulation « en quoi » invite à examiner les manifestations et les enjeux de l’émancipation ; un plan dialectique mécanique n’est pas imposé."
         },
         {
           "id": "la-dissertation-5",
@@ -4548,25 +4548,25 @@
         },
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-5",
-          "prompt": "Que signifie éviter un discours trop sec ?",
-          "answer": "Rendre le savoir plaisant et accessible",
+          "prompt": "Dans la préface, Fontenelle veut éviter une philosophie « trop sèche pour les gens du monde ». Quel enjeu exprime-t-il ?",
+          "answer": "Adapter la transmission du savoir à un public non spécialiste sans renoncer à son contenu",
           "distractors": [
-            "Supprimer toute explication",
-            "Renoncer à la rigueur",
-            "Réserver le savoir aux savants"
+            "Réduire le savoir à des anecdotes mondaines",
+            "Privilégier la précision technique même au détriment de l’accessibilité",
+            "Réserver la philosophie aux lecteurs ayant reçu une formation savante"
           ],
-          "explanation": "Fontenelle cherche à intéresser les gens du monde."
+          "explanation": "Les gens du monde ne sont pas des spécialistes ; la sécheresse désigne ici une exposition austère, peu susceptible de retenir leur attention."
         },
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-6",
-          "prompt": "Que signifie éviter un discours trop badin ?",
-          "answer": "Ne pas sacrifier le sérieux du savoir au divertissement",
+          "prompt": "Pourquoi Fontenelle refuse-t-il aussi une philosophie « trop badine pour les savants » ?",
+          "answer": "Le plaisir de la conversation doit rester compatible avec le sérieux du savoir",
           "distractors": [
-            "Refuser toute plaisanterie",
-            "Écrire exclusivement en latin",
-            "Interdire les images"
+            "La conversation doit imiter les traités savants dans leur forme",
+            "Les plaisanteries doivent remplacer les raisonnements difficiles",
+            "Les savants constituent le seul public visé par l’ouvrage"
           ],
-          "explanation": "Le plaisir doit rester compatible avec l’instruction."
+          "explanation": "Badin signifie léger, plaisant : Fontenelle recherche un équilibre entre agrément et exigence intellectuelle."
         },
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-7",
@@ -5136,14 +5136,14 @@
         },
         {
           "id": "la-tonalite-tragique-4",
-          "prompt": "La mort suffit-elle à définir le tragique ?",
-          "answer": "Non, il faut examiner la nécessité et le conflit",
+          "prompt": "Dans un récit de mort, quel indice justifie le plus précisément une lecture tragique ?",
+          "answer": "L’impossibilité d’échapper à un conflit destructeur",
           "distractors": [
-            "Oui, quelle que soit sa représentation",
-            "Oui, si elle est racontée",
-            "Non, car le tragique exclut la mort"
+            "La description détaillée de la souffrance physique",
+            "Le regret exprimé par les proches du défunt",
+            "La dénonciation indignée des responsables"
           ],
-          "explanation": "La mort peut relever de plusieurs tonalités."
+          "explanation": "La souffrance peut être pathétique, le regret élégiaque et la dénonciation polémique. Le tragique met en évidence une impasse."
         },
         {
           "id": "la-tonalite-tragique-5",
@@ -5354,14 +5354,14 @@
         },
         {
           "id": "la-tonalite-elegiaque-2",
-          "prompt": "Quel rapport unit lyrique et élégiaque ?",
-          "answer": "L’élégiaque est une forme de lyrisme plaintif",
+          "prompt": "Dans « Ô temps ! suspends ton vol » (Lamartine, Le Lac), quel enjeu justifie une lecture élégiaque dans le contexte du poème ?",
+          "answer": "Le désir de retenir un bonheur menacé par la fuite du temps",
           "distractors": [
-            "Tout lyrisme est élégiaque",
-            "Ils sont incompatibles",
-            "L’élégiaque exclut les sentiments"
+            "L’admiration devant la puissance héroïque du temps",
+            "La dénonciation d’un adversaire par une apostrophe",
+            "L’incertitude sur la réalité d’un phénomène surnaturel"
           ],
-          "explanation": "Le lyrisme peut aussi exprimer la joie."
+          "explanation": "L’apostrophe et l’impératif expriment le désir impossible de retenir le temps ; le contexte du poème associe cette aspiration au regret du bonheur perdu."
         },
         {
           "id": "la-tonalite-elegiaque-3",
@@ -5485,14 +5485,14 @@
         },
         {
           "id": "la-tonalite-pathetique-3",
-          "prompt": "Le pathétique implique-t-il une fatalité ?",
-          "answer": "Non, contrairement à un indice fréquent du tragique",
+          "prompt": "Quel indice justifie prioritairement une lecture pathétique ?",
+          "answer": "La mise en relief de la vulnérabilité pour susciter la compassion",
           "distractors": [
-            "Oui, dans tous les cas",
-            "Oui, seulement en prose",
-            "Non, car il exclut la souffrance"
+            "L’impossibilité de résoudre un conflit de devoirs",
+            "La plainte nostalgique devant la fuite du temps",
+            "La caricature d’un comportement injuste"
           ],
-          "explanation": "La compassion peut naître d’une souffrance évitable."
+          "explanation": "Ces autres indices orientent respectivement vers le tragique, l’élégiaque et le satirique."
         },
         {
           "id": "la-tonalite-pathetique-4",
@@ -5736,14 +5736,14 @@
         },
         {
           "id": "la-tonalite-satirique-4",
-          "prompt": "Que vise Rimbaud dans À la musique ?",
-          "answer": "Les attitudes de la bourgeoisie provinciale",
+          "prompt": "Dans À la musique, Rimbaud écrit « Tous les bourgeois poussifs qu’étranglent les chaleurs ». Quel effet domine ?",
+          "answer": "La caricature dépréciative de la bourgeoisie",
           "distractors": [
-            "La science astronomique",
-            "Les règles du sonnet uniquement",
-            "La nature sauvage"
+            "La compassion devant la fragilité des bourgeois",
+            "La célébration de la convivialité provinciale",
+            "L’expression nostalgique d’un bonheur disparu"
           ],
-          "explanation": "La description caricaturale dénonce un milieu."
+          "explanation": "L’adjectif « poussifs » et le verbe « étranglent » composent un portrait physique dévalorisant qui participe à la satire."
         },
         {
           "id": "la-tonalite-satirique-5",
@@ -5987,14 +5987,14 @@
         },
         {
           "id": "les-paroles-rapportees-5",
-          "prompt": "Il dit : « Je suis prêt. » Au discours indirect après un verbe au passé ?",
-          "answer": "Il dit qu’il était prêt.",
+          "prompt": "Il déclara : « Je suis prêt. » Quelle transposition au discours indirect dans un récit au passé ?",
+          "answer": "Il déclara qu’il était prêt.",
           "distractors": [
-            "Il dit : il était prêt.",
-            "Il dit qu’il sera prêt.",
-            "Il dit si je suis prêt."
+            "Il déclara qu’il avait été prêt.",
+            "Il déclara qu’il serait prêt.",
+            "Il déclara s’il était prêt."
           ],
-          "explanation": "La personne et le temps sont adaptés au contexte."
+          "explanation": "Le présent devient ici imparfait, exprimant la simultanéité avec la déclaration ; le pronom est adapté et la complétive est introduite par que."
         },
         {
           "id": "les-paroles-rapportees-6",
