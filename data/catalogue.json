@@ -276,7 +276,10 @@
             "9",
             "10"
           ],
-          "explanation": "Je(1) fais(2) sou(3) vent(4) ce(5) rêv(e)(6) é(7) trang(e)(8). Les e muets de rêve et de étrange s’élident devant une voyelle. Le vers entier est un alexandrin."
+          "explanation": "Je(1) fais(2) sou(3) vent(4) ce(5) rêv(e)(6) é(7) trang(e)(8). Les e muets de rêve et de étrange s’élident devant une voyelle. Le vers entier est un alexandrin. Référence : Paul Verlaine, Poèmes saturniens, « Mon rêve familier », v. 1.",
+          "source": {
+            "reference": "Paul Verlaine, Poèmes saturniens, « Mon rêve familier », v. 1."
+          }
         },
         {
           "id": "la-versification-3",
@@ -379,7 +382,10 @@
             "Une diérèse après ouvert",
             "Une coupe après quatre syllabes"
           ],
-          "explanation": "Le(1) buf(2) fet(3) est(4) ou(5) vert(6) ; et(1) ver(2) se(3) dans(4) son(5) ombre(6). La césure sépare les deux moitiés de six syllabes, appelées hémistiches."
+          "explanation": "Le(1) buf(2) fet(3) est(4) ou(5) vert(6) ; et(1) ver(2) se(3) dans(4) son(5) ombre(6). La césure sépare les deux moitiés de six syllabes, appelées hémistiches. Référence : Arthur Rimbaud, « Le Buffet », v. 3.",
+          "source": {
+            "reference": "Arthur Rimbaud, « Le Buffet », v. 3."
+          }
         },
         {
           "id": "la-versification-12",
@@ -390,7 +396,10 @@
             "Un enjambement sans mise en valeur particulière",
             "Une césure entre les deux groupes de mots"
           ],
-          "explanation": "Le complément D’ail dépend du nom gousse, placé à la fin du vers précédent. Ce bref groupe rejeté au début du vers suivant attire l’attention sur un détail concret du repas."
+          "explanation": "Le complément D’ail dépend du nom gousse, placé à la fin du vers précédent. Ce bref groupe rejeté au début du vers suivant attire l’attention sur un détail concret du repas. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13.",
+          "source": {
+            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13."
+          }
         },
         {
           "id": "la-versification-13",
@@ -502,7 +511,10 @@
             "La terreur devant une fatalité",
             "La compassion envers une victime"
           ],
-          "explanation": "Le futur et la répétition de loin expriment le désir de partir librement."
+          "explanation": "Le futur et la répétition de loin expriment le désir de partir librement. Référence : Arthur Rimbaud, « Sensation », v. 7.",
+          "source": {
+            "reference": "Arthur Rimbaud, « Sensation », v. 7."
+          }
         },
         {
           "id": "le-lyrisme-4",
@@ -546,7 +558,10 @@
             "L’opposition entre les sentiments de deux personnes amoureuses",
             "Le souvenir nostalgique d’un bonheur amoureux définitivement perdu"
           ],
-          "explanation": "Les oppositions entre vie et mort, feu et eau montrent que la passion amoureuse peut faire éprouver des sentiments contradictoires."
+          "explanation": "Les oppositions entre vie et mort, feu et eau montrent que la passion amoureuse peut faire éprouver des sentiments contradictoires. Référence : Louise Labé, Sonnets, VIII, v. 1 (orthographe modernisée).",
+          "source": {
+            "reference": "Louise Labé, Sonnets, VIII, v. 1 (orthographe modernisée)."
+          }
         },
         {
           "id": "le-lyrisme-8",
@@ -583,7 +598,10 @@
             "Elle marque un retour nostalgique vers le passé",
             "Elle introduit une hésitation sur le trajet"
           ],
-          "explanation": "La reprise renforcée par bien amplifie l’élan vers un espace ouvert et une vie libre."
+          "explanation": "La reprise renforcée par bien amplifie l’élan vers un espace ouvert et une vie libre. Référence : Arthur Rimbaud, « Sensation », v. 7.",
+          "source": {
+            "reference": "Arthur Rimbaud, « Sensation », v. 7."
+          }
         },
         {
           "id": "le-lyrisme-11",
@@ -616,7 +634,10 @@
             "Le poète exprime sa volonté de renoncer à toute sensation physique",
             "Le poète exprime son refus de communiquer avec les autres hommes"
           ],
-          "explanation": "Les deux négations montrent que le poète souhaite cesser de parler et de penser pour profiter pleinement de la nature."
+          "explanation": "Les deux négations montrent que le poète souhaite cesser de parler et de penser pour profiter pleinement de la nature. Référence : Arthur Rimbaud, « Sensation », v. 5.",
+          "source": {
+            "reference": "Arthur Rimbaud, « Sensation », v. 5."
+          }
         },
         {
           "id": "le-lyrisme-14",
@@ -641,7 +662,7 @@
           "explanation": "L’exclamation renforce l’expression d’un sentiment. Les mots et la situation permettent de déterminer s’il s’agit de joie, de colère, de tristesse ou d’une autre émotion."
         }
       ],
-      "example": "Louise Labé, « Je vis, je meurs ; je me brûle et me noie » : les antithèses expriment les contradictions du sentiment amoureux."
+      "example": "Louise Labé, sonnet VIII, v. 1 : « Je vis, je meurs ; je me brûle et me noie » : les antithèses expriment les contradictions du sentiment amoureux."
     },
     {
       "id": "les-figures-de-style",
@@ -847,7 +868,10 @@
             "Elle oppose les conditions de travail de deux groupes d’enfants",
             "Elle insiste sur la rapidité croissante des mouvements des enfants"
           ],
-          "explanation": "La répétition associe l’immobilité du lieu à la répétition du geste. Le mot prison renforce la dénonciation du travail des enfants."
+          "explanation": "La répétition associe l’immobilité du lieu à la répétition du geste. Le mot prison renforce la dénonciation du travail des enfants. Référence : Victor Hugo, Les Contemplations, livre III, « Melancholia », passage sur le travail des enfants.",
+          "source": {
+            "reference": "Victor Hugo, Les Contemplations, livre III, « Melancholia », passage sur le travail des enfants."
+          }
         },
         {
           "id": "les-figures-de-style-15",
@@ -2773,7 +2797,10 @@
             "Étudier la valeur du futur sans examiner les mots répétés",
             "Relier la citation à la biographie sans analyser son écriture"
           ],
-          "explanation": "La répétition, renforcée par bien, insiste sur le désir de partir du poète."
+          "explanation": "La répétition, renforcée par bien, insiste sur le désir de partir du poète. Référence : Arthur Rimbaud, « Sensation », v. 7.",
+          "source": {
+            "reference": "Arthur Rimbaud, « Sensation », v. 7."
+          }
         },
         {
           "id": "l-explication-lineaire-5",
@@ -3930,7 +3957,7 @@
       ],
       "objective": "Maîtriser les enjeux de l’œuvre et mobiliser des exemples précis dans une analyse.",
       "summary": "Les Sonnets explorent le désir, la souffrance, les contradictions de l’amour et la voix d’une femme poète à la Renaissance.",
-      "example": "« Je vis, je meurs ; je me brûle et me noie » : les antithèses rendent sensible la contradiction amoureuse.",
+      "example": "Louise Labé, sonnet VIII, v. 1 : « Je vis, je meurs ; je me brûle et me noie » : les antithèses rendent sensible la contradiction amoureuse.",
       "tasks": [
         {
           "id": "cours",
@@ -5424,7 +5451,10 @@
             "La joie de découvrir des paysages nouveaux",
             "Le désir de gloire d’Ulysse"
           ],
-          "explanation": "Le contraste entre l’ailleurs et le foyer exprime le désir du retour."
+          "explanation": "Le contraste entre l’ailleurs et le foyer exprime le désir du retour. Référence : Joachim Du Bellay, Les Regrets, XXXI.",
+          "source": {
+            "reference": "Joachim Du Bellay, Les Regrets, XXXI."
+          }
         },
         {
           "id": "la-tonalite-elegiaque-4",
@@ -5450,7 +5480,10 @@
             "Il quitte définitivement un lieu de son enfance",
             "Il voyage pour oublier un amour perdu"
           ],
-          "explanation": "La mention de la tombe à la fin du poème permet de comprendre que le voyage exprime le deuil."
+          "explanation": "La mention de la tombe à la fin du poème permet de comprendre que le voyage exprime le deuil. Référence : Victor Hugo, Les Contemplations, livre IV, XIV, « Demain, dès l’aube », v. 4.",
+          "source": {
+            "reference": "Victor Hugo, Les Contemplations, livre IV, XIV, « Demain, dès l’aube », v. 4."
+          }
         },
         {
           "id": "la-tonalite-elegiaque-6",
@@ -5537,7 +5570,10 @@
             "Elle souligne la nostalgie des enfants pour leur bonheur passé",
             "Elle présente leur souffrance comme un destin inévitable"
           ],
-          "explanation": "L’adjectif doux présente les enfants de manière positive. Les mots fièvre et maigrit insistent sur leur souffrance et leur fragilité."
+          "explanation": "L’adjectif doux présente les enfants de manière positive. Les mots fièvre et maigrit insistent sur leur souffrance et leur fragilité. Référence : Victor Hugo, Les Contemplations, livre III, « Melancholia », passage sur le travail des enfants.",
+          "source": {
+            "reference": "Victor Hugo, Les Contemplations, livre III, « Melancholia », passage sur le travail des enfants."
+          }
         },
         {
           "id": "la-tonalite-pathetique-3",
@@ -5661,7 +5697,10 @@
             "Elle réduit la bataille à un souvenir personnel",
             "Elle présente la bataille comme un événement sans importance"
           ],
-          "explanation": "La répétition et les exclamations soulignent l’importance et la gravité de la défaite."
+          "explanation": "La répétition et les exclamations soulignent l’importance et la gravité de la défaite. Référence : Victor Hugo, Les Châtiments, livre V, XIII, « L’Expiation », II, premier vers.",
+          "source": {
+            "reference": "Victor Hugo, Les Châtiments, livre V, XIII, « L’Expiation », II, premier vers."
+          }
         },
         {
           "id": "la-tonalite-epique-3",
