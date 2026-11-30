@@ -1593,7 +1593,7 @@
         },
         {
           "id": "les-types-et-formes-de-phrase-2",
-          "prompt": "« Viendras-tu ? » Quel procédé marque le type interrogatif ?",
+          "prompt": "« Viendras-tu ? » Comment l’interrogation est-elle construite ?",
           "answer": "L’inversion du sujet pronominal",
           "distractors": [
             "L’inversion du complément d’objet",
@@ -1615,7 +1615,7 @@
         },
         {
           "id": "les-types-et-formes-de-phrase-4",
-          "prompt": "« Le livre est lu par Paul. » Quelle transformation active conserve les rôles ?",
+          "prompt": "« Le livre est lu par Paul. » Quelle phrase à la forme active conserve le sens et le temps du verbe ?",
           "answer": "Paul lit le livre.",
           "distractors": [
             "Le livre lit Paul.",
@@ -1638,13 +1638,13 @@
         {
           "id": "les-types-et-formes-de-phrase-6",
           "prompt": "« Il pleut. » Pourquoi la forme est-elle impersonnelle ?",
-          "answer": "Il est un sujet grammatical sans référent",
+          "answer": "Le pronom il ne désigne personne ni rien",
           "distractors": [
             "Il reprend un nom masculin implicite",
             "Il est le complément du verbe",
             "Il désigne l’agent du phénomène"
           ],
-          "explanation": "Le pronom il ne désigne aucune personne ni aucun objet. On ne peut pas le remplacer par un groupe nominal référentiel en conservant le sens météorologique."
+          "explanation": "Le pronom il est un sujet grammatical, mais il ne désigne ni une personne ni un objet. On ne peut pas le remplacer par un nom en gardant le même sens."
         },
         {
           "id": "les-types-et-formes-de-phrase-7",
@@ -1659,7 +1659,7 @@
         },
         {
           "id": "les-types-et-formes-de-phrase-8",
-          "prompt": "« Ne partez pas ! » Quel type et quelle forme certaine ?",
+          "prompt": "« Ne partez pas ! » Quel est le type de cette phrase ? Est-elle à la forme affirmative ou négative ?",
           "answer": "Type impératif, forme négative",
           "distractors": [
             "Type déclaratif, forme négative",
@@ -1721,7 +1721,7 @@
             "Subordination de je pars à il arrive",
             "Juxtaposition de deux verbes d’une seule proposition"
           ],
-          "explanation": "La virgule sépare deux propositions sans mot de liaison. Un lien de sens éventuel ne constitue pas une subordination syntaxique."
+          "explanation": "La virgule sépare deux propositions indépendantes sans mot de liaison. Même si elles ont un lien de sens, aucune ne dépend grammaticalement de l’autre."
         },
         {
           "id": "la-phrase-complexe-3",
@@ -1732,7 +1732,7 @@
             "Juxtaposition : les deux verbes se suivent",
             "Subordination : parce que introduit une relative"
           ],
-          "explanation": "Parce que est une locution conjonctive de subordination ; qu’il arrive fait partie de la circonstancielle complète parce qu’il arrive."
+          "explanation": "Parce que est une locution conjonctive de subordination. Elle introduit la proposition subordonnée circonstancielle de cause « parce qu’il arrive »."
         },
         {
           "id": "la-phrase-complexe-4",
@@ -1758,14 +1758,14 @@
         },
         {
           "id": "la-phrase-complexe-6",
-          "prompt": "« Le livre que je lis est passionnant. » Quelle délimitation de la relative ?",
+          "prompt": "« Le livre que je lis est passionnant. » Où commence et où se termine la proposition subordonnée relative ?",
           "answer": "que je lis",
           "distractors": [
             "Le livre que je lis",
             "je lis",
             "que je lis est passionnant"
           ],
-          "explanation": "La relative commence au pronom que et s’arrête après lis. La principale est discontinue : « Le livre […] est passionnant. »"
+          "explanation": "La relative commence au pronom que et se termine après lis. Elle est insérée dans la principale : « Le livre […] est passionnant. »"
         },
         {
           "id": "la-phrase-complexe-7",
@@ -1787,7 +1787,7 @@
             "Adverbe introduisant une relative",
             "Pronom reliant deux propositions"
           ],
-          "explanation": "Mais coordonne deux indépendantes et marque une opposition de sens ; il ne rend pas la seconde syntaxiquement dépendante de la première."
+          "explanation": "Mais relie deux propositions indépendantes et exprime une opposition. Aucune des deux propositions ne dépend grammaticalement de l’autre."
         }
       ]
     },
@@ -1906,14 +1906,14 @@
         },
         {
           "id": "la-subordonnee-relative-8",
-          "prompt": "« Les élèves qui travaillent réussissent. » Quelle interprétation de la relative sans virgules ?",
+          "prompt": "« Les élèves qui travaillent réussissent. » Que nous apprend la relative sans virgules ?",
           "answer": "Déterminative : elle sélectionne les élèves qui travaillent",
           "distractors": [
             "Explicative : elle indique que tous les élèves travaillent",
             "Complétive : elle est COD de réussissent",
             "Circonstancielle : elle exprime la cause"
           ],
-          "explanation": "La relative restreint ici l’ensemble des élèves concernés. Avec des virgules, « Les élèves, qui travaillent, réussissent » favorise une lecture explicative."
+          "explanation": "La relative déterminative précise de quels élèves on parle : ceux qui travaillent. Avec des virgules, la relative explicative apporte une information supplémentaire sur tous les élèves concernés."
         }
       ]
     },
@@ -2011,13 +2011,13 @@
         {
           "id": "la-subordonnee-circonstancielle-6",
           "prompt": "« Il crie si fort que je l’entends. » Pourquoi la subordonnée est-elle difficile à déplacer ?",
-          "answer": "Elle dépend du corrélatif si fort et exprime une conséquence",
+          "answer": "Elle est liée à si fort et exprime une conséquence",
           "distractors": [
             "Elle est COD de crie",
             "Elle est une relative introduite par que",
             "Elle exprime une condition introduite par si"
           ],
-          "explanation": "La structure si… que lie le degré d’intensité au résultat. Le déplacement isolé de que je l’entends détruit la construction ; ce test n’est donc pas universel."
+          "explanation": "La construction si… que relie l’intensité du cri à sa conséquence. On ne peut pas déplacer « que je l’entends » seule. Le test du déplacement ne fonctionne donc pas pour toutes les circonstancielles."
         },
         {
           "id": "la-subordonnee-circonstancielle-7",
@@ -2032,7 +2032,7 @@
         },
         {
           "id": "la-subordonnee-circonstancielle-8",
-          "prompt": "« Je pars parce qu’il est tard. » Quel remplacement nominal conserve la circonstance ?",
+          "prompt": "« Je pars parce qu’il est tard. » Par quel groupe de mots peut-on remplacer la subordonnée pour conserver l’idée de cause ?",
           "answer": "Je pars à cause de l’heure tardive.",
           "distractors": [
             "Je pars malgré l’heure tardive.",
@@ -2081,14 +2081,14 @@
       "questions": [
         {
           "id": "la-negation-1",
-          "prompt": "« Je ne viens pas. » Quelle portée dans cette phrase sans contexte particulier ?",
+          "prompt": "« Je ne viens pas. » Quelle est la portée de la négation ?",
           "answer": "Totale : le fait de venir est nié",
           "distractors": [
             "Partielle : seul le moment est nié",
             "Restrictive : une exception est conservée",
             "Lexicale : un préfixe nie le verbe"
           ],
-          "explanation": "Ne… pas nie ici l’ensemble du procès exprimé par je viens. La phrase affirmative correspondante est « Je viens. »"
+          "explanation": "Ne… pas nie ici l’ensemble de l’action exprimée par « je viens ». La phrase affirmative correspondante est « Je viens. »"
         },
         {
           "id": "la-negation-2",
@@ -2115,7 +2115,7 @@
         {
           "id": "la-negation-4",
           "prompt": "Dans impossible, quel procédé exprime la négation ?",
-          "answer": "Préfixation négative de possible",
+          "answer": "Ajout d’un préfixe négatif au mot possible",
           "distractors": [
             "Suffixation négative de possible",
             "Antonymie sans préfixation",
@@ -2132,7 +2132,7 @@
             "Je crains seulement qu’il vienne : le sens reste le même.",
             "Je ne crains pas qu’il vienne : le sens reste le même."
           ],
-          "explanation": "Après craindre, ne peut être explétif : sa suppression ne change pas le sens. Le locuteur redoute la venue, non l’absence de venue. Exemple construit."
+          "explanation": "Après craindre, ne peut être explétif : on peut le supprimer sans changer le sens. La personne qui parle a peur qu’il vienne. Exemple construit."
         },
         {
           "id": "la-negation-6",
@@ -2148,13 +2148,13 @@
         {
           "id": "la-negation-7",
           "prompt": "« Je ne viens jamais. » Quelle analyse de jamais ?",
-          "answer": "Adverbe négatif portant sur les occurrences temporelles",
+          "answer": "Adverbe négatif portant sur le temps",
           "distractors": [
             "Pronom négatif portant sur les personnes",
             "Adverbe restrictif équivalent à seulement",
             "Adverbe négatif portant sur le lieu"
           ],
-          "explanation": "Jamais exclut toute occurrence dans le temps. On peut opposer « Je viens parfois » à « Je ne viens jamais » : la négation est partielle dans la terminologie scolaire."
+          "explanation": "Jamais indique que l’action ne se produit à aucun moment. On peut opposer « Je viens parfois » à « Je ne viens jamais ». Il s’agit d’une négation partielle."
         },
         {
           "id": "la-negation-8",
@@ -2214,7 +2214,7 @@
             "Indirecte totale, avec inversion du sujet",
             "Directe totale, avec est-ce que"
           ],
-          "explanation": "La question est autonome et marquée par le point d’interrogation. Elle appelle oui ou non ; tu suit le verbe viens."
+          "explanation": "La question est posée directement et se termine par un point d’interrogation. On peut y répondre par oui ou non. Le sujet tu est placé après le verbe viens."
         },
         {
           "id": "l-interrogation-2",
@@ -2357,7 +2357,7 @@
             "Il caractérise un COD implicite",
             "Il complète le nom Léa sans intermédiaire verbal"
           ],
-          "explanation": "Heureuse s’accorde avec Léa et lui attribue une propriété par sembler. On peut remplacer sembler par être : « Léa est heureuse. »"
+          "explanation": "Heureuse s’accorde avec Léa et indique comment elle semble être. On peut remplacer sembler par être : « Léa est heureuse. »"
         },
         {
           "id": "les-fonctions-liees-au-verbe-4",
@@ -2379,11 +2379,11 @@
             "COI",
             "Attribut du COD"
           ],
-          "explanation": "Devenir est attributif ici : médecin désigne l’état ou la profession du sujet il. La relation « Il est médecin » confirme l’attribution."
+          "explanation": "Devenir est ici un verbe attributif : médecin indique la profession du sujet il. On peut établir le lien « Il est médecin. »"
         },
         {
           "id": "les-fonctions-liees-au-verbe-6",
-          "prompt": "« Elle pense à son avenir. » Quelle pronominalisation conserve le sens ?",
+          "prompt": "« Elle pense à son avenir. » Quel remplacement par un pronom conserve le sens ?",
           "answer": "Elle y pense.",
           "distractors": [
             "Elle le pense.",
@@ -4560,7 +4560,7 @@
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-6",
           "prompt": "Pourquoi éviter aussi une philosophie « trop badine pour les savants » ?",
-          "answer": "Préserver le sérieux du propos malgré l’plaisir de la conversation",
+          "answer": "Préserver le sérieux du propos malgré le plaisir de la conversation",
           "distractors": [
             "Éliminer toute forme d’humour du dialogue",
             "Réserver les explications scientifiques à la Marquise",
