@@ -3783,7 +3783,7 @@
         {
           "id": "les-cahiers-de-douai-1",
           "prompt": "Pourquoi les vingt-deux poèmes ne racontent-ils pas seulement les fugues de Rimbaud ?",
-          "answer": "Ils transforment des expériences et des modèles littéraires en poésie",
+          "answer": "Ils transforment le vécu et les modèles littéraires en poésie",
           "distractors": [
             "Ils retracent les fugues dans l’ordre exact des événements vécus",
             "Ils privilégient les voyages imaginaires sans lien avec le vécu",
@@ -3796,9 +3796,9 @@
           "prompt": "Dans Ma Bohème, que suggère « Mon auberge était à la Grande-Ourse » ?",
           "answer": "La pauvreté devient une expérience de liberté poétique",
           "distractors": [
-            "Le voyageur rêve de retrouver le confort d’un foyer bourgeois",
+            "Le voyageur regrette le confort bourgeois",
             "Le ciel devient le symbole des dangers de la vie errante",
-            "La nuit rappelle au voyageur les contraintes de son enfance"
+            "La nuit rappelle les contraintes de son enfance"
           ],
           "explanation": "La métaphore présente le ciel étoilé comme une auberge et valorise la liberté du voyageur."
         },
@@ -3818,16 +3818,16 @@
           "prompt": "Dans À la musique, pourquoi caricaturer les bourgeois ?",
           "answer": "Critiquer leurs comportements et leurs valeurs sociales",
           "distractors": [
-            "Critiquer principalement les goûts musicaux des habitants",
+            "Critiquer leurs goûts musicaux",
             "Opposer les bourgeois cultivés aux jeunes gens ignorants",
-            "Exprimer une nostalgie des habitudes de la vie provinciale"
+            "Exprimer une nostalgie de la vie provinciale"
           ],
           "explanation": "Rimbaud se moque des bourgeois en exagérant leurs défauts : c’est la satire sociale."
         },
         {
           "id": "les-cahiers-de-douai-5",
           "prompt": "Comment Le Châtiment de Tartufe illustre-t-il l’émancipation créatrice ?",
-          "answer": "Il transforme le faux dévot hérité de Molière pour dénoncer l’hypocrisie",
+          "answer": "Il détourne le personnage de Molière pour dénoncer l’hypocrisie",
           "distractors": [
             "Il reprend le faux dévot pour défendre la sincérité de sa foi",
             "Il transpose fidèlement toute l’intrigue de la comédie de Molière",
@@ -3950,8 +3950,8 @@
           "answer": "Elle exprime et interroge les sentiments amoureux",
           "distractors": [
             "Elle garantit la vérité autobiographique des événements racontés",
-            "Elle permet de s’affranchir de toute convention pétrarquiste",
-            "Elle organise les événements selon leur ordre chronologique"
+            "Elle rompt avec toute convention pétrarquiste",
+            "Elle organise les événements dans leur ordre chronologique"
           ],
           "explanation": "Le je lyrique est une voix dans le poème : il ne correspond pas forcément à la vie réelle de Louise Labé."
         },
@@ -3971,7 +3971,7 @@
           "prompt": "Comment Louise Labé renouvelle-t-elle la tradition amoureuse inspirée de Pétrarque ?",
           "answer": "Une voix féminine affirme son désir et sa souffrance",
           "distractors": [
-            "Une voix féminine renonce à exprimer son propre désir",
+            "Une voix féminine renonce à exprimer son désir",
             "La forme du sonnet disparaît au profit du récit amoureux",
             "La description de l’être aimé remplace toute expression du désir"
           ],
@@ -3980,7 +3980,7 @@
         {
           "id": "louise-labe-8",
           "prompt": "Quelle démarche convient à l’analyse d’un sonnet amoureux ?",
-          "answer": "Relier la construction, les images et les sons aux sentiments exprimés",
+          "answer": "Relier la forme et les procédés aux sentiments exprimés",
           "distractors": [
             "Classer les images et les sons sans examiner les sentiments exprimés",
             "Expliquer les sentiments par la seule biographie de l’autrice",
@@ -4025,7 +4025,7 @@
           "prompt": "Qu’est-ce qui empêche Camille et Perdican de vivre pleinement leur amour ?",
           "answer": "Leurs sentiments se heurtent à leur méfiance et à leur orgueil",
           "distractors": [
-            "Leurs sentiments disparaissent à cause de leur longue séparation",
+            "Leurs sentiments disparaissent après leur séparation",
             "Leurs sentiments se heurtent à une interdiction de mariage du Baron",
             "Leurs sentiments sont dominés par une rivalité pour leur héritage"
           ],
@@ -4036,9 +4036,9 @@
           "prompt": "Pourquoi l’éducation de Camille au couvent importe-t-elle ?",
           "answer": "Les récits de souffrance amoureuse renforcent sa méfiance",
           "distractors": [
-            "Les récits de souffrance amoureuse renforcent sa confiance en Perdican",
+            "Les récits de souffrance renforcent sa confiance en Perdican",
             "Son éducation explique son ignorance des dangers de la passion",
-            "Son éducation lui impose une interdiction juridique de se marier"
+            "Son éducation lui interdit juridiquement de se marier"
           ],
           "explanation": "Les récits entendus au couvent contribuent à la peur de Camille d’être trahie en amour."
         },
@@ -4058,7 +4058,7 @@
           "prompt": "Pourquoi Perdican parle-t-il à Rosette alors que Camille écoute cachée ?",
           "answer": "Rendre Camille jalouse en déclarant son amour à Rosette",
           "distractors": [
-            "Rassurer Camille en expliquant à Rosette son amour pour sa cousine",
+            "Rassurer Camille sur la sincérité de son amour",
             "Convaincre Rosette de servir de médiatrice entre les deux cousins",
             "Révéler à Camille que Rosette connaît déjà leurs véritables sentiments"
           ],
@@ -4069,8 +4069,8 @@
           "prompt": "Que révèle la mort de Rosette au dénouement ?",
           "answer": "Les jeux amoureux et les manipulations peuvent conduire au drame",
           "distractors": [
-            "La sincérité des aveux permet de réparer les conséquences des jeux amoureux",
-            "La mort de Rosette résulte d’un conflit indépendant des paroles des cousins",
+            "La sincérité des aveux répare les conséquences des jeux amoureux",
+            "La mort de Rosette est indépendante des paroles des cousins",
             "Le dénouement confirme que les jeux amoureux n’ont pas de conséquences durables"
           ],
           "explanation": "Camille et Perdican finissent par s’avouer leur amour, mais il est trop tard pour réparer le mal causé à Rosette."
@@ -4089,7 +4089,7 @@
         {
           "id": "on-ne-badine-pas-avec-l-amour-7",
           "prompt": "Pourquoi rapprocher la pièce du théâtre romantique ?",
-          "answer": "Elle mêle les tonalités et prend des libertés avec les règles classiques",
+          "answer": "Elle mêle les tonalités et s’écarte des règles classiques",
           "distractors": [
             "Elle mêle les tonalités tout en respectant strictement les trois unités",
             "Elle privilégie le tragique en supprimant les personnages comiques",
@@ -4154,7 +4154,7 @@
         {
           "id": "pour-un-oui-pour-un-non-2",
           "prompt": "Pourquoi « C’est bien… ça… » devient-il un motif de dispute ?",
-          "answer": "Les pauses et l’intonation peuvent suggérer une attitude de supériorité",
+          "answer": "Les pauses et l’intonation peuvent suggérer une forme de supériorité",
           "distractors": [
             "Le sens des mots exprime directement une accusation de supériorité",
             "Les pauses montrent que H.1 ignore le sens des mots employés",
@@ -4200,7 +4200,7 @@
           "prompt": "Quel paradoxe le titre Pour un oui pour un non met-il en évidence ?",
           "answer": "Un motif apparemment insignifiant peut révéler un conflit profond",
           "distractors": [
-            "Un conflit profond disparaît dès que son motif est clairement formulé",
+            "Un conflit profond disparaît dès que son motif est formulé",
             "Une dispute grave suppose toujours une insulte clairement exprimée",
             "Un désaccord sur les mots ne révèle aucune tension dans les relations"
           ],
@@ -4263,7 +4263,7 @@
           "prompt": "Pourquoi Zola fait-il arriver Octave Mouret dans l’immeuble au début du roman ?",
           "answer": "Son parcours révèle les relations et les ambitions des bourgeois",
           "distractors": [
-            "Son parcours présente un milieu sans rivalités ni stratégies sociales",
+            "Son parcours présente un milieu sans rivalités",
             "Son parcours permet de raconter l’histoire à la première personne",
             "Son parcours le maintient à l’écart des relations entre les habitants"
           ],
@@ -4274,7 +4274,7 @@
           "prompt": "Pourquoi l’immeuble constitue-t-il davantage qu’un décor ?",
           "answer": "Il organise les rencontres et révèle les différences sociales",
           "distractors": [
-            "Il sépare les intrigues et empêche les rencontres entre habitants",
+            "Il sépare les intrigues des habitants",
             "Il rapproche les habitants en effaçant les différences de condition",
             "Il situe les événements sans influencer les relations entre personnages"
           ],
@@ -4283,7 +4283,7 @@
         {
           "id": "pot-bouille-3",
           "prompt": "Quel lien unit Pot-Bouille aux Rougon-Macquart ?",
-          "answer": "Il étudie la bourgeoisie dans un cycle consacré à une famille et à la société",
+          "answer": "Il étudie la bourgeoisie dans un cycle familial et social",
           "distractors": [
             "Il étudie les bourgeois en dehors du cycle consacré au Second Empire",
             "Il raconte la vie des mineurs dans un cycle consacré aux milieux populaires",
@@ -4296,7 +4296,7 @@
           "prompt": "Quel contraste permet à Zola de dénoncer l’hypocrisie bourgeoise ?",
           "answer": "La moralité affichée s’oppose aux comportements de la vie privée",
           "distractors": [
-            "La richesse affichée s’oppose à la pauvreté de tous les habitants",
+            "La richesse affichée masque la pauvreté de tous",
             "Les discours des bourgeois correspondent à leurs comportements privés",
             "Les comportements privés sont présentés comme exempts de jugement moral"
           ],
@@ -4329,7 +4329,7 @@
           "prompt": "Pourquoi rapprocher Pot-Bouille du naturalisme ?",
           "answer": "Il montre l’influence du milieu sur les comportements",
           "distractors": [
-            "Il explique les comportements par la seule hérédité biologique",
+            "Il explique tout par l’hérédité biologique",
             "Il décrit les comportements sans examiner leurs causes sociales",
             "Il reproduit des observations scientifiques sans invention romanesque"
           ],
@@ -4382,7 +4382,7 @@
           "prompt": "Que représente pour Thérèse son mariage avec Camille ?",
           "answer": "Une existence monotone qui limite sa liberté",
           "distractors": [
-            "Une existence passionnée qui répond à ses aspirations",
+            "Une existence passionnée",
             "Une existence indépendante à l’abri des contraintes familiales",
             "Une existence marquée par une rivalité entre Camille et Laurent"
           ],
@@ -4393,7 +4393,7 @@
           "prompt": "Pourquoi la rencontre avec Laurent bouleverse-t-elle Thérèse ?",
           "answer": "Elle réveille un désir longtemps réprimé",
           "distractors": [
-            "Elle apaise les désirs qui troublent son mariage",
+            "Elle apaise ses désirs",
             "Elle lui permet de quitter définitivement le milieu familial",
             "Elle rétablit l’équilibre de sa relation avec Camille"
           ],
@@ -4402,7 +4402,7 @@
         {
           "id": "therese-raquin-3",
           "prompt": "Pourquoi le meurtre de Camille ne libère-t-il pas durablement les amants ?",
-          "answer": "Le souvenir du crime et leurs réactions physiques détruisent leur relation",
+          "answer": "Les réactions physiques liées au crime détruisent leur relation",
           "distractors": [
             "Leur mariage efface les inquiétudes provoquées par le meurtre",
             "Le souvenir du crime renforce progressivement leur complicité",
@@ -4415,7 +4415,7 @@
           "prompt": "Quel projet Zola formule-t-il dans la préface de la deuxième édition ?",
           "answer": "Étudier des tempéraments plutôt que des caractères",
           "distractors": [
-            "Étudier des caractères indépendamment de leurs tempéraments",
+            "Étudier des caractères sans leurs tempéraments",
             "Présenter des personnages qui servent de modèles moraux",
             "Rapporter les résultats d’une expérience réellement menée"
           ],
@@ -4435,7 +4435,7 @@
         {
           "id": "therese-raquin-6",
           "prompt": "Pourquoi la paralysie de Mme Raquin intensifie-t-elle le drame ?",
-          "answer": "Elle découvre le crime sans pouvoir facilement dénoncer les coupables",
+          "answer": "Elle découvre le crime sans pouvoir dénoncer aisément les coupables",
           "distractors": [
             "Elle perd conscience des événements et ne découvre jamais le crime",
             "Elle découvre le crime et peut aussitôt dénoncer les deux amants",
@@ -4448,7 +4448,7 @@
           "prompt": "Comment le corps permet-il d’étudier les passions dans le parcours « Anatomie des passions » ?",
           "answer": "Les réactions physiques révèlent les effets du désir et de la peur",
           "distractors": [
-            "Les réactions physiques restent indépendantes des sentiments des amants",
+            "Les réactions physiques sont indépendantes des sentiments",
             "Les réactions physiques montrent que la raison maîtrise les passions",
             "Les réactions physiques constituent des preuves scientifiques universelles"
           ],
@@ -4507,7 +4507,7 @@
           "prompt": "Pourquoi Fontenelle organise-t-il son œuvre en six entretiens dans sa version définitive ?",
           "answer": "Faire découvrir progressivement les questions astronomiques",
           "distractors": [
-            "Présenter les théories sans organiser leur découverte",
+            "Présenter les théories sans progression",
             "Reprendre les mêmes connaissances sans les approfondir",
             "Séparer les connaissances en six intrigues indépendantes"
           ],
@@ -4529,7 +4529,7 @@
           "prompt": "Quel autre objectif Fontenelle poursuit-il en plus de présenter l’astronomie ?",
           "answer": "Encourager l’examen des hypothèses et la critique des idées reçues",
           "distractors": [
-            "Encourager l’acceptation des hypothèses sans examiner leurs justifications",
+            "Encourager l’acceptation des hypothèses sans les vérifier",
             "Établir des connaissances définitives qui excluent toute interrogation future",
             "Remplacer l’étude des phénomènes naturels par une réflexion sentimentale"
           ],
@@ -4540,7 +4540,7 @@
           "prompt": "Pourquoi les conversations se déroulent-elles le soir dans un jardin ?",
           "answer": "Favoriser l’observation du ciel, la rêverie et le plaisir de discuter",
           "distractors": [
-            "Favoriser une discussion mondaine sans rapport avec l’observation du ciel",
+            "Favoriser une discussion mondaine sans lien avec le ciel",
             "Reproduire les conditions d’une expérience scientifique en laboratoire",
             "Créer un cadre sentimental qui remplace les explications astronomiques"
           ],
@@ -4551,7 +4551,7 @@
           "prompt": "Que signifie éviter une philosophie « trop sèche pour les gens du monde » ?",
           "answer": "Rendre le savoir accessible et agréable aux non-spécialistes",
           "distractors": [
-            "Simplifier le savoir en supprimant les explications scientifiques",
+            "Supprimer les explications scientifiques",
             "Réserver les explications difficiles aux seuls lecteurs spécialistes",
             "Divertir les lecteurs sans chercher à transmettre de connaissances"
           ],
@@ -4562,7 +4562,7 @@
           "prompt": "Pourquoi éviter aussi une philosophie « trop badine pour les savants » ?",
           "answer": "Conserver le sérieux des explications malgré le ton plaisant",
           "distractors": [
-            "Conserver le sérieux des explications en supprimant toute plaisanterie",
+            "Supprimer toute plaisanterie des explications",
             "Réserver les connaissances sérieuses aux passages sans dialogue",
             "Privilégier le plaisir de la conversation sur la justesse des explications"
           ],
