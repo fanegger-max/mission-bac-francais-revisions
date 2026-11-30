@@ -3830,9 +3830,11 @@
             "Étudier les passions selon les règles de la tragédie classique",
             "Remplacer la fiction par un rapport de laboratoire"
           ],
-          "explanation": "Zola s’inspire des méthodes scientifiques de son époque pour construire ses romans. Référence : Émile Zola, Le Roman expérimental (1880), essai liminaire.",
+          "explanation": "Zola adapte au roman la méthode expérimentale de Claude Bernard : il observe les comportements et imagine des situations permettant d’étudier l’influence des circonstances sur les personnages. Référence : Émile Zola, Le Roman expérimental, éd. Charpentier-Fasquelle, 1902, p. 1–53 (essai publié en 1880).",
           "source": {
-            "reference": "Émile Zola, Le Roman expérimental (1880), essai liminaire."
+            "reference": "Émile Zola, Le Roman expérimental, éd. Charpentier-Fasquelle, 1902, p. 1–53 (essai publié en 1880).",
+            "url": "https://fr.wikisource.org/wiki/Le_Roman_exp%C3%A9rimental",
+            "verified": true
           }
         },
         {
@@ -3866,9 +3868,11 @@
             "Décrire les réactions physiques sans les relier aux conséquences du crime",
             "Présenter les réactions des amants comme des résultats médicaux vérifiés"
           ],
-          "explanation": "Dans sa préface, Zola annonce son projet d’étudier les tempéraments. Les réactions physiques des personnages après le crime participent à ce projet. Référence : Émile Zola, Thérèse Raquin, préface de la deuxième édition (1868).",
+          "explanation": "Zola interprète les remords de Thérèse et Laurent comme des troubles physiques et nerveux. Cette lecture correspond à son projet d’étude des tempéraments. Référence : Émile Zola, Thérèse Raquin, préface de la deuxième édition, 1868, p. i–ix.",
           "source": {
-            "reference": "Émile Zola, Thérèse Raquin, préface de la deuxième édition (1868)."
+            "reference": "Émile Zola, Thérèse Raquin, préface de la deuxième édition, 1868, p. i–ix.",
+            "url": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/Pr%C3%A9face_de_la_deuxi%C3%A8me_%C3%A9dition",
+            "verified": true
           }
         },
         {
@@ -4477,9 +4481,11 @@
             "Son parcours permet de raconter l’histoire à la première personne",
             "Son parcours le maintient à l’écart des relations entre les habitants"
           ],
-          "explanation": "Octave participe aux intrigues et permet au lecteur de découvrir le milieu bourgeois. Référence : Émile Zola, Pot-Bouille (1882), chapitre I.",
+          "explanation": "Le lecteur découvre l’immeuble et ses habitants en suivant Octave, guidé par Campardon. Cette arrivée permet de présenter le milieu bourgeois et son souci des apparences. Référence : Émile Zola, Pot-Bouille, chapitre I, éd. Charpentier, 1883, p. 1–24.",
           "source": {
-            "reference": "Émile Zola, Pot-Bouille (1882), chapitre I."
+            "reference": "Émile Zola, Pot-Bouille, chapitre I, éd. Charpentier, 1883, p. 1–24.",
+            "url": "https://fr.wikisource.org/wiki/Pot-Bouille/1",
+            "verified": true
           }
         },
         {
@@ -4618,9 +4624,11 @@
             "Elle lui permet de quitter définitivement le milieu familial",
             "Elle rétablit l’équilibre de sa relation avec Camille"
           ],
-          "explanation": "La passion pour Laurent bouleverse la vie monotone de Thérèse. Référence : Émile Zola, Thérèse Raquin (1867), chapitres V à VII.",
+          "explanation": "La rencontre avec Laurent éveille chez Thérèse un intérêt nouveau : la présence de cet homme vigoureux contraste avec sa vie monotone auprès de Camille. Référence : Émile Zola, Thérèse Raquin, chapitre V, éd. Lacroix, 1868, p. 40–47.",
           "source": {
-            "reference": "Émile Zola, Thérèse Raquin (1867), chapitres V à VII."
+            "reference": "Émile Zola, Thérèse Raquin, chapitre V, éd. Lacroix, 1868, p. 40–47.",
+            "url": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/5",
+            "verified": true
           }
         },
         {
@@ -4648,9 +4656,11 @@
             "Présenter des personnages qui servent de modèles moraux",
             "Rapporter les résultats d’une expérience réellement menée"
           ],
-          "explanation": "Zola cherche à étudier les tempéraments, c’est-à-dire notamment les dispositions physiques et nerveuses qui influencent les comportements. Référence : Émile Zola, Thérèse Raquin, préface de la deuxième édition (1868).",
+          "explanation": "Zola écrit : « j’ai voulu étudier des tempéraments et non des caractères ». Il cherche à montrer l’influence des dispositions physiques et nerveuses sur les comportements, selon les conceptions de son époque. Référence : Émile Zola, Thérèse Raquin, préface de la deuxième édition, 1868, p. i–ix.",
           "source": {
-            "reference": "Émile Zola, Thérèse Raquin, préface de la deuxième édition (1868)."
+            "reference": "Émile Zola, Thérèse Raquin, préface de la deuxième édition, 1868, p. i–ix.",
+            "url": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/Pr%C3%A9face_de_la_deuxi%C3%A8me_%C3%A9dition",
+            "verified": true
           }
         },
         {
@@ -6141,9 +6151,11 @@
             "Elle transforme l’accusation en récit autobiographique",
             "Elle expose les faits sans jugement"
           ],
-          "explanation": "Zola interpelle le président, mais sa lettre s’adresse aussi à l’ensemble des lecteurs. Référence : Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
+          "explanation": "Zola interpelle Félix Faure et, en publiant sa lettre dans un journal, s’adresse aussi à l’opinion publique. Il dénonce l’injustice commise dans l’affaire Dreyfus. Référence : Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
           "source": {
-            "reference": "Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898."
+            "reference": "Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
+            "url": "https://fr.wikisource.org/wiki/J%E2%80%99accuse%E2%80%A6%21",
+            "verified": true
           }
         },
         {
