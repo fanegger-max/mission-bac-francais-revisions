@@ -1255,16 +1255,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/le-narrateur-et-les-points-de-vue/"
+          "url": "https://missionbacfrancais.fr/le-narrateur-et-les-points-de-vue/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer les notions à partir des ressources",
-          "url": "https://missionbacfrancais.fr/atelier-analyse-nais-micoulin/"
+          "title": "Faire les exercices ou questions de révision de la fiche",
+          "url": "https://missionbacfrancais.fr/le-narrateur-et-les-points-de-vue/#exercices"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la définition et justifier une analyse à partir du texte"
+          "title": "Reformuler la définition et justifier une analyse à partir du texte",
+          "url": "https://missionbacfrancais.fr/le-narrateur-et-les-points-de-vue/#cours"
         }
       ],
       "questions": [
@@ -1376,16 +1377,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/le-temps-et-le-rythme-du-recit/"
+          "url": "https://missionbacfrancais.fr/le-temps-et-le-rythme-du-recit/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer les notions à partir des ressources",
-          "url": "https://missionbacfrancais.fr/atelier-analyse-nais-micoulin/"
+          "title": "Faire les exercices ou questions de révision de la fiche",
+          "url": "https://missionbacfrancais.fr/le-temps-et-le-rythme-du-recit/#exercices"
         },
         {
           "id": "synthese",
-          "title": "Reformuler la définition et justifier une analyse à partir du texte"
+          "title": "Reformuler la définition et justifier une analyse à partir du texte",
+          "url": "https://missionbacfrancais.fr/le-temps-et-le-rythme-du-recit/#cours"
         }
       ],
       "questions": [
@@ -3423,7 +3425,7 @@
         {
           "id": "cours",
           "title": "Revoir les repères historiques et littéraires",
-          "url": "https://missionbacfrancais.fr/humanisme-cours/"
+          "url": "https://missionbacfrancais.fr/humanisme-cours/#origines"
         },
         {
           "id": "exercices",
@@ -3432,7 +3434,8 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les caractéristiques et les illustrer par une œuvre"
+          "title": "Reformuler les caractéristiques et les illustrer par une œuvre",
+          "url": "https://missionbacfrancais.fr/humanisme-cours/#bilan"
         }
       ],
       "questions": [
@@ -3549,16 +3552,17 @@
         {
           "id": "cours",
           "title": "Revoir les repères historiques et littéraires",
-          "url": "https://missionbacfrancais.fr/le-classicisme-cours/"
+          "url": "https://missionbacfrancais.fr/le-classicisme-cours/#contexte"
         },
         {
           "id": "exercices",
           "title": "Étudier un exemple ou une ressource d’application",
-          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/"
+          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/#regles-classiques"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les caractéristiques et les illustrer par une œuvre"
+          "title": "Reformuler les caractéristiques et les illustrer par une œuvre",
+          "url": "https://missionbacfrancais.fr/le-classicisme-cours/#caracteristiques"
         }
       ],
       "questions": [
@@ -3670,16 +3674,17 @@
         {
           "id": "cours",
           "title": "Revoir les repères historiques et littéraires",
-          "url": "https://missionbacfrancais.fr/les-lumieres-cours/"
+          "url": "https://missionbacfrancais.fr/les-lumieres-cours/#cours"
         },
         {
           "id": "exercices",
-          "title": "Étudier un exemple ou une ressource d’application",
-          "url": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+          "title": "Faire les exercices ou questions de révision de la fiche",
+          "url": "https://missionbacfrancais.fr/les-lumieres-cours/#revision"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les caractéristiques et les illustrer par une œuvre"
+          "title": "Reformuler les caractéristiques et les illustrer par une œuvre",
+          "url": "https://missionbacfrancais.fr/les-lumieres-cours/#revision"
         }
       ],
       "questions": [
@@ -3796,16 +3801,17 @@
         {
           "id": "cours",
           "title": "Revoir les repères historiques et littéraires",
-          "url": "https://missionbacfrancais.fr/le-romantisme-cours/"
+          "url": "https://missionbacfrancais.fr/le-romantisme-cours/#cours"
         },
         {
           "id": "exercices",
-          "title": "Étudier un exemple ou une ressource d’application",
-          "url": "https://missionbacfrancais.fr/atelier-commentaire-hernani/"
+          "title": "Faire les exercices ou questions de révision de la fiche",
+          "url": "https://missionbacfrancais.fr/le-romantisme-cours/#revision"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les caractéristiques et les illustrer par une œuvre"
+          "title": "Reformuler les caractéristiques et les illustrer par une œuvre",
+          "url": "https://missionbacfrancais.fr/le-romantisme-cours/#revision"
         }
       ],
       "questions": [
@@ -3917,16 +3923,17 @@
         {
           "id": "cours",
           "title": "Revoir les repères historiques et littéraires",
-          "url": "https://missionbacfrancais.fr/le-realisme-cours/"
+          "url": "https://missionbacfrancais.fr/le-realisme-cours/#cours"
         },
         {
           "id": "exercices",
-          "title": "Étudier un exemple ou une ressource d’application",
-          "url": "https://missionbacfrancais.fr/atelier-analyse-nais-micoulin/"
+          "title": "Faire les exercices ou questions de révision de la fiche",
+          "url": "https://missionbacfrancais.fr/le-realisme-cours/#revision"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les caractéristiques et les illustrer par une œuvre"
+          "title": "Reformuler les caractéristiques et les illustrer par une œuvre",
+          "url": "https://missionbacfrancais.fr/le-realisme-cours/#revision"
         }
       ],
       "questions": [
@@ -6646,15 +6653,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/les-personnages-du-recit/"
+          "url": "https://missionbacfrancais.fr/les-personnages-du-recit/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Faire les exercices ou questions de révision de la fiche",
+          "url": "https://missionbacfrancais.fr/les-personnages-du-recit/#exercices"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Reformuler les points essentiels et les illustrer par un exemple",
+          "url": "https://missionbacfrancais.fr/les-personnages-du-recit/#cours"
         }
       ],
       "questions": [
@@ -6886,7 +6895,7 @@
         {
           "id": "cours",
           "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/le-symbolisme-cours/"
+          "url": "https://missionbacfrancais.fr/le-symbolisme-cours/#symbolisme-1"
         },
         {
           "id": "exercices",
@@ -6894,7 +6903,8 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Revoir les caractéristiques du symbolisme, notamment l’hermétisme",
+          "url": "https://missionbacfrancais.fr/le-symbolisme-cours/#symbolisme-4"
         }
       ],
       "questions": [
