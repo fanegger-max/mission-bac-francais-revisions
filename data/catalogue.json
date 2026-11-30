@@ -3053,11 +3053,11 @@
         {
           "id": "l-humanisme-1",
           "prompt": "Pourquoi les humanistes étudient-ils les textes antiques ?",
-          "answer": "Développer leur esprit critique en étudiant les textes anciens",
+          "answer": "Former le jugement par l’étude critique des textes anciens",
           "distractors": [
-            "Imiter les Anciens sans discuter leurs idées",
-            "Remplacer toute connaissance par la rhétorique",
-            "Réserver la lecture aux textes médiévaux"
+            "Retrouver les règles de composition du théâtre classique",
+            "Établir une doctrine en suivant les autorités antiques",
+            "Rechercher la beauté formelle sans objectif éducatif"
           ],
           "explanation": "Les humanistes cherchent à mieux comprendre les textes anciens et à réfléchir par eux-mêmes."
         },
@@ -3066,42 +3066,42 @@
           "prompt": "Chez Rabelais, quelle éducation Ponocrates propose-t-il à Gargantua ?",
           "answer": "Une formation intellectuelle, physique et morale",
           "distractors": [
-            "Une mémorisation mécanique des autorités",
-            "Une formation exclusivement militaire",
-            "Une spécialisation précoce en théologie"
+            "Une formation intellectuelle fondée sur la seule mémoire",
+            "Une formation physique et militaire avant tout",
+            "Une formation religieuse sans étude des sciences"
           ],
           "explanation": "Ponocrates associe les exercices physiques, les lectures et la réflexion morale pour former Gargantua."
         },
         {
           "id": "l-humanisme-3",
           "prompt": "Dans les Essais, Montaigne examine ses propres opinions. Quel idéal reconnaît-on ?",
-          "answer": "Apprendre à réfléchir et à juger par soi-même",
+          "answer": "Exercer son jugement en examinant ses propres certitudes",
           "distractors": [
-            "La fixation d’une doctrine incontestable",
-            "La recherche de règles théâtrales",
-            "L’observation expérimentale de l’hérédité"
+            "Établir des règles universelles à partir de ses certitudes",
+            "Décrire son milieu pour expliquer son comportement",
+            "Exprimer ses sentiments sans interroger ses opinions"
           ],
           "explanation": "Montaigne examine ses opinions et remet en question ses certitudes."
         },
         {
           "id": "l-humanisme-4",
           "prompt": "Quel effet l’imprimerie a-t-elle sur l’humanisme ?",
-          "answer": "Elle facilite la circulation des textes et des idées",
+          "answer": "Elle facilite la diffusion des textes et des idées",
           "distractors": [
-            "Elle rend inutile l’étude des langues anciennes",
-            "Elle supprime immédiatement la censure",
-            "Elle impose une interprétation unique des textes"
+            "Elle réserve les textes anciens aux lecteurs spécialistes",
+            "Elle rend les traductions des textes anciens inutiles",
+            "Elle uniformise les interprétations des textes antiques"
           ],
           "explanation": "L’imprimerie permet de produire davantage de livres et de diffuser les idées auprès d’un public plus large."
         },
         {
           "id": "l-humanisme-5",
           "prompt": "Érasme associe étude des textes anciens et réflexion chrétienne. Que montre cet exemple ?",
-          "answer": "L’humanisme est compatible avec la foi chrétienne",
+          "answer": "La foi chrétienne peut accompagner l’étude critique des textes",
           "distractors": [
-            "L’humanisme impose l’athéisme",
-            "La foi exclut toute critique des textes",
-            "Érasme appartient au naturalisme"
+            "L’étude des textes antiques exige le rejet de la foi chrétienne",
+            "La réflexion chrétienne exclut l’étude des auteurs païens",
+            "La foi impose de reprendre les textes sans les examiner"
           ],
           "explanation": "Certains humanistes cherchent à renouveler la pensée religieuse grâce à l’étude des textes."
         },
@@ -3110,31 +3110,31 @@
           "prompt": "Que suggère la devise « Que sais-je ? » de Montaigne ?",
           "answer": "Une interrogation sur les limites du savoir",
           "distractors": [
-            "Un refus de toute démarche intellectuelle",
-            "Une confiance absolue dans les traditions",
-            "Une certitude sur la supériorité européenne"
+            "Une affirmation de la supériorité du savoir antique",
+            "Une volonté de remplacer le doute par une doctrine",
+            "Une confiance dans les seules connaissances livresques"
           ],
           "explanation": "Montaigne invite à s’interroger sur ce que l’on sait plutôt qu’à croire que l’on détient la vérité."
         },
         {
           "id": "l-humanisme-7",
           "prompt": "Quel rôle le rire joue-t-il dans Gargantua ?",
-          "answer": "Il peut critiquer les abus et inviter à réfléchir",
+          "answer": "Critiquer les abus tout en invitant à réfléchir",
           "distractors": [
-            "Il exclut toute réflexion sur l’éducation",
-            "Il garantit une lecture uniquement divertissante",
-            "Il remplace toute construction argumentative"
+            "Divertir en évitant les questions liées à l’éducation",
+            "Défendre les traditions scolaires en ridiculisant leurs critiques",
+            "Présenter Gargantua comme un modèle toujours irréprochable"
           ],
           "explanation": "Rabelais fait rire pour critiquer notamment certaines pratiques éducatives et inviter le lecteur à réfléchir."
         },
         {
           "id": "l-humanisme-8",
           "prompt": "Quel rapprochement entre humanisme et Lumières est pertinent ?",
-          "answer": "Les deux mouvements encouragent l’esprit critique, à des époques différentes",
+          "answer": "Ils encouragent l’esprit critique à des époques différentes",
           "distractors": [
-            "Ils constituent un seul mouvement du XVIe siècle",
-            "Ils rejettent tous deux uniformément la religion",
-            "Ils défendent exactement les mêmes institutions"
+            "Ils défendent les mêmes institutions à deux époques différentes",
+            "Ils se consacrent principalement à l’imitation des auteurs antiques",
+            "Ils font de l’étude scientifique de l’hérédité leur objectif commun"
           ],
           "explanation": "L’humanisme se développe à la Renaissance et les Lumières au XVIIIe siècle. Ils partagent le goût de la réflexion personnelle."
         }
@@ -3174,33 +3174,33 @@
         {
           "id": "le-classicisme-1",
           "prompt": "Quel idéal artistique caractérise le classicisme français ?",
-          "answer": "La clarté, la mesure et le soin apporté à la construction des œuvres",
+          "answer": "La clarté, la mesure et la maîtrise de la composition",
           "distractors": [
-            "Primauté de la suggestion et du mystère",
-            "Liberté revendiquée contre les unités théâtrales",
-            "Observation expérimentale des tempéraments"
+            "La suggestion, le mystère et la musicalité du langage",
+            "La liberté de création et le mélange des genres",
+            "L’observation des milieux et l’étude des comportements"
           ],
           "explanation": "Les classiques recherchent l’équilibre, l’ordre et la clarté."
         },
         {
           "id": "le-classicisme-2",
           "prompt": "Pourquoi Racine reprend-il un sujet antique dans Phèdre ?",
-          "answer": "Pour adapter un modèle antique et étudier les passions humaines",
+          "answer": "Adapter un modèle antique pour étudier les passions",
           "distractors": [
-            "Pour restituer exactement un document historique",
-            "Pour supprimer toute réflexion morale",
-            "Pour reproduire sans modification une tragédie grecque"
+            "Reconstituer les événements historiques de la Grèce antique",
+            "Reprendre le modèle antique sans modifier sa composition",
+            "Utiliser le mythe pour décrire les conditions de vie grecques"
           ],
           "explanation": "Racine s’inspire des auteurs antiques, mais adapte leur sujet à sa propre tragédie."
         },
         {
           "id": "le-classicisme-3",
           "prompt": "Quel rapport les classiques entretiennent-ils avec les Anciens ?",
-          "answer": "Ils s’inspirent de modèles qu’ils adaptent",
+          "answer": "Ils s’inspirent de modèles antiques qu’ils adaptent",
           "distractors": [
-            "Ils refusent toute influence antique",
-            "Ils reproduisent nécessairement les textes mot à mot",
-            "Ils privilégient exclusivement les modèles médiévaux"
+            "Ils cherchent à reproduire exactement les textes antiques",
+            "Ils privilégient les modèles médiévaux plutôt que les antiques",
+            "Ils rejettent les modèles antiques au nom de la liberté créatrice"
           ],
           "explanation": "Les classiques prennent les auteurs de l’Antiquité pour modèles sans forcément les copier."
         },
@@ -3209,9 +3209,9 @@
           "prompt": "Quel conflit vécu par Phèdre illustre l’intérêt des classiques pour les passions ?",
           "answer": "Le conflit entre désir, devoir et interdits",
           "distractors": [
-            "La célébration d’une liberté sans contraintes",
-            "La description documentaire d’un milieu professionnel",
-            "La recherche d’un langage volontairement obscur"
+            "Le conflit entre ambitions sociales et manque d’argent",
+            "Le conflit entre idéal artistique et recherche de beauté",
+            "Le conflit entre croyance au surnaturel et raison"
           ],
           "explanation": "Phèdre éprouve un amour interdit qui entre en conflit avec son devoir."
         },
@@ -3229,11 +3229,11 @@
         {
           "id": "le-classicisme-6",
           "prompt": "Pourquoi Molière rend-il l’avarice d’Harpagon ridicule ?",
-          "answer": "Pour divertir tout en critiquant un défaut humain",
+          "answer": "Divertir le public tout en critiquant un défaut humain",
           "distractors": [
-            "Pour proposer un modèle de conduite économique",
-            "Pour exclure toute réflexion morale du théâtre",
-            "Pour établir une loi scientifique du comportement"
+            "Divertir le public en présentant l’avarice comme une qualité",
+            "Susciter l’admiration pour la réussite économique d’Harpagon",
+            "Susciter la compassion sans remettre en question son avarice"
           ],
           "explanation": "La comédie cherche à faire rire tout en dénonçant certains défauts et comportements."
         },
@@ -3242,20 +3242,20 @@
           "prompt": "Quel rapprochement historique est exact ?",
           "answer": "Racine et Molière : classicisme du XVIIe siècle",
           "distractors": [
-            "Racine et Hugo : classicisme du XIXe siècle",
-            "Molière et Rabelais : humanisme du XVIe siècle",
-            "Racine et Zola : naturalisme du XIXe siècle"
+            "Racine et Corneille : romantisme du XIXe siècle",
+            "Molière et La Fontaine : humanisme du XVIe siècle",
+            "Racine et La Fontaine : Lumières du XVIIIe siècle"
           ],
           "explanation": "Racine et Molière illustrent le théâtre français du XVIIe siècle."
         },
         {
           "id": "le-classicisme-8",
           "prompt": "Pourquoi les Fables de La Fontaine s’inscrivent-elles dans le classicisme ?",
-          "answer": "Elles adaptent des modèles anciens et interrogent les comportements humains",
+          "answer": "Elles adaptent des modèles anciens et étudient les comportements humains",
           "distractors": [
-            "Elles refusent toute tradition antique",
-            "Elles privilégient exclusivement la confidence autobiographique",
-            "Elles appliquent les trois unités à chaque récit"
+            "Elles privilégient la confidence personnelle et le souvenir autobiographique",
+            "Elles étudient les comportements à partir de l’hérédité et du milieu",
+            "Elles rejettent les modèles anciens pour inventer des formes libres"
           ],
           "explanation": "La Fontaine reprend notamment des fables d’Ésope et de Phèdre pour divertir le lecteur et le faire réfléchir."
         }
@@ -3297,9 +3297,9 @@
           "prompt": "Quel projet caractérise les Lumières ?",
           "answer": "Examiner les préjugés en faisant appel à la raison",
           "distractors": [
-            "Substituer une autorité unique à toutes les autres",
-            "Réserver le savoir aux spécialistes",
-            "Écarter toute discussion des institutions"
+            "Étudier les textes antiques pour retrouver leurs règles artistiques",
+            "Exprimer les sentiments personnels en privilégiant la liberté créatrice",
+            "Étudier les comportements en s’inspirant des sciences expérimentales"
           ],
           "explanation": "Les philosophes des Lumières développent l’esprit critique et cherchent à diffuser les connaissances."
         },
@@ -3308,9 +3308,9 @@
           "prompt": "Quel est le but de l’Encyclopédie de Diderot et d’Alembert, au-delà du classement des connaissances ?",
           "answer": "Diffuser les connaissances et encourager l’esprit critique",
           "distractors": [
-            "Fixer définitivement une doctrine religieuse",
-            "Limiter la transmission aux seuls arts littéraires",
-            "Remplacer les sciences par la fiction"
+            "Classer les connaissances pour en fixer une interprétation définitive",
+            "Diffuser principalement les modèles littéraires de l’Antiquité",
+            "Présenter les savoirs sans interroger les idées reçues"
           ],
           "explanation": "L’Encyclopédie présente les sciences, les arts et les métiers. Elle invite aussi à remettre en question certaines idées reçues."
         },
@@ -3319,20 +3319,20 @@
           "prompt": "Pourquoi Fontenelle choisit-il un dialogue avec une marquise ?",
           "answer": "Rendre le savoir accessible par un échange agréable",
           "distractors": [
-            "Réserver l’astronomie aux savants",
-            "Supprimer toute explication rationnelle",
-            "Présenter la Marquise comme une autorité infaillible"
+            "Présenter le savoir sous la forme d’un débat entre spécialistes",
+            "Mettre en scène une intrigue amoureuse plutôt que des explications",
+            "Faire de la Marquise une autorité scientifique incontestable"
           ],
           "explanation": "Les questions de la Marquise et les comparaisons du philosophe rendent les explications plus faciles à comprendre."
         },
         {
           "id": "les-lumieres-4",
           "prompt": "Dans Candide, les malheurs contredisent les leçons de Pangloss. Quelle démarche des Lumières reconnaît-on ?",
-          "answer": "Vérifier si une théorie résiste à l’expérience",
+          "answer": "Confronter une théorie aux faits et à l’expérience",
           "distractors": [
-            "Confirmer une doctrine indépendamment des faits",
-            "Renoncer à toute réflexion philosophique",
-            "Expliquer les malheurs par l’hérédité seule"
+            "Confirmer une théorie en sélectionnant les faits favorables",
+            "Expliquer les malheurs par le milieu et l’hérédité",
+            "Défendre une théorie en s’appuyant sur la tradition"
           ],
           "explanation": "Voltaire invite le lecteur à examiner les idées de Pangloss en les confrontant aux événements du récit."
         },
@@ -3341,42 +3341,42 @@
           "prompt": "Dans les Lettres persanes, quel intérêt présente le regard des voyageurs étrangers ?",
           "answer": "Il invite à remettre en question les habitudes françaises",
           "distractors": [
-            "Il garantit un jugement sans aucun préjugé",
-            "Il transforme le récit en traité astronomique",
-            "Il confirme nécessairement la supériorité française"
+            "Il permet de présenter les habitudes françaises comme universelles",
+            "Il garantit que les voyageurs jugent sans aucun préjugé",
+            "Il sert à comparer les pays sans porter de regard critique"
           ],
           "explanation": "Le regard étranger fait apparaître comme étranges des habitudes qui semblent normales aux Français."
         },
         {
           "id": "les-lumieres-6",
           "prompt": "Les philosophes des Lumières défendent-ils tous exactement les mêmes idées ?",
-          "answer": "Non, ils partagent certains objectifs mais peuvent être en désaccord",
+          "answer": "Non, ils partagent des objectifs mais peuvent être en désaccord",
           "distractors": [
-            "Oui, ils défendent tous le même régime politique",
-            "Oui, ils professent tous les mêmes convictions religieuses",
-            "Non, ils ne partagent aucun projet intellectuel"
+            "Oui, ils partagent un même projet et des convictions identiques",
+            "Non, leurs désaccords excluent tout projet intellectuel commun",
+            "Oui, leurs différences concernent seulement leur style d’écriture"
           ],
           "explanation": "Ils ont notamment en commun l’esprit critique, mais ne défendent pas tous les mêmes idées politiques ou religieuses."
         },
         {
           "id": "les-lumieres-7",
           "prompt": "Pourquoi utiliser le conte philosophique ?",
-          "answer": "Mettre en scène des idées pour susciter la réflexion du lecteur",
+          "answer": "Mettre en scène des idées pour faire réfléchir le lecteur",
           "distractors": [
-            "Éviter toute prise de position critique",
-            "Remplacer la réflexion par une morale toujours explicite",
-            "Réserver le texte aux spécialistes de philosophie"
+            "Présenter une doctrine à apprendre sans la remettre en question",
+            "Raconter une aventure en évitant toute portée critique",
+            "Transmettre des connaissances sans recourir à des situations fictives"
           ],
           "explanation": "Une histoire inventée et l’ironie peuvent aider le lecteur à prendre du recul sur les idées présentées."
         },
         {
           "id": "les-lumieres-8",
           "prompt": "Les Entretiens de Fontenelle paraissent en 1686. Comment les situer ?",
-          "answer": "Une œuvre qui annonce les Lumières en cherchant à diffuser le savoir",
+          "answer": "Une œuvre qui annonce les Lumières par la diffusion du savoir",
           "distractors": [
-            "Une œuvre du naturalisme par son observation scientifique",
-            "Un manifeste romantique par son cadre nocturne",
-            "Une publication contemporaine de l’Encyclopédie"
+            "Une œuvre contemporaine de l’Encyclopédie et de sa publication",
+            "Une œuvre naturaliste par son recours aux connaissances scientifiques",
+            "Une œuvre romantique par son cadre nocturne et ses conversations"
           ],
           "explanation": "Les Entretiens paraissent avant le XVIIIe siècle, mais Fontenelle annonce les Lumières par son souci de rendre les sciences accessibles."
         }
@@ -3416,33 +3416,33 @@
         {
           "id": "le-romantisme-1",
           "prompt": "Quelles caractéristiques associe-t-on au romantisme ?",
-          "answer": "L’expression des sentiments personnels, la liberté de création et l’intérêt pour l’histoire",
+          "answer": "Les sentiments personnels, la liberté créatrice et l’intérêt pour l’histoire",
           "distractors": [
-            "L’effacement des sentiments personnels et la recherche de la perfection formelle",
-            "Codification des unités et imitation soumise à des règles",
-            "Étude expérimentale du milieu et de l’hérédité"
+            "La maîtrise des formes, la mesure et l’imitation des modèles antiques",
+            "La recherche de beauté formelle et la distance envers le lyrisme",
+            "L’étude des milieux sociaux et des facteurs qui influencent les comportements"
           ],
           "explanation": "Les romantiques renouvellent les formes littéraires et accordent une grande place à la sensibilité personnelle."
         },
         {
           "id": "le-romantisme-2",
           "prompt": "Pourquoi Hernani est-il associé au drame romantique ?",
-          "answer": "La pièce remet en question certaines règles du théâtre classique",
+          "answer": "La pièce remet en question certaines règles classiques",
           "distractors": [
-            "Il applique strictement les trois unités",
-            "Il exclut le mélange des tonalités",
-            "Il privilégie une enquête documentaire sur le travail"
+            "La pièce renouvelle les sujets en conservant toutes les unités",
+            "La pièce sépare strictement les tonalités comique et tragique",
+            "La pièce privilégie l’étude documentaire des conditions sociales"
           ],
           "explanation": "Hugo défend la liberté de création, notamment en mélangeant des tonalités différentes."
         },
         {
           "id": "le-romantisme-3",
           "prompt": "Dans Le Lac, pourquoi la nature est-elle importante ?",
-          "answer": "Elle rappelle au poète son bonheur passé et le temps qui s’écoule",
+          "answer": "Elle rappelle le bonheur passé et le temps qui s’écoule",
           "distractors": [
-            "Elle constitue uniquement un relevé géographique",
-            "Elle démontre une loi de l’hérédité",
-            "Elle sert exclusivement à ridiculiser un groupe social"
+            "Elle constitue un décor indépendant des sentiments du poète",
+            "Elle permet de célébrer un bonheur présent sans évoquer le passé",
+            "Elle sert principalement à décrire les caractéristiques du paysage"
           ],
           "explanation": "Le lac est associé au souvenir amoureux et au désir de retenir les moments heureux."
         },
@@ -3451,9 +3451,9 @@
           "prompt": "Quel principe du drame romantique s’oppose à une séparation stricte des genres ?",
           "answer": "Le mélange du sublime et du grotesque",
           "distractors": [
-            "L’obligation de conserver un lieu unique",
-            "L’exclusion des personnages populaires",
-            "La suppression des conflits dramatiques"
+            "La séparation du comique et du tragique",
+            "La recherche de l’unité de ton",
+            "Le respect de la bienséance externe"
           ],
           "explanation": "Dans la préface de Cromwell, Hugo défend le mélange du sublime (ce qui est grand et noble) et du grotesque (ce qui est étrange ou ridicule)."
         },
@@ -3462,20 +3462,20 @@
           "prompt": "Pourquoi les Méditations poétiques de Lamartine sont-elles associées au romantisme ?",
           "answer": "Elles expriment des sentiments et des réflexions personnels",
           "distractors": [
-            "La recherche d’une poésie sans expression personnelle",
-            "La description expérimentale des tempéraments",
-            "La satire systématique des institutions"
+            "Elles privilégient la beauté formelle sans expression personnelle",
+            "Elles décrivent les milieux sociaux par une démarche documentaire",
+            "Elles défendent principalement les règles de la poésie classique"
           ],
           "explanation": "Lamartine accorde une grande place à l’expression des émotions et à la réflexion sur l’existence."
         },
         {
           "id": "le-romantisme-6",
           "prompt": "Pourquoi le romantisme ne se réduit-il pas à la poésie amoureuse ?",
-          "answer": "Il renouvelle aussi le théâtre, le roman et la réflexion historique",
+          "answer": "Il renouvelle aussi le théâtre, le roman et le rapport à l’histoire",
           "distractors": [
-            "Il se limite aux tragédies antiques",
-            "Il exclut toute expression des sentiments",
-            "Il concerne uniquement la poésie en prose"
+            "Il renouvelle la poésie mais conserve les règles du théâtre classique",
+            "Il concerne surtout la poésie amoureuse et les récits autobiographiques",
+            "Il renouvelle le roman en excluant les sentiments personnels"
           ],
           "explanation": "Le romantisme concerne plusieurs genres littéraires et aborde aussi des questions historiques, artistiques et sociales."
         },
@@ -3495,9 +3495,9 @@
           "prompt": "Un poème exprime la nostalgie d’un bonheur perdu. Est-il nécessairement romantique ?",
           "answer": "Non, il faut aussi étudier l’époque et les caractéristiques de l’œuvre",
           "distractors": [
-            "Oui, toute plainte élégiaque appartient au romantisme",
-            "Non, le romantisme exclut la nostalgie",
-            "Oui, dès que le poème emploie la première personne"
+            "Oui, la nostalgie suffit à rattacher un texte au mouvement romantique",
+            "Non, la nostalgie est propre à la poésie symboliste",
+            "Oui, si le poème exprime la nostalgie à la première personne"
           ],
           "explanation": "La tonalité élégiaque existe à différentes époques. Elle ne suffit pas à rattacher un poème au romantisme."
         }
@@ -3539,42 +3539,42 @@
           "prompt": "Quel est le principal objectif du roman réaliste ?",
           "answer": "Représenter la société de manière crédible",
           "distractors": [
-            "Reproduire le monde sans aucun choix d’écriture",
-            "Exclure les personnages ordinaires",
-            "Privilégier systématiquement le surnaturel"
+            "Idéaliser la société pour proposer un modèle moral",
+            "Suggérer le réel par des images mystérieuses",
+            "Privilégier les aventures extraordinaires et merveilleuses"
           ],
           "explanation": "Les romanciers réalistes accordent une grande attention aux conditions de vie des personnages."
         },
         {
           "id": "le-realisme-2",
           "prompt": "Quel projet anime La Comédie humaine de Balzac ?",
-          "answer": "Représenter la société à travers différents milieux et parcours de personnages",
+          "answer": "Représenter la société à travers différents milieux et personnages",
           "distractors": [
-            "Réunir uniquement des récits autobiographiques",
-            "Démontrer une théorie astronomique",
-            "Reconstituer exclusivement la société antique"
+            "Représenter la société à travers les seuls souvenirs de Balzac",
+            "Étudier principalement les effets de l’hérédité selon un modèle expérimental",
+            "Reconstituer la société antique à partir de personnages historiques"
           ],
           "explanation": "Balzac étudie les personnages, leurs ambitions et leur place dans la société."
         },
         {
           "id": "le-realisme-3",
           "prompt": "Pourquoi décrire précisément un intérieur bourgeois ?",
-          "answer": "Le décor peut révéler le milieu social et les ambitions des habitants",
+          "answer": "Le décor révèle le milieu social et les ambitions des habitants",
           "distractors": [
-            "Le décor est nécessairement indépendant des personnages",
-            "La précision garantit une reproduction objective du réel",
-            "La description exclut toute critique sociale"
+            "Le décor permet de décrire les lieux indépendamment des habitants",
+            "Le décor garantit que les événements racontés ont réellement eu lieu",
+            "Le décor sert surtout à idéaliser les conditions de vie bourgeoises"
           ],
           "explanation": "Les meubles, les objets et le logement donnent des informations sur les personnages."
         },
         {
           "id": "le-realisme-4",
           "prompt": "Dans Madame Bovary, quel aspect du roman est caractéristique du réalisme ?",
-          "answer": "Le contraste entre les rêves d’Emma et sa vie quotidienne en province",
+          "answer": "Le contraste entre les rêves d’Emma et sa vie quotidienne",
           "distractors": [
-            "La célébration d’exploits héroïques antiques",
-            "La représentation d’un monde merveilleux accepté",
-            "L’absence de toute attention aux conditions matérielles"
+            "La réalisation progressive des rêves romantiques d’Emma",
+            "La description d’une vie idéale éloignée des contraintes matérielles",
+            "L’étude de l’hérédité d’Emma selon un protocole expérimental"
           ],
           "explanation": "Flaubert montre le décalage entre les rêves nourris par les lectures d’Emma et la réalité de sa vie."
         },
@@ -3583,31 +3583,31 @@
           "prompt": "Pourquoi un roman réaliste n’est-il pas une copie exacte du monde ?",
           "answer": "Le romancier sélectionne et organise les détails",
           "distractors": [
-            "La fiction empêche toute représentation crédible",
-            "Le réalisme interdit les descriptions précises",
-            "Le narrateur doit rapporter tous les événements vécus"
+            "Le romancier rapporte tous les faits dans leur ordre réel",
+            "Le romancier renonce aux descriptions pour privilégier la fiction",
+            "Le romancier reproduit uniquement des événements vécus"
           ],
           "explanation": "Le romancier choisit les détails et la manière de les présenter pour donner une impression de réalité."
         },
         {
           "id": "le-realisme-6",
           "prompt": "Quel personnage peut être au centre d’un roman réaliste ?",
-          "answer": "Un employé dont les ambitions permettent de comprendre son milieu social",
+          "answer": "Un employé dont les ambitions éclairent son milieu social",
           "distractors": [
-            "Uniquement un souverain historique",
-            "Uniquement un héros aux pouvoirs surnaturels",
-            "Uniquement un personnage exemplaire"
+            "Un chevalier idéalisé dont les exploits illustrent un idéal héroïque",
+            "Un héros merveilleux dont les pouvoirs résolvent tous les conflits",
+            "Un personnage allégorique sans milieu social identifiable"
           ],
           "explanation": "Les romans réalistes accordent une place importante aux personnages ordinaires."
         },
         {
           "id": "le-realisme-7",
           "prompt": "Dans Pot-Bouille, pourquoi étudier l’argent et les mariages ?",
-          "answer": "Ils permettent de comprendre les intérêts et les relations des bourgeois",
+          "answer": "Ils éclairent les intérêts et les relations des bourgeois",
           "distractors": [
-            "Ils constituent seulement des détails décoratifs",
-            "Ils prouvent que chaque personnage est identique",
-            "Ils excluent toute analyse des sentiments"
+            "Ils servent à idéaliser les relations entre les familles bourgeoises",
+            "Ils permettent d’étudier les sentiments sans tenir compte du milieu",
+            "Ils constituent des détails sans lien avec les ambitions des personnages"
           ],
           "explanation": "Zola montre comment les intérêts financiers influencent les relations et les mariages."
         },
@@ -3616,9 +3616,9 @@
           "prompt": "Quel rapport entre réalisme et naturalisme est pertinent ?",
           "answer": "Le naturalisme prolonge le réalisme en insistant sur les déterminismes",
           "distractors": [
-            "Le réalisme apparaît après le naturalisme comme son contraire absolu",
-            "Les deux excluent l’observation des milieux sociaux",
-            "Les deux désignent exactement le même programme théorique"
+            "Le réalisme prolonge le naturalisme en abandonnant les descriptions sociales",
+            "Le naturalisme s’oppose au réalisme en privilégiant les héros idéalisés",
+            "Le réalisme et le naturalisme suivent exactement le même projet théorique"
           ],
           "explanation": "Les deux mouvements cherchent à représenter le réel. Le naturalisme insiste davantage sur les facteurs qui influencent les comportements, comme le milieu et l’hérédité."
         }
@@ -3658,11 +3658,11 @@
         {
           "id": "le-naturalisme-1",
           "prompt": "Quel projet Zola expose-t-il dans Le Roman expérimental ?",
-          "answer": "S’inspirer de la démarche scientifique pour étudier les comportements",
+          "answer": "S’inspirer des sciences pour étudier les comportements",
           "distractors": [
-            "Remplacer la fiction par des résultats de laboratoire",
-            "Écarter toute influence du milieu",
-            "Privilégier l’idéalisation des personnages"
+            "Décrire la société sans s’intéresser aux causes des comportements",
+            "Étudier les passions en suivant les règles de la tragédie classique",
+            "Remplacer le récit fictif par un compte rendu de laboratoire"
           ],
           "explanation": "Zola s’inspire des méthodes scientifiques de son époque pour construire ses romans."
         },
@@ -3682,31 +3682,31 @@
           "prompt": "Quel projet structure Les Rougon-Macquart ?",
           "answer": "Étudier une famille et ses milieux sous le Second Empire",
           "distractors": [
-            "Raconter exclusivement la vie personnelle de Zola",
-            "Réunir des tragédies inspirées de l’Antiquité",
-            "Présenter une société idéale sans conflits"
+            "Raconter la vie de Zola à travers des souvenirs autobiographiques",
+            "Étudier les passions de héros antiques dans différents milieux",
+            "Représenter une famille idéale à travers plusieurs générations"
           ],
           "explanation": "Zola suit plusieurs générations d’une famille pour étudier l’hérédité et les différents milieux sociaux."
         },
         {
           "id": "le-naturalisme-4",
           "prompt": "Dans Thérèse Raquin, pourquoi insister sur les réactions physiques après le crime ?",
-          "answer": "Pour étudier comment le tempérament et les circonstances influencent les personnages",
+          "answer": "Étudier l’influence du tempérament et des circonstances sur les amants",
           "distractors": [
-            "Pour réduire le roman à un traité médical vérifiable",
-            "Pour effacer les conséquences psychologiques du crime",
-            "Pour célébrer la maîtrise absolue des passions"
+            "Montrer que les amants maîtrisent leurs passions grâce à la raison",
+            "Décrire les réactions physiques sans les relier aux conséquences du crime",
+            "Présenter les réactions des amants comme des résultats médicaux vérifiés"
           ],
           "explanation": "Dans sa préface, Zola annonce son projet d’étudier les tempéraments. Les réactions physiques des personnages après le crime participent à ce projet."
         },
         {
           "id": "le-naturalisme-5",
           "prompt": "Qu’est-ce qui distingue surtout le projet naturaliste du réalisme ?",
-          "answer": "L’importance des déterminismes et l’inspiration des méthodes scientifiques",
+          "answer": "L’étude des déterminismes et l’inspiration des méthodes scientifiques",
           "distractors": [
-            "L’abandon de toute description sociale",
-            "L’obligation de raconter des faits réellement survenus",
-            "Le refus de personnages ordinaires"
+            "La description des milieux sans recherche des causes des comportements",
+            "La représentation exclusive de faits et de personnages ayant réellement existé",
+            "La recherche de personnages exemplaires pour transmettre une morale"
           ],
           "explanation": "Le naturalisme poursuit l’observation du réel en insistant sur les influences du milieu et de l’hérédité."
         },
@@ -3715,31 +3715,31 @@
           "prompt": "Pourquoi Thérèse Raquin ne constitue-t-il pas une expérience scientifique au sens strict ?",
           "answer": "Le romancier invente les situations et leurs conséquences",
           "distractors": [
-            "Le roman ne comporte aucune observation du comportement",
-            "Toute description littéraire est nécessairement fausse",
-            "Zola refuse toute référence aux sciences"
+            "Le romancier observe des personnages réels dans des conditions contrôlées",
+            "Le romancier vérifie ses hypothèses par des expériences reproductibles",
+            "Le romancier présente des résultats médicaux sans construire de fiction"
           ],
           "explanation": "Un roman est une fiction. Il ne permet pas de vérifier une hypothèse comme le ferait une expérience en laboratoire."
         },
         {
           "id": "le-naturalisme-7",
           "prompt": "Pourquoi Zola se documente-t-il sur les milieux qu’il représente ?",
-          "answer": "Pour rendre les lieux et les relations sociales crédibles",
+          "answer": "Rendre crédibles les lieux et les relations sociales",
           "distractors": [
-            "Pour supprimer toute invention narrative",
-            "Pour garantir la vérité de chaque personnage",
-            "Pour remplacer le récit par des statistiques"
+            "Garantir que chaque événement raconté a réellement eu lieu",
+            "Remplacer les personnages fictifs par des personnes réelles",
+            "Présenter les documents recueillis sans les transformer en récit"
           ],
           "explanation": "Zola utilise les informations recueillies pour construire un univers romanesque vraisemblable."
         },
         {
           "id": "le-naturalisme-8",
           "prompt": "Thérèse Raquin paraît en 1867, avant Le Roman expérimental. Quelle conclusion ?",
-          "answer": "Le roman annonce des principes que Zola expliquera plus tard",
+          "answer": "Le roman annonce des principes que Zola théorisera plus tard",
           "distractors": [
-            "Le roman applique un manifeste publié avant lui",
-            "Le roman appartient au classicisme du XVIIe siècle",
-            "Le roman ne peut présenter aucun trait naturaliste"
+            "Le roman applique un manifeste publié avant sa rédaction",
+            "Le roman ne présente aucun trait naturaliste avant ce manifeste",
+            "Le roman marque l’abandon définitif du projet naturaliste"
           ],
           "explanation": "Zola met déjà en pratique certaines idées naturalistes avant de les présenter dans Le Roman expérimental."
         }
@@ -6184,22 +6184,22 @@
         {
           "id": "le-parnasse-1",
           "prompt": "Quel idéal poétique caractérise le Parnasse ?",
-          "answer": "Le soin apporté à la forme et la recherche de la beauté",
+          "answer": "La maîtrise de la forme et la recherche de la beauté",
           "distractors": [
-            "L’expression des sentiments personnels comme seul objectif",
-            "La rupture systématique avec toute forme régulière",
-            "L’étude des déterminismes (les facteurs qui influencent les comportements) sociaux"
+            "L’expression spontanée des sentiments personnels du poète",
+            "La suggestion de réalités mystérieuses par la musicalité",
+            "L’étude des comportements selon le milieu et l’hérédité"
           ],
           "explanation": "Les parnassiens travaillent particulièrement les vers, les rimes et la précision des images."
         },
         {
           "id": "le-parnasse-2",
           "prompt": "Pourquoi Les Trophées de Heredia illustrent-ils le Parnasse ?",
-          "answer": "Les sonnets soigneusement construits décrivent souvent des scènes historiques ou mythologiques",
+          "answer": "Des sonnets travaillés évoquent des scènes historiques ou mythologiques",
           "distractors": [
-            "Le recueil privilégie exclusivement le journal intime",
-            "Il rejette toute contrainte métrique",
-            "Il expose une théorie du roman expérimental"
+            "Des sonnets privilégient les confidences autobiographiques du poète",
+            "Des poèmes libres rejettent les contraintes de la versification",
+            "Des poèmes décrivent les milieux sociaux selon une démarche scientifique"
           ],
           "explanation": "Heredia recherche la précision des descriptions et la maîtrise de la forme du sonnet."
         },
@@ -6208,9 +6208,9 @@
           "prompt": "Que signifie l’idéal de l’art pour l’art ?",
           "answer": "L’art peut rechercher la beauté sans devoir être utile",
           "distractors": [
-            "L’œuvre doit nécessairement transmettre une morale explicite",
-            "Le poète doit ignorer tout travail de composition",
-            "L’art doit reproduire exactement la réalité sociale"
+            "L’art doit rechercher la beauté pour transmettre une morale",
+            "L’art doit privilégier la sincérité des sentiments sur la forme",
+            "L’art doit représenter fidèlement les conditions de vie sociales"
           ],
           "explanation": "L’art pour l’art défend la liberté de créer pour la beauté de l’œuvre, sans obligation de transmettre une leçon."
         },
@@ -6219,20 +6219,20 @@
           "prompt": "Quel rapport le Parnasse entretient-il avec le lyrisme romantique ?",
           "answer": "Il prend ses distances avec l’expression des sentiments personnels",
           "distractors": [
-            "Il interdit absolument toute émotion",
-            "Il reprend sans réserve tous les principes romantiques",
-            "Il abandonne la poésie au profit du théâtre"
+            "Il reprend le lyrisme romantique comme objectif principal de la poésie",
+            "Il rejette le travail de la forme au profit de l’émotion spontanée",
+            "Il privilégie les confidences personnelles dans des formes régulières"
           ],
           "explanation": "Les parnassiens cherchent davantage à maîtriser la forme du poème qu’à exprimer leurs émotions personnelles."
         },
         {
           "id": "le-parnasse-5",
           "prompt": "Pourquoi comparer le travail du poète à celui d’un sculpteur ?",
-          "answer": "Pour souligner la précision et la maîtrise de la forme",
+          "answer": "Souligner la précision et la maîtrise de la forme",
           "distractors": [
-            "Pour affirmer que le poème doit être une sculpture réelle",
-            "Pour exclure les sonorités de la poésie",
-            "Pour imposer un sujet autobiographique"
+            "Privilégier les émotions spontanées plutôt que le travail du vers",
+            "Montrer que la poésie doit reproduire fidèlement les objets réels",
+            "Faire de la description des sculptures le seul sujet poétique"
           ],
           "explanation": "Comme un sculpteur, le poète travaille patiemment la forme de son œuvre."
         },
@@ -6241,9 +6241,9 @@
           "prompt": "Quel repère historique convient au Parnasse ?",
           "answer": "Les recueils du Parnasse contemporain à partir de 1866",
           "distractors": [
-            "Les tragédies de Racine au XVIIe siècle",
-            "Les Essais de Montaigne au XVIe siècle",
-            "Les pièces de Beckett au XXe siècle"
+            "Les Méditations poétiques de Lamartine à partir de 1820",
+            "Le manifeste du symbolisme publié en 1886",
+            "Les premières tragédies classiques du XVIIe siècle"
           ],
           "explanation": "Le Parnasse se développe dans la seconde moitié du XIXe siècle."
         },
@@ -6263,9 +6263,9 @@
           "prompt": "Rimbaud emploie des sonnets réguliers mais détourne leurs sujets. Quelle analyse ?",
           "answer": "Il reprend des formes traditionnelles tout en les renouvelant",
           "distractors": [
-            "Tout sonnet régulier est nécessairement parnassien",
-            "Il rejette toute influence du Parnasse",
-            "Le renouvellement poétique exige l’abandon du sonnet"
+            "Il respecte une forme régulière et reprend nécessairement les sujets traditionnels",
+            "Il renouvelle les sujets en abandonnant toutes les contraintes formelles",
+            "Il appartient au Parnasse du seul fait qu’il écrit des sonnets"
           ],
           "explanation": "Rimbaud maîtrise les formes poétiques héritées, mais peut les détourner pour exprimer sa liberté."
         }
@@ -6304,11 +6304,11 @@
         {
           "id": "le-symbolisme-1",
           "prompt": "Quel principe caractérise la poésie symboliste ?",
-          "answer": "Suggérer des idées ou des sensations plutôt que les nommer directement",
+          "answer": "Suggérer des idées et des sensations plutôt que les nommer",
           "distractors": [
-            "Décrire dans tous les détails les conditions matérielles",
-            "Imposer une morale explicite à chaque poème",
-            "Reproduire les règles du théâtre classique"
+            "Décrire précisément les conditions matérielles de la vie sociale",
+            "Exprimer directement ses sentiments sans recourir aux images",
+            "Rechercher la perfection formelle comme seul objectif du poème"
           ],
           "explanation": "Les images et les sonorités permettent de suggérer plusieurs sens possibles."
         },
@@ -6317,9 +6317,9 @@
           "prompt": "Pourquoi la musicalité est-elle importante dans la poésie symboliste ?",
           "answer": "Elle aide à suggérer des sensations et des idées",
           "distractors": [
-            "Elle remplace nécessairement tout sens lexical",
-            "Elle impose toujours des alexandrins réguliers",
-            "Elle garantit une interprétation unique"
+            "Elle sert à imposer une interprétation précise des images",
+            "Elle permet de raconter les événements dans leur ordre chronologique",
+            "Elle sert principalement à respecter la régularité des alexandrins"
           ],
           "explanation": "Les rythmes et les sons du poème contribuent aux impressions ressenties par le lecteur."
         },
@@ -6337,33 +6337,33 @@
         {
           "id": "le-symbolisme-4",
           "prompt": "Pourquoi une image symbolique n’a-t-elle pas toujours un seul sens ?",
-          "answer": "Son sens dépend des autres images et du contexte du poème",
+          "answer": "Son sens dépend des images et du contexte du poème",
           "distractors": [
-            "Chaque symbole possède une traduction universelle unique",
-            "Un symbole ne peut produire aucun sens",
-            "Le symbole est toujours une comparaison explicite"
+            "Son sens correspond à une définition universelle et fixe",
+            "Son sens se limite au sens littéral des mots employés",
+            "Son sens dépend uniquement de la biographie du poète"
           ],
           "explanation": "Il faut s’appuyer sur les mots du texte pour justifier son interprétation."
         },
         {
           "id": "le-symbolisme-5",
           "prompt": "Comment situer Baudelaire par rapport au symbolisme ?",
-          "answer": "Il annonce le symbolisme, notamment par les correspondances entre sensations",
+          "answer": "Il annonce le symbolisme par les correspondances entre sensations",
           "distractors": [
-            "Un membre du mouvement constitué en 1886",
-            "Un théoricien du naturalisme romanesque",
-            "Un dramaturge du théâtre de l’absurde"
+            "Il participe à la publication du manifeste symboliste de 1886",
+            "Il annonce le naturalisme par l’étude scientifique des tempéraments",
+            "Il défend la séparation classique des genres dans ses poèmes"
           ],
           "explanation": "Baudelaire meurt en 1867, avant la naissance officielle du mouvement symboliste, mais ses poèmes inspirent les symbolistes."
         },
         {
           "id": "le-symbolisme-6",
           "prompt": "Dans Correspondances, « Les parfums, les couleurs et les sons se répondent ». Quel procédé éclaire cet héritage ?",
-          "answer": "Les correspondances entre sensations",
+          "answer": "Les correspondances entre différentes sensations",
           "distractors": [
-            "La description objective d’un paysage",
-            "La gradation chronologique des événements",
-            "La réfutation explicite d’une doctrine"
+            "L’opposition entre les sensations agréables et désagréables",
+            "La description réaliste des éléments d’un paysage",
+            "La gradation de sensations classées par intensité"
           ],
           "explanation": "Baudelaire rapproche des sensations liées à l’odorat, à la vue et à l’ouïe pour suggérer des liens entre elles."
         },
@@ -6372,20 +6372,20 @@
           "prompt": "Dans Art poétique, « De la musique avant toute chose » : que recherche Verlaine ?",
           "answer": "Privilégier la musicalité et la nuance",
           "distractors": [
-            "Imposer une poésie exclusivement narrative",
-            "Supprimer toute variation rythmique",
-            "Faire du poème une démonstration scientifique"
+            "Privilégier la régularité métrique sans variation rythmique",
+            "Privilégier le récit au détriment des effets sonores",
+            "Privilégier la démonstration explicite d’une idée"
           ],
           "explanation": "Verlaine souhaite une poésie musicale qui suggère des impressions et des émotions."
         },
         {
           "id": "le-symbolisme-8",
           "prompt": "Comment analyser une image symbolique dans un poème ?",
-          "answer": "Relier ses significations possibles aux autres images et aux sonorités",
+          "answer": "Relier ses sens possibles aux autres images et aux sonorités",
           "distractors": [
-            "Lui attribuer immédiatement un sens universel",
-            "La traduire par un seul mot sans justification",
-            "Ignorer son contexte pour privilégier la biographie"
+            "Choisir un sens universel sans examiner les autres images",
+            "Expliquer son sens littéral sans étudier ses effets dans le poème",
+            "Déduire sa signification de la seule biographie de l’auteur"
           ],
           "explanation": "Observe les mots, les images et les sonorités du poème pour justifier le sens que tu proposes."
         }
@@ -6426,20 +6426,20 @@
           "prompt": "Quelles questions le théâtre de l’absurde soulève-t-il souvent ?",
           "answer": "Interroger le sens de l’existence et les limites de la communication",
           "distractors": [
-            "Restaurer systématiquement les règles classiques",
-            "Représenter scientifiquement l’hérédité",
-            "Garantir une progression dramatique conventionnelle"
+            "Étudier les passions en respectant les règles de la tragédie classique",
+            "Représenter les comportements à partir du milieu et de l’hérédité",
+            "Dénoncer les défauts humains par une intrigue comique traditionnelle"
           ],
           "explanation": "Ces pièces montrent des personnages qui ont du mal à communiquer ou à donner un sens à leur existence."
         },
         {
           "id": "le-theatre-de-l-absurde-2",
           "prompt": "Dans En attendant Godot, quel effet produit l’attente prolongée ?",
-          "answer": "Elle montre une action qui avance peu et dont le sens reste incertain",
+          "answer": "L’action progresse peu et le sens de l’attente reste incertain",
           "distractors": [
-            "Elle garantit un dénouement traditionnel",
-            "Elle transforme la pièce en récit historique",
-            "Elle explique précisément l’identité de Godot"
+            "L’attente prépare une révélation qui explique l’identité de Godot",
+            "L’attente permet aux personnages de résoudre progressivement leur conflit",
+            "L’action progresse vers un dénouement qui justifie tous les événements"
           ],
           "explanation": "Les personnages attendent Godot, mais cette attente ne trouve pas la résolution espérée."
         },
@@ -6448,31 +6448,31 @@
           "prompt": "Dans La Cantatrice chauve d’Ionesco, que révèlent les échanges remplis de phrases toutes faites ?",
           "answer": "Les difficultés des personnages à communiquer réellement",
           "distractors": [
-            "La transmission efficace d’un savoir scientifique",
-            "La maîtrise parfaite de l’argumentation",
-            "La résolution progressive d’un conflit amoureux"
+            "La capacité des personnages à transmettre clairement leurs idées",
+            "La résolution progressive des malentendus grâce au dialogue",
+            "La maîtrise des règles de politesse comme garantie de compréhension"
           ],
           "explanation": "Les phrases toutes faites et les réponses illogiques montrent que les personnages ne parviennent pas à véritablement échanger."
         },
         {
           "id": "le-theatre-de-l-absurde-4",
           "prompt": "Quel effet peuvent produire les répétitions de répliques ?",
-          "answer": "Donner l’impression que le dialogue tourne en rond et que les personnages ne se comprennent pas",
+          "answer": "Le dialogue tourne en rond et la communication échoue",
           "distractors": [
-            "Garantir une progression logique du dialogue",
-            "Résoudre automatiquement les malentendus",
-            "Éliminer toute possibilité de comique"
+            "Le dialogue progresse grâce à la clarification des idées répétées",
+            "Le dialogue permet aux personnages de résoudre leurs désaccords",
+            "Le dialogue perd toute dimension comique au fil des répétitions"
           ],
           "explanation": "Les répétitions peuvent faire rire tout en donnant une impression d’inquiétude et d’absence de progression."
         },
         {
           "id": "le-theatre-de-l-absurde-5",
           "prompt": "Pourquoi un auteur du théâtre de l’absurde peut-il choisir une action qui avance très peu ?",
-          "answer": "Pour remettre en question les habitudes du spectateur",
+          "answer": "Remettre en question les habitudes du spectateur",
           "distractors": [
-            "Elle prouve nécessairement une erreur de composition",
-            "Elle interdit toute réflexion sur l’existence",
-            "Elle supprime tout enjeu dramatique"
+            "Préparer une résolution traditionnelle de tous les conflits",
+            "Faire passer les descriptions du décor avant les paroles",
+            "Respecter plus strictement les règles du théâtre classique"
           ],
           "explanation": "Le spectateur s’attend généralement à une intrigue qui progresse vers un dénouement. L’absence de progression peut l’amener à réfléchir."
         },
@@ -6481,9 +6481,9 @@
           "prompt": "Comment le comique peut-il fonctionner dans le théâtre de l’absurde ?",
           "answer": "Il peut faire rire tout en exprimant l’angoisse ou l’absence de sens",
           "distractors": [
-            "Il exclut toute interrogation existentielle",
-            "Il garantit un dénouement heureux",
-            "Il impose une satire sociale explicite"
+            "Il permet de résoudre les conflits et d’assurer un dénouement heureux",
+            "Il sert exclusivement à ridiculiser les défauts d’un groupe social",
+            "Il transforme les interrogations sur l’existence en réponses certaines"
           ],
           "explanation": "Une situation ridicule peut aussi être inquiétante et faire réfléchir le spectateur."
         },
@@ -6501,11 +6501,11 @@
         {
           "id": "le-theatre-de-l-absurde-8",
           "prompt": "Pourquoi Pour un oui pour un non n’appartient-il pas forcément au théâtre de l’absurde ?",
-          "answer": "Sarraute étudie surtout les sous-entendus et les tensions cachées dans les paroles",
+          "answer": "Sarraute explore surtout les sous-entendus et les tensions dans les paroles",
           "distractors": [
-            "Toute pièce fondée sur un malentendu appartient à l’absurde",
-            "Sarraute respecte nécessairement toutes les règles classiques",
-            "Le dialogue de Sarraute exclut toute difficulté de communication"
+            "Sarraute reprend les règles classiques pour résoudre les conflits par le dialogue",
+            "Sarraute met en scène des échanges qui excluent toute difficulté de communication",
+            "Sarraute construit une intrigue dont le dénouement explique tous les malentendus"
           ],
           "explanation": "On peut rapprocher ces œuvres, mais Sarraute s’intéresse particulièrement aux tropismes, de petites réactions intérieures difficiles à exprimer."
         }
