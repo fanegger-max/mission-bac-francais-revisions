@@ -425,7 +425,10 @@
             "Une allitération en [t] évoquant principalement le sifflement",
             "Une assonance en [s] évoquant le sifflement"
           ],
-          "explanation": "Le son consonantique [s] se répète dans sont, ces, serpents, sifflent et sur. Il peut évoquer le sifflement des serpents."
+          "explanation": "Le son consonantique [s] se répète dans sont, ces, serpents, sifflent et sur. Il peut évoquer le sifflement des serpents. Référence : Jean Racine, Andromaque, acte V, scène 5, v. 1638.",
+          "source": {
+            "reference": "Jean Racine, Andromaque, acte V, scène 5, v. 1638."
+          }
         },
         {
           "id": "la-versification-15",
@@ -824,7 +827,10 @@
             "Anaphore",
             "Gradation"
           ],
-          "explanation": "Les infinitifs manger et vivre se répètent dans l’ordre inverse : ABBA. Le chiasme oppose deux manières de considérer la place de la nourriture dans la vie."
+          "explanation": "Les infinitifs manger et vivre se répètent dans l’ordre inverse : ABBA. Le chiasme oppose deux manières de considérer la place de la nourriture dans la vie. Référence : Molière, L’Avare, acte III, scène 1, réplique de Valère.",
+          "source": {
+            "reference": "Molière, L’Avare, acte III, scène 1, réplique de Valère."
+          }
         },
         {
           "id": "les-figures-de-style-11",
@@ -1025,7 +1031,7 @@
       ],
       "objective": "Reconnaître les règles classiques et interpréter leur respect ou leur transgression.",
       "summary": "Les trois unités concernent une action principale, un lieu et une durée approximativement limitée à une journée. La vraisemblance recherche la crédibilité ; les bienséances évitent de heurter les conventions morales et esthétiques du public.",
-      "example": "Dans Phèdre de Racine, la mort d’Hippolyte est racontée par Théramène plutôt que représentée sur scène.",
+      "example": "Dans Phèdre de Racine (acte V, scène 6), la mort d’Hippolyte est racontée par Théramène plutôt que représentée sur scène.",
       "tasks": [
         {
           "id": "cours",
@@ -4077,7 +4083,7 @@
       ],
       "objective": "Maîtriser les enjeux de l’œuvre et mobiliser des exemples précis dans une analyse.",
       "summary": "Les jeux du cœur et de la parole : orgueil, peur de souffrir, manipulations et aveux. Perdican et Camille transforment leur amour en affrontement dont Rosette devient la victime.",
-      "example": "La déclaration de Perdican à Rosette, entendue par Camille, fait de la parole un instrument de vengeance.",
+      "example": "Dans On ne badine pas avec l’amour (acte III, scène 3), la déclaration de Perdican à Rosette, entendue par Camille, fait de la parole un instrument de vengeance.",
       "tasks": [
         {
           "id": "cours",
@@ -4137,7 +4143,10 @@
             "Convaincre Rosette de servir de médiatrice entre les deux cousins",
             "Révéler à Camille que Rosette connaît déjà leurs véritables sentiments"
           ],
-          "explanation": "Perdican parle à Rosette, mais il sait que Camille l’écoute. Il cherche à provoquer une réaction chez elle."
+          "explanation": "Perdican parle à Rosette, mais il sait que Camille l’écoute. Il cherche à provoquer une réaction chez elle. Référence : Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 3.",
+          "source": {
+            "reference": "Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 3."
+          }
         },
         {
           "id": "on-ne-badine-pas-avec-l-amour-5",
@@ -4148,7 +4157,10 @@
             "La mort de Rosette est indépendante des paroles des cousins",
             "Le dénouement confirme que les jeux amoureux n’ont pas de conséquences durables"
           ],
-          "explanation": "Camille et Perdican finissent par s’avouer leur amour, mais il est trop tard pour réparer le mal causé à Rosette."
+          "explanation": "Camille et Perdican finissent par s’avouer leur amour, mais il est trop tard pour réparer le mal causé à Rosette. Référence : Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 8.",
+          "source": {
+            "reference": "Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 8."
+          }
         },
         {
           "id": "on-ne-badine-pas-avec-l-amour-6",
@@ -4235,7 +4247,10 @@
             "Les pauses montrent que H.1 ignore le sens des mots employés",
             "L’intonation confirme que H.1 veut explicitement rompre leur amitié"
           ],
-          "explanation": "H.2 entend dans la manière de prononcer cette formule une forme de mépris ou de supériorité : c’est ce qui déclenche la dispute."
+          "explanation": "H.2 entend dans la manière de prononcer cette formule une forme de mépris ou de supériorité : c’est ce qui déclenche la dispute. Référence : Nathalie Sarraute, Pour un oui ou pour un non, début du dialogue, évocation par H.2 de la formule prononcée par H.1.",
+          "source": {
+            "reference": "Nathalie Sarraute, Pour un oui ou pour un non, début du dialogue, évocation par H.2 de la formule prononcée par H.1."
+          }
         },
         {
           "id": "pour-un-oui-pour-un-non-3",
@@ -5065,7 +5080,10 @@
             "Un quiproquo sur l’identité de son interlocuteur",
             "Une imitation qui tourne en ridicule son interlocuteur"
           ],
-          "explanation": "La demande est absurde : La Flèche ne possède que deux mains. Elle montre à quel point Harpagon a peur d’être volé."
+          "explanation": "La demande est absurde : La Flèche ne possède que deux mains. Elle montre à quel point Harpagon a peur d’être volé. Référence : Molière, L’Avare, acte I, scène 3.",
+          "source": {
+            "reference": "Molière, L’Avare, acte I, scène 3."
+          }
         },
         {
           "id": "la-tonalite-comique-2",
@@ -5207,7 +5225,10 @@
             "Une joie amoureuse qui efface ses scrupules moraux",
             "Une honte liée uniquement au regard des autres"
           ],
-          "explanation": "Les réactions physiques de Phèdre montrent qu’elle ne contrôle pas sa passion interdite."
+          "explanation": "Les réactions physiques de Phèdre montrent qu’elle ne contrôle pas sa passion interdite. Référence : Jean Racine, Phèdre, acte I, scène 3, v. 273.",
+          "source": {
+            "reference": "Jean Racine, Phèdre, acte I, scène 3, v. 273."
+          }
         },
         {
           "id": "la-tonalite-tragique-4",
