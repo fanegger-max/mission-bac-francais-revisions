@@ -391,17 +391,17 @@
         },
         {
           "id": "la-versification-11",
-          "prompt": "« Le buffet est ouvert, et verse dans son ombre / Comme un flot de vin vieux » (Rimbaud) : que marque la barre ?",
+          "prompt": "Dans « Le buffet est ouvert, et verse dans son ombre », comment appelle-t-on la coupe principale après « ouvert » ?",
           "answer": "La césure après six syllabes",
           "distractors": [
-            "Un enjambement entre deux vers",
-            "Une diérèse après ouvert",
-            "Une coupe après quatre syllabes"
+            "Un rejet au début du vers suivant",
+            "Une rime intérieure",
+            "Un enjambement entre deux vers"
           ],
-          "explanation": "Le(1) buf(2) fet(3) est(4) ou(5) vert(6) ; et(1) ver(2) se(3) dans(4) son(5) ombre(6). La césure sépare les deux moitiés de six syllabes, appelées hémistiches. Référence : Arthur Rimbaud, « Le Buffet », v. 3, éd. Hartmann, 1958, p. 57.",
+          "explanation": "La césure sépare les deux hémistiches de six syllabes : « Le buffet est ouvert » et « et verse dans son ombre ». Elle se situe à l’intérieur de l’alexandrin. Référence : Arthur Rimbaud, « Le Buffet », v. 3–4, Poésies complètes, Vanier, 1895, p. 90.",
           "source": {
-            "reference": "Arthur Rimbaud, « Le Buffet », v. 3–4, éd. Hartmann, 1958, p. 57.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Le_Buffet",
+            "reference": "Arthur Rimbaud, « Le Buffet », v. 3–4, Poésies complètes, Vanier, 1895, p. 90.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Buffet",
             "verified": true
           }
         },
@@ -414,10 +414,10 @@
             "Un enjambement sans mise en valeur particulière",
             "Une césure entre les deux groupes de mots"
           ],
-          "explanation": "Le complément D’ail dépend du nom gousse, placé à la fin du vers précédent. Ce bref groupe rejeté au début du vers suivant attire l’attention sur un détail concret du repas. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958, p. 54.",
+          "explanation": "Le complément D’ail dépend du nom gousse, placé à la fin du vers précédent. Ce bref groupe rejeté au début du vers suivant attire l’attention sur un détail concret du repas. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, Poésies complètes, Vanier, 1895, p. 85.",
           "source": {
-            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958, p. 54.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Au_Cabaret-vert",
+            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, Poésies complètes, Vanier, 1895, p. 85.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Au_Cabaret-Vert%2C_cinq_heures_du_soir",
             "verified": true
           }
         },
@@ -538,10 +538,10 @@
             "La terreur devant une fatalité",
             "La compassion envers une victime"
           ],
-          "explanation": "Le futur et la répétition de loin expriment le désir de partir librement. Référence : Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958, p. 13.",
+          "explanation": "Le futur et la répétition de loin expriment le désir de partir librement. Référence : Arthur Rimbaud, « Sensation », v. 7, Poésies complètes, Vanier, 1895, p. 53.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958, p. 13.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
+            "reference": "Arthur Rimbaud, « Sensation », v. 7, Poésies complètes, Vanier, 1895, p. 53.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Sensation",
             "verified": true
           }
         },
@@ -630,10 +630,10 @@
             "Elle marque un retour nostalgique vers le passé",
             "Elle introduit une hésitation sur le trajet"
           ],
-          "explanation": "La reprise renforcée par bien amplifie l’élan vers un espace ouvert et une vie libre. Référence : Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958, p. 13.",
+          "explanation": "La reprise renforcée par bien amplifie l’élan vers un espace ouvert et une vie libre. Référence : Arthur Rimbaud, « Sensation », v. 7, Poésies complètes, Vanier, 1895, p. 53.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958, p. 13.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
+            "reference": "Arthur Rimbaud, « Sensation », v. 7, Poésies complètes, Vanier, 1895, p. 53.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Sensation",
             "verified": true
           }
         },
@@ -668,10 +668,10 @@
             "Le poète exprime sa volonté de renoncer à toute sensation physique",
             "Le poète exprime son refus de communiquer avec les autres hommes"
           ],
-          "explanation": "Les deux négations montrent que le poète souhaite cesser de parler et de penser pour profiter pleinement de la nature. Référence : Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958, p. 13.",
+          "explanation": "Les deux négations montrent que le poète souhaite cesser de parler et de penser pour profiter pleinement de la nature. Référence : Arthur Rimbaud, « Sensation », v. 5, Poésies complètes, Vanier, 1895, p. 53.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958, p. 13.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
+            "reference": "Arthur Rimbaud, « Sensation », v. 5, Poésies complètes, Vanier, 1895, p. 53.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Sensation",
             "verified": true
           }
         },
@@ -2756,10 +2756,10 @@
             "Ma Bohème, pour ses strophes",
             "Sensation, pour la seule description des saisons"
           ],
-          "explanation": "L’adjectif « poussifs », le verbe « étranglent » et le nom « bêtises » donnent une image ridicule des bourgeois. Cette caricature traduit le rejet du conformisme social. Référence : Arthur Rimbaud, « À la Musique », v. 3–4, édition Hartmann, 1958, p. 34–35.",
+          "explanation": "L’adjectif « poussifs », le verbe « étranglent » et le nom « bêtises » donnent une image ridicule des bourgeois. Cette caricature traduit le rejet du conformisme social. Référence : Arthur Rimbaud, « À la Musique », v. 3–4, Poésies complètes, Vanier, 1895, p. 66–68.",
           "source": {
-            "reference": "Arthur Rimbaud, « À la Musique », v. 3–4, édition Hartmann, 1958, p. 34–35.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/%C3%80_la_Musique",
+            "reference": "Arthur Rimbaud, « À la Musique », v. 3–4, Poésies complètes, Vanier, 1895, p. 66–68.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/%C3%80_la_musique",
             "verified": true
           }
         },
@@ -2904,10 +2904,10 @@
             "Étudier la valeur du futur sans examiner les mots répétés",
             "Relier la citation à la biographie sans analyser son écriture"
           ],
-          "explanation": "La répétition, renforcée par bien, insiste sur le désir de partir du poète. Référence : Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958, p. 13.",
+          "explanation": "La répétition, renforcée par bien, insiste sur le désir de partir du poète. Référence : Arthur Rimbaud, « Sensation », v. 7, Poésies complètes, Vanier, 1895, p. 53.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958, p. 13.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
+            "reference": "Arthur Rimbaud, « Sensation », v. 7, Poésies complètes, Vanier, 1895, p. 53.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Sensation",
             "verified": true
           }
         },
@@ -3019,10 +3019,10 @@
             "Lire les deux vers comme de la prose sans faire entendre leur rythme",
             "Accentuer la rime en négligeant le lien grammatical entre les mots"
           ],
-          "explanation": "Fais entendre le rejet sans séparer complètement le nom gousse de son complément D’ail. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958, p. 54.",
+          "explanation": "Fais entendre le rejet sans séparer complètement le nom gousse de son complément D’ail. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, Poésies complètes, Vanier, 1895, p. 85.",
           "source": {
-            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958, p. 54.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Au_Cabaret-vert",
+            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, Poésies complètes, Vanier, 1895, p. 85.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Au_Cabaret-Vert%2C_cinq_heures_du_soir",
             "verified": true
           }
         },
@@ -4047,10 +4047,10 @@
             "Opposer les bourgeois cultivés aux jeunes gens ignorants",
             "Exprimer une nostalgie de la vie provinciale"
           ],
-          "explanation": "Les portraits physiques dévalorisants et les détails vestimentaires ridiculisent les bourgeois et leur souci des apparences. Référence : Arthur Rimbaud, « À la Musique », v. 3–4 et 9–12, édition Hartmann, 1958, p. 34–35.",
+          "explanation": "Les portraits physiques dévalorisants et les détails vestimentaires ridiculisent les bourgeois et leur souci des apparences. Référence : Arthur Rimbaud, « À la Musique », v. 3–4 et 9–12, Poésies complètes, Vanier, 1895, p. 66–68.",
           "source": {
-            "reference": "Arthur Rimbaud, « À la Musique », v. 3–4 et 9–12, édition Hartmann, 1958, p. 34–35.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/%C3%80_la_Musique",
+            "reference": "Arthur Rimbaud, « À la Musique », v. 3–4 et 9–12, Poésies complètes, Vanier, 1895, p. 66–68.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/%C3%80_la_musique",
             "verified": true
           }
         },
@@ -4063,10 +4063,10 @@
             "Il transpose fidèlement toute l’intrigue de la comédie de Molière",
             "Il abandonne la satire du faux dévot au profit du portrait lyrique"
           ],
-          "explanation": "Rimbaud reprend la figure du faux dévot de Molière dans un sonnet satirique. Le contraste entre désir et apparence pieuse, puis la nudité finale, dévoile son hypocrisie. Référence : Arthur Rimbaud, « Le Châtiment de Tartufe », v. 1–4 et 14, édition Hartmann, 1958, p. 25.",
+          "explanation": "Rimbaud reprend la figure du faux dévot de Molière dans un sonnet satirique. Le contraste entre désir et apparence pieuse, puis la nudité finale, dévoile son hypocrisie. Référence : Arthur Rimbaud, « Le Châtiment de Tartufe », v. 1–4 et 14, Poésies complètes, Vanier, 1895, p. 65.",
           "source": {
-            "reference": "Arthur Rimbaud, « Le Châtiment de Tartufe », v. 1–4 et 14, édition Hartmann, 1958, p. 25.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Le_ch%C3%A2timent_de_Tartufe",
+            "reference": "Arthur Rimbaud, « Le Châtiment de Tartufe », v. 1–4 et 14, Poésies complètes, Vanier, 1895, p. 65.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Ch%C3%A2timent_de_Tartufe",
             "verified": true
           }
         },
@@ -4079,10 +4079,10 @@
             "Il permet de s’affranchir de toute règle de versification",
             "Il garantit une rupture complète avec les modèles anciens"
           ],
-          "explanation": "Rimbaud conserve les quatorze vers du sonnet mais y évoque un repas ordinaire et les sensations qu’il procure. Il renouvelle ainsi les sujets de la poésie. Référence : Arthur Rimbaud, « Au Cabaret-Vert », v. 3–4 et 10–14, édition Hartmann, 1958, p. 54.",
+          "explanation": "Rimbaud conserve les quatorze vers du sonnet mais y évoque un repas ordinaire et les sensations qu’il procure. Il renouvelle ainsi les sujets de la poésie. Référence : Arthur Rimbaud, « Au Cabaret-Vert », v. 3–4 et 10–14, Poésies complètes, Vanier, 1895, p. 85.",
           "source": {
-            "reference": "Arthur Rimbaud, « Au Cabaret-Vert », v. 3–4 et 10–14, édition Hartmann, 1958, p. 54.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Au_Cabaret-vert",
+            "reference": "Arthur Rimbaud, « Au Cabaret-Vert », v. 3–4 et 10–14, Poésies complètes, Vanier, 1895, p. 85.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Au_Cabaret-Vert%2C_cinq_heures_du_soir",
             "verified": true
           }
         },
@@ -4932,10 +4932,10 @@
             "Identifier les types de propositions sans relever les marques négatives",
             "Expliquer le sens du passage sans analyser les constructions grammaticales"
           ],
-          "explanation": "La définition introduit la notion ; l’analyse distingue ensuite les marques et la portée de chaque négation. Référence : Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958, p. 13.",
+          "explanation": "La définition introduit la notion ; l’analyse distingue ensuite les marques et la portée de chaque négation. Référence : Arthur Rimbaud, « Sensation », v. 5, Poésies complètes, Vanier, 1895, p. 53.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958, p. 13.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
+            "reference": "Arthur Rimbaud, « Sensation », v. 5, Poésies complètes, Vanier, 1895, p. 53.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Sensation",
             "verified": true
           }
         },
@@ -6098,10 +6098,10 @@
             "Elle valorise leur aisance et leur position dans la société",
             "Elle exprime le regret d’une époque bourgeoise disparue"
           ],
-          "explanation": "Poussifs évoque une respiration difficile ; étranglent accentue leur inconfort. Ce portrait physique peu flatteur les ridiculise. Référence : Arthur Rimbaud, « À la Musique », v. 3, édition Hartmann, 1958, p. 34–35.",
+          "explanation": "Poussifs évoque une respiration difficile ; étranglent accentue leur inconfort. Ce portrait physique peu flatteur les ridiculise. Référence : Arthur Rimbaud, « À la Musique », v. 3, Poésies complètes, Vanier, 1895, p. 66–68.",
           "source": {
-            "reference": "Arthur Rimbaud, « À la Musique », v. 3, édition Hartmann, 1958, p. 34–35.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/%C3%80_la_Musique",
+            "reference": "Arthur Rimbaud, « À la Musique », v. 3, Poésies complètes, Vanier, 1895, p. 66–68.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/%C3%80_la_musique",
             "verified": true
           }
         },
@@ -6130,10 +6130,10 @@
             "Pour déterminer si chaque détail du portrait est historiquement exact",
             "Pour expliquer les sentiments amoureux du poète"
           ],
-          "explanation": "La cible est la bourgeoisie provinciale. Identifier cette cible permet de comprendre que les portraits ridicules servent une critique sociale. Référence : Arthur Rimbaud, « À la Musique », v. 3–4, édition Hartmann, 1958, p. 34–35.",
+          "explanation": "La cible est la bourgeoisie provinciale. Identifier cette cible permet de comprendre que les portraits ridicules servent une critique sociale. Référence : Arthur Rimbaud, « À la Musique », v. 3–4, Poésies complètes, Vanier, 1895, p. 66–68.",
           "source": {
-            "reference": "Arthur Rimbaud, « À la Musique », v. 3–4, édition Hartmann, 1958, p. 34–35.",
-            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/%C3%80_la_Musique",
+            "reference": "Arthur Rimbaud, « À la Musique », v. 3–4, Poésies complètes, Vanier, 1895, p. 66–68.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/%C3%80_la_musique",
             "verified": true
           }
         },
