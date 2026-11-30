@@ -333,7 +333,12 @@
             "Oui, car il se trouve à l’intérieur du vers",
             "Non, car il est toujours muet après la consonne r"
           ],
-          "explanation": "À l’intérieur du vers, le e muet ne compte pas devant une voyelle ou un h muet."
+          "explanation": "À l’intérieur du vers, le e muet ne compte pas devant une voyelle ou un h muet. Référence : Arthur Rimbaud, « Le Dormeur du val », v. 1, Poésies complètes, Vanier, 1895.",
+          "source": {
+            "reference": "Arthur Rimbaud, « Le Dormeur du val », v. 1, Poésies complètes, Vanier, 1895.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Dormeur_du_val",
+            "verified": false
+          }
         },
         {
           "id": "la-versification-7",
@@ -2622,7 +2627,12 @@
             "Le verbe chante traduit les sentiments joyeux éprouvés par le soldat.",
             "La métaphore du chant annonce explicitement la violence du combat."
           ],
-          "explanation": "Cite les mots du texte, nomme le procédé et explique son effet dans ce passage."
+          "explanation": "Cite les mots du texte, nomme le procédé et explique son effet dans ce passage. Référence : Arthur Rimbaud, « Le Dormeur du val », v. 1, Poésies complètes, Vanier, 1895.",
+          "source": {
+            "reference": "Arthur Rimbaud, « Le Dormeur du val », v. 1, Poésies complètes, Vanier, 1895.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Dormeur_du_val",
+            "verified": false
+          }
         },
         {
           "id": "le-commentaire-3",
@@ -3004,7 +3014,12 @@
             "Lire les deux vers comme de la prose sans faire entendre leur rythme",
             "Accentuer la rime en négligeant le lien grammatical entre les mots"
           ],
-          "explanation": "Fais entendre le rejet sans séparer complètement le nom gousse de son complément D’ail."
+          "explanation": "Fais entendre le rejet sans séparer complètement le nom gousse de son complément D’ail. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958.",
+          "source": {
+            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958.",
+            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Au_Cabaret-vert",
+            "verified": false
+          }
         },
         {
           "id": "la-lecture-a-voix-haute-4",
@@ -3279,7 +3294,11 @@
             "Un rejet du doute",
             "Une confiance dans le seul savoir livresque"
           ],
-          "explanation": "Montaigne invite à s’interroger sur ce que l’on sait plutôt qu’à croire que l’on détient la vérité."
+          "explanation": "Montaigne invite à s’interroger sur ce que l’on sait plutôt qu’à croire que l’on détient la vérité.",
+          "source": {
+            "reference": "Michel de Montaigne, Essais, livre II, chapitre XII, « Apologie de Raimond Sebond ».",
+            "verified": false
+          }
         },
         {
           "id": "l-humanisme-7",
@@ -4128,14 +4147,19 @@
         },
         {
           "id": "louise-labe-2",
-          "prompt": "Dans « Je vis, je meurs ; je me brûle et me noie », quel procédé domine ?",
+          "prompt": "Dans « Je vis, je meurs : je me brûle et me noie », quel procédé domine ?",
           "answer": "Des antithèses exprimant les contradictions de la passion",
           "distractors": [
             "Des gradations exprimant l’apaisement progressif de la passion",
             "Des comparaisons associant la passion aux éléments naturels",
             "Des euphémismes atténuant les souffrances de la passion"
           ],
-          "explanation": "Les oppositions entre vie et mort, feu et eau montrent les sentiments contradictoires provoqués par l’amour."
+          "explanation": "Les oppositions entre vie et mort, feu et eau montrent les sentiments contradictoires provoqués par l’amour. Référence : Louise Labé, Élégies et Sonnets, VIII, v. 1, Sansot, 1910 (orthographe modernisée).",
+          "source": {
+            "reference": "Louise Labé, Élégies et Sonnets, VIII, v. 1, Sansot, 1910 (orthographe modernisée).",
+            "url": "https://fr.wikisource.org/wiki/%C3%89l%C3%A9gies_et_Sonnets/Ie_vis%2C_ie_meurs_%3A_ie_me_brule_et_me_noye%E2%80%A6",
+            "verified": false
+          }
         },
         {
           "id": "louise-labe-3",
@@ -4902,7 +4926,12 @@
             "Identifier les types de propositions sans relever les marques négatives",
             "Expliquer le sens du passage sans analyser les constructions grammaticales"
           ],
-          "explanation": "La définition introduit la notion ; l’analyse distingue ensuite les marques et la portée de chaque négation."
+          "explanation": "La définition introduit la notion ; l’analyse distingue ensuite les marques et la portée de chaque négation. Référence : Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958.",
+          "source": {
+            "reference": "Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958.",
+            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
+            "verified": false
+          }
         },
         {
           "id": "la-question-de-grammaire-2",
@@ -5331,7 +5360,12 @@
             "Elle montre qu’il commence à comprendre la ruse",
             "Elle traduit son admiration pour le courage de Scapin"
           ],
-          "explanation": "Géronte répète la même question au lieu de réagir à la ruse de Scapin. Cette répétition fait rire."
+          "explanation": "La répétition de la réplique de Géronte crée un comique de mots et souligne son obsession pour l’argent qu’il doit verser. Référence : Molière, Les Fourberies de Scapin, acte II, scène XI dans l’édition Louandre, 1910, p. 451–455 (orthographe modernisée ; scène 7 dans les éditions usuelles).",
+          "source": {
+            "reference": "Molière, Les Fourberies de Scapin, acte II, scène XI dans l’édition Louandre, 1910, p. 451–455 (orthographe modernisée ; scène 7 dans les éditions usuelles).",
+            "url": "https://fr.wikisource.org/wiki/Les_Fourberies_de_Scapin/%C3%89dition_Louandre%2C_1910/Acte_II",
+            "verified": true
+          }
         },
         {
           "id": "la-tonalite-comique-8",
@@ -6187,7 +6221,12 @@
             "Une gradation qui atténue les accusations",
             "Une litote qui suggère les accusations sans les formuler"
           ],
-          "explanation": "La répétition de J’accuse au début des paragraphes (anaphore) insiste sur les accusations de Zola."
+          "explanation": "La répétition de J’accuse au début des paragraphes (anaphore) insiste sur les accusations de Zola. Référence : Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
+          "source": {
+            "reference": "Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
+            "url": "https://fr.wikisource.org/wiki/J%E2%80%99accuse%E2%80%A6%21",
+            "verified": false
+          }
         },
         {
           "id": "la-tonalite-polemique-4",
