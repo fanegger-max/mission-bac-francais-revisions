@@ -1,4 +1,250 @@
 {
   "schemaVersion": 1,
-  "modules": []
+  "modules": [
+    {
+      "id": "le-sonnet",
+      "title": "Le sonnet",
+      "category": "Notions littéraires",
+      "group": "Poésie",
+      "status": "preview"
+    },
+    {
+      "id": "la-versification",
+      "title": "La versification",
+      "category": "Notions littéraires",
+      "group": "Poésie",
+      "status": "preview"
+    },
+    {
+      "id": "le-lyrisme",
+      "title": "Le lyrisme",
+      "category": "Notions littéraires",
+      "group": "Poésie",
+      "status": "preview"
+    },
+    {
+      "id": "les-figures-de-style",
+      "title": "Les figures de style",
+      "category": "Notions littéraires",
+      "group": "Poésie",
+      "status": "preview"
+    },
+    {
+      "id": "la-double-enonciation",
+      "title": "La double énonciation",
+      "category": "Notions littéraires",
+      "group": "Théâtre",
+      "status": "preview"
+    },
+    {
+      "id": "les-regles-du-theatre-classique",
+      "title": "Les règles du théâtre classique",
+      "category": "Notions littéraires",
+      "group": "Théâtre",
+      "status": "preview"
+    },
+    {
+      "id": "le-narrateur-et-la-focalisation",
+      "title": "Le narrateur et la focalisation",
+      "category": "Notions littéraires",
+      "group": "Récit",
+      "status": "preview"
+    },
+    {
+      "id": "les-rythmes-du-recit",
+      "title": "Les rythmes du récit",
+      "category": "Notions littéraires",
+      "group": "Récit",
+      "status": "preview"
+    },
+    {
+      "id": "l-argumentation-directe",
+      "title": "L’argumentation directe",
+      "category": "Notions littéraires",
+      "group": "Littérature d’idées",
+      "status": "preview"
+    },
+    {
+      "id": "l-argumentation-indirecte",
+      "title": "L’argumentation indirecte",
+      "category": "Notions littéraires",
+      "group": "Littérature d’idées",
+      "status": "preview"
+    },
+    {
+      "id": "les-types-et-formes-de-phrase",
+      "title": "Les types et formes de phrase",
+      "category": "Grammaire",
+      "group": "Phrase et propositions",
+      "status": "preview"
+    },
+    {
+      "id": "la-phrase-complexe",
+      "title": "La phrase complexe",
+      "category": "Grammaire",
+      "group": "Phrase et propositions",
+      "status": "preview"
+    },
+    {
+      "id": "la-subordonnee-relative",
+      "title": "La subordonnée relative",
+      "category": "Grammaire",
+      "group": "Phrase et propositions",
+      "status": "preview"
+    },
+    {
+      "id": "la-subordonnee-circonstancielle",
+      "title": "La subordonnée circonstancielle",
+      "category": "Grammaire",
+      "group": "Phrase et propositions",
+      "status": "preview"
+    },
+    {
+      "id": "la-negation",
+      "title": "La négation",
+      "category": "Grammaire",
+      "group": "Phrase et propositions",
+      "status": "preview"
+    },
+    {
+      "id": "l-interrogation",
+      "title": "L’interrogation",
+      "category": "Grammaire",
+      "group": "Phrase et propositions",
+      "status": "preview"
+    },
+    {
+      "id": "les-fonctions-liees-au-verbe",
+      "title": "Les fonctions liées au verbe",
+      "category": "Grammaire",
+      "group": "Phrase et propositions",
+      "status": "preview"
+    },
+    {
+      "id": "le-commentaire",
+      "title": "Le commentaire",
+      "category": "Méthodes",
+      "group": "Écrit et oral",
+      "status": "preview"
+    },
+    {
+      "id": "la-dissertation",
+      "title": "La dissertation",
+      "category": "Méthodes",
+      "group": "Écrit et oral",
+      "status": "preview"
+    },
+    {
+      "id": "l-explication-lineaire",
+      "title": "L’explication linéaire",
+      "category": "Méthodes",
+      "group": "Écrit et oral",
+      "status": "preview"
+    },
+    {
+      "id": "la-lecture-a-voix-haute",
+      "title": "La lecture à voix haute",
+      "category": "Méthodes",
+      "group": "Écrit et oral",
+      "status": "preview"
+    },
+    {
+      "id": "la-presentation-de-l-uvre",
+      "title": "La présentation de l’œuvre",
+      "category": "Méthodes",
+      "group": "Écrit et oral",
+      "status": "preview"
+    },
+    {
+      "id": "l-humanisme",
+      "title": "L’humanisme",
+      "category": "Histoire littéraire",
+      "group": "Mouvements",
+      "status": "preview"
+    },
+    {
+      "id": "le-classicisme",
+      "title": "Le classicisme",
+      "category": "Histoire littéraire",
+      "group": "Mouvements",
+      "status": "preview"
+    },
+    {
+      "id": "les-lumieres",
+      "title": "Les Lumières",
+      "category": "Histoire littéraire",
+      "group": "Mouvements",
+      "status": "preview"
+    },
+    {
+      "id": "le-romantisme",
+      "title": "Le romantisme",
+      "category": "Histoire littéraire",
+      "group": "Mouvements",
+      "status": "preview"
+    },
+    {
+      "id": "le-realisme",
+      "title": "Le réalisme",
+      "category": "Histoire littéraire",
+      "group": "Mouvements",
+      "status": "preview"
+    },
+    {
+      "id": "le-naturalisme",
+      "title": "Le naturalisme",
+      "category": "Histoire littéraire",
+      "group": "Mouvements",
+      "status": "preview"
+    },
+    {
+      "id": "les-cahiers-de-douai",
+      "title": "Les Cahiers de Douai",
+      "category": "Œuvres au programme",
+      "group": "Œuvres",
+      "status": "preview"
+    },
+    {
+      "id": "louise-labe",
+      "title": "Louise Labé",
+      "category": "Œuvres au programme",
+      "group": "Œuvres",
+      "status": "preview"
+    },
+    {
+      "id": "on-ne-badine-pas-avec-l-amour",
+      "title": "On ne badine pas avec l’amour",
+      "category": "Œuvres au programme",
+      "group": "Œuvres",
+      "status": "preview"
+    },
+    {
+      "id": "pour-un-oui-pour-un-non",
+      "title": "Pour un oui pour un non",
+      "category": "Œuvres au programme",
+      "group": "Œuvres",
+      "status": "preview"
+    },
+    {
+      "id": "pot-bouille",
+      "title": "Pot-Bouille",
+      "category": "Œuvres au programme",
+      "group": "Œuvres",
+      "status": "preview"
+    },
+    {
+      "id": "therese-raquin",
+      "title": "Thérèse Raquin",
+      "category": "Œuvres au programme",
+      "group": "Œuvres",
+      "status": "preview"
+    },
+    {
+      "id": "entretiens-sur-la-pluralite-des-mondes",
+      "title": "Entretiens sur la pluralité des mondes",
+      "category": "Œuvres au programme",
+      "group": "Œuvres",
+      "status": "preview"
+    }
+  ]
 }
