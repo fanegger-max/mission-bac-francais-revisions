@@ -1080,7 +1080,7 @@
             "Il veut faire croire à Rosette que Camille est absente",
             "Il veut réconcilier les deux jeunes femmes par ses paroles"
           ],
-          "explanation": "Rosette est la destinataire apparente des paroles de Perdican, mais il cherche aussi à atteindre Camille, cachée derrière un arbre. Le spectateur, qui connaît la situation, comprend la manipulation. Référence : Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 3, édition Clarendon Press, 1884, acte III, p. 74–92.",
+          "explanation": "Une didascalie précise que Perdican parle assez fort pour que Camille l’entende. Rosette est sa destinataire apparente, mais ses paroles visent aussi Camille : il cherche à la rendre jalouse. Le public comprend cette manipulation. Référence : Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 3, édition Clarendon Press, 1884, acte III, p. 74–92.",
           "source": {
             "reference": "Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 3, édition Clarendon Press, 1884, acte III, p. 74–92.",
             "url": "https://fr.wikisource.org/wiki/On_ne_badine_pas_avec_l%E2%80%99amour_%281884%29/Acte_III",
@@ -4307,7 +4307,7 @@
             "Convaincre Rosette de servir de médiatrice entre les deux cousins",
             "Révéler à Camille que Rosette connaît déjà leurs véritables sentiments"
           ],
-          "explanation": "Perdican parle à Rosette, mais il sait que Camille l’écoute. Il cherche à provoquer une réaction chez elle. Référence : Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 3, édition Clarendon Press, 1884, acte III, p. 74–92.",
+          "explanation": "Une didascalie précise que Perdican parle assez fort pour que Camille l’entende. Rosette est sa destinataire apparente, mais ses paroles visent aussi Camille : il cherche à la rendre jalouse. Le public comprend cette manipulation. Référence : Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 3, édition Clarendon Press, 1884, acte III, p. 74–92.",
           "source": {
             "reference": "Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 3, édition Clarendon Press, 1884, acte III, p. 74–92.",
             "url": "https://fr.wikisource.org/wiki/On_ne_badine_pas_avec_l%E2%80%99amour_%281884%29/Acte_III",
@@ -4323,7 +4323,7 @@
             "La mort de Rosette est indépendante des paroles des cousins",
             "Le dénouement confirme que les jeux amoureux n’ont pas de conséquences durables"
           ],
-          "explanation": "Camille et Perdican finissent par s’avouer leur amour, mais il est trop tard pour réparer le mal causé à Rosette. Référence : Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 8, édition Clarendon Press, 1884, acte III, p. 74–92.",
+          "explanation": "Les deux cousins reconnaissent enfin leur amour. Rosette les entend, pousse un cri, puis Camille annonce sa mort. Le dénouement tragique montre les conséquences de leur orgueil et de leurs manipulations. Référence : Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 8, édition Clarendon Press, 1884, acte III, p. 74–92.",
           "source": {
             "reference": "Alfred de Musset, On ne badine pas avec l’amour, acte III, scène 8, édition Clarendon Press, 1884, acte III, p. 74–92.",
             "url": "https://fr.wikisource.org/wiki/On_ne_badine_pas_avec_l%E2%80%99amour_%281884%29/Acte_III",
@@ -4408,7 +4408,7 @@
         },
         {
           "id": "pour-un-oui-pour-un-non-2",
-          "prompt": "Pourquoi « C’est bien… ça… » devient-il un motif de dispute ?",
+          "prompt": "Pourquoi la manière dont H.1 prononce les mots « C’est bien » et « ça » devient-elle un motif de dispute ?",
           "answer": "Les pauses et l’intonation peuvent suggérer une forme de supériorité",
           "distractors": [
             "Le sens des mots exprime directement une accusation de supériorité",
@@ -5289,13 +5289,13 @@
         {
           "id": "la-tonalite-comique-1",
           "prompt": "Dans L’Avare, Harpagon demande à La Flèche de montrer ses mains, puis « Les autres ». Pourquoi cette demande est-elle comique ?",
-          "answer": "Un jeu de mots qui révèle sa méfiance excessive",
+          "answer": "Une demande absurde qui révèle sa méfiance excessive",
           "distractors": [
             "Un geste maladroit qui révèle sa peur du valet",
             "Un quiproquo sur l’identité de son interlocuteur",
             "Une imitation qui tourne en ridicule son interlocuteur"
           ],
-          "explanation": "Harpagon demande à La Flèche de montrer d’autres mains alors qu’il vient de lui montrer les deux siennes. Cette demande absurde fait rire et révèle sa peur obsessionnelle d’être volé. Référence : Molière, L’Avare, acte I, scène III, édition Garnier, 1904.",
+          "explanation": "La Flèche a déjà montré ses mains : la demande d’Harpagon est absurde. Le comique de mots révèle aussi un trait de caractère, sa peur excessive d’être volé. Référence : Molière, L’Avare, acte I, scène III, édition Garnier, 1904.",
           "source": {
             "reference": "Molière, L’Avare, acte I, scène III, édition Garnier, 1904.",
             "url": "https://fr.wikisource.org/wiki/L%E2%80%99Avare_%28Moli%C3%A8re%29/%C3%89dition_Garnier%2C_1904",
