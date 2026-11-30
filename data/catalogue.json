@@ -2420,36 +2420,604 @@
       "id": "le-commentaire",
       "title": "Le commentaire",
       "category": "Méthodes",
-      "group": "Écrit et oral",
-      "status": "preview"
+      "group": "Écrit",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Construire une interprétation organisée et justifiée.",
+      "summary": "Le commentaire propose une lecture organisée du texte. Observer, interpréter les procédés, construire une problématique et un plan, puis rédiger en associant idée, citation, analyse et effet.",
+      "example": "Une répétition peut traduire l’obsession d’un personnage : citer les mots répétés et expliquer leur effet.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir la fiche méthodologique",
+          "url": "https://missionbacfrancais.fr/lexplication-de-texte/"
+        },
+        {
+          "id": "exercices",
+          "title": "S’entraîner à partir des ressources",
+          "url": "https://missionbacfrancais.fr/atelier-commentaire-hernani/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les étapes de la méthode et les appliquer"
+        }
+      ],
+      "questions": [
+        {
+          "id": "le-commentaire-1",
+          "prompt": "Que faire avant de construire le plan ?",
+          "answer": "Observer le texte et dégager ses enjeux",
+          "distractors": [
+            "Choisir trois axes universels",
+            "Rédiger la conclusion",
+            "Chercher uniquement les figures"
+          ],
+          "explanation": "Le plan doit naître de l’analyse du texte."
+        },
+        {
+          "id": "le-commentaire-2",
+          "prompt": "Quel paragraphe est le plus pertinent ?",
+          "answer": "Une idée justifiée par une citation analysée",
+          "distractors": [
+            "Une succession de citations sans analyse",
+            "Un résumé de l’intrigue",
+            "Une liste de procédés"
+          ],
+          "explanation": "L’analyse relie les indices textuels à une interprétation."
+        },
+        {
+          "id": "le-commentaire-3",
+          "prompt": "Que doit faire la problématique ?",
+          "answer": "Interroger un enjeu propre au texte",
+          "distractors": [
+            "Répéter le titre",
+            "Énumérer les procédés",
+            "Donner la biographie de l’auteur"
+          ],
+          "explanation": "Elle guide la démonstration."
+        },
+        {
+          "id": "le-commentaire-4",
+          "prompt": "Pourquoi éviter la paraphrase ?",
+          "answer": "Elle reformule sans interpréter",
+          "distractors": [
+            "Elle cite trop précisément",
+            "Elle explique les effets",
+            "Elle construit une argumentation"
+          ],
+          "explanation": "Le commentaire doit dépasser le résumé."
+        },
+        {
+          "id": "le-commentaire-5",
+          "prompt": "Comment organiser les axes ?",
+          "answer": "Selon des enjeux interprétatifs cohérents",
+          "distractors": [
+            "Selon la longueur des phrases",
+            "Selon l’ordre alphabétique des procédés",
+            "Selon les seules lignes du texte"
+          ],
+          "explanation": "Le commentaire est organisé par idées."
+        },
+        {
+          "id": "le-commentaire-6",
+          "prompt": "À quoi sert une transition ?",
+          "answer": "Relier les étapes du raisonnement",
+          "distractors": [
+            "Ajouter une citation au hasard",
+            "Répéter l’introduction",
+            "Annoncer la note attendue"
+          ],
+          "explanation": "Elle explicite la progression."
+        },
+        {
+          "id": "le-commentaire-7",
+          "prompt": "Que fait la conclusion ?",
+          "answer": "Répond à la problématique par un bilan",
+          "distractors": [
+            "Introduit un nouvel axe",
+            "Recopie le texte",
+            "Présente tous les procédés oubliés"
+          ],
+          "explanation": "Elle synthétise la démonstration."
+        },
+        {
+          "id": "le-commentaire-8",
+          "prompt": "Identifier une métaphore suffit-il ?",
+          "answer": "Non, il faut expliquer son sens et son effet",
+          "distractors": [
+            "Oui, si elle est longue",
+            "Oui, si elle est citée",
+            "Non, il faut seulement la définir"
+          ],
+          "explanation": "Le procédé doit servir l’interprétation."
+        }
+      ]
     },
     {
       "id": "la-dissertation",
       "title": "La dissertation",
       "category": "Méthodes",
-      "group": "Écrit et oral",
-      "status": "preview"
+      "group": "Écrit",
+      "status": "ready",
+      "levels": [
+        "Première générale"
+      ],
+      "objective": "Analyser le sujet et défendre une réponse nuancée à partir de l’œuvre.",
+      "summary": "La dissertation répond précisément à un sujet portant sur une œuvre et son parcours. Analyser les mots clés, dégager les enjeux, construire un plan argumenté et mobiliser des exemples précis expliqués.",
+      "example": "Pour un sujet sur l’émancipation chez Rimbaud, distinguer liberté vécue, révolte et renouvellement poétique.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir la fiche méthodologique",
+          "url": "https://missionbacfrancais.fr/methode-dissertation-bac-francais/"
+        },
+        {
+          "id": "exercices",
+          "title": "S’entraîner à partir des ressources",
+          "url": "https://missionbacfrancais.fr/automatismes-de-la-dissertation/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les étapes de la méthode et les appliquer"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-dissertation-1",
+          "prompt": "Première étape devant un sujet ?",
+          "answer": "Analyser les mots clés et leurs relations",
+          "distractors": [
+            "Réciter le cours",
+            "Choisir un plan avant de lire",
+            "Rédiger une ouverture"
+          ],
+          "explanation": "L’analyse prévient le hors-sujet."
+        },
+        {
+          "id": "la-dissertation-2",
+          "prompt": "Un sujet sur la révolte impose-t-il de raconter toute l’œuvre ?",
+          "answer": "Non, sélectionner les exemples pertinents",
+          "distractors": [
+            "Oui, dans l’ordre",
+            "Oui, sans citations",
+            "Non, éviter toute référence"
+          ],
+          "explanation": "Les exemples doivent répondre au sujet."
+        },
+        {
+          "id": "la-dissertation-3",
+          "prompt": "Que faire d’une citation du sujet ?",
+          "answer": "En examiner le sens et les implications",
+          "distractors": [
+            "La considérer comme toujours vraie",
+            "L’ignorer après l’introduction",
+            "La remplacer par une citation connue"
+          ],
+          "explanation": "La formulation détermine les enjeux."
+        },
+        {
+          "id": "la-dissertation-4",
+          "prompt": "Un plan dialectique est-il toujours obligatoire ?",
+          "answer": "Non, le plan dépend du sujet",
+          "distractors": [
+            "Oui, même pour une question ouverte",
+            "Oui, avec trois parties identiques",
+            "Non, aucun plan n’est nécessaire"
+          ],
+          "explanation": "Le plan doit répondre à la question."
+        },
+        {
+          "id": "la-dissertation-5",
+          "prompt": "Comment exploiter un exemple ?",
+          "answer": "Le situer et expliquer son lien avec l’argument",
+          "distractors": [
+            "Le nommer seulement",
+            "Le raconter intégralement",
+            "Le placer sans rapport"
+          ],
+          "explanation": "L’exemple étaye le raisonnement."
+        },
+        {
+          "id": "la-dissertation-6",
+          "prompt": "Quel est le rôle du parcours associé ?",
+          "answer": "Éclairer les enjeux de l’œuvre selon le sujet",
+          "distractors": [
+            "Remplacer l’étude de l’œuvre",
+            "Imposer des exemples hors sujet",
+            "Fournir uniquement une accroche"
+          ],
+          "explanation": "L’œuvre reste centrale."
+        },
+        {
+          "id": "la-dissertation-7",
+          "prompt": "Que doit annoncer le plan ?",
+          "answer": "Les étapes de la réponse",
+          "distractors": [
+            "Les titres des chapitres",
+            "La biographie complète",
+            "Les citations à mémoriser"
+          ],
+          "explanation": "Il rend visible la progression argumentative."
+        },
+        {
+          "id": "la-dissertation-8",
+          "prompt": "Comment conclure ?",
+          "answer": "Apporter une réponse synthétique et nuancée",
+          "distractors": [
+            "Poser une nouvelle problématique sans réponse",
+            "Ajouter une partie",
+            "Répéter mot pour mot le sujet"
+          ],
+          "explanation": "La conclusion répond au problème posé."
+        }
+      ]
     },
     {
       "id": "l-explication-lineaire",
       "title": "L’explication linéaire",
       "category": "Méthodes",
-      "group": "Écrit et oral",
-      "status": "preview"
+      "group": "Oral",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Expliquer le texte en suivant sa progression.",
+      "summary": "Présenter le texte, formuler un projet de lecture, délimiter les mouvements, analyser dans l’ordre du passage en reliant citations, procédés et effets. Conclure par un bilan répondant au projet de lecture.",
+      "example": "À la fin d’un mouvement, formuler une phrase de bilan avant de passer au suivant.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir la fiche méthodologique",
+          "url": "https://missionbacfrancais.fr/analyse-lineaire/"
+        },
+        {
+          "id": "exercices",
+          "title": "S’entraîner à partir des ressources",
+          "url": "https://missionbacfrancais.fr/analyser-un-texte-litteraire-pas-a-pas/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les étapes de la méthode et les appliquer"
+        }
+      ],
+      "questions": [
+        {
+          "id": "l-explication-lineaire-1",
+          "prompt": "Que désigne un mouvement ?",
+          "answer": "Une étape significative de la progression du texte",
+          "distractors": [
+            "Une ligne choisie au hasard",
+            "Une figure de style",
+            "Un axe thématique indépendant de l’ordre"
+          ],
+          "explanation": "Les mouvements correspondent aux évolutions du passage."
+        },
+        {
+          "id": "l-explication-lineaire-2",
+          "prompt": "Quel ordre suivre ?",
+          "answer": "L’ordre du texte",
+          "distractors": [
+            "L’ordre des figures connues",
+            "L’ordre alphabétique",
+            "Un plan thématique sans lien avec le texte"
+          ],
+          "explanation": "L’explication est linéaire."
+        },
+        {
+          "id": "l-explication-lineaire-3",
+          "prompt": "À quoi sert le projet de lecture ?",
+          "answer": "Orienter l’interprétation",
+          "distractors": [
+            "Remplacer l’analyse",
+            "Résumer la vie de l’auteur",
+            "Donner le nombre de lignes"
+          ],
+          "explanation": "Il donne un fil directeur."
+        },
+        {
+          "id": "l-explication-lineaire-4",
+          "prompt": "Que faire après avoir cité un mot ?",
+          "answer": "Analyser sa valeur dans le contexte",
+          "distractors": [
+            "Passer immédiatement au suivant",
+            "Le traduire systématiquement",
+            "Réciter une définition sans lien"
+          ],
+          "explanation": "L’analyse explique l’effet produit."
+        },
+        {
+          "id": "l-explication-lineaire-5",
+          "prompt": "Faut-il commenter chaque mot ?",
+          "answer": "Non, sélectionner les indices significatifs",
+          "distractors": [
+            "Oui, sans exception",
+            "Oui, même les mots sans enjeu",
+            "Non, ne citer aucun mot"
+          ],
+          "explanation": "Il faut hiérarchiser les observations."
+        },
+        {
+          "id": "l-explication-lineaire-6",
+          "prompt": "Comment passer au mouvement suivant ?",
+          "answer": "Faire un bref bilan et signaler l’évolution",
+          "distractors": [
+            "Recommencer l’introduction",
+            "Changer de texte",
+            "Ignorer la transition"
+          ],
+          "explanation": "Le bilan montre la progression."
+        },
+        {
+          "id": "l-explication-lineaire-7",
+          "prompt": "Si la conclusion n’a pas été rédigée au brouillon ?",
+          "answer": "Répondre oralement au projet de lecture",
+          "distractors": [
+            "Ne pas conclure",
+            "Inventer une citation",
+            "Recommencer l’analyse"
+          ],
+          "explanation": "Il faut conclure même brièvement."
+        },
+        {
+          "id": "l-explication-lineaire-8",
+          "prompt": "Que noter pendant la préparation ?",
+          "answer": "Des repères de mouvements et des analyses ciblées",
+          "distractors": [
+            "Tout le texte recopié",
+            "Uniquement le titre",
+            "Une dissertation entière"
+          ],
+          "explanation": "Des notes structurées facilitent l’oral."
+        }
+      ]
     },
     {
       "id": "la-lecture-a-voix-haute",
       "title": "La lecture à voix haute",
       "category": "Méthodes",
-      "group": "Écrit et oral",
-      "status": "preview"
+      "group": "Oral",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Lire de manière intelligible et expressive.",
+      "summary": "Respecter la syntaxe, la ponctuation, les groupes de sens, les liaisons pertinentes et le rythme. Adapter débit, pauses et intonation au sens, sans surjouer.",
+      "example": "Dans un vers avec enjambement, ne pas imposer une pause qui brise le groupe syntaxique.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir la fiche méthodologique",
+          "url": "https://missionbacfrancais.fr/lire-a-haute-voix/"
+        },
+        {
+          "id": "exercices",
+          "title": "Reprendre les exemples et appliquer la méthode",
+          "url": "https://missionbacfrancais.fr/lire-a-haute-voix/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les étapes de la méthode et les appliquer"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-lecture-a-voix-haute-1",
+          "prompt": "Que privilégier ?",
+          "answer": "Le sens et les groupes syntaxiques",
+          "distractors": [
+            "Une pause après chaque mot",
+            "La vitesse maximale",
+            "Une voix monotone"
+          ],
+          "explanation": "Les groupes de sens rendent la lecture intelligible."
+        },
+        {
+          "id": "la-lecture-a-voix-haute-2",
+          "prompt": "Une virgule impose-t-elle toujours une longue pause ?",
+          "answer": "Non, adapter la pause à la syntaxe",
+          "distractors": [
+            "Oui, toujours",
+            "Non, ignorer toute ponctuation",
+            "Oui, autant qu’un point"
+          ],
+          "explanation": "La ponctuation guide sans mécaniser."
+        },
+        {
+          "id": "la-lecture-a-voix-haute-3",
+          "prompt": "Comment lire un enjambement ?",
+          "answer": "Respecter la continuité syntaxique",
+          "distractors": [
+            "S’arrêter systématiquement au vers",
+            "Omettre le vers suivant",
+            "Accélérer sans raison"
+          ],
+          "explanation": "Le sens peut se prolonger au-delà du vers."
+        },
+        {
+          "id": "la-lecture-a-voix-haute-4",
+          "prompt": "Pourquoi préparer les mots difficiles ?",
+          "answer": "Éviter les hésitations qui gênent la compréhension",
+          "distractors": [
+            "Modifier le texte",
+            "Les supprimer",
+            "Les remplacer"
+          ],
+          "explanation": "La préparation améliore la fluidité."
+        },
+        {
+          "id": "la-lecture-a-voix-haute-5",
+          "prompt": "Quel débit adopter ?",
+          "answer": "Un débit adapté au sens et audible",
+          "distractors": [
+            "Le plus rapide possible",
+            "Toujours très lent",
+            "Variable au hasard"
+          ],
+          "explanation": "La clarté prime."
+        },
+        {
+          "id": "la-lecture-a-voix-haute-6",
+          "prompt": "Comment exprimer une émotion ?",
+          "answer": "Adapter l’intonation sans surjouer",
+          "distractors": [
+            "Crier systématiquement",
+            "Rire à chaque phrase",
+            "Ignorer le sens"
+          ],
+          "explanation": "L’expressivité repose sur l’interprétation."
+        },
+        {
+          "id": "la-lecture-a-voix-haute-7",
+          "prompt": "Que faire après une erreur de lecture ?",
+          "answer": "Se reprendre calmement et poursuivre",
+          "distractors": [
+            "Abandonner",
+            "Recommencer tout le texte",
+            "Inventer la suite"
+          ],
+          "explanation": "Une correction brève préserve la fluidité."
+        },
+        {
+          "id": "la-lecture-a-voix-haute-8",
+          "prompt": "Comment s’entraîner ?",
+          "answer": "Lire à voix haute et écouter son enregistrement",
+          "distractors": [
+            "Lire uniquement en silence",
+            "Mémoriser sans lire",
+            "Éviter les passages difficiles"
+          ],
+          "explanation": "L’écoute aide à repérer les difficultés."
+        }
+      ]
     },
     {
       "id": "la-presentation-de-l-uvre",
       "title": "La présentation de l’œuvre",
       "category": "Méthodes",
-      "group": "Écrit et oral",
-      "status": "preview"
+      "group": "Oral",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Justifier personnellement son choix et dialoguer avec l’examinateur.",
+      "summary": "Présenter brièvement l’œuvre choisie et expliquer les raisons personnelles du choix à l’aide de passages précis. Préparer l’entretien en réfléchissant aux personnages, thèmes, écriture et réception personnelle.",
+      "example": "Au lieu de dire « j’ai aimé », expliquer quel passage a marqué et pourquoi.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir la fiche méthodologique",
+          "url": "https://missionbacfrancais.fr/presenter-son-oeuvre-preferee-oral/"
+        },
+        {
+          "id": "exercices",
+          "title": "S’entraîner à partir des ressources",
+          "url": "https://missionbacfrancais.fr/les-oeuvres-en-1ere/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les étapes de la méthode et les appliquer"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-presentation-de-l-uvre-1",
+          "prompt": "Quel est le cœur de la présentation ?",
+          "answer": "Justifier personnellement le choix",
+          "distractors": [
+            "Raconter toute l’intrigue",
+            "Réciter la biographie",
+            "Énumérer les chapitres"
+          ],
+          "explanation": "L’examinateur attend une appropriation personnelle."
+        },
+        {
+          "id": "la-presentation-de-l-uvre-2",
+          "prompt": "Comment justifier une préférence ?",
+          "answer": "S’appuyer sur un passage précis et expliquer son effet",
+          "distractors": [
+            "Dire seulement que le livre est bien",
+            "Citer un avis trouvé en ligne",
+            "Répéter le résumé"
+          ],
+          "explanation": "Un exemple concret rend le jugement crédible."
+        },
+        {
+          "id": "la-presentation-de-l-uvre-3",
+          "prompt": "Peut-on exprimer une réserve ?",
+          "answer": "Oui, si elle est argumentée",
+          "distractors": [
+            "Non, il faut tout aimer",
+            "Non, sauf si l’auteur est inconnu",
+            "Oui, sans justification"
+          ],
+          "explanation": "Une lecture personnelle peut être nuancée."
+        },
+        {
+          "id": "la-presentation-de-l-uvre-4",
+          "prompt": "Comment préparer l’entretien ?",
+          "answer": "Réfléchir à plusieurs aspects de l’œuvre",
+          "distractors": [
+            "Apprendre une réponse unique",
+            "Éviter les passages difficiles",
+            "Mémoriser uniquement les dates"
+          ],
+          "explanation": "L’entretien demande de réagir aux questions."
+        },
+        {
+          "id": "la-presentation-de-l-uvre-5",
+          "prompt": "Que faire si une question surprend ?",
+          "answer": "Réfléchir et proposer une réponse argumentée",
+          "distractors": [
+            "Inventer un fait",
+            "Réciter une autre réponse",
+            "Refuser de répondre"
+          ],
+          "explanation": "Le dialogue valorise la réflexion."
+        },
+        {
+          "id": "la-presentation-de-l-uvre-6",
+          "prompt": "Pourquoi éviter un résumé trop long ?",
+          "answer": "Il laisse peu de place à la justification",
+          "distractors": [
+            "Il est toujours interdit",
+            "Il empêche de nommer l’auteur",
+            "Il remplace les questions"
+          ],
+          "explanation": "La présentation doit mettre en avant le choix."
+        },
+        {
+          "id": "la-presentation-de-l-uvre-7",
+          "prompt": "Une citation est-elle utile ?",
+          "answer": "Oui, si elle éclaire un jugement",
+          "distractors": [
+            "Oui, même sans lien",
+            "Non, jamais",
+            "Seulement si elle est très longue"
+          ],
+          "explanation": "La précision sert l’argument."
+        },
+        {
+          "id": "la-presentation-de-l-uvre-8",
+          "prompt": "Comment parler à l’examinateur ?",
+          "answer": "Avec clarté et en restant disponible au dialogue",
+          "distractors": [
+            "En récitant sans écouter",
+            "En lisant tout son brouillon",
+            "En répondant uniquement oui ou non"
+          ],
+          "explanation": "L’entretien est un échange."
+        }
+      ]
     },
     {
       "id": "l-humanisme",
@@ -2541,6 +3109,365 @@
       "category": "Œuvres au programme",
       "group": "Œuvres",
       "status": "preview"
+    },
+    {
+      "id": "la-question-de-grammaire",
+      "title": "La question de grammaire",
+      "category": "Méthodes",
+      "group": "Oral",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Construire une réponse grammaticale précise et justifiée.",
+      "summary": "Définir la notion, repérer les éléments concernés, les nommer, analyser leur fonction ou leur portée selon la question et justifier par des manipulations pertinentes.",
+      "example": "« Le livre que je lis » : que est COD de lis, car je lis le livre.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir la fiche méthodologique",
+          "url": "https://missionbacfrancais.fr/methode-question-grammaire-oral/"
+        },
+        {
+          "id": "exercices",
+          "title": "S’entraîner à partir des ressources",
+          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les étapes de la méthode et les appliquer"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-question-de-grammaire-1",
+          "prompt": "Première étape de la réponse ?",
+          "answer": "Identifier et définir la notion demandée",
+          "distractors": [
+            "Raconter le texte",
+            "Analyser toutes les figures",
+            "Donner une réponse sans lire"
+          ],
+          "explanation": "La définition cadre l’analyse."
+        },
+        {
+          "id": "la-question-de-grammaire-2",
+          "prompt": "Comment justifier que est COD dans « le livre que je lis » ?",
+          "answer": "Je lis le livre",
+          "distractors": [
+            "Le livre lit",
+            "Je parle du livre",
+            "Que est toujours COD"
+          ],
+          "explanation": "La reconstruction montre la fonction."
+        },
+        {
+          "id": "la-question-de-grammaire-3",
+          "prompt": "Comment justifier ne… que ?",
+          "answer": "Remplacer par seulement",
+          "distractors": [
+            "Supprimer le sujet",
+            "Mettre au passif",
+            "Changer le temps"
+          ],
+          "explanation": "Seulement révèle la restriction."
+        },
+        {
+          "id": "la-question-de-grammaire-4",
+          "prompt": "Que faut-il distinguer dans une relative ?",
+          "answer": "Fonction du pronom et fonction de la proposition",
+          "distractors": [
+            "Auteur et narrateur",
+            "Temps et rythme du récit",
+            "Sujet et titre"
+          ],
+          "explanation": "Les deux fonctions ne se confondent pas."
+        },
+        {
+          "id": "la-question-de-grammaire-5",
+          "prompt": "Comment analyser une circonstancielle ?",
+          "answer": "Préciser circonstance, fonction et mode",
+          "distractors": [
+            "Nommer uniquement la conjonction",
+            "Compter les syllabes",
+            "Donner seulement le sujet"
+          ],
+          "explanation": "L’analyse doit être complète et ciblée."
+        },
+        {
+          "id": "la-question-de-grammaire-6",
+          "prompt": "Une manipulation suffit-elle toujours ?",
+          "answer": "Non, elle doit être interprétée et adaptée",
+          "distractors": [
+            "Oui, quelle qu’elle soit",
+            "Oui, même si elle change le sens",
+            "Non, les manipulations sont inutiles"
+          ],
+          "explanation": "Un test constitue un indice, pas une preuve mécanique."
+        },
+        {
+          "id": "la-question-de-grammaire-7",
+          "prompt": "Comment distinguer interrogation totale et partielle ?",
+          "answer": "Vérifier si la réponse attendue est oui/non ou un élément précis",
+          "distractors": [
+            "Compter les mots",
+            "Regarder uniquement la ponctuation",
+            "Chercher une négation"
+          ],
+          "explanation": "La distinction concerne la portée."
+        },
+        {
+          "id": "la-question-de-grammaire-8",
+          "prompt": "Que faire si la question porte sur une phrase précise ?",
+          "answer": "Analyser cette phrase et citer ses éléments",
+          "distractors": [
+            "Réciter tout le cours sans application",
+            "Analyser un autre extrait",
+            "Commenter uniquement le style"
+          ],
+          "explanation": "La réponse doit s’appuyer sur le support."
+        }
+      ]
+    },
+    {
+      "id": "l-essai",
+      "title": "L’essai",
+      "category": "Méthodes",
+      "group": "Écrit",
+      "status": "ready",
+      "levels": [
+        "Première technologique"
+      ],
+      "objective": "Développer une réflexion personnelle argumentée.",
+      "summary": "L’essai de la voie technologique répond à une question en lien avec l’œuvre et le parcours. Construire une réflexion organisée, mobiliser des arguments et exemples pertinents issus notamment de l’œuvre, du texte de contraction et de la culture personnelle.",
+      "example": "Pour réfléchir au rôle du rire, distinguer divertir, dénoncer et faire réfléchir selon le sujet.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir la fiche méthodologique",
+          "url": "https://missionbacfrancais.fr/methode-essai-bac-francais/"
+        },
+        {
+          "id": "exercices",
+          "title": "S’entraîner à partir des ressources",
+          "url": "https://missionbacfrancais.fr/la-litterature-d-idees/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les étapes de la méthode et les appliquer"
+        }
+      ],
+      "questions": [
+        {
+          "id": "l-essai-1",
+          "prompt": "Quel est le but de l’essai ?",
+          "answer": "Répondre à une question par une réflexion argumentée",
+          "distractors": [
+            "Résumer uniquement le texte de contraction",
+            "Analyser chaque ligne",
+            "Raconter sa journée"
+          ],
+          "explanation": "L’essai développe une réponse personnelle justifiée."
+        },
+        {
+          "id": "l-essai-2",
+          "prompt": "Comment choisir les exemples ?",
+          "answer": "Selon leur pertinence pour le sujet",
+          "distractors": [
+            "Selon leur longueur",
+            "Au hasard",
+            "Uniquement dans sa vie personnelle"
+          ],
+          "explanation": "Les exemples soutiennent les arguments."
+        },
+        {
+          "id": "l-essai-3",
+          "prompt": "Faut-il utiliser l’œuvre étudiée ?",
+          "answer": "Oui, elle constitue une ressource importante",
+          "distractors": [
+            "Non, elle est hors sujet",
+            "Seulement son titre",
+            "Uniquement sa biographie"
+          ],
+          "explanation": "L’œuvre et le parcours nourrissent la réflexion."
+        },
+        {
+          "id": "l-essai-4",
+          "prompt": "Que faire d’un argument ?",
+          "answer": "Le développer et l’illustrer",
+          "distractors": [
+            "Le laisser sous forme de mot",
+            "Le répéter trois fois",
+            "Le remplacer par une citation seule"
+          ],
+          "explanation": "Il faut expliquer le raisonnement."
+        },
+        {
+          "id": "l-essai-5",
+          "prompt": "Le plan doit-il répondre au sujet ?",
+          "answer": "Oui, chaque partie contribue à la réponse",
+          "distractors": [
+            "Non, il suffit de trois parties",
+            "Non, suivre le texte de contraction",
+            "Oui, mais sans arguments"
+          ],
+          "explanation": "La cohérence prime."
+        },
+        {
+          "id": "l-essai-6",
+          "prompt": "Peut-on nuancer une position ?",
+          "answer": "Oui, en examinant ses limites",
+          "distractors": [
+            "Non, jamais",
+            "Oui, sans justification",
+            "Non, il faut une réponse absolue"
+          ],
+          "explanation": "La nuance enrichit la réflexion."
+        },
+        {
+          "id": "l-essai-7",
+          "prompt": "Quel défaut éviter ?",
+          "answer": "Une succession d’exemples sans raisonnement",
+          "distractors": [
+            "Des arguments expliqués",
+            "Des transitions utiles",
+            "Une conclusion synthétique"
+          ],
+          "explanation": "Les exemples ne remplacent pas la démonstration."
+        },
+        {
+          "id": "l-essai-8",
+          "prompt": "Que fait la conclusion ?",
+          "answer": "Répond à la question après le raisonnement",
+          "distractors": [
+            "Introduit un sujet différent",
+            "Recopie le texte initial",
+            "Ajoute une liste d’exemples"
+          ],
+          "explanation": "Elle rassemble les acquis."
+        }
+      ]
+    },
+    {
+      "id": "la-contraction-de-texte",
+      "title": "La contraction de texte",
+      "category": "Méthodes",
+      "group": "Écrit",
+      "status": "ready",
+      "levels": [
+        "Première technologique"
+      ],
+      "objective": "Reformuler fidèlement un texte argumentatif dans la longueur imposée.",
+      "summary": "Respecter la thèse, les étapes du raisonnement, l’énonciation et les proportions du texte. Reformuler sans commentaire personnel, respecter le nombre de mots et la tolérance indiqués, puis indiquer le décompte.",
+      "example": "Pour 200 mots demandés avec une tolérance de 10 %, la longueur autorisée est de 180 à 220 mots.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir la fiche méthodologique",
+          "url": "https://missionbacfrancais.fr/methode-contraction-de-texte/"
+        },
+        {
+          "id": "exercices",
+          "title": "Reprendre les exemples et appliquer la méthode",
+          "url": "https://missionbacfrancais.fr/methode-contraction-de-texte/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les étapes de la méthode et les appliquer"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-contraction-de-texte-1",
+          "prompt": "Que conserver en priorité ?",
+          "answer": "La thèse et les étapes essentielles du raisonnement",
+          "distractors": [
+            "Tous les exemples secondaires",
+            "Toutes les citations",
+            "Les phrases les plus longues"
+          ],
+          "explanation": "La contraction restitue la logique du texte."
+        },
+        {
+          "id": "la-contraction-de-texte-2",
+          "prompt": "Peut-on ajouter son opinion ?",
+          "answer": "Non",
+          "distractors": [
+            "Oui, en conclusion",
+            "Oui, si elle est pertinente",
+            "Oui, en note"
+          ],
+          "explanation": "La contraction reste fidèle au texte."
+        },
+        {
+          "id": "la-contraction-de-texte-3",
+          "prompt": "Comment traiter l’énonciation ?",
+          "answer": "Conserver le système énonciatif du texte",
+          "distractors": [
+            "Écrire toujours l’auteur dit que",
+            "Transformer tout en dialogue",
+            "Passer systématiquement au je"
+          ],
+          "explanation": "Il faut restituer la voix du texte."
+        },
+        {
+          "id": "la-contraction-de-texte-4",
+          "prompt": "200 mots avec 10 % de tolérance : minimum ?",
+          "answer": "180",
+          "distractors": [
+            "190",
+            "170",
+            "200"
+          ],
+          "explanation": "10 % de 200 vaut 20."
+        },
+        {
+          "id": "la-contraction-de-texte-5",
+          "prompt": "200 mots avec 10 % de tolérance : maximum ?",
+          "answer": "220",
+          "distractors": [
+            "210",
+            "230",
+            "200"
+          ],
+          "explanation": "200 + 20 = 220."
+        },
+        {
+          "id": "la-contraction-de-texte-6",
+          "prompt": "Comment reformuler ?",
+          "answer": "Exprimer les idées avec ses propres mots sans les déformer",
+          "distractors": [
+            "Copier les phrases en supprimant des mots",
+            "Changer la thèse",
+            "Ajouter des exemples"
+          ],
+          "explanation": "La reformulation doit rester fidèle."
+        },
+        {
+          "id": "la-contraction-de-texte-7",
+          "prompt": "Que faire d’un exemple secondaire ?",
+          "answer": "Le supprimer ou le condenser selon sa fonction",
+          "distractors": [
+            "Le conserver toujours intégralement",
+            "Le remplacer par un exemple personnel",
+            "Le développer"
+          ],
+          "explanation": "La sélection dépend de son rôle argumentatif."
+        },
+        {
+          "id": "la-contraction-de-texte-8",
+          "prompt": "Que vérifier à la fin ?",
+          "answer": "Fidélité, cohérence et nombre de mots",
+          "distractors": [
+            "Uniquement l’orthographe",
+            "Uniquement le titre",
+            "La présence d’une opinion personnelle"
+          ],
+          "explanation": "La relecture contrôle le fond et les contraintes."
+        }
+      ]
     }
   ]
 }
