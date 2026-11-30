@@ -5,7 +5,7 @@ const el=(tag,text,parent)=>{const n=document.createElement(tag);if(text)n.textC
 try{
 const r=await fetch("./data/catalogue.json");if(!r.ok)throw Error("Catalogue indisponible");
 const data=await r.json();if(data.schemaVersion!==1||!Array.isArray(data.modules))throw Error("Catalogue incompatible");
-const modules=data.modules, selected=new Set();let category="Toutes", query=""; const completed=new Set(); const assessments=new Map();
+const modules=data.modules, selected=new Set();let category="Toutes", query="", level="Tous les niveaux"; const completed=new Set(); const assessments=new Map();
 const storageKey="mission-bac-francais-revisions-v1";
 let storageOK=true, restoredPlan=false, planOpen=false, planTitle="", protectBackup=false;
 function snapshot(){return {version:1,selected:[...selected],completed:[...completed],assessments:[...assessments],planOpen,planTitle}}
@@ -30,7 +30,7 @@ function applyBackup(valid){selected.clear();completed.clear();assessments.clear
 try{const raw=localStorage.getItem(storageKey);if(raw){applyBackup(validateBackup(JSON.parse(raw)));restoredPlan=planOpen}}catch(e){storageOK=false;protectBackup=true;console.warn(e)}
 function save(){document.getElementById("revision-report")?.remove();if(protectBackup){saveStatus.textContent="Ancienne sauvegarde illisible : elle est conservée. Exporte tes nouvelles révisions ou réinitialise pour réactiver la sauvegarde.";return}try{localStorage.setItem(storageKey,JSON.stringify(snapshot()));storageOK=true}catch(e){storageOK=false}saveStatus.textContent=storageOK?"Progression sauvegardée sur cet appareil.":"Sauvegarde locale indisponible : télécharge ta progression.";}
 app.replaceChildren();
-const notice=el("p","Prototype : crée ton parcours et suis tes étapes. Les ressources et tests seront ajoutés progressivement.",app);notice.className="notice";
+const notice=el("p","Crée ton parcours, révise les notions et vérifie tes connaissances.",app);notice.className="notice";
 const saveStatus=el("p",storageOK?"Sauvegarde automatique sur cet appareil.":"Sauvegarde locale indisponible.",app);saveStatus.setAttribute("role","status");
 const controls=el("div","",app);controls.className="tabs";const resume=el("button","Reprendre mes révisions",controls);resume.disabled=!selected.size;resume.onclick=()=>renderPlan();const reset=el("button","Réinitialiser mes révisions",controls);reset.onclick=()=>{if(!confirm("Effacer les sélections, activités et résultats enregistrés sur cet appareil ?"))return;protectBackup=false;selected.clear();completed.clear();assessments.clear();planTitle="";planOpen=false;renderResults();renderSummary();save()};
 const transferStatus=el("p","",app);transferStatus.setAttribute("role","status");
@@ -53,6 +53,7 @@ copy.onclick=async()=>{try{await navigator.clipboard.writeText(output.value);tea
 function receiveTeacherLink(){const params=new URLSearchParams(location.search);if(!params.has("parcours"))return false;const ids=[...new Set((params.get("parcours")||"").split(",").filter(Boolean))];if(!ids.length||ids.some(id=>!modules.some(m=>m.id===id))){teacherStatus.textContent="Ce lien de parcours est invalide ou incompatible.";teacherPanel.hidden=false;return false}const title=(params.get("titre")||"Parcours de révision").slice(0,120);const same=ids.length===selected.size&&ids.every(id=>selected.has(id));if(!same&&selected.size&&!confirm("Ouvrir le parcours « "+title+" » ? Ta sélection changera, mais tes activités et résultats enregistrés seront conservés."))return false;selected.clear();for(const id of ids)selected.add(id);planTitle=title;try{const clean=new URL(location.href);clean.searchParams.delete("parcours");clean.searchParams.delete("titre");history.replaceState(null,"",clean.href)}catch(e){}return true}
 
 const searchLabel=el("label","Rechercher une notion",app);const search=el("input","",searchLabel);search.type="search";search.placeholder="Ex. sonnet, négation…";
+const levelLabel=el("label","Niveau scolaire",app);const levelSelect=el("select","",levelLabel);for(const name of ["Tous les niveaux","Seconde","Première générale","Première technologique"]){const option=el("option",name,levelSelect);option.value=name}levelSelect.onchange=()=>{level=levelSelect.value;renderResults()};el("p","Le filtre ne modifie pas les notions déjà sélectionnées.",app);
 const nav=el("div","",app);nav.className="tabs";const categories=["Toutes",...new Set(modules.map(m=>m.category))];
 const results=el("div","",app);const summary=el("section","",app);summary.className="selection";
 const normalize=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
@@ -92,7 +93,7 @@ const actions=el("div","",report);actions.className="no-print";const print=el("b
 for(const m of modules.filter(m=>selected.has(m.id))){
 const part=el("article","",report);part.className="report-part";el("h2",m.title,part);
 el("h3","À retenir",part);el("p",m.summary||"Fiche de connaissances en préparation.",part);
-if(m.example){el("h3","Exemple littéraire",part);el("p",m.example,part)}
+if(m.example){el("h3","Exemple d’application",part);el("p",m.example,part)}
 el("h3","Mon travail",part);const tasks=m.tasks||[{id:"cours",title:"Relire le cours"},{id:"exercices",title:"Faire les exercices"},{id:"synthese",title:"Reformuler les points essentiels"}];const count=tasks.filter(t=>completed.has(m.id+"|"+t.id)).length;el("p",count+" / "+tasks.length+" activités déclarées réalisées",part);
 const list=el("ul","",part);for(const t of tasks)el("li",(completed.has(m.id+"|"+t.id)?"Réalisée — ":"À faire — ")+t.title,list);
 el("h3","Mon évaluation",part);const state=assessments.get(m.id);
@@ -121,7 +122,7 @@ const reportButton=el("button","Créer ma fiche de révision imprimable",p);repo
 update();el("p","La progression indique les activités cochées, pas la maîtrise des connaissances. Elle est sauvegardée automatiquement dans ce navigateur lorsque le stockage local est disponible.",p);const back=el("button","Modifier ma sélection",p);back.onclick=()=>search.focus();p.scrollIntoView({block:"start"});
 }
 
-function renderResults(){results.replaceChildren();const visible=modules.filter(m=>(category==="Toutes"||m.category===category)&&normalize(m.title+" "+m.group).includes(normalize(query)));if(!visible.length)el("p","Aucune notion trouvée.",results);for(const group of new Set(visible.map(m=>m.category+" — "+m.group))){const field=el("fieldset","",results);el("legend",group,field);for(const m of visible.filter(m=>m.category+" — "+m.group===group)){const label=el("label","",field);label.className="choice";const c=el("input","",label);c.type="checkbox";c.checked=selected.has(m.id);el("span",m.title,label);c.onchange=()=>{if(c.checked)selected.add(m.id);else selected.delete(m.id);planTitle="";renderSummary()}}}}
+function renderResults(){results.replaceChildren();const visible=modules.filter(m=>(level==="Tous les niveaux"||m.levels?.includes(level))&&(category==="Toutes"||m.category===category)&&normalize(m.title+" "+m.group).includes(normalize(query)));if(!visible.length)el("p","Aucune notion trouvée.",results);for(const group of new Set(visible.map(m=>m.category+" — "+m.group))){const field=el("fieldset","",results);el("legend",group,field);for(const m of visible.filter(m=>m.category+" — "+m.group===group)){const label=el("label","",field);label.className="choice";const c=el("input","",label);c.type="checkbox";c.checked=selected.has(m.id);el("span",m.title,label);if(m.levels)el("small"," — "+m.levels.join(" / "),label);c.onchange=()=>{if(c.checked)selected.add(m.id);else selected.delete(m.id);planTitle="";renderSummary()}}}}
 function renderNav(){nav.replaceChildren();for(const name of categories){const b=el("button",name,nav);b.setAttribute("aria-pressed",String(name===category));b.onclick=()=>{category=name;renderNav();renderResults()}}}
 search.oninput=()=>{query=search.value;renderResults()};renderNav();renderResults();renderSummary();const incoming=receiveTeacherLink();if(incoming){renderResults();renderSummary();}if((incoming||restoredPlan)&&selected.size)renderPlan();
 }catch(e){app.textContent="Impossible de charger le catalogue. Recharge la page.";console.error(e)}
