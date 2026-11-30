@@ -839,9 +839,11 @@
             "Anaphore",
             "Gradation"
           ],
-          "explanation": "Les infinitifs manger et vivre se répètent dans l’ordre inverse : ABBA. Le chiasme oppose deux manières de considérer la place de la nourriture dans la vie. Référence : Molière, L’Avare, acte III, scène 1, réplique de Valère.",
+          "explanation": "Les infinitifs manger et vivre se répètent dans l’ordre inverse : ABBA. Le chiasme oppose deux manières de considérer la place de la nourriture dans la vie. Référence : Molière, L’Avare, acte III, scène II et suivantes (préparatifs du repas), édition Garnier, 1904 ; découpage variable selon les éditions.",
           "source": {
-            "reference": "Molière, L’Avare, acte III, scène 1, réplique de Valère."
+            "reference": "Molière, L’Avare, acte III, scène II et suivantes (préparatifs du repas), édition Garnier, 1904 ; découpage variable selon les éditions.",
+            "url": "https://fr.wikisource.org/wiki/L%E2%80%99Avare_%28Moli%C3%A8re%29/%C3%89dition_Garnier%2C_1904",
+            "verified": true
           }
         },
         {
@@ -1564,9 +1566,11 @@
             "Le plus fort punit une faute démontrée par le dialogue",
             "Le dialogue permet aux deux adversaires de parvenir à un accord"
           ],
-          "explanation": "Le loup a déjà décidé de dévorer l’agneau. Il cherche des excuses pour justifier son acte, même si l’agneau répond à ses accusations. Référence : Jean de La Fontaine, Fables, livre I, fable X, « Le Loup et l’Agneau ».",
+          "explanation": "L’agneau répond aux accusations du loup, mais celui-ci cherche sans cesse de nouveaux prétextes pour le dévorer. La Fontaine dénonce ainsi l’abus de pouvoir et la force qui l’emporte sur la justice. Référence : Jean de La Fontaine, Fables, livre I, fable X, édition Mame, 1897.",
           "source": {
-            "reference": "Jean de La Fontaine, Fables, livre I, fable X, « Le Loup et l’Agneau »."
+            "reference": "Jean de La Fontaine, Fables, livre I, fable X, édition Mame, 1897.",
+            "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_%28%C3%A9d._Mame_1897%29/Le_Loup_et_l%E2%80%99Agneau",
+            "verified": true
           }
         },
         {
@@ -5162,9 +5166,11 @@
             "Un quiproquo sur l’identité de son interlocuteur",
             "Une imitation qui tourne en ridicule son interlocuteur"
           ],
-          "explanation": "La demande est absurde : La Flèche ne possède que deux mains. Elle montre à quel point Harpagon a peur d’être volé. Référence : Molière, L’Avare, acte I, scène 3.",
+          "explanation": "La demande est absurde : La Flèche ne possède que deux mains. Elle montre à quel point Harpagon a peur d’être volé. Référence : Molière, L’Avare, acte I, scène III, édition Garnier, 1904.",
           "source": {
-            "reference": "Molière, L’Avare, acte I, scène 3."
+            "reference": "Molière, L’Avare, acte I, scène III, édition Garnier, 1904.",
+            "url": "https://fr.wikisource.org/wiki/L%E2%80%99Avare_%28Moli%C3%A8re%29/%C3%89dition_Garnier%2C_1904",
+            "verified": true
           }
         },
         {
@@ -5307,9 +5313,11 @@
             "Une joie amoureuse qui efface ses scrupules moraux",
             "Une honte liée uniquement au regard des autres"
           ],
-          "explanation": "Les réactions physiques de Phèdre montrent qu’elle ne contrôle pas sa passion interdite. Référence : Jean Racine, Phèdre, acte I, scène 3, v. 273.",
+          "explanation": "Les réactions physiques de Phèdre montrent qu’elle ne contrôle pas sa passion interdite. Référence : Jean Racine, Phèdre, acte I, scène III, édition Didot, 1854.",
           "source": {
-            "reference": "Jean Racine, Phèdre, acte I, scène 3, v. 273."
+            "reference": "Jean Racine, Phèdre, acte I, scène III, édition Didot, 1854.",
+            "url": "https://fr.wikisource.org/wiki/Ph%C3%A8dre_%28Racine%29%2C_Didot%2C_1854/Acte_I",
+            "verified": true
           }
         },
         {
