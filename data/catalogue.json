@@ -603,9 +603,9 @@
             "Elle traduit le désir de retrouver un lieu aimé",
             "Elle exprime l’impatience de voir arriver un bonheur futur"
           ],
-          "explanation": "Dans les paroles rapportées de la femme aimée, l’apostrophe et l’impératif expriment le désir impossible de suspendre le temps pour prolonger le bonheur amoureux. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
+          "explanation": "Dans les paroles rapportées de la femme aimée, l’apostrophe et l’impératif expriment le désir impossible de suspendre le temps pour prolonger le bonheur amoureux. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (Œuvres complètes, tome I, 1860, p. 157–159).",
           "source": {
-            "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
+            "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (Œuvres complètes, tome I, 1860, p. 157–159).",
             "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac",
             "verified": true
           }
@@ -937,10 +937,10 @@
             "Elle oppose les conditions de travail de deux groupes d’enfants",
             "Elle insiste sur la rapidité croissante des mouvements des enfants"
           ],
-          "explanation": "La répétition de même insiste sur la monotonie des gestes et du lieu. La métaphore de la prison dénonce l’absence de liberté des enfants. Référence : Victor Hugo, Les Contemplations, livre III, II, « Melancholia », passage sur le travail des enfants.",
+          "explanation": "La répétition de même insiste sur la monotonie des gestes et du lieu. La métaphore de la prison dénonce l’absence de liberté des enfants. Référence : Victor Hugo, Les Contemplations, livre III, II, « Melancholia », passage sur le travail des enfants, Nelson, 1911, p. 132–141.",
           "source": {
             "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Melancholia",
-            "reference": "Victor Hugo, Les Contemplations, livre III, II, « Melancholia », passage sur le travail des enfants.",
+            "reference": "Victor Hugo, Les Contemplations, livre III, II, « Melancholia », passage sur le travail des enfants, Nelson, 1911, p. 132–141.",
             "verified": true
           }
         },
@@ -5674,16 +5674,16 @@
         },
         {
           "id": "la-tonalite-elegiaque-2",
-          "prompt": "Dans Le Lac, « Ô temps, suspends ton vol ! » : quel désir le poète exprime-t-il ?",
+          "prompt": "Dans Le Lac, la femme aimée s’adresse au temps : « Ô temps, suspends ton vol ! » Quel désir exprime-t-elle ?",
           "answer": "Retenir un bonheur menacé par le temps",
           "distractors": [
             "Accélérer le temps",
             "Oublier les souvenirs d’une relation passée",
             "Accepter la disparition du bonheur"
           ],
-          "explanation": "Dans les paroles rapportées de la femme aimée, l’apostrophe et l’impératif expriment le désir impossible de suspendre le temps pour prolonger le bonheur amoureux. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
+          "explanation": "Dans les paroles rapportées de la femme aimée, l’apostrophe et l’impératif expriment le désir impossible de suspendre le temps pour prolonger le bonheur amoureux. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (Œuvres complètes, tome I, 1860, p. 157–159).",
           "source": {
-            "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
+            "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (Œuvres complètes, tome I, 1860, p. 157–159).",
             "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac",
             "verified": true
           }
@@ -5713,9 +5713,9 @@
             "Découvrir un paysage nouveau",
             "Célébrer la beauté du lac indépendamment des souvenirs"
           ],
-          "explanation": "En s’adressant au lac, le poète fait revivre le souvenir des moments heureux passés auprès de lui. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 5 (édition 1860).",
+          "explanation": "En s’adressant au lac, le poète fait revivre le souvenir des moments heureux passés auprès de lui. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 5 (Œuvres complètes, tome I, 1860, p. 157–159).",
           "source": {
-            "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 5 (édition 1860).",
+            "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 5 (Œuvres complètes, tome I, 1860, p. 157–159).",
             "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac",
             "verified": true
           }
@@ -5821,10 +5821,10 @@
             "Elle souligne la nostalgie des enfants pour leur bonheur passé",
             "Elle présente leur souffrance comme un destin inévitable"
           ],
-          "explanation": "L’adjectif doux souligne leur innocence ; la fièvre et l’amaigrissement montrent leur fragilité et suscitent la compassion. Référence : Victor Hugo, Les Contemplations, livre III, II, « Melancholia », passage sur le travail des enfants.",
+          "explanation": "L’adjectif doux souligne leur innocence ; la fièvre et l’amaigrissement montrent leur fragilité et suscitent la compassion. Référence : Victor Hugo, Les Contemplations, livre III, II, « Melancholia », passage sur le travail des enfants, Nelson, 1911, p. 132–141.",
           "source": {
             "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Melancholia",
-            "reference": "Victor Hugo, Les Contemplations, livre III, II, « Melancholia », passage sur le travail des enfants.",
+            "reference": "Victor Hugo, Les Contemplations, livre III, II, « Melancholia », passage sur le travail des enfants, Nelson, 1911, p. 132–141.",
             "verified": true
           }
         },
@@ -5951,10 +5951,10 @@
             "Elle réduit la bataille à un souvenir personnel",
             "Elle présente la bataille comme un événement sans importance"
           ],
-          "explanation": "La triple répétition du nom de Waterloo et les exclamations donnent une ampleur dramatique à l’évocation de la défaite. La tonalité épique se mêle ici au pathétique. Référence : Victor Hugo, Les Châtiments, livre V, XIII, L’Expiation, II, v. 1, Hetzel, 1880.",
+          "explanation": "La triple répétition du nom de Waterloo et les exclamations donnent une ampleur dramatique à l’évocation de la défaite. La tonalité épique se mêle ici au pathétique. Référence : Victor Hugo, Les Châtiments, livre V, XIII, L’Expiation, II, v. 1, Hetzel, 1880, fac-similé, vue 290.",
           "source": {
             "url": "https://fr.wikisource.org/wiki/Page%3AHugo_-_Les_Ch%C3%A2timents_%28Hetzel%2C_1880%29.djvu/290",
-            "reference": "Victor Hugo, Les Châtiments, livre V, XIII, L’Expiation, II, v. 1, Hetzel, 1880.",
+            "reference": "Victor Hugo, Les Châtiments, livre V, XIII, L’Expiation, II, v. 1, Hetzel, 1880, fac-similé, vue 290.",
             "verified": true
           }
         },
@@ -6745,9 +6745,9 @@
             "La description réaliste d’un paysage",
             "La gradation de sensations classées par intensité"
           ],
-          "explanation": "Baudelaire rapproche des sensations liées à l’odorat, à la vue et à l’ouïe pour suggérer des liens entre elles. Référence : Charles Baudelaire, Les Fleurs du mal, « Correspondances », v. 8 (édition 1857).",
+          "explanation": "Le rapprochement de sensations relevant de l’odorat, de la vue et de l’ouïe constitue une synesthésie. Le poète suggère des liens entre les différents sens. Référence : Charles Baudelaire, Les Fleurs du mal, « Correspondances », v. 8 (Poulet-Malassis et de Broise, 1857, p. 19–20).",
           "source": {
-            "reference": "Charles Baudelaire, Les Fleurs du mal, « Correspondances », v. 8 (édition 1857).",
+            "reference": "Charles Baudelaire, Les Fleurs du mal, « Correspondances », v. 8 (Poulet-Malassis et de Broise, 1857, p. 19–20).",
             "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(%C3%A9d._1857)/Correspondances",
             "verified": true
           }
@@ -6761,9 +6761,9 @@
             "Privilégier le récit au détriment des sons",
             "Privilégier la démonstration explicite d’une idée"
           ],
-          "explanation": "Verlaine souhaite une poésie musicale qui suggère des impressions et des émotions. Référence : Paul Verlaine, Jadis et naguère, « Art poétique », v. 1 (édition 1891).",
+          "explanation": "Verlaine privilégie la musicalité du vers, notamment par le rythme impair, ainsi que la nuance pour suggérer des impressions plutôt que tout expliquer. Référence : Paul Verlaine, Jadis et naguère, « Art poétique », v. 1 (Léon Vanier, 1891, p. 19–21).",
           "source": {
-            "reference": "Paul Verlaine, Jadis et naguère, « Art poétique », v. 1 (édition 1891).",
+            "reference": "Paul Verlaine, Jadis et naguère, « Art poétique », v. 1 (Léon Vanier, 1891, p. 19–21).",
             "url": "https://fr.wikisource.org/wiki/Jadis_et_nagu%C3%A8re_(1891)/Jadis/Art_Po%C3%A9tique",
             "verified": true
           }
