@@ -1613,7 +1613,7 @@
             "Le plus fort punit une faute démontrée par le dialogue",
             "Le dialogue permet aux deux adversaires de parvenir à un accord"
           ],
-          "explanation": "L’agneau répond aux accusations du loup, mais celui-ci cherche sans cesse de nouveaux prétextes pour le dévorer. La Fontaine dénonce ainsi l’abus de pouvoir et la force qui l’emporte sur la justice. Référence : Jean de La Fontaine, Fables, livre I, fable X, édition Mame, 1897.",
+          "explanation": "L’agneau montre qu’il se trouve en aval du loup et qu’il n’était pas né au moment des faits reprochés. Le loup change pourtant d’accusation et finit par le dévorer. La Fontaine dénonce ainsi l’abus de pouvoir. Référence : Jean de La Fontaine, Fables, livre I, fable X, édition Mame, 1897.",
           "source": {
             "reference": "Jean de La Fontaine, Fables, livre I, fable X, édition Mame, 1897.",
             "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_%28%C3%A9d._Mame_1897%29/Le_Loup_et_l%E2%80%99Agneau",
@@ -1629,7 +1629,7 @@
             "La morale est indépendante de l’histoire",
             "Le récit présente des faits réels pour démontrer la morale"
           ],
-          "explanation": "Une fable peut exprimer clairement sa morale tout en utilisant une histoire inventée pour faire réfléchir le lecteur. Référence : Jean de La Fontaine, Fables, livre I, fable X, v. 1–2, Mame, 1897, p. 21–23.",
+          "explanation": "La morale initiale annonce la thèse, mais le récit fictif des deux animaux la met en scène : l’agneau a beau répondre avec logique, le loup impose sa volonté par la force. La fable relève donc de l’argumentation indirecte. Référence : Jean de La Fontaine, Fables, livre I, fable X, v. 1–2, Mame, 1897, p. 21–23.",
           "source": {
             "reference": "Jean de La Fontaine, Fables, livre I, fable X, v. 1–2, Mame, 1897, p. 21–23.",
             "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_%28%C3%A9d._Mame_1897%29/Le_Loup_et_l%E2%80%99Agneau",
@@ -3299,11 +3299,11 @@
             "Un rejet du doute",
             "Une confiance dans le seul savoir livresque"
           ],
-          "explanation": "Montaigne invite à s’interroger sur ce que l’on sait plutôt qu’à croire que l’on détient la vérité. Référence : Michel de Montaigne, Essais, II, XII, Apologie de Raimond Sebond, édition Michaud, 1907.",
+          "explanation": "La forme interrogative de la devise invite à examiner ses connaissances plutôt qu’à affirmer que l’on détient la vérité. Montaigne explique dans ce chapitre que cette question exprime mieux le doute que la formule affirmative « Je doute ». Référence : Michel de Montaigne, Essais, II, XII, Apologie de Raimond Sebond, édition Michaud, 1907.",
           "source": {
             "reference": "Michel de Montaigne, Essais, II, XII, Apologie de Raimond Sebond, édition Michaud, 1907.",
             "url": "https://fr.wikisource.org/wiki/Essais/%C3%A9dition_Michaud%2C_1907/Texte_modernis%C3%A9/Livre_II/Chapitre_12",
-            "verified": false
+            "verified": true
           }
         },
         {
@@ -4845,7 +4845,7 @@
             "Réserver les explications difficiles aux seuls lecteurs spécialistes",
             "Divertir les lecteurs sans chercher à transmettre de connaissances"
           ],
-          "explanation": "Sèche signifie ici aride, peu agréable à lire. Les gens du monde désignent un public cultivé mais non spécialiste. Fontenelle veut rendre les connaissances scientifiques accessibles sans ennuyer ses lecteurs. Référence : Fontenelle, Entretiens sur la pluralité des mondes, Préface, édition Leroy, 1820, p. IV.",
+          "explanation": "Sèche signifie ici aride, peu agréable à lire. Les gens du monde désignent un public cultivé mais non spécialiste. Fontenelle recherche un équilibre entre la transmission des connaissances et le plaisir de lire. Référence : Fontenelle, Entretiens sur la pluralité des mondes, Préface, édition Leroy, 1820, p. IV.",
           "source": {
             "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Préface, édition Leroy, 1820, p. IV.",
             "url": "https://fr.wikisource.org/wiki/Page:Fontenelle_-_Entretiens_sur_la_pluralit%C3%A9_des_mondes,_Leroy,_1820.djvu/4",
@@ -4861,7 +4861,7 @@
             "Réserver les connaissances sérieuses aux passages sans dialogue",
             "Privilégier le plaisir de la conversation sur la justesse des explications"
           ],
-          "explanation": "Badine signifie ici légère, plaisante, peu sérieuse. Les savants sont les spécialistes des sciences. Fontenelle veut conserver la rigueur des explications tout en adoptant un ton agréable. Référence : Fontenelle, Entretiens sur la pluralité des mondes, Préface, édition Leroy, 1820, p. IV.",
+          "explanation": "Badine signifie ici légère ou plaisante. Fontenelle ne veut pas que le ton divertissant nuise au sérieux des explications scientifiques : il cherche à intéresser à la fois les spécialistes et les autres lecteurs. Référence : Fontenelle, Entretiens sur la pluralité des mondes, Préface, édition Leroy, 1820, p. IV.",
           "source": {
             "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Préface, édition Leroy, 1820, p. IV.",
             "url": "https://fr.wikisource.org/wiki/Page:Fontenelle_-_Entretiens_sur_la_pluralit%C3%A9_des_mondes,_Leroy,_1820.djvu/4",
@@ -6211,7 +6211,7 @@
             "Elle transforme l’accusation en récit autobiographique",
             "Elle expose les faits sans jugement"
           ],
-          "explanation": "Zola interpelle Félix Faure et, en publiant sa lettre dans un journal, s’adresse aussi à l’opinion publique. Il dénonce l’injustice commise dans l’affaire Dreyfus. Référence : Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
+          "explanation": "Zola interpelle directement Félix Faure, président de la République. La publication dans L’Aurore permet aussi de sensibiliser l’opinion publique à l’injustice commise contre Dreyfus. Référence : Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
           "source": {
             "reference": "Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
             "url": "https://fr.wikisource.org/wiki/J%E2%80%99accuse%E2%80%A6%21",
