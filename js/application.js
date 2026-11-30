@@ -62,8 +62,11 @@ function renderSummary(){output.hidden=true;copy.hidden=true;teacherStatus.textC
 
 
 function shuffle(items){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function eligibleQuestions(m){return m.questions.filter(q=>!q.requiresModule||selected.has(q.requiresModule));}
 function priority(q){const h=history.get(q.id);return !h?1:!h.lastCorrect?0:2;}
+function chooseQuestions(m){const pool=eligibleQuestions(m),rank=qs=>shuffle(qs).sort((a,b)=>priority(a)-priority(b));const contextual=rank(pool.filter(q=>q.requiresModule)),general=rank(pool.filter(q=>!q.requiresModule));if(!contextual.length)return general.slice(0,5);const picked=[...general.slice(0,3),...contextual.slice(0,2)];return shuffle([...picked,...rank(pool.filter(q=>!picked.includes(q))).slice(0,5-picked.length)]);}
 function renderAssessment(m,article){
+const existing=assessments.get(m.id);if(existing&&existing.items.some(q=>!eligibleQuestions(m).some(x=>x.id===q.id))){assessments.delete(m.id);save();}
 const panel=el("section","",article);panel.className="assessment";el("h4","Vérifier mes connaissances",panel);
 const content=el("div","",panel);
 function show(){
@@ -82,7 +85,7 @@ function reveal(a){for(const radio of radios){radio.disabled=true;radio.checked=
 validate.onclick=()=>{if(choice===null||state.answers[state.index])return;const a={id:q.id,prompt:q.prompt,choice,correct:choice===q.answer,explanation:q.explanation};state.answers.push(a);const h=history.get(q.id)||{attempts:0,correct:0};history.set(q.id,{attempts:h.attempts+1,correct:h.correct+Number(a.correct),lastCorrect:a.correct});save();const plan=document.getElementById("preview");if(plan)renderDashboard(modules.filter(m=>selected.has(m.id)),plan);reveal(a)};
 if(state.answers[state.index])reveal(state.answers[state.index]);
 }
-function begin(){assessments.set(m.id,{index:0,items:shuffle(m.questions).sort((a,b)=>priority(a)-priority(b)).slice(0,5).map(q=>({...q,options:shuffle([q.answer,...q.distractors])})),answers:[]});save();show()}
+function begin(){assessments.set(m.id,{index:0,items:chooseQuestions(m).map(q=>({...q,options:shuffle([q.answer,...q.distractors])})),answers:[]});save();show()}
 show();
 }
 
@@ -111,7 +114,7 @@ const old=p.querySelector(".knowledge-dashboard");if(old)old.remove();
 const panel=document.createElement("section");panel.className="knowledge-dashboard";p.insertBefore(panel,p.querySelector(".revision-step")||null);
 el("h3","Mes connaissances et mes priorités",panel);
 el("p","Bilan fondé sur les dernières réponses à chaque question, et non sur les activités cochées.",panel);
-const stats=chosen.map(m=>{const seen=m.questions.filter(q=>history.has(q.id));const right=seen.filter(q=>history.get(q.id).lastCorrect).length;return {m,seen:seen.length,right,errors:seen.length-right,total:m.questions.length}});
+const stats=chosen.map(m=>{const pool=eligibleQuestions(m);const seen=pool.filter(q=>history.has(q.id));const right=seen.filter(q=>history.get(q.id).lastCorrect).length;return {m,seen:seen.length,right,errors:seen.length-right,total:pool.length}});
 const tested=stats.filter(x=>x.seen>0).length;
 el("p",tested+" / "+stats.length+" notions évaluées",panel);
 for(const x of [...stats].sort((a,b)=>b.errors-a.errors||a.seen-b.seen)){
