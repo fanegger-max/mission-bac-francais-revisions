@@ -279,9 +279,11 @@
             "9",
             "10"
           ],
-          "explanation": "Je(1) fais(2) sou(3) vent(4) ce(5) rêv(e)(6) é(7) trang(e)(8). Les e muets de rêve et de étrange s’élident devant une voyelle. Le vers entier est un alexandrin. Référence : Paul Verlaine, Poèmes saturniens, « Mon rêve familier », v. 1.",
+          "explanation": "Je(1) fais(2) sou(3) vent(4) ce(5) rêv(e)(6) é(7) trang(e)(8). Les e muets de rêve et de étrange s’élident devant une voyelle. Le vers entier est un alexandrin. Référence : Paul Verlaine, Poèmes saturniens, « Mon rêve familier », v. 1, Lemerre, 1866.",
           "source": {
-            "reference": "Paul Verlaine, Poèmes saturniens, « Mon rêve familier », v. 1."
+            "reference": "Paul Verlaine, Poèmes saturniens, « Mon rêve familier », v. 1, Lemerre, 1866.",
+            "url": "https://fr.wikisource.org/wiki/Po%C3%A8mes_saturniens_%281866%29/Mon_r%C3%AAve_familier",
+            "verified": true
           }
         },
         {
@@ -573,16 +575,18 @@
         },
         {
           "id": "le-lyrisme-7",
-          "prompt": "« Je vis, je meurs ; je me brûle et me noie » (Labé) : que traduisent les antithèses ?",
+          "prompt": "« Je vis, je meurs : je me brûle et me noie » (Labé) : que traduisent les antithèses ?",
           "answer": "Des sentiments amoureux contradictoires éprouvés simultanément",
           "distractors": [
             "Le passage progressif de la souffrance au bonheur amoureux",
             "L’opposition entre les sentiments de deux personnes amoureuses",
             "Le souvenir nostalgique d’un bonheur amoureux définitivement perdu"
           ],
-          "explanation": "Les oppositions entre vie et mort, feu et eau montrent que la passion amoureuse peut faire éprouver des sentiments contradictoires. Référence : Louise Labé, Sonnets, VIII, v. 1 (orthographe modernisée).",
+          "explanation": "Les oppositions entre vie et mort, feu et eau montrent que la passion amoureuse peut faire éprouver des sentiments contradictoires. Référence : Louise Labé, Élégies et Sonnets, VIII, v. 1, Sansot, 1910 (orthographe modernisée).",
           "source": {
-            "reference": "Louise Labé, Sonnets, VIII, v. 1 (orthographe modernisée)."
+            "reference": "Louise Labé, Élégies et Sonnets, VIII, v. 1, Sansot, 1910 (orthographe modernisée).",
+            "url": "https://fr.wikisource.org/wiki/%C3%89l%C3%A9gies_et_Sonnets/Ie_vis%2C_ie_meurs_%3A_ie_me_brule_et_me_noye%E2%80%A6",
+            "verified": true
           }
         },
         {
@@ -594,10 +598,11 @@
             "Elle traduit le désir de retrouver un lieu aimé",
             "Elle exprime l’impatience de voir arriver un bonheur futur"
           ],
-          "explanation": "Le poète s’adresse au temps comme à un être capable d’agir. L’impératif exprime son désir impossible d’arrêter le temps. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
+          "explanation": "Dans les paroles rapportées de la femme aimée, l’apostrophe et l’impératif expriment le désir impossible de suspendre le temps pour prolonger le bonheur amoureux. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
           "source": {
             "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
-            "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac"
+            "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac",
+            "verified": true
           }
         },
         {
@@ -5600,10 +5605,11 @@
             "Oublier les souvenirs d’une relation passée",
             "Accepter la disparition du bonheur"
           ],
-          "explanation": "Le poète s’adresse au temps (apostrophe) et lui demande de s’arrêter (impératif). Il souhaite prolonger son bonheur. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
+          "explanation": "Dans les paroles rapportées de la femme aimée, l’apostrophe et l’impératif expriment le désir impossible de suspendre le temps pour prolonger le bonheur amoureux. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
           "source": {
             "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
-            "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac"
+            "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac",
+            "verified": true
           }
         },
         {
@@ -5615,9 +5621,11 @@
             "La joie de découvrir des paysages nouveaux",
             "Le désir de gloire d’Ulysse"
           ],
-          "explanation": "Le contraste entre l’ailleurs et le foyer exprime le désir du retour. Référence : Joachim Du Bellay, Les Regrets, XXXI.",
+          "explanation": "Le contraste entre l’ailleurs et le foyer exprime le désir du retour. Référence : Joachim Du Bellay, Les Regrets, XXXI, v. 5–14.",
           "source": {
-            "reference": "Joachim Du Bellay, Les Regrets, XXXI."
+            "reference": "Joachim Du Bellay, Les Regrets, XXXI, v. 5–14.",
+            "url": "https://fr.wikisource.org/wiki/Heureux_qui_comme_Ulysse",
+            "verified": true
           }
         },
         {
@@ -5632,7 +5640,8 @@
           "explanation": "En s’adressant au lac, le poète fait revivre le souvenir des moments heureux passés auprès de lui. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 5 (édition 1860).",
           "source": {
             "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 5 (édition 1860).",
-            "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac"
+            "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac",
+            "verified": true
           }
         },
         {
@@ -6650,7 +6659,8 @@
           "explanation": "Baudelaire rapproche des sensations liées à l’odorat, à la vue et à l’ouïe pour suggérer des liens entre elles. Référence : Charles Baudelaire, Les Fleurs du mal, « Correspondances », v. 8 (édition 1857).",
           "source": {
             "reference": "Charles Baudelaire, Les Fleurs du mal, « Correspondances », v. 8 (édition 1857).",
-            "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(%C3%A9d._1857)/Correspondances"
+            "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(%C3%A9d._1857)/Correspondances",
+            "verified": true
           }
         },
         {
@@ -6665,7 +6675,8 @@
           "explanation": "Verlaine souhaite une poésie musicale qui suggère des impressions et des émotions. Référence : Paul Verlaine, Jadis et naguère, « Art poétique », v. 1 (édition 1891).",
           "source": {
             "reference": "Paul Verlaine, Jadis et naguère, « Art poétique », v. 1 (édition 1891).",
-            "url": "https://fr.wikisource.org/wiki/Jadis_et_nagu%C3%A8re_(1891)/Jadis/Art_Po%C3%A9tique"
+            "url": "https://fr.wikisource.org/wiki/Jadis_et_nagu%C3%A8re_(1891)/Jadis/Art_Po%C3%A9tique",
+            "verified": true
           }
         },
         {
