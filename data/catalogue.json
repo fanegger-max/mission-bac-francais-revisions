@@ -446,10 +446,10 @@
             "Une allitération en [t] évoquant principalement le sifflement",
             "Une assonance en [s] évoquant le sifflement"
           ],
-          "explanation": "La répétition du son [s] constitue une allitération. Elle évoque le sifflement des serpents et renforce l’horreur de la vision d’Oreste. Référence : Jean Racine, Andromaque, V, 5, v. 1638, Mesnard, 1865, t. 2, p. 124.",
+          "explanation": "La répétition du son [s] constitue une allitération. Elle évoque le sifflement des serpents et renforce l’horreur de la vision d’Oreste. Référence : Jean Racine, Andromaque, acte V, scène 5, v. 1638, édition Mesnard, 1865.",
           "source": {
-            "reference": "Jean Racine, Andromaque, V, 5, v. 1638, Mesnard, 1865, t. 2, p. 124.",
-            "url": "https://fr.wikisource.org/wiki/Page%3ARacine_-_%C5%92uvres%2C_t2%2C_%C3%A9d._Mesnard%2C_1865.djvu/136",
+            "reference": "Jean Racine, Andromaque, acte V, scène 5, v. 1638, édition Mesnard, 1865.",
+            "url": "https://fr.wikisource.org/wiki/Andromaque/%C3%89dition_Mesnard%2C_1865/Acte_V",
             "verified": true
           }
         },
@@ -894,10 +894,10 @@
             "La négation exprime une indifférence totale à l’égard de Rodrigue",
             "La négation oppose deux sentiments explicitement nommés dans la réplique"
           ],
-          "explanation": "Chimène nie haïr Rodrigue pour lui faire comprendre qu’elle l’aime encore, malgré son devoir de venger son père. Cette litote suggère davantage que ce qui est exprimé. Le dialogue qui suit confirme cet amour. Référence : Pierre Corneille, Le Cid, acte III, scène 4, v. 963, édition Marty-Laveaux, Hachette, 1862.",
+          "explanation": "Chimène affirme qu’elle ne hait pas Rodrigue pour lui faire comprendre qu’elle l’aime encore, sans l’avouer directement. La litote souligne le conflit entre son amour et son devoir de venger son père. Référence : Pierre Corneille, Le Cid, acte III, scène 4, édition Ginn.",
           "source": {
-            "reference": "Pierre Corneille, Le Cid, acte III, scène 4, v. 963, édition Marty-Laveaux, Hachette, 1862.",
-            "url": "https://fr.wikisource.org/wiki/Le_Cid/%C3%89dition_Marty-Laveaux/Le_Cid",
+            "reference": "Pierre Corneille, Le Cid, acte III, scène 4, édition Ginn.",
+            "url": "https://fr.wikisource.org/wiki/Le_Cid/%C3%89dition_Ginn/Acte_III",
             "verified": true
           }
         },
