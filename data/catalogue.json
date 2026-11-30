@@ -246,7 +246,7 @@
       "questions": [
         {
           "id": "la-versification-1",
-          "prompt": "Dans « C’est un trou de verdure où chante une rivière » (Rimbaud), quel type de vers reconnaît-on ?",
+          "prompt": "Dans le premier vers du Dormeur du val, « C’est un trou de verdure où chante une rivière » (Rimbaud), quel type de vers reconnaît-on ?",
           "answer": "Alexandrin",
           "distractors": [
             "Décasyllabe",
@@ -257,14 +257,14 @@
         },
         {
           "id": "la-versification-2",
-          "prompt": "« Je fais souvent ce rêve étrange » (fragment de Verlaine) : combien de syllabes selon le décompte classique ?",
+          "prompt": "Dans le fragment « Je fais souvent ce rêve étrange » (Verlaine, Mon rêve familier), combien de syllabes compte-t-on si l’on respecte la suite du vers, où étrange est suivi de et ?",
           "answer": "8",
           "distractors": [
             "7",
             "9",
             "10"
           ],
-          "explanation": "Je(1) fais(2) sou(3) vent(4) ce(5) rêv(e)(6) é(7) trange(8). Le e muet de rêve ne compte pas devant la voyelle de étrange."
+          "explanation": "Je(1) fais(2) sou(3) vent(4) ce(5) rêv(e)(6) é(7) trang(e)(8). Les e muets de rêve et de étrange s’élident devant une voyelle. Le vers entier est un alexandrin."
         },
         {
           "id": "la-versification-3",
@@ -290,7 +290,7 @@
         },
         {
           "id": "la-versification-5",
-          "prompt": "Dans « C’est un trou de verdure où chante une rivière » (Rimbaud), comment compter le e final de rivière ?",
+          "prompt": "Dans le premier vers du Dormeur du val (Rimbaud), comment compter le e final de rivière ?",
           "answer": "Il ne compte pas, car il est en fin de vers",
           "distractors": [
             "Il compte, car il suit une consonne",
@@ -374,11 +374,11 @@
             "Un enjambement sans mise en valeur particulière",
             "Une césure entre les deux groupes de mots"
           ],
-          "explanation": "D’ail complète gousse, mais ces deux mots sont placés seuls au début du vers suivant avant la suite de la phrase. Ce rejet attire l’attention sur un détail concret du repas."
+          "explanation": "Le complément D’ail dépend du nom gousse, placé à la fin du vers précédent. Ce bref groupe rejeté au début du vers suivant attire l’attention sur un détail concret du repas."
         },
         {
           "id": "la-versification-13",
-          "prompt": "Dans Le Dormeur du val, « Dort ; il est étendu dans l’herbe, sous la nue » commence par le verbe dont le sujet figure au vers précédent. Quel procédé précis ?",
+          "prompt": "Dans Le Dormeur du val (vers 7), le verbe « Dort » est placé au début du vers suivant celui où se termine le groupe sujet. Quel procédé précis reconnaît-on ?",
           "answer": "Rejet du verbe Dort",
           "distractors": [
             "Contre-rejet du verbe Dort",
@@ -460,14 +460,14 @@
         },
         {
           "id": "le-lyrisme-2",
-          "prompt": "Dans « Je m’en allais, les poings dans mes poches crevées » (Rimbaud), quels indices montrent que le poète évoque une expérience personnelle ?",
+          "prompt": "Dans « Je m’en allais, les poings dans mes poches crevées » (Rimbaud, Ma Bohème), quels indices montrent que le locuteur s’exprime à la première personne ?",
           "answer": "Les marques de la première personne : je et mes",
           "distractors": [
             "Les marques de la deuxième personne : les et mes",
             "Le vocabulaire des sentiments : poings et poches",
             "Les marques d’une adresse au lecteur : je et les"
           ],
-          "explanation": "Les mots je et mes marquent la première personne. Il faut lire la suite du poème pour préciser les sentiments exprimés."
+          "explanation": "Je est un pronom personnel et mes est un déterminant possessif de première personne. Ces indices ne suffisent pas à prouver que le texte raconte une expérience réellement vécue par l’auteur."
         },
         {
           "id": "le-lyrisme-3",
