@@ -2450,66 +2450,66 @@
         {
           "id": "le-commentaire-1",
           "prompt": "Avant de construire un plan sur Le Dormeur du val, par quoi faut-il commencer ?",
-          "answer": "Relever des éléments du texte, expliquer leur sens et les regrouper",
+          "answer": "Analyser les indices du texte puis regrouper les observations",
           "distractors": [
-            "Choisir deux axes génériques puis chercher des citations",
-            "Résumer chaque strophe sans examiner l’écriture",
-            "Reprendre le plan d’un commentaire sur un autre sonnet"
+            "Construire deux axes à partir du titre avant de lire le texte",
+            "Résumer les strophes puis les classer selon leur longueur",
+            "Reprendre les axes d’un autre sonnet du même auteur"
           ],
           "explanation": "Les grandes parties du commentaire doivent partir de ce que tu observes dans le texte et de ce que tu en comprends."
         },
         {
           "id": "le-commentaire-2",
           "prompt": "Quel commentaire de « chante une rivière » est le plus abouti ?",
-          "answer": "Le verbe personnifie la rivière et anime le paysage, en contraste avec le soldat mort.",
+          "answer": "La personnification anime le paysage, en contraste avec le soldat mort.",
           "distractors": [
-            "La rivière chante : le paysage est donc décrit.",
-            "Le verbe chante constitue une personnification.",
-            "La rivière représente nécessairement la liberté du poète."
+            "La personnification montre que le soldat entend les bruits du paysage.",
+            "Le verbe chante traduit les sentiments joyeux éprouvés par le soldat.",
+            "La métaphore du chant annonce explicitement la violence du combat."
           ],
           "explanation": "Cite les mots du texte, nomme le procédé et explique son effet dans ce passage."
         },
         {
           "id": "le-commentaire-3",
           "prompt": "Quelle problématique convient au Dormeur du val ?",
-          "answer": "Comment la description d’un paysage paisible prépare-t-elle la révélation de la mort ?",
+          "answer": "Comment le paysage paisible prépare-t-il la révélation de la mort ?",
           "distractors": [
-            "Quels sont les procédés employés dans ce sonnet ?",
-            "Comment Rimbaud raconte-t-il sa propre enfance ?",
-            "Pourquoi ce poème comporte-t-il quatorze vers ?"
+            "Comment le poème célèbre-t-il le repos réparateur dans la nature ?",
+            "Comment le sonnet raconte-t-il les souvenirs d’enfance de Rimbaud ?",
+            "Comment le poète décrit-il les étapes d’une bataille ?"
           ],
           "explanation": "La problématique doit permettre de comprendre comment l’écriture du poème contribue à son sens."
         },
         {
           "id": "le-commentaire-4",
           "prompt": "Un élève écrit : « Le soldat est dans l’herbe, puis on apprend qu’il est mort. » Que manque-t-il à son analyse ?",
-          "answer": "Il raconte le texte sans expliquer comment la mort est révélée.",
+          "answer": "Il résume les événements sans analyser leur mise en scène.",
           "distractors": [
-            "Il interprète trop précisément la chute.",
-            "Il cite trop de procédés stylistiques.",
-            "Il développe une problématique trop complexe."
+            "Il analyse la chute sans avoir résumé l’ensemble du recueil.",
+            "Il interprète les procédés sans avoir présenté la biographie.",
+            "Il explique trop précisément le contraste entre vie et mort."
           ],
           "explanation": "Il s’agit de paraphrase : il faut expliquer comment les indices du sommeil prennent un autre sens à la fin du poème."
         },
         {
           "id": "le-commentaire-5",
           "prompt": "Quel plan est le plus pertinent pour Le Dormeur du val ?",
-          "answer": "Un tableau naturel accueillant ; une révélation progressive de la mort",
+          "answer": "Une nature accueillante ; la révélation progressive de la mort",
           "distractors": [
-            "Les noms et adjectifs ; les verbes et pronoms",
-            "Le premier quatrain ; les trois dernières strophes sans enjeu commun",
-            "La vie de Rimbaud ; l’histoire du sonnet"
+            "La beauté de la nature ; les bienfaits du sommeil du soldat",
+            "La description du paysage ; le récit détaillé de la bataille",
+            "Les formes du sonnet ; les étapes de la vie de Rimbaud"
           ],
           "explanation": "Chaque axe doit développer une idée sur le sens du texte, et non une liste de procédés ou de faits biographiques."
         },
         {
           "id": "le-commentaire-6",
           "prompt": "Quelle transition relie efficacement les deux axes précédents ?",
-          "answer": "Cette nature accueillante semble protéger le soldat ; pourtant, plusieurs détails troublent cette impression.",
+          "answer": "La nature semble protéger le soldat ; pourtant, des indices troublent cette impression.",
           "distractors": [
-            "Nous avons terminé la première partie et allons passer à la deuxième.",
-            "Le texte contient aussi plusieurs figures de style.",
-            "Rimbaud a écrit d’autres poèmes sur la nature."
+            "La nature protège le soldat ; nous verrons ensuite les autres procédés du poème.",
+            "Le paysage est agréable ; nous allons maintenant étudier les rimes du sonnet.",
+            "La nature occupe une place importante dans plusieurs autres poèmes de Rimbaud."
           ],
           "explanation": "La transition résume l’idée principale de la partie et montre le lien avec la suivante."
         },
@@ -2518,20 +2518,20 @@
           "prompt": "Que doit faire la conclusion du commentaire ?",
           "answer": "Répondre à la problématique par un bilan des analyses",
           "distractors": [
-            "Introduire un nouvel axe avec plusieurs citations",
-            "Répéter intégralement l’introduction",
-            "Donner uniquement un avis personnel sur le texte"
+            "Reprendre les citations principales sans répondre à la problématique",
+            "Présenter une dernière interprétation qui n’a pas été développée",
+            "Résumer le texte en suivant l’ordre de ses événements"
           ],
           "explanation": "Fais le bilan de tes analyses pour répondre à la problématique. Une ouverture pertinente peut prolonger cette réponse."
         },
         {
           "id": "le-commentaire-8",
           "prompt": "Un élève relève cinq métaphores sans expliquer leurs effets. Comment améliorer son travail ?",
-          "answer": "Choisir les métaphores utiles et expliquer ce qu’elles apportent au sens du texte",
+          "answer": "Choisir les métaphores utiles et expliquer leur effet",
           "distractors": [
-            "Ajouter cinq autres figures sans commentaire",
-            "Remplacer toutes les citations par un résumé",
-            "Attribuer le même effet à toutes les métaphores"
+            "Classer les métaphores selon leur longueur dans le texte",
+            "Expliquer le sens littéral des citations sans les interpréter",
+            "Attribuer aux métaphores un effet commun sans vérifier le contexte"
           ],
           "explanation": "Une analyse associe une citation précise, un procédé et une explication de son effet."
         }
@@ -2569,11 +2569,11 @@
         {
           "id": "la-dissertation-1",
           "prompt": "Sujet : « La jeunesse de Rimbaud est-elle perceptible dans les Cahiers de Douai ? » Quels éléments analyser en priorité ?",
-          "answer": "Les mots jeunesse et perceptible, ainsi que le sens de la question",
+          "answer": "Les mots jeunesse et perceptible, et leur relation",
           "distractors": [
-            "Uniquement le titre du recueil",
-            "Uniquement les dates de naissance et de publication",
-            "Le nombre de poèmes et leur longueur"
+            "Les dates de naissance et de rédaction comme seules pistes",
+            "Le titre du recueil et le nombre de poèmes uniquement",
+            "Les formes poétiques sans lien avec la question de l’âge"
           ],
           "explanation": "Il faut chercher comment la jeunesse de Rimbaud apparaît dans ses poèmes, mais aussi se demander si elle suffit à les expliquer."
         },
@@ -2582,75 +2582,75 @@
           "prompt": "Un sujet porte sur la révolte dans les Cahiers de Douai. Quel exemple permet de traiter directement le sujet ?",
           "answer": "À la musique, pour la caricature des bourgeois",
           "distractors": [
-            "Le nombre de vers de Ma Bohème, sans interprétation",
-            "La date de naissance de Rimbaud, seule",
-            "Le titre Sensation, sans explication"
+            "Le Dormeur du val, pour la seule régularité des rimes",
+            "Ma Bohème, pour le nombre de strophes du sonnet",
+            "Sensation, pour la seule description des saisons"
           ],
           "explanation": "Dans À la musique, Rimbaud se moque des bourgeois. Il faut expliquer comment cette caricature exprime sa révolte."
         },
         {
           "id": "la-dissertation-3",
           "prompt": "Sujet sur Fontenelle : « plaire ou instruire ». Quelle démarche éviter ?",
-          "answer": "Étudier séparément les deux objectifs sans expliquer leur lien",
+          "answer": "Séparer les deux objectifs sans examiner leurs liens",
           "distractors": [
-            "Définir plaire et instruire dans le contexte de l’œuvre",
-            "Examiner comment le dialogue rend le savoir agréable",
-            "Interroger la tension éventuelle entre plaisir et rigueur"
+            "Définir les deux objectifs avant de construire le plan",
+            "Étudier comment le dialogue rend le savoir agréable",
+            "Examiner les limites du plaisir dans la transmission du savoir"
           ],
           "explanation": "Le sujet invite à examiner le lien entre les deux objectifs, pas seulement à les présenter séparément."
         },
         {
           "id": "la-dissertation-4",
           "prompt": "Quel plan répond le mieux à « En quoi les Cahiers de Douai témoignent-ils d’une émancipation créatrice ? »",
-          "answer": "Se libérer des contraintes personnelles et sociales ; reprendre et renouveler les formes poétiques",
+          "answer": "La liberté personnelle et sociale ; le renouvellement des formes poétiques",
           "distractors": [
-            "Biographie de Rimbaud ; résumé des vingt-deux poèmes",
-            "Les sonnets ; les autres poèmes, sans lien avec la liberté",
-            "La nature ; l’amour, sans examiner la création"
+            "La liberté de voyager ; les paysages traversés pendant les fugues",
+            "Les formes traditionnelles ; leur classement selon le nombre de vers",
+            "Les sentiments amoureux ; les souvenirs personnels du jeune poète"
           ],
           "explanation": "Le plan doit montrer comment la liberté recherchée par Rimbaud se traduit aussi dans son écriture."
         },
         {
           "id": "la-dissertation-5",
           "prompt": "Pour montrer la liberté créatrice dans Ma Bohème, comment utiliser un exemple précis ?",
-          "answer": "Analyser comment « Mon auberge était à la Grande-Ourse » transforme le manque de ressources en liberté poétique.",
+          "answer": "Expliquer comment la métaphore de l’auberge transforme la pauvreté en liberté poétique.",
           "distractors": [
-            "Citer le titre puis passer à un autre poème.",
-            "Raconter seulement les fugues de Rimbaud.",
-            "Affirmer que le poème est célèbre."
+            "Citer la métaphore pour prouver que Rimbaud séjourne réellement dans une auberge.",
+            "Étudier le nombre de syllabes du vers sans le relier à la liberté créatrice.",
+            "Présenter les fugues du poète sans expliquer le rôle de cette image."
           ],
           "explanation": "L’exemple doit être précis, expliqué et relié à l’argument."
         },
         {
           "id": "la-dissertation-6",
           "prompt": "Quel rôle joue le parcours « Les jeux du cœur et de la parole » dans une dissertation sur Musset ?",
-          "answer": "Il aide à comprendre le sujet, mais ne remplace pas l’analyse de la pièce.",
+          "answer": "Il éclaire le sujet sans remplacer l’analyse de la pièce.",
           "distractors": [
-            "Il impose de réciter toutes les œuvres du parcours.",
-            "Il permet de ne jamais citer la pièce.",
-            "Il constitue obligatoirement le titre de chaque partie."
+            "Il fournit un plan à reprendre quel que soit le sujet posé.",
+            "Il permet de privilégier les autres œuvres au détriment de la pièce.",
+            "Il impose de traiter séparément le cœur et la parole."
           ],
           "explanation": "Le parcours oriente la réflexion ; l’œuvre au programme reste centrale."
         },
         {
           "id": "la-dissertation-7",
           "prompt": "Sujet : « La parole permet-elle aux personnages de se comprendre ? » Quel plan est le plus pertinent pour Musset ?",
-          "answer": "La parole rapproche les personnages ; elle leur permet aussi de cacher leurs sentiments et de manipuler les autres.",
+          "answer": "La parole rapproche les personnages, mais permet aussi de les manipuler.",
           "distractors": [
-            "Les personnages masculins ; les personnages féminins.",
-            "Le premier acte ; le deuxième acte ; le troisième acte.",
-            "La biographie de Musset ; le romantisme."
+            "La parole de Perdican ; celle de Camille, sans étudier leurs échanges.",
+            "Les déclarations sincères ; les déclarations qui résolvent tous les conflits.",
+            "Les dialogues comiques ; les dialogues tragiques, sans examiner la compréhension."
           ],
           "explanation": "Il faut examiner les différents rôles de la parole pour répondre à la question de manière nuancée."
         },
         {
           "id": "la-dissertation-8",
           "prompt": "Comment conclure une dissertation sur le rapport entre plaisir et savoir chez Fontenelle ?",
-          "answer": "Répondre à la question en résumant les idées principales du développement",
+          "answer": "Répondre au sujet en faisant le bilan du raisonnement",
           "distractors": [
-            "Ajouter un développement inédit sur une autre œuvre",
-            "Répéter le sujet sans y répondre",
-            "Énumérer toutes les citations utilisées"
+            "Résumer les six entretiens dans leur ordre chronologique",
+            "Présenter une nouvelle opposition entre plaisir et savoir",
+            "Rappeler les exemples sans expliquer la réponse au sujet"
           ],
           "explanation": "La conclusion rassemble les résultats de ton raisonnement et répond clairement au sujet."
         }
@@ -2690,88 +2690,88 @@
         {
           "id": "l-explication-lineaire-1",
           "prompt": "Comment repérer les limites des mouvements d’un extrait ?",
-          "answer": "Repérer les étapes du texte et les changements de sujet, de ton ou de situation",
+          "answer": "Repérer les changements de sujet, de ton ou de situation",
           "distractors": [
-            "Diviser systématiquement le texte en trois parties égales",
-            "Suivre uniquement les paragraphes sans les interpréter",
-            "Regrouper les figures identiques à distance"
+            "Diviser le texte en parties de longueur comparable",
+            "Suivre les paragraphes sans examiner leur unité de sens",
+            "Regrouper les procédés similaires même s’ils sont éloignés"
           ],
           "explanation": "Un mouvement correspond à une étape du texte qui présente une unité de sens."
         },
         {
           "id": "l-explication-lineaire-2",
           "prompt": "Dans une explication linéaire du Dormeur du val, quel ordre suivre ?",
-          "answer": "La progression du texte, du paysage initial à la révélation finale",
+          "answer": "Suivre le texte du paysage initial à la révélation finale",
           "distractors": [
-            "Toutes les métaphores puis toutes les rimes",
-            "La chute puis chaque procédé classé par nature",
-            "Un plan thématique indépendant de l’ordre des vers"
+            "Étudier les figures de style puis les effets de versification",
+            "Commencer par la chute puis classer les indices par catégorie",
+            "Regrouper les descriptions de la nature avant celles du soldat"
           ],
           "explanation": "Suis l’ordre du texte en choisissant les mots et procédés qui permettent de comprendre son sens."
         },
         {
           "id": "l-explication-lineaire-3",
           "prompt": "Quel projet de lecture convient à un extrait où Perdican manipule Rosette pour atteindre Camille ?",
-          "answer": "Comment la déclaration amoureuse devient-elle un instrument de manipulation ?",
+          "answer": "Comment la déclaration amoureuse devient-elle un moyen de manipulation ?",
           "distractors": [
-            "Quelles sont toutes les figures de style ?",
-            "Qui sont les personnages de Musset ?",
-            "Comment la pièce entière se termine-t-elle ?"
+            "Comment cette déclaration résout-elle le conflit entre les deux cousins ?",
+            "Comment Perdican exprime-t-il uniquement ses sentiments pour Rosette ?",
+            "Comment le dénouement de la pièce explique-t-il son appartenance au romantisme ?"
           ],
           "explanation": "Le projet de lecture est la question qui guide ton analyse de l’extrait."
         },
         {
           "id": "l-explication-lineaire-4",
           "prompt": "Dans Sensation, après avoir cité « j’irai loin, bien loin », que faut-il faire ?",
-          "answer": "Identifier la répétition de loin et expliquer le désir d’évasion",
+          "answer": "Expliquer comment la répétition traduit le désir d’évasion",
           "distractors": [
-            "Passer immédiatement au vers suivant",
-            "Donner seulement la nature grammaticale de bien",
-            "Raconter la vie de Rimbaud"
+            "Nommer la répétition puis passer directement au vers suivant",
+            "Étudier la valeur du futur sans examiner les mots répétés",
+            "Relier la citation à la biographie sans analyser son écriture"
           ],
           "explanation": "La répétition, renforcée par bien, insiste sur le désir de partir du poète."
         },
         {
           "id": "l-explication-lineaire-5",
           "prompt": "Le temps de préparation est limité. Comment sélectionner les observations ?",
-          "answer": "Choisir les éléments qui aident à comprendre chaque mouvement et à répondre au projet de lecture",
+          "answer": "Choisir les indices utiles au projet de lecture dans chaque mouvement",
           "distractors": [
-            "Commenter chaque mot dans l’ordre sans hiérarchie",
-            "Ne relever que les figures de style",
-            "Supprimer entièrement le dernier mouvement"
+            "Commenter tous les mots sans distinguer leur importance",
+            "Retenir les figures de style sans examiner les autres procédés",
+            "Développer les premiers mouvements en négligeant le dernier"
           ],
           "explanation": "La sélection permet une analyse cohérente et complète du passage dans le temps imparti."
         },
         {
           "id": "l-explication-lineaire-6",
           "prompt": "Comment terminer un mouvement avant de passer au suivant ?",
-          "answer": "Résumer l’idée principale du mouvement puis faire le lien avec le suivant",
+          "answer": "Faire un bilan du mouvement et annoncer le lien avec le suivant",
           "distractors": [
-            "Répéter toutes les citations du mouvement",
-            "Annoncer seulement le numéro du mouvement suivant",
-            "Introduire un axe thématique étranger au passage"
+            "Répéter les citations du mouvement dans leur ordre d’apparition",
+            "Annoncer le numéro suivant sans rappeler le sens du passage",
+            "Présenter une nouvelle problématique pour chaque mouvement"
           ],
           "explanation": "Une phrase de bilan aide l’examinateur à suivre les étapes de ton analyse."
         },
         {
           "id": "l-explication-lineaire-7",
           "prompt": "La conclusion n’a pas été rédigée au brouillon. Que faire à l’oral ?",
-          "answer": "Reprendre le projet de lecture et formuler oralement un bilan",
+          "answer": "Reprendre le projet de lecture et improviser un bilan",
           "distractors": [
-            "Terminer sans conclusion",
-            "Lire de nouveau tout le texte",
-            "Inventer une analyse nouvelle sans lien avec le passage"
+            "Répéter la dernière analyse sans répondre au projet de lecture",
+            "Reprendre l’introduction entière pour remplacer la conclusion",
+            "Ajouter une interprétation nouvelle qui n’a pas été préparée"
           ],
           "explanation": "Il faut conclure même sans texte préparé : répondre avec ses mots au projet de lecture."
         },
         {
           "id": "l-explication-lineaire-8",
           "prompt": "Que noter en priorité pendant la préparation ?",
-          "answer": "Le projet de lecture rédigé, les limites des mouvements et les analyses essentielles",
+          "answer": "Rédiger le projet de lecture, délimiter les mouvements et noter les analyses",
           "distractors": [
-            "Un texte intégral à lire sans regarder l’examinateur",
-            "Uniquement les noms des figures",
-            "Le résumé de toute l’œuvre"
+            "Rédiger toutes les phrases de l’oral avant de rechercher les procédés",
+            "Noter les figures de style sans prévoir leurs interprétations",
+            "Préparer le résumé de l’œuvre avant d’étudier le passage"
           ],
           "explanation": "Écris entièrement ton projet de lecture. Indique les limites des mouvements sur le texte avec les numéros de lignes et note les analyses essentielles."
         }
@@ -2811,88 +2811,88 @@
         {
           "id": "la-lecture-a-voix-haute-1",
           "prompt": "Dans « Le jeune soldat, immobile dans l’herbe, semblait dormir », comment organiser la lecture ?",
-          "answer": "Respecter les groupes de mots et marquer légèrement les deux virgules",
+          "answer": "Respecter les groupes de mots et marquer légèrement les virgules",
           "distractors": [
-            "Faire une pause identique après chaque mot",
-            "Séparer systématiquement le sujet de son verbe",
-            "Lire sans aucune variation de rythme"
+            "Marquer une pause forte après le sujet et après chaque adjectif",
+            "Lire le groupe détaché sans aucune variation de l’intonation",
+            "Marquer une pause après semblait pour mettre en valeur dormir"
           ],
           "explanation": "Le groupe adjectival « immobile dans l’herbe » apporte une précision sur le soldat. Les pauses légères permettent de faire entendre cette précision. Exemple construit."
         },
         {
           "id": "la-lecture-a-voix-haute-2",
           "prompt": "Une virgule impose-t-elle toujours une longue pause ?",
-          "answer": "Non, la pause dépend du rôle de la virgule et du sens de la phrase",
+          "answer": "Non, sa durée dépend du sens et de la construction de la phrase",
           "distractors": [
-            "Oui, toutes les virgules ont la même durée",
-            "Non, il faut ignorer toute ponctuation",
-            "Oui, sauf dans les textes en prose"
+            "Oui, elle doit durer autant qu’une pause de fin de phrase",
+            "Non, elle indique seulement une variation du volume de la voix",
+            "Oui, sauf lorsqu’elle sépare les éléments d’une énumération"
           ],
           "explanation": "La ponctuation guide la lecture sans imposer une durée mécanique."
         },
         {
           "id": "la-lecture-a-voix-haute-3",
           "prompt": "Comment lire « parfumé d’une gousse / D’ail » chez Rimbaud ?",
-          "answer": "Faire entendre le vers tout en maintenant le lien entre gousse et D’ail",
+          "answer": "Faire entendre le vers sans rompre le lien entre gousse et D’ail",
           "distractors": [
-            "Marquer un arrêt complet comme à la fin d’une phrase",
-            "Supprimer toute perception du passage au vers suivant",
-            "Accentuer uniquement la rime sans tenir compte du sens"
+            "Marquer une pause de fin de phrase après le mot gousse",
+            "Lire les deux vers comme de la prose sans faire entendre leur rythme",
+            "Accentuer la rime en négligeant le lien grammatical entre les mots"
           ],
           "explanation": "Fais entendre le rejet sans séparer complètement le nom gousse de son complément D’ail."
         },
         {
           "id": "la-lecture-a-voix-haute-4",
           "prompt": "Un nom propre difficile figure dans le passage. Quelle préparation ?",
-          "answer": "Vérifier sa prononciation et le lire plusieurs fois dans son contexte",
+          "answer": "Vérifier sa prononciation et répéter la phrase qui le contient",
           "distractors": [
-            "Le remplacer par un pronom pendant la lecture",
-            "Le prononcer très rapidement pour masquer l’hésitation",
-            "Supprimer la phrase qui le contient"
+            "Répéter le nom isolément sans le replacer dans la phrase",
+            "Accélérer le débit au moment de prononcer le nom difficile",
+            "Remplacer le nom par un terme plus facile à prononcer"
           ],
           "explanation": "Entraîne-toi à prononcer les mots difficiles pour lire sans hésitation."
         },
         {
           "id": "la-lecture-a-voix-haute-5",
           "prompt": "Quel débit convient à un dialogue vif suivi d’une plainte ?",
-          "answer": "Adapter le rythme aux changements de sens et de tonalité",
+          "answer": "Adapter le débit au sens et aux changements de tonalité",
           "distractors": [
-            "Conserver une vitesse rapide uniforme",
-            "Ralentir chaque syllabe de manière identique",
-            "Accélérer uniquement aux signes de ponctuation"
+            "Conserver le débit du dialogue pendant toute la plainte",
+            "Ralentir uniformément pour faire entendre chaque syllabe",
+            "Adapter le débit uniquement à la longueur des phrases"
           ],
           "explanation": "Adapte ta vitesse de lecture au sens du passage tout en restant compréhensible."
         },
         {
           "id": "la-lecture-a-voix-haute-6",
           "prompt": "Comment faire entendre la colère d’un personnage sans surjouer ?",
-          "answer": "Varier l’intonation en s’appuyant sur les mots du texte",
+          "answer": "Adapter l’intonation aux indices de colère dans le texte",
           "distractors": [
-            "Crier toutes les répliques du personnage",
-            "Adopter une voix monotone pour rester neutre",
-            "Ajouter des mots absents du texte"
+            "Augmenter le volume de toutes les répliques du personnage",
+            "Conserver une intonation neutre malgré les marques d’émotion",
+            "Accélérer systématiquement toutes les paroles du personnage"
           ],
           "explanation": "Fais entendre la colère grâce aux indices du texte, sans exagérer ton jeu."
         },
         {
           "id": "la-lecture-a-voix-haute-7",
           "prompt": "Tu trébuches sur un mot pendant la lecture. Quelle réaction ?",
-          "answer": "Corriger rapidement le mot si nécessaire et poursuivre la lecture",
+          "answer": "Corriger rapidement le mot et poursuivre la lecture",
           "distractors": [
-            "Recommencer systématiquement tout le passage",
-            "S’arrêter pour expliquer longuement l’erreur",
-            "Remplacer le mot par un synonyme"
+            "Reprendre toute la phrase même si le sens reste clair",
+            "Interrompre la lecture pour commenter la difficulté rencontrée",
+            "Remplacer le mot difficile par un synonyme de même sens"
           ],
           "explanation": "Une correction discrète préserve la fidélité et la continuité de la lecture."
         },
         {
           "id": "la-lecture-a-voix-haute-8",
           "prompt": "Quelle méthode d’entraînement est la plus efficace ?",
-          "answer": "S’enregistrer puis vérifier la prononciation, les pauses, la vitesse et l’intonation",
+          "answer": "S’enregistrer et vérifier le débit, les pauses et l’intonation",
           "distractors": [
-            "Lire silencieusement sans jamais lire à voix haute",
-            "Mémoriser une intonation identique pour tous les textes",
-            "Évaluer uniquement la durée de lecture"
+            "Chronométrer la lecture sans écouter la qualité de la diction",
+            "Répéter une lecture modèle sans réfléchir au sens du passage",
+            "Lire silencieusement en repérant les mots difficiles à prononcer"
           ],
           "explanation": "L’écoute de sa propre lecture permet de repérer des difficultés concrètes et de les corriger."
         }
@@ -2932,88 +2932,88 @@
         {
           "id": "la-presentation-de-l-uvre-1",
           "prompt": "Comment commencer la présentation de l’œuvre choisie à l’oral ?",
-          "answer": "Présenter brièvement l’œuvre puis expliquer les raisons personnelles de son choix",
+          "answer": "Présenter brièvement l’œuvre et justifier son choix personnel",
           "distractors": [
-            "Raconter intégralement l’intrigue",
-            "Réciter une biographie détaillée de l’auteur",
-            "Énumérer les mouvements littéraires du programme"
+            "Résumer l’intrigue en détail avant de donner son avis",
+            "Présenter la biographie de l’auteur et ses autres publications",
+            "Expliquer le mouvement littéraire sans évoquer sa lecture personnelle"
           ],
           "explanation": "La présentation met en valeur une lecture personnelle argumentée, préparant l’échange."
         },
         {
           "id": "la-presentation-de-l-uvre-2",
           "prompt": "Tu as choisi Thérèse Raquin pour son atmosphère oppressante. Comment justifier ce choix ?",
-          "answer": "Évoquer le passage du Pont-Neuf et expliquer l’effet de cette description sur ta lecture",
+          "answer": "Évoquer le passage du Pont-Neuf et expliquer l’effet de sa description",
           "distractors": [
-            "Dire seulement que le roman est intéressant",
-            "Raconter la totalité du dénouement",
-            "Affirmer que tous les romans naturalistes sont identiques"
+            "Résumer le meurtre de Camille sans le relier à l’atmosphère du roman",
+            "Définir le naturalisme sans évoquer les passages qui t’ont marqué",
+            "Décrire le passage du Pont-Neuf sans expliquer ton impression de lecture"
           ],
           "explanation": "Un passage précis et une réaction personnelle expliquée rendent la justification convaincante."
         },
         {
           "id": "la-presentation-de-l-uvre-3",
           "prompt": "Peut-on expliquer ce que l’on a moins aimé dans l’œuvre choisie ?",
-          "answer": "Oui, si l’on explique son avis en s’appuyant sur l’œuvre",
+          "answer": "Oui, si l’on justifie son avis par des éléments de l’œuvre",
           "distractors": [
-            "Non, il faut présenter uniquement des qualités",
-            "Oui, sans expliquer ni donner d’exemple",
-            "Non, sauf si l’examinateur exprime la même opinion"
+            "Non, car choisir une œuvre oblige à en défendre toutes les qualités",
+            "Oui, si l’on se contente de dire que le passage est ennuyeux",
+            "Non, sauf si l’examinateur a déjà exprimé une réserve"
           ],
           "explanation": "Une lecture personnelle peut être nuancée ; la réserve doit être justifiée."
         },
         {
           "id": "la-presentation-de-l-uvre-4",
           "prompt": "Comment préparer les questions de l’entretien sur On ne badine pas avec l’amour ?",
-          "answer": "Réfléchir aux personnages, aux scènes marquantes, aux thèmes et à ses réactions personnelles",
+          "answer": "Réfléchir aux scènes, aux personnages et à ses réactions de lecteur",
           "distractors": [
-            "Apprendre une seule réponse valable pour toute question",
-            "Mémoriser uniquement les dates de Musset",
-            "Préparer exclusivement un résumé de l’intrigue"
+            "Apprendre une présentation qui pourra servir de réponse à chaque question",
+            "Mémoriser les dates et les citations sans réfléchir à leur intérêt",
+            "Préparer un résumé détaillé sans examiner les thèmes de la pièce"
           ],
           "explanation": "L’entretien suppose de pouvoir mobiliser des connaissances et dialoguer sur sa lecture."
         },
         {
           "id": "la-presentation-de-l-uvre-5",
           "prompt": "L’examinateur pose une question inattendue. Quelle réaction privilégier ?",
-          "answer": "Prendre un court instant pour réfléchir puis construire une réponse justifiée",
+          "answer": "Prendre un instant pour réfléchir puis justifier sa réponse",
           "distractors": [
-            "Réciter la présentation préparée sans répondre",
-            "Inventer une citation pour combler le silence",
-            "Répondre par oui ou non sans développer"
+            "Revenir à la présentation préparée même si elle ne répond pas à la question",
+            "Donner une réponse brève sans expliquer son raisonnement",
+            "Choisir une citation mémorisée même si elle ne correspond pas à la question"
           ],
           "explanation": "Une réponse réfléchie et honnête, appuyée sur l’œuvre, vaut mieux qu’une récitation hors sujet."
         },
         {
           "id": "la-presentation-de-l-uvre-6",
           "prompt": "Pourquoi limiter le résumé de l’œuvre dans la présentation ?",
-          "answer": "Pour consacrer davantage de temps aux raisons du choix et à la lecture personnelle",
+          "answer": "Pour développer les raisons du choix et sa lecture personnelle",
           "distractors": [
-            "Parce que l’intrigue ne peut jamais être évoquée",
-            "Parce que l’examinateur attend uniquement une biographie",
-            "Pour éviter toute référence précise au texte"
+            "Pour consacrer davantage de temps à la biographie de l’auteur",
+            "Pour éviter de mentionner les événements importants de l’œuvre",
+            "Pour présenter uniquement les caractéristiques du mouvement littéraire"
           ],
           "explanation": "Le résumé sert à situer l’œuvre ; il ne constitue pas le cœur de la présentation."
         },
         {
           "id": "la-presentation-de-l-uvre-7",
           "prompt": "Tu ne te souviens plus exactement d’une citation. Que faire ?",
-          "answer": "Évoquer précisément le passage sans prétendre citer mot à mot",
+          "answer": "Évoquer précisément le passage sans le citer mot à mot",
           "distractors": [
-            "Inventer une formulation entre guillemets",
-            "Attribuer la citation à un autre personnage",
-            "Renoncer à toute référence à l’œuvre"
+            "Reconstituer la citation approximative et la mettre entre guillemets",
+            "Remplacer la citation oubliée par une citation sans rapport direct",
+            "Éviter de mentionner le passage même si l’on connaît son contenu"
           ],
           "explanation": "Une référence précise et honnête est préférable à une citation inexacte."
         },
         {
           "id": "la-presentation-de-l-uvre-8",
           "prompt": "L’examinateur te pose une nouvelle question sur un personnage. Comment répondre ?",
-          "answer": "Écouter la question, répondre directement et justifier avec un passage",
+          "answer": "Répondre à la question et justifier son avis par un passage",
           "distractors": [
-            "Reprendre toute la présentation initiale",
-            "Réciter une fiche sans tenir compte de la relance",
-            "Chercher uniquement à deviner l’opinion de l’examinateur"
+            "Reprendre la présentation initiale avant d’aborder la question",
+            "Présenter les traits du personnage sans tenir compte de la relance",
+            "Choisir la réponse qui semble correspondre à l’avis de l’examinateur"
           ],
           "explanation": "L’entretien est un échange : réponds à la question posée et explique ton avis à partir de passages précis."
         }
@@ -4626,22 +4626,22 @@
         {
           "id": "la-question-de-grammaire-1",
           "prompt": "Question : « Analysez la négation dans Je ne parlerai pas, je ne penserai rien. » Comment commencer ?",
-          "answer": "Définir la négation puis repérer les deux constructions négatives",
+          "answer": "Définir la négation et repérer ses marques dans les deux propositions",
           "distractors": [
-            "Nommer uniquement les verbes conjugués",
-            "Transformer toute la phrase au discours indirect",
-            "Donner immédiatement une interprétation littéraire"
+            "Relever les verbes conjugués et préciser leurs temps et leurs modes",
+            "Identifier les types de propositions sans relever les marques négatives",
+            "Expliquer le sens du passage sans analyser les constructions grammaticales"
           ],
           "explanation": "La définition introduit la notion ; l’analyse distingue ensuite les marques et la portée de chaque négation."
         },
         {
           "id": "la-question-de-grammaire-2",
           "prompt": "Dans « le livre que je lis », comment justifier la fonction de que ?",
-          "answer": "Reconstituer je lis le livre : le pronom reprend le COD de lis.",
+          "answer": "Reconstituer je lis le livre : le livre est COD de lis.",
           "distractors": [
-            "Supprimer que : la phrase reste grammaticalement identique.",
-            "Remplacer que par parce que : il exprime la cause.",
-            "Identifier livre comme sujet de lis."
+            "Reconstituer le livre est lu : le livre est sujet de est lu.",
+            "Remplacer que par qui : le pronom est sujet de lis.",
+            "Supprimer que : le pronom est une conjonction sans fonction."
           ],
           "explanation": "Reconstitue la phrase « Je lis le livre ». Le livre est COD de lis : le pronom relatif que reprend ce COD."
         },
@@ -4670,22 +4670,22 @@
         {
           "id": "la-question-de-grammaire-5",
           "prompt": "« Quand il pleut, je reste chez moi. » Quelle justification de la circonstancielle ?",
-          "answer": "Quand il pleut est une subordonnée de temps, déplaçable et supprimable ici.",
+          "answer": "Subordonnée de temps : on peut la déplacer et la supprimer ici.",
           "distractors": [
-            "Quand il pleut est COD de reste, car elle contient un verbe.",
-            "Quand il pleut est relative, car quand reprend un nom.",
-            "Quand il pleut est une principale, car elle commence la phrase."
+            "Subordonnée de cause : on peut la remplacer par parce qu’il pleut.",
+            "Subordonnée complétive : on peut la remplacer par le pronom le.",
+            "Subordonnée relative : on peut retrouver son antécédent dans la principale."
           ],
           "explanation": "On peut dire Je reste chez moi quand il pleut ou Je reste chez moi ; le sens temporel est introduit par quand."
         },
         {
           "id": "la-question-de-grammaire-6",
           "prompt": "« Bien qu’il soit fatigué, il travaille. » Comment justifier le mode de soit ?",
-          "answer": "Le subjonctif est imposé ici par la locution concessive bien que.",
+          "answer": "Le subjonctif est imposé par la locution concessive bien que.",
           "distractors": [
-            "Le subjonctif prouve que la fatigue est imaginaire.",
-            "L’indicatif est obligatoire après bien que.",
-            "Le mode dépend uniquement du temps de travaille."
+            "Le subjonctif est choisi parce que la fatigue est présentée comme irréelle.",
+            "Le subjonctif est imposé par le présent du verbe de la principale.",
+            "Le subjonctif est choisi parce que la subordonnée exprime un but."
           ],
           "explanation": "La locution conjonctive bien que impose le subjonctif, même si la fatigue est réelle."
         },
@@ -4703,11 +4703,11 @@
         {
           "id": "la-question-de-grammaire-8",
           "prompt": "Question : « Analysez la négation dans Je ne vois personne. » Quelle réponse est la mieux justifiée ?",
-          "answer": "Négation partielle portant sur le COD personne : à l’affirmative, Je vois quelqu’un.",
+          "answer": "Négation partielle sur le COD : à l’affirmative, Je vois quelqu’un.",
           "distractors": [
-            "Négation totale, car le verbe est précédé de ne.",
-            "Restriction, car personne équivaut à seulement.",
-            "Négation lexicale, car personne est un mot négatif."
+            "Négation totale sur le verbe : à l’affirmative, Je vois quelqu’un.",
+            "Négation restrictive sur le COD : personne équivaut à seulement.",
+            "Négation lexicale sur le COD : personne contient un préfixe négatif."
           ],
           "explanation": "À la forme affirmative, personne devient quelqu’un. La négation porte sur le COD du verbe vois. Ses marques sont ne et personne."
         }
@@ -4745,88 +4745,88 @@
         {
           "id": "l-essai-1",
           "prompt": "Sujet : « La littérature peut-elle rendre le savoir accessible à tous ? » Quel objectif ?",
-          "answer": "Construire une réponse argumentée et nuancée à la question",
+          "answer": "Construire une réponse argumentée et nuancée au sujet",
           "distractors": [
-            "Résumer uniquement les Entretiens de Fontenelle",
-            "Commenter stylistiquement le texte de contraction",
-            "Raconter l’histoire de la littérature"
+            "Présenter les idées de Fontenelle sans répondre à la question",
+            "Analyser les procédés du texte proposé pour la contraction",
+            "Retracer l’histoire de la diffusion du savoir sans défendre de position"
           ],
           "explanation": "L’essai développe une réflexion personnelle organisée en lien avec l’œuvre et le parcours."
         },
         {
           "id": "l-essai-2",
           "prompt": "Quel exemple éclaire directement l’accessibilité du savoir chez Fontenelle ?",
-          "answer": "Les analogies et le dialogue avec la Marquise rendent l’astronomie plus accessible.",
+          "answer": "Le dialogue et les analogies rendent les explications accessibles.",
           "distractors": [
-            "La date de publication, sans explication.",
-            "Le nombre de pages de l’édition utilisée.",
-            "La liste des titres de tous les entretiens."
+            "Les termes scientifiques sont employés sans explication pour les lecteurs.",
+            "Le cadre nocturne permet à lui seul de démontrer les théories astronomiques.",
+            "Les six entretiens présentent tous les savoirs scientifiques de l’époque."
           ],
           "explanation": "L’exemple doit illustrer un argument précis et être expliqué."
         },
         {
           "id": "l-essai-3",
           "prompt": "Sur quelles références peut-on s’appuyer dans un essai ?",
-          "answer": "L’œuvre et le parcours, le texte de contraction et des références personnelles pertinentes",
+          "answer": "L’œuvre, le parcours, le texte de contraction et des références pertinentes",
           "distractors": [
-            "Uniquement le texte de contraction",
-            "Uniquement des expériences personnelles",
-            "Uniquement des citations apprises sans rapport avec le sujet"
+            "Le texte de contraction et ses exemples, à l’exclusion des autres lectures",
+            "Les références personnelles, sans utiliser l’œuvre étudiée en classe",
+            "Les citations apprises, même lorsqu’elles ne répondent pas au sujet"
           ],
           "explanation": "Choisis des références qui aident à répondre au sujet plutôt que de multiplier les exemples."
         },
         {
           "id": "l-essai-4",
           "prompt": "Argument : le dialogue facilite l’apprentissage. Comment le développer ?",
-          "answer": "Expliquer son fonctionnement puis analyser un exemple précis de Fontenelle",
+          "answer": "Expliquer l’argument et l’illustrer par un exemple analysé",
           "distractors": [
-            "Répéter l’argument sous trois formulations",
-            "Ajouter une citation sans expliquer son rapport",
-            "Passer immédiatement à un argument opposé"
+            "Reformuler plusieurs fois l’argument sans apporter de justification",
+            "Citer un dialogue sans expliquer son rôle dans l’apprentissage",
+            "Présenter un argument opposé avant d’avoir développé le premier"
           ],
           "explanation": "Un paragraphe développe une idée, la justifie et l’illustre."
         },
         {
           "id": "l-essai-5",
           "prompt": "Sujet : « Faut-il divertir pour instruire ? » Quel plan est le plus pertinent ?",
-          "answer": "Les bénéfices du divertissement ; ses limites et les autres moyens d’instruire",
+          "answer": "Les avantages du divertissement ; ses limites et les autres moyens d’instruire",
           "distractors": [
-            "Les genres littéraires ; les dates de publication",
-            "La vie de Fontenelle ; la vie de Voltaire",
-            "Les œuvres aimées ; les œuvres moins aimées"
+            "Les genres divertissants ; les genres sérieux, sans examiner l’apprentissage",
+            "Les plaisirs du lecteur ; les plaisirs de l’auteur, sans étudier le savoir",
+            "Les connaissances de Fontenelle ; celles de Voltaire, sans examiner le plaisir"
           ],
           "explanation": "Le plan doit répondre à la question et examiner la nécessité du divertissement."
         },
         {
           "id": "l-essai-6",
           "prompt": "Comment nuancer l’idée que divertir permet d’instruire ?",
-          "answer": "Montrer que le plaisir favorise l’attention mais ne garantit pas la compréhension",
+          "answer": "Le plaisir favorise l’attention mais ne garantit pas la compréhension.",
           "distractors": [
-            "Affirmer successivement oui et non sans justification",
-            "Supprimer toute objection pour simplifier",
-            "Changer de sujet pour parler du divertissement seul"
+            "Le plaisir garantit l’apprentissage dès que le lecteur est attentif.",
+            "Le plaisir et le savoir sont incompatibles dans toutes les situations.",
+            "Le plaisir doit être étudié indépendamment de la transmission du savoir."
           ],
           "explanation": "Nuancer consiste ici à montrer que le plaisir peut aider à apprendre, mais qu’il ne suffit pas toujours."
         },
         {
           "id": "l-essai-7",
           "prompt": "Un élève accumule des exemples de films et de romans sans expliquer leur rapport au sujet. Quel est le problème ?",
-          "answer": "Les exemples ne servent pas à justifier les arguments.",
+          "answer": "Les exemples ne sont pas reliés aux arguments qu’ils devraient illustrer.",
           "distractors": [
-            "Il utilise trop de références personnelles par principe.",
-            "Il devrait supprimer toute référence culturelle.",
-            "Il doit remplacer les exemples par un résumé du cours."
+            "Les références personnelles sont moins utiles que les références scolaires.",
+            "Les exemples doivent tous provenir du même genre littéraire.",
+            "Les références doivent être remplacées par un résumé de l’œuvre étudiée."
           ],
           "explanation": "Chaque exemple doit aider à défendre une idée. Une liste d’exemples ne suffit pas."
         },
         {
           "id": "l-essai-8",
           "prompt": "Quelle conclusion convient à un essai sur le plaisir d’apprendre ?",
-          "answer": "Répondre à la question en résumant les idées principales du raisonnement",
+          "answer": "Répondre à la question en faisant le bilan du raisonnement",
           "distractors": [
-            "Introduire un argument inédit et détaillé",
-            "Répéter uniquement le titre de l’œuvre",
-            "Donner un avis sans lien avec le développement"
+            "Présenter une dernière référence culturelle sans l’avoir analysée",
+            "Rappeler le sujet et les titres des œuvres sans formuler de réponse",
+            "Exprimer une préférence personnelle sans lien avec les arguments"
           ],
           "explanation": "La conclusion formule la réponse construite par l’ensemble du raisonnement."
         }
@@ -4864,33 +4864,33 @@
         {
           "id": "la-contraction-de-texte-1",
           "prompt": "Un texte défend une thèse, présente une objection puis la réfute. Que conserver ?",
-          "answer": "La thèse et les étapes de ce raisonnement dans leur ordre",
+          "answer": "Conserver la thèse et les étapes du raisonnement dans leur ordre",
           "distractors": [
-            "Uniquement la thèse finale",
-            "Uniquement les exemples les plus frappants",
-            "Les arguments classés selon ses préférences"
+            "Conserver la thèse et regrouper les arguments selon leur importance personnelle",
+            "Conserver la thèse finale sans reprendre l’objection ni sa réfutation",
+            "Conserver les exemples en supprimant les étapes du raisonnement"
           ],
           "explanation": "Respecte l’ordre des idées de l’auteur et l’importance qu’il accorde à chacune."
         },
         {
           "id": "la-contraction-de-texte-2",
           "prompt": "L’auteur critique une pratique que tu approuves. Que faire ?",
-          "answer": "Reformuler fidèlement son point de vue sans ajouter ton avis",
+          "answer": "Reformuler fidèlement le point de vue de l’auteur",
           "distractors": [
-            "Nuancer sa thèse avec ton propre avis",
-            "Supprimer les arguments avec lesquels tu es en désaccord",
-            "Ajouter une réfutation personnelle"
+            "Nuancer les arguments en ajoutant sa propre opinion",
+            "Écarter les arguments avec lesquels on est en désaccord",
+            "Présenter une réfutation personnelle après chaque argument"
           ],
           "explanation": "La contraction restitue la pensée de l’auteur ; l’essai permet de développer sa propre réflexion."
         },
         {
           "id": "la-contraction-de-texte-3",
           "prompt": "Le texte original emploie nous pour inclure ses lecteurs. Comment contracter ?",
-          "answer": "Conserver le pronom nous et les personnes qu’il désigne",
+          "answer": "Conserver le nous et les personnes qu’il désigne",
           "distractors": [
-            "Remplacer systématiquement nous par l’auteur",
-            "Transformer tout le texte en discours indirect",
-            "Remplacer nous par je sans tenir compte du sens"
+            "Remplacer nous par l’auteur pour prendre de la distance",
+            "Employer ils pour désigner ensemble l’auteur et ses lecteurs",
+            "Remplacer nous par je pour exprimer son propre point de vue"
           ],
           "explanation": "Respecte la situation d’énonciation du texte. N’ajoute pas de formule comme « l’auteur dit que »."
         },
@@ -4921,9 +4921,9 @@
           "prompt": "Original : « La multiplication des informations ne garantit nullement leur compréhension. » Quelle reformulation fidèle ?",
           "answer": "L’abondance d’informations n’assure pas leur compréhension.",
           "distractors": [
-            "Plus on est informé, mieux on comprend.",
-            "Les informations sont toujours inutiles.",
-            "Il faut interdire la multiplication des informations."
+            "L’abondance d’informations empêche toujours leur compréhension.",
+            "La compréhension augmente nécessairement avec le nombre d’informations.",
+            "La compréhension exige de réduire le nombre d’informations disponibles."
           ],
           "explanation": "La phrase conserve l’idée de départ et la négation, sans ajouter d’opinion."
         },
@@ -4932,20 +4932,20 @@
           "prompt": "Un texte illustre un argument par trois exemples similaires. Quelle stratégie ?",
           "answer": "Résumer les exemples en conservant l’idée qu’ils illustrent",
           "distractors": [
-            "Supprimer l’argument et conserver les trois exemples",
-            "Remplacer les exemples par un souvenir personnel",
-            "Conserver tous les détails au détriment de la thèse"
+            "Conserver les trois exemples en supprimant l’argument qu’ils illustrent",
+            "Remplacer les exemples de l’auteur par des exemples personnels",
+            "Conserver tous les détails en réduisant les étapes du raisonnement"
           ],
           "explanation": "Tu peux raccourcir les exemples secondaires, mais conserve ceux qui sont indispensables pour comprendre le raisonnement."
         },
         {
           "id": "la-contraction-de-texte-8",
           "prompt": "Avant de rendre la contraction, que vérifier ?",
-          "answer": "Le respect des idées, de leur ordre, de l’énonciation, de la reformulation et du nombre de mots",
+          "answer": "Vérifier les idées, leur ordre, l’énonciation, la reformulation et la longueur",
           "distractors": [
-            "Uniquement le nombre de mots",
-            "Uniquement l’orthographe des citations",
-            "La présence d’une opinion personnelle et d’une ouverture"
+            "Vérifier la longueur, l’orthographe et la présence d’un avis personnel",
+            "Vérifier la thèse, les citations exactes et l’ajout d’une conclusion personnelle",
+            "Vérifier la longueur et réorganiser les arguments selon leur force de conviction"
           ],
           "explanation": "Vérifie que tu as respecté le texte et indique le nombre de mots demandé par la consigne."
         }
