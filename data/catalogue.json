@@ -45,7 +45,7 @@
             "16",
             "10"
           ],
-          "explanation": "4 + 4 + 3 + 3 = 14. Le découpage strophique est caractéristique du sonnet traditionnel."
+          "explanation": "4 + 4 + 3 + 3 = 14. Cette organisation en quatre strophes est caractéristique du sonnet traditionnel."
         },
         {
           "id": "le-sonnet-2",
@@ -56,7 +56,7 @@
             "Deux sizains puis un distique",
             "Un huitain puis trois distiques"
           ],
-          "explanation": "Les deux formes comptent quatorze vers, mais leur organisation strophique diffère."
+          "explanation": "Les deux formes comptent quatorze vers, mais les vers ne sont pas répartis de la même façon dans les strophes."
         },
         {
           "id": "le-sonnet-3",
@@ -93,14 +93,14 @@
         },
         {
           "id": "le-sonnet-6",
-          "prompt": "Les quatrains décrivent un paysage ; les tercets en tirent une méditation. Comment nommer ce changement ?",
+          "prompt": "Les quatrains décrivent un paysage ; les tercets proposent une réflexion à partir de ce paysage. Comment appelle-t-on ce changement ?",
           "answer": "La volta",
           "distractors": [
             "La pointe nécessairement",
             "La césure",
             "Le rejet"
           ],
-          "explanation": "La volta est un changement de perspective, souvent au passage aux tercets. Elle ne se confond pas avec la chute finale."
+          "explanation": "La volta est un changement dans le sujet ou la réflexion du poème, souvent au passage aux tercets. Elle est différente de la chute finale."
         },
         {
           "id": "le-sonnet-7",
@@ -111,7 +111,7 @@
             "La pause médiane d’un alexandrin",
             "La reprise des mêmes rimes au second quatrain"
           ],
-          "explanation": "La pointe est un effet de clôture frappant, qui peut surprendre ou résumer le sens."
+          "explanation": "La pointe est une fin marquante qui peut surprendre le lecteur ou lui faire comprendre autrement le poème."
         },
         {
           "id": "le-sonnet-8",
@@ -129,15 +129,15 @@
           "prompt": "Dans quel contexte Marot et Du Bellay diffusent-ils le sonnet en France ?",
           "answer": "La Renaissance et les échanges avec l’Italie",
           "distractors": [
-            "Le classicisme et la codification théâtrale",
+            "Le classicisme et les règles du théâtre",
             "Les Lumières et le développement du conte philosophique",
-            "Le romantisme et le renouvellement du drame"
+            "Le romantisme et le renouvellement du théâtre"
           ],
           "explanation": "Au XVIe siècle, les poètes français adaptent notamment les modèles italiens."
         },
         {
           "id": "le-sonnet-10",
-          "prompt": "Quel recueil de Du Bellay illustre particulièrement l’inspiration amoureuse pétrarquiste ?",
+          "prompt": "Quel recueil de Du Bellay s’inspire particulièrement de la poésie amoureuse de Pétrarque ?",
           "answer": "L’Olive",
           "distractors": [
             "Les Regrets",
@@ -155,7 +155,7 @@
             "Non, les tercets doivent être en décasyllabes",
             "Oui, mais seulement si les rimes sont plates"
           ],
-          "explanation": "Le mètre et la structure strophique sont deux critères distincts."
+          "explanation": "Le nombre de syllabes par vers et l’organisation des strophes sont deux critères différents."
         },
         {
           "id": "le-sonnet-12",
@@ -170,18 +170,18 @@
         },
         {
           "id": "le-sonnet-13",
-          "prompt": "Dans Ma Bohème, « frou-frou / Et je les écoutais » marque le passage du premier au second tercet. Quel effet ?",
-          "answer": "La continuité syntaxique et sonore atténue la séparation des strophes",
+          "prompt": "Dans Ma Bohème, « frou-frou / Et je les écoutais » correspond au passage du deuxième quatrain au premier tercet. Quel effet produit le mot Et ?",
+          "answer": "Il relie les deux strophes en poursuivant la description de la soirée",
           "distractors": [
-            "Une volta sépare nécessairement les quatrains des tercets à cet endroit",
-            "La coordination introduit une nouvelle forme strophique",
-            "La phrase s’interrompt définitivement à la fin du premier tercet"
+            "Il introduit une opposition entre les deux strophes",
+            "Il annonce un retour en arrière dans le récit",
+            "Il marque une rupture complète avec le sujet du quatrain"
           ],
-          "explanation": "Le point-virgule et la coordination Et prolongent la phrase entre les deux tercets. Ce passage ne se situe pas entre quatrains et tercets."
+          "explanation": "Le mot Et, au début du neuvième vers, prolonge l’évocation des étoiles du huitième vers. Le passage des quatrains aux tercets ne crée donc pas forcément une rupture de sens."
         },
         {
           "id": "le-sonnet-14",
-          "prompt": "Un poème de quatorze vers sans découpage strophique visible suffit-il à identifier un sonnet traditionnel ?",
+          "prompt": "Suffit-il de compter quatorze vers pour reconnaître un sonnet traditionnel ?",
           "answer": "Non, il faut aussi examiner l’organisation et les rimes",
           "distractors": [
             "Oui, le nombre de vers définit seul le sonnet traditionnel",
@@ -193,13 +193,13 @@
         {
           "id": "le-sonnet-15",
           "prompt": "Comment interpréter un écart au modèle traditionnel dans un sonnet de Rimbaud ?",
-          "answer": "Relier l’écart précis à la dynamique et au sens du passage",
+          "answer": "Expliquer comment la modification de la forme contribue au sens du poème",
           "distractors": [
             "Déduire de tout écart un rejet intégral de la tradition",
             "Assimiler toute variation à une erreur de versification",
             "Décrire le modèle sans examiner le poème"
           ],
-          "explanation": "Un écart peut contribuer à l’émancipation créatrice ; il faut montrer son effet concret plutôt que supposer une intention uniforme."
+          "explanation": "Rimbaud peut modifier une règle du sonnet pour créer un effet particulier. Il faut expliquer cet effet en s’appuyant sur le texte."
         }
       ],
       "example": "Rimbaud, Le Dormeur du val : le dernier vers révèle la mort du soldat et invite à relire le poème."
@@ -246,14 +246,14 @@
       "questions": [
         {
           "id": "la-versification-1",
-          "prompt": "Dans « C’est un trou de verdure où chante une rivière » (Rimbaud), quel mètre reconnaît-on ?",
+          "prompt": "Dans « C’est un trou de verdure où chante une rivière » (Rimbaud), quel type de vers reconnaît-on ?",
           "answer": "Alexandrin",
           "distractors": [
             "Décasyllabe",
             "Octosyllabe",
             "Heptasyllabe"
           ],
-          "explanation": "C’est(1) un(2) trou(3) de(4) ver(5) dure(6) où(7) chant(e)(8) u(9) ne(10) ri(11) vière(12). Les e caducs de verdure et chante s’élident devant voyelle ; celui de une compte devant r."
+          "explanation": "C’est(1) un(2) trou(3) de(4) ver(5) dur(e)(6) où(7) chant(e)(8) u(9) ne(10) ri(11) vière(12). Les e muets de verdure et chante ne comptent pas devant une voyelle. Celui de une compte devant la consonne r."
         },
         {
           "id": "la-versification-2",
@@ -264,7 +264,7 @@
             "9",
             "10"
           ],
-          "explanation": "Je(1) fais(2) sou(3) vent(4) ce(5) rêv(e)(6) é(7) trange(8). Le e de rêve s’élide devant étrange ; le e final ne compte pas."
+          "explanation": "Je(1) fais(2) sou(3) vent(4) ce(5) rêv(e)(6) é(7) trange(8). Le e muet de rêve ne compte pas devant la voyelle de étrange."
         },
         {
           "id": "la-versification-3",
@@ -297,22 +297,22 @@
             "Il compte, car la rime est féminine",
             "Il compte, car le vers est un alexandrin"
           ],
-          "explanation": "Le e caduc final est exclu du décompte métrique, même dans une rime féminine. Rivière compte ici deux syllabes."
+          "explanation": "Le e muet en fin de vers ne compte pas, même dans une rime féminine. Rivière compte ici deux syllabes."
         },
         {
           "id": "la-versification-6",
-          "prompt": "Dans « verdure où », comment traiter le e caduc de verdure ?",
-          "answer": "Il s’élide devant la voyelle de où",
+          "prompt": "Dans « verdure où », faut-il compter le e muet de verdure ?",
+          "answer": "Non, car il est suivi d’une voyelle",
           "distractors": [
             "Il compte devant la consonne r de verdure",
             "Il forme une diérèse avec où",
             "Il compte parce qu’il précède une césure"
           ],
-          "explanation": "À l’intérieur du vers, le e caduc ne compte pas devant une voyelle ou un h muet."
+          "explanation": "À l’intérieur du vers, le e muet ne compte pas devant une voyelle ou un h muet."
         },
         {
           "id": "la-versification-7",
-          "prompt": "Dans le premier quatrain du Dormeur du val, rivière / haillons / fière / rayons : quelle disposition ?",
+          "prompt": "Dans le premier quatrain du Dormeur du val, les vers se terminent par rivière / haillons / fière / rayons. Comment les rimes sont-elles disposées ?",
           "answer": "Croisées (ABAB)",
           "distractors": [
             "Embrassées (ABBA)",
@@ -323,7 +323,7 @@
         },
         {
           "id": "la-versification-8",
-          "prompt": "Dans un quatrain, amour / peine / chaîne / jour : quelle disposition ?",
+          "prompt": "Dans un quatrain, les vers se terminent par amour / peine / chaîne / jour. Comment les rimes sont-elles disposées ?",
           "answer": "Embrassées (ABBA)",
           "distractors": [
             "Croisées (ABAB)",
@@ -334,7 +334,7 @@
         },
         {
           "id": "la-versification-9",
-          "prompt": "Fou / cou : combien de phonèmes communs à la rime ?",
+          "prompt": "Fou / cou : combien de sons communs entend-on à la fin de ces mots ?",
           "answer": "Un : rime pauvre",
           "distractors": [
             "Deux : rime suffisante",
@@ -352,7 +352,7 @@
             "Riche : trois sons communs",
             "Riche : quatre sons communs"
           ],
-          "explanation": "La finale commune [uʃ] contient deux phonèmes. On compte les sons, non les lettres."
+          "explanation": "Les mots se terminent par les deux mêmes sons : [u] et [ʃ] (ch). On compte les sons, pas les lettres."
         },
         {
           "id": "la-versification-11",
@@ -363,18 +363,18 @@
             "Une diérèse après ouvert",
             "Une coupe après quatre syllabes"
           ],
-          "explanation": "Le(1) buf(2) fet(3) est(4) ou(5) vert(6) ; et(1) ver(2) se(3) dans(4) son(5) ombre(6). Deux hémistiches de six syllabes."
+          "explanation": "Le(1) buf(2) fet(3) est(4) ou(5) vert(6) ; et(1) ver(2) se(3) dans(4) son(5) ombre(6). La césure sépare les deux moitiés de six syllabes, appelées hémistiches."
         },
         {
           "id": "la-versification-12",
-          "prompt": "« parfumé d’une gousse / D’ail » (Rimbaud, Au Cabaret-Vert) : quel effet ?",
+          "prompt": "« parfumé d’une gousse / D’ail » (Rimbaud, Au Cabaret-Vert) : quel procédé met en valeur D’ail ?",
           "answer": "Le rejet met en relief le bref complément D’ail",
           "distractors": [
             "Le contre-rejet place D’ail en fin du premier vers",
             "La césure sépare les deux hémistiches",
             "La diérèse allonge le mot gousse"
           ],
-          "explanation": "D’ail complète gousse mais est isolé au début du vers suivant. Le décalage met en valeur un détail concret et sensoriel."
+          "explanation": "D’ail complète gousse, mais ces deux mots sont placés seuls au début du vers suivant avant la suite de la phrase. Ce rejet attire l’attention sur un détail concret du repas."
         },
         {
           "id": "la-versification-13",
@@ -396,7 +396,7 @@
             "Une diérèse répétée sur serpents",
             "Une rime interne entre qui et têtes"
           ],
-          "explanation": "Le phonème consonantique [s] revient dans sont, ces, serpents, sifflent et sur. Il peut évoquer le bruit des serpents."
+          "explanation": "Le son consonantique [s] se répète dans sont, ces, serpents, sifflent et sur. Il peut évoquer le sifflement des serpents."
         },
         {
           "id": "la-versification-15",
@@ -407,7 +407,7 @@
             "Élision",
             "Césure"
           ],
-          "explanation": "La diérèse sépare deux éléments vocaliques normalement réunis ; la synérèse les rassemble. Le choix dépend notamment du mètre et de l’usage poétique."
+          "explanation": "La diérèse consiste à prononcer en deux syllabes deux sons vocaliques habituellement réunis en une seule. La synérèse consiste à les prononcer en une seule syllabe."
         }
       ],
       "example": "Rimbaud, « d’une gousse / D’ail » (Au Cabaret-Vert) : le bref complément placé au début du vers suivant constitue un rejet."
@@ -449,47 +449,47 @@
       "questions": [
         {
           "id": "le-lyrisme-1",
-          "prompt": "Quel enjeu distingue principalement le lyrisme des tonalités épique et polémique ?",
-          "answer": "L’expression sensible d’une subjectivité",
+          "prompt": "Quel est le but principal de la tonalité lyrique ?",
+          "answer": "Exprimer des sentiments et des émotions personnels",
           "distractors": [
-            "L’amplification d’une action héroïque",
-            "La réfutation vigoureuse d’une thèse",
-            "La ridiculisation d’un comportement"
+            "Donner une dimension extraordinaire à des exploits",
+            "Combattre vigoureusement une idée",
+            "Tourner un comportement en ridicule"
           ],
-          "explanation": "Le lyrisme met en forme une expérience affective ou subjective, notamment par le rythme, les images et les sonorités."
+          "explanation": "Le lyrisme exprime les sentiments et les émotions à travers les mots, les images, le rythme et les sonorités."
         },
         {
           "id": "le-lyrisme-2",
-          "prompt": "Dans « Je m’en allais, les poings dans mes poches crevées » (Rimbaud), quel indice de subjectivité apparaît ?",
+          "prompt": "Dans « Je m’en allais, les poings dans mes poches crevées » (Rimbaud), quels indices montrent que le poète évoque une expérience personnelle ?",
           "answer": "La première personne et l’évocation d’une expérience personnelle",
           "distractors": [
             "Une adresse directe au lecteur",
             "Une focalisation externe excluant le locuteur",
             "Une généralisation impersonnelle"
           ],
-          "explanation": "Je et mes inscrivent l’expérience du vagabondage dans une voix personnelle. Le reste du poème permet de préciser sa tonalité."
+          "explanation": "Les mots je et mes marquent la première personne. Il faut lire la suite du poème pour préciser les sentiments exprimés."
         },
         {
           "id": "le-lyrisme-3",
-          "prompt": "Dans Sensation, « j’irai loin, bien loin » exprime une aspiration. Quel sentiment domine dans le contexte ?",
+          "prompt": "Dans Sensation, « j’irai loin, bien loin » exprime un désir. Lequel ?",
           "answer": "L’élan vers la liberté",
           "distractors": [
             "Le regret d’un passé perdu",
             "La terreur devant une fatalité",
             "La compassion envers une victime"
           ],
-          "explanation": "Le futur et la répétition de loin projettent le locuteur vers une expérience désirée de liberté."
+          "explanation": "Le futur et la répétition de loin expriment le désir de partir librement."
         },
         {
           "id": "le-lyrisme-4",
           "prompt": "Quel ensemble d’indices justifie le mieux une lecture lyrique d’un poème amoureux ?",
-          "answer": "Les marques de subjectivité, les images affectives et le rythme expressif",
+          "answer": "Les marques de la première personne, les mots des sentiments et le rythme expressif",
           "distractors": [
             "Le découpage en quatrains et le nombre de syllabes seuls",
             "La présence d’un destinataire et d’un récit chronologique seuls",
             "La description d’un paysage et les noms de lieux seuls"
           ],
-          "explanation": "La convergence des indices permet de relier la forme à l’expression des sentiments."
+          "explanation": "Ces indices, étudiés ensemble, permettent de montrer comment le poème exprime des sentiments."
         },
         {
           "id": "le-lyrisme-5",
@@ -504,7 +504,7 @@
         },
         {
           "id": "le-lyrisme-6",
-          "prompt": "Un narrateur écrit « Je suis arrivé à huit heures ». Pourquoi ce seul énoncé ne suffit-il pas à établir le lyrisme ?",
+          "prompt": "Un narrateur écrit « Je suis arrivé à huit heures ». Pourquoi cette phrase ne suffit-elle pas à reconnaître la tonalité lyrique ?",
           "answer": "La première personne peut simplement rapporter un fait",
           "distractors": [
             "Le passé composé exclut le lyrisme",
@@ -516,13 +516,13 @@
         {
           "id": "le-lyrisme-7",
           "prompt": "« Je vis, je meurs ; je me brûle et me noie » (Labé) : que traduisent les antithèses ?",
-          "answer": "La coexistence de sensations et de sentiments amoureux contradictoires",
+          "answer": "Des sentiments amoureux opposés ressentis en même temps",
           "distractors": [
             "Une succession chronologique de quatre événements réels",
             "Une opposition entre deux personnages distincts",
             "Une dénonciation satirique des médecins"
           ],
-          "explanation": "Les oppositions vie/mort et brûlure/noyade donnent une forme sensible à l’instabilité du sentiment amoureux."
+          "explanation": "Les oppositions entre vie et mort, feu et eau montrent que la passion amoureuse peut faire éprouver des sentiments contradictoires."
         },
         {
           "id": "le-lyrisme-8",
@@ -533,7 +533,7 @@
             "Elle décrit un déplacement réel dans l’espace",
             "Elle formule une injonction adressée à un personnage historique"
           ],
-          "explanation": "Le temps est interpellé comme un être capable d’agir ; l’impératif rend sensible un désir impossible."
+          "explanation": "Le poète s’adresse au temps comme à un être capable d’agir. L’impératif exprime son désir impossible d’arrêter le temps."
         },
         {
           "id": "le-lyrisme-9",
@@ -577,40 +577,40 @@
             "Non, la présence d’un destinataire exclut le lyrisme",
             "Oui, uniquement si la lettre contient un sonnet"
           ],
-          "explanation": "Le lyrisme traverse les genres ; les marques affectives et les procédés expressifs permettent de le reconnaître."
+          "explanation": "La tonalité lyrique peut apparaître dans différents genres littéraires. On la reconnaît grâce aux sentiments exprimés et aux procédés utilisés."
         },
         {
           "id": "le-lyrisme-13",
           "prompt": "Dans « Je ne parlerai pas, je ne penserai rien » (Sensation), quelle lecture du contexte est la plus pertinente ?",
-          "answer": "Le parallélisme suggère une disponibilité aux sensations et à la nature",
+          "answer": "Le parallélisme montre que le poète souhaite se laisser guider par ses sensations",
           "distractors": [
             "Les négations prouvent que le locuteur renonce à toute expérience",
             "Le parallélisme établit une critique de la grammaire",
             "Les négations annoncent nécessairement un dénouement tragique"
           ],
-          "explanation": "Les deux propositions négatives suspendent parole et pensée ; les vers suivants évoquent l’amour infini et le vagabondage."
+          "explanation": "Les deux négations montrent que le poète souhaite cesser de parler et de penser pour profiter pleinement de la nature."
         },
         {
           "id": "le-lyrisme-14",
           "prompt": "Pourquoi distinguer le je lyrique de l’auteur réel ?",
-          "answer": "Le poème construit une voix dont les sentiments ne sont pas une preuve biographique",
+          "answer": "Les sentiments exprimés dans un poème ne correspondent pas forcément à ceux de son auteur",
           "distractors": [
             "Le je désigne toujours un personnage entièrement fictif",
             "Le je désigne nécessairement le lecteur",
             "Le je ne peut jamais renvoyer à une expérience vécue"
           ],
-          "explanation": "Une expérience biographique peut nourrir le texte, mais l’analyse porte d’abord sur la voix et sa construction littéraire."
+          "explanation": "Le poète peut s’inspirer de sa vie, mais le je lyrique est une voix construite dans le texte. Il ne faut pas confondre automatiquement cette voix et l’auteur."
         },
         {
           "id": "le-lyrisme-15",
           "prompt": "Quel commentaire d’une exclamation est le plus rigoureux ?",
-          "answer": "Elle peut intensifier une émotion dont le contexte permet de préciser la nature",
+          "answer": "Elle peut renforcer une émotion que l’on identifie grâce au contexte",
           "distractors": [
             "Elle établit nécessairement une tonalité joyeuse",
             "Elle suffit à identifier une plainte élégiaque",
             "Elle prouve que le locuteur s’adresse à un interlocuteur réel"
           ],
-          "explanation": "L’exclamation marque une intensité expressive ; le lexique et la situation permettent d’identifier l’émotion."
+          "explanation": "L’exclamation renforce l’expression d’un sentiment. Les mots et la situation permettent de déterminer s’il s’agit de joie, de colère, de tristesse ou d’une autre émotion."
         }
       ],
       "example": "Louise Labé, « Je vis, je meurs ; je me brûle et me noie » : les antithèses expriment les contradictions du sentiment amoureux."
@@ -675,7 +675,7 @@
             "Euphémisme : adoucissement de la mort",
             "Métaphore filée : développement d’une image sur plusieurs phrases"
           ],
-          "explanation": "Mille morts exprime une intensité impossible au sens littéral : l’exagération rend la souffrance sensible."
+          "explanation": "Il est impossible de mourir mille fois. Cette exagération insiste sur la force de la souffrance."
         },
         {
           "id": "les-figures-de-style-3",
@@ -697,7 +697,7 @@
             "L’hyperbole décrit le prix exorbitant du logement",
             "La litote atténue une description de la pauvreté"
           ],
-          "explanation": "Le poète assimile son hébergement au ciel étoilé sans outil comparatif. Le manque de ressources devient une expérience poétique de liberté."
+          "explanation": "Sans outil de comparaison, le poète présente le ciel étoilé comme son auberge. Il transforme sa pauvreté en une expérience de liberté."
         },
         {
           "id": "les-figures-de-style-5",
@@ -723,7 +723,7 @@
         },
         {
           "id": "les-figures-de-style-7",
-          "prompt": "« Toujours aimer, toujours souffrir, toujours mourir » (exemple construit) : quelle figure repose sur la place de toujours ?",
+          "prompt": "« Toujours aimer, toujours souffrir, toujours mourir » (exemple construit) : quelle figure repose sur la répétition de toujours en début de groupe ?",
           "answer": "Anaphore",
           "distractors": [
             "Épiphore",
@@ -735,13 +735,13 @@
         {
           "id": "les-figures-de-style-8",
           "prompt": "« Cela me confond, me trouble, m’épouvante » (Fontenelle) : quel effet domine ?",
-          "answer": "Une gradation ascendante vers l’effroi",
+          "answer": "Une gradation ascendante qui exprime une peur de plus en plus forte",
           "distractors": [
             "Une gradation descendante vers l’apaisement",
             "Une antithèse entre deux émotions opposées",
             "Une litote qui minimise l’inquiétude"
           ],
-          "explanation": "Les verbes successifs culminent dans m’épouvante, qui exprime une peur intense. La progression dramatise la réaction."
+          "explanation": "Les trois verbes expriment une émotion de plus en plus forte. Le dernier, m’épouvante, traduit une peur intense."
         },
         {
           "id": "les-figures-de-style-9",
@@ -763,7 +763,7 @@
             "Anaphore",
             "Gradation"
           ],
-          "explanation": "Les infinitifs manger/vivre puis vivre/manger se croisent selon ABBA. L’inversion oppose deux hiérarchies de valeurs."
+          "explanation": "Les infinitifs manger et vivre se répètent dans l’ordre inverse : ABBA. Le chiasme oppose deux manières de considérer la place de la nourriture dans la vie."
         },
         {
           "id": "les-figures-de-style-11",
@@ -778,18 +778,18 @@
         },
         {
           "id": "les-figures-de-style-12",
-          "prompt": "Dire « il nous a quittés » pour annoncer un décès : quelle visée ?",
+          "prompt": "Dire « il nous a quittés » pour annoncer un décès : quelle figure utilise-t-on et dans quel but ?",
           "answer": "Euphémisme : atténuer la brutalité de la réalité",
           "distractors": [
             "Litote : suggérer une intensité supérieure du départ",
             "Hyperbole : amplifier le décès",
             "Antithèse : opposer départ et retour"
           ],
-          "explanation": "La formulation indirecte adoucit l’annonce de la mort. La visée d’atténuation distingue ici l’euphémisme de la litote."
+          "explanation": "Cette expression adoucit l’annonce de la mort. L’euphémisme cherche à atténuer une réalité difficile, tandis que la litote dit moins pour faire comprendre davantage."
         },
         {
           "id": "les-figures-de-style-13",
-          "prompt": "« Des passions si folles, et des réflexions si sages » (Fontenelle) : quelle figure concerne le sens ?",
+          "prompt": "« Des passions si folles, et des réflexions si sages » (Fontenelle) : quelle figure repose sur l’opposition entre folles et sages ?",
           "answer": "Antithèse",
           "distractors": [
             "Oxymore",
@@ -818,7 +818,7 @@
             "Le verbe chante est une figure de style sans effet interprétable",
             "La rivière est une métaphore de la guerre, indépendamment du contexte"
           ],
-          "explanation": "Une analyse complète cite l’indice, nomme le procédé et explique son effet dans le contexte du poème."
+          "explanation": "Pour analyser un procédé, il faut citer les mots du texte, nommer le procédé et expliquer son effet en tenant compte du contexte."
         }
       ],
       "example": "Fontenelle, « Cela me confond, me trouble, m’épouvante » : la gradation ascendante traduit une angoisse croissante."
