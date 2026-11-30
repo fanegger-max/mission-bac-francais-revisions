@@ -201,7 +201,8 @@
           ],
           "explanation": "Un écart peut participer à une stratégie expressive."
         }
-      ]
+      ],
+      "example": "Rimbaud, Le Dormeur du val : le dernier vers révèle la mort du soldat et invite à relire le poème."
     },
     {
       "id": "la-versification",
@@ -408,7 +409,8 @@
           ],
           "explanation": "La diérèse dissocie deux sons habituellement groupés."
         }
-      ]
+      ],
+      "example": "Rimbaud, « d’une gousse / D’ail » (Au Cabaret-Vert) : le bref complément placé au début du vers suivant constitue un rejet."
     },
     {
       "id": "le-lyrisme",
@@ -610,7 +612,8 @@
           ],
           "explanation": "L’exclamation peut manifester l’intensité affective."
         }
-      ]
+      ],
+      "example": "Louise Labé, « Je vis, je meurs ; je me brûle et me noie » : les antithèses expriment les contradictions du sentiment amoureux."
     },
     {
       "id": "les-figures-de-style",
@@ -817,7 +820,8 @@
           ],
           "explanation": "L’analyse relie le procédé au sens précis du passage."
         }
-      ]
+      ],
+      "example": "Fontenelle, « Cela me confond, me trouble, m’épouvante » : la gradation ascendante traduit une angoisse croissante."
     },
     {
       "id": "la-double-enonciation",
