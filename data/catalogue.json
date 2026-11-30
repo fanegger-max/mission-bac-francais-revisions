@@ -805,7 +805,10 @@
             "Une énumération d’émotions sans progression de leur intensité",
             "Une antithèse qui oppose la peur et le sentiment de sécurité"
           ],
-          "explanation": "Les trois verbes expriment une émotion de plus en plus forte. Le dernier, m’épouvante, traduit une peur intense."
+          "explanation": "Les trois verbes expriment une émotion de plus en plus forte. Le dernier, m’épouvante, traduit une peur intense. Référence : Fontenelle, Entretiens sur la pluralité des mondes.",
+          "source": {
+            "reference": "Fontenelle, Entretiens sur la pluralité des mondes."
+          }
         },
         {
           "id": "les-figures-de-style-9",
@@ -816,7 +819,10 @@
             "Anaphore stricte",
             "Oxymore"
           ],
-          "explanation": "Les deux groupes suivent le même ordre nom + si + adjectif. Ce parallélisme souligne aussi l’antithèse folles/sages."
+          "explanation": "Les deux groupes suivent le même ordre nom + si + adjectif. Ce parallélisme souligne aussi l’antithèse folles/sages. Référence : Fontenelle, Entretiens sur la pluralité des mondes.",
+          "source": {
+            "reference": "Fontenelle, Entretiens sur la pluralité des mondes."
+          }
         },
         {
           "id": "les-figures-de-style-10",
@@ -863,7 +869,10 @@
             "Gradation ascendante",
             "Euphémisme"
           ],
-          "explanation": "Folles et sages s’opposent dans deux groupes distincts, et non dans un même groupe nominal. Le parallélisme renforce le contraste."
+          "explanation": "Folles et sages s’opposent dans deux groupes distincts, et non dans un même groupe nominal. Le parallélisme renforce le contraste. Référence : Fontenelle, Entretiens sur la pluralité des mondes.",
+          "source": {
+            "reference": "Fontenelle, Entretiens sur la pluralité des mondes."
+          }
         },
         {
           "id": "les-figures-de-style-14",
@@ -1542,7 +1551,10 @@
             "Le plus fort punit une faute démontrée par le dialogue",
             "Le dialogue permet aux deux adversaires de parvenir à un accord"
           ],
-          "explanation": "Le loup a déjà décidé de dévorer l’agneau. Il cherche des excuses pour justifier son acte, même si l’agneau répond à ses accusations."
+          "explanation": "Le loup a déjà décidé de dévorer l’agneau. Il cherche des excuses pour justifier son acte, même si l’agneau répond à ses accusations. Référence : Jean de La Fontaine, Fables, livre I, fable X, « Le Loup et l’Agneau ».",
+          "source": {
+            "reference": "Jean de La Fontaine, Fables, livre I, fable X, « Le Loup et l’Agneau »."
+          }
         },
         {
           "id": "l-argumentation-indirecte-2",
@@ -1564,7 +1576,10 @@
             "Il laisse Pangloss réfuter lui-même sa théorie",
             "Il expose directement sa propre théorie sans utiliser le récit"
           ],
-          "explanation": "Les aventures de Candide montrent que la théorie optimiste de Pangloss ne permet pas d’expliquer toutes les souffrances du monde."
+          "explanation": "Les aventures de Candide montrent que la théorie optimiste de Pangloss ne permet pas d’expliquer toutes les souffrances du monde. Référence : Voltaire, Candide ou l’Optimisme (1759), notamment chapitres III à VI.",
+          "source": {
+            "reference": "Voltaire, Candide ou l’Optimisme (1759), notamment chapitres III à VI."
+          }
         },
         {
           "id": "l-argumentation-indirecte-4",
@@ -1597,7 +1612,10 @@
             "Oui, ses paroles ne sont jamais contredites dans le récit",
             "Non, les personnages de fiction ne peuvent défendre aucune idée"
           ],
-          "explanation": "Les paroles d’un personnage ne correspondent pas forcément à la pensée de l’auteur. Dans Candide, l’ironie et les aventures du héros remettent en question les idées de Pangloss."
+          "explanation": "Les paroles d’un personnage ne correspondent pas forcément à la pensée de l’auteur. Dans Candide, l’ironie et les aventures du héros remettent en question les idées de Pangloss. Référence : Voltaire, Candide ou l’Optimisme, chapitre I (enseignement de Pangloss) et suite du conte.",
+          "source": {
+            "reference": "Voltaire, Candide ou l’Optimisme, chapitre I (enseignement de Pangloss) et suite du conte."
+          }
         },
         {
           "id": "l-argumentation-indirecte-7",
@@ -3411,7 +3429,10 @@
             "Expliquer les malheurs par le milieu et l’hérédité",
             "Défendre une théorie en s’appuyant sur la tradition"
           ],
-          "explanation": "Voltaire invite le lecteur à examiner les idées de Pangloss en les confrontant aux événements du récit."
+          "explanation": "Voltaire invite le lecteur à examiner les idées de Pangloss en les confrontant aux événements du récit. Référence : Voltaire, Candide ou l’Optimisme, notamment chapitres III à VI.",
+          "source": {
+            "reference": "Voltaire, Candide ou l’Optimisme, notamment chapitres III à VI."
+          }
         },
         {
           "id": "les-lumieres-5",
@@ -4672,7 +4693,10 @@
             "Réserver les explications difficiles aux seuls lecteurs spécialistes",
             "Divertir les lecteurs sans chercher à transmettre de connaissances"
           ],
-          "explanation": "Fontenelle veut éviter des explications trop arides pour les gens du monde, c’est-à-dire un public cultivé mais non spécialiste."
+          "explanation": "Sèche signifie ici aride, peu agréable à lire. Les gens du monde désignent un public cultivé mais non spécialiste. Fontenelle veut rendre les connaissances scientifiques accessibles sans ennuyer ses lecteurs. Référence : Fontenelle, Entretiens sur la pluralité des mondes, Préface.",
+          "source": {
+            "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Préface."
+          }
         },
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-6",
@@ -4683,7 +4707,10 @@
             "Réserver les connaissances sérieuses aux passages sans dialogue",
             "Privilégier le plaisir de la conversation sur la justesse des explications"
           ],
-          "explanation": "Fontenelle veut plaire sans sacrifier la qualité des explications scientifiques : il ne veut pas paraître trop léger aux yeux des savants."
+          "explanation": "Badine signifie ici légère, plaisante, peu sérieuse. Les savants sont les spécialistes des sciences. Fontenelle veut conserver la rigueur des explications tout en adoptant un ton agréable. Référence : Fontenelle, Entretiens sur la pluralité des mondes, Préface.",
+          "source": {
+            "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Préface."
+          }
         },
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-7",
@@ -5901,7 +5928,10 @@
             "Une description pathétique qui insiste sur la souffrance des soldats",
             "Une évocation nostalgique de la beauté des anciennes armées"
           ],
-          "explanation": "Voltaire oppose la beauté apparente des armées aux horreurs de la guerre. Ce contraste permet de dénoncer la guerre par l’ironie."
+          "explanation": "Voltaire oppose la beauté apparente des armées aux horreurs de la guerre. Ce contraste permet de dénoncer la guerre par l’ironie. Référence : Voltaire, Candide ou l’Optimisme, chapitre III.",
+          "source": {
+            "reference": "Voltaire, Candide ou l’Optimisme, chapitre III."
+          }
         },
         {
           "id": "la-tonalite-satirique-6",
@@ -5988,7 +6018,10 @@
             "Elle transforme l’accusation en récit autobiographique",
             "Elle expose les faits sans jugement"
           ],
-          "explanation": "Zola interpelle le président, mais sa lettre s’adresse aussi à l’ensemble des lecteurs."
+          "explanation": "Zola interpelle le président, mais sa lettre s’adresse aussi à l’ensemble des lecteurs. Référence : Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
+          "source": {
+            "reference": "Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898."
+          }
         },
         {
           "id": "la-tonalite-polemique-3",
