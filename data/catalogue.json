@@ -1099,11 +1099,11 @@
         {
           "id": "le-narrateur-et-la-focalisation-1",
           "prompt": "« Je traversai la rue et reconnus mon frère. » Que peut-on affirmer à propos du narrateur ?",
-          "answer": "Le narrateur participe aux événements racontés",
+          "answer": "Il participe aux événements racontés",
           "distractors": [
-            "Le narrateur observe les événements sans y participer",
-            "Le narrateur est forcément la personne réelle qui écrit",
-            "Le narrateur connaît les pensées de tous les personnages"
+            "Il observe les faits sans y participer",
+            "Il est nécessairement l’auteur du roman",
+            "Il connaît les pensées de tous les personnages"
           ],
           "explanation": "Le pronom je désigne ici un personnage qui raconte une action à laquelle il participe. Cela ne signifie pas forcément que l’auteur raconte sa propre vie."
         },
@@ -1123,9 +1123,9 @@
           "prompt": "« Léa vit une ombre et crut reconnaître Paul. » Quel indice suggère une focalisation interne ?",
           "answer": "Les perceptions incertaines de Léa",
           "distractors": [
-            "La description des gestes visibles de Léa",
-            "La connaissance certaine de l’identité de Paul",
-            "L’emploi de la troisième personne du singulier"
+            "Les gestes visibles de Léa",
+            "La certitude de l’identité de Paul",
+            "L’emploi de la troisième personne"
           ],
           "explanation": "Les verbes vit et crut montrent que le lecteur découvre la scène à travers les perceptions de Léa."
         },
@@ -1143,11 +1143,11 @@
         {
           "id": "le-narrateur-et-la-focalisation-5",
           "prompt": "Un récit à la troisième personne rapporte uniquement les pensées de Thérèse. Quelle focalisation peut-on reconnaître ?",
-          "answer": "Une focalisation interne centrée sur Thérèse",
+          "answer": "Focalisation interne centrée sur Thérèse",
           "distractors": [
-            "Une focalisation zéro liée à la troisième personne",
-            "Une focalisation externe centrée sur ses gestes",
-            "Une focalisation interne centrée sur le narrateur"
+            "Focalisation zéro",
+            "Focalisation externe centrée sur ses gestes",
+            "Focalisation interne centrée sur le narrateur"
           ],
           "explanation": "Un récit à la troisième personne peut adopter le point de vue interne d’un personnage. Il ne faut pas confondre la personne grammaticale et la focalisation."
         },
@@ -1156,9 +1156,9 @@
           "prompt": "Dans Le Horla, le lecteur ne connaît que ce que le narrateur perçoit. Quel effet cela produit-il ?",
           "answer": "Le lecteur doute de la réalité des phénomènes",
           "distractors": [
-            "Le lecteur connaît les causes exactes des phénomènes",
-            "Le lecteur découvre les pensées des autres personnages",
-            "Le lecteur observe les faits sans connaître les impressions du héros"
+            "Le lecteur connaît leurs causes",
+            "Le lecteur accède aux pensées des autres personnages",
+            "Le lecteur ignore les impressions du héros"
           ],
           "explanation": "Le lecteur ne peut pas vérifier ce que le narrateur croit voir ou ressentir. Cela entretient le doute."
         },
@@ -1167,7 +1167,7 @@
           "prompt": "Dans un roman de Zola, qui est le narrateur ?",
           "answer": "La voix qui raconte l’histoire",
           "distractors": [
-            "La personne réelle qui écrit le roman",
+            "L’auteur du roman",
             "Le héros qui accomplit les actions",
             "Le lecteur qui interprète les événements"
           ],
@@ -1288,8 +1288,8 @@
           "prompt": "Pourquoi raconter une dispute importante en détail, sous forme de scène, plutôt que de la résumer ?",
           "answer": "Développer les réactions et la tension de l’échange",
           "distractors": [
-            "Résumer les conséquences de la dispute sur plusieurs années",
-            "Mettre l’accent sur le décor plutôt que sur les paroles",
+            "Résumer les conséquences de la dispute",
+            "Privilégier le décor plutôt que les paroles",
             "Passer rapidement sur les étapes de la confrontation"
           ],
           "explanation": "La scène permet de suivre les paroles, les gestes et les réactions des personnages. Elle peut renforcer la tension."
@@ -1354,7 +1354,7 @@
           "prompt": "Dans « Il faut protéger les forêts, car elles abritent de nombreuses espèces », quelle fonction a la proposition introduite par car ?",
           "answer": "Un argument qui justifie la thèse",
           "distractors": [
-            "Un exemple qui illustre un cas particulier",
+            "Un exemple concret",
             "Une objection qui conteste la thèse",
             "Une concession qui reconnaît un argument adverse"
           ],
@@ -1365,7 +1365,7 @@
           "prompt": "Un auteur défend l’accès à l’éducation puis raconte le parcours d’un élève. À quoi sert ce récit ?",
           "answer": "Illustrer un argument par un cas concret",
           "distractors": [
-            "Présenter une nouvelle thèse sans rapport avec la première",
+            "Introduire une nouvelle thèse",
             "Prouver que tous les élèves vivent la même situation",
             "Présenter une objection à l’accès à l’éducation"
           ],
@@ -1398,8 +1398,8 @@
           "prompt": "Dans Melancholia, Hugo décrit la souffrance des enfants au travail. Quelle stratégie argumentative utilise-t-il ?",
           "answer": "Persuader en suscitant la compassion",
           "distractors": [
-            "Convaincre par une démonstration chiffrée",
-            "Délibérer en présentant deux choix sans trancher",
+            "Convaincre par des chiffres",
+            "Délibérer en confrontant deux choix possibles",
             "Faire rire en caricaturant les enfants"
           ],
           "explanation": "Hugo cherche à persuader le lecteur en suscitant sa compassion. La tonalité pathétique sert à dénoncer le travail des enfants."
@@ -1420,9 +1420,9 @@
           "prompt": "Un discours associe preuves chiffrées et témoignage émouvant. Quelle analyse ?",
           "answer": "Convaincre et persuader peuvent se compléter",
           "distractors": [
-            "Les chiffres relèvent uniquement de la persuasion",
+            "Les chiffres servent uniquement à persuader",
             "Le témoignage transforme le discours en apologue",
-            "Les émotions empêchent de construire un raisonnement"
+            "Les émotions excluent le raisonnement"
           ],
           "explanation": "Un auteur peut faire appel à la fois à la raison et aux émotions du lecteur pour défendre une même idée."
         }
@@ -1475,8 +1475,8 @@
           "prompt": "La morale du Loup et l’Agneau annonce que « La raison du plus fort est toujours la meilleure ». Pourquoi la fable reste-t-elle indirecte ?",
           "answer": "Le récit fictif met en scène l’idée exprimée dans la morale",
           "distractors": [
-            "La morale est implicite et doit être entièrement devinée",
-            "La morale constitue un argument indépendant de l’histoire",
+            "La morale reste implicite",
+            "La morale est indépendante de l’histoire",
             "Le récit présente des faits réels pour démontrer la morale"
           ],
           "explanation": "Une fable peut exprimer clairement sa morale tout en utilisant une histoire inventée pour faire réfléchir le lecteur."
@@ -1486,9 +1486,9 @@
           "prompt": "Dans Candide, les catastrophes contredisent les leçons optimistes de Pangloss. Comment Voltaire critique-t-il l’optimisme ?",
           "answer": "Il confronte les idées de Pangloss aux malheurs de Candide",
           "distractors": [
-            "Il confirme les idées de Pangloss par les aventures de Candide",
-            "Il laisse Pangloss réfuter lui-même sa théorie dès le début",
-            "Il expose sa propre théorie sans utiliser les événements du récit"
+            "Il confirme les idées de Pangloss",
+            "Il laisse Pangloss réfuter lui-même sa théorie",
+            "Il expose directement sa propre théorie sans utiliser le récit"
           ],
           "explanation": "Les aventures de Candide montrent que la théorie optimiste de Pangloss ne permet pas d’expliquer toutes les souffrances du monde."
         },
@@ -1497,9 +1497,9 @@
           "prompt": "Pourquoi La Fontaine met-il en scène des animaux personnifiés ?",
           "answer": "Représenter des comportements humains à travers les animaux",
           "distractors": [
-            "Décrire les habitudes naturelles des animaux sans jugement",
-            "Limiter la morale aux relations entre les espèces animales",
-            "Présenter les animaux comme des modèles toujours vertueux"
+            "Décrire les habitudes animales",
+            "Limiter la morale aux relations entre espèces",
+            "Présenter tous les animaux comme des modèles de vertu"
           ],
           "explanation": "Les animaux de la fable se comportent comme des humains. Le lecteur peut reconnaître dans leurs relations des situations de la société."
         },
@@ -1541,9 +1541,9 @@
           "prompt": "Quelle est la principale différence entre l’argumentation directe et l’argumentation indirecte ?",
           "answer": "L’indirecte utilise principalement une fiction pour faire réfléchir",
           "distractors": [
-            "L’indirecte exclut toute morale formulée de manière explicite",
-            "La directe exclut tout exemple tiré d’un récit fictif",
-            "La directe fait appel aux émotions et l’indirecte à la raison"
+            "L’indirecte exclut les morales explicites",
+            "La directe exclut les exemples fictifs",
+            "La directe fait appel aux émotions et l’indirecte uniquement à la raison"
           ],
           "explanation": "Dans l’argumentation directe, l’auteur expose ses idées. Dans l’argumentation indirecte, il passe principalement par un récit ou une situation fictive pour faire réfléchir le lecteur. Les deux peuvent faire appel à la raison et aux émotions."
         }
@@ -5106,9 +5106,9 @@
           "prompt": "Quel indice permet de distinguer le tragique de la simple tristesse ?",
           "answer": "Une situation qui paraît sans issue",
           "distractors": [
-            "Une souffrance qui suscite la compassion",
-            "Un bonheur passé que le personnage regrette",
-            "Une injustice que le personnage dénonce"
+            "Une souffrance émouvante",
+            "Le regret d’un bonheur passé",
+            "La dénonciation d’une injustice"
           ],
           "explanation": "Le tragique montre un personnage qui ne peut échapper à son destin ou résoudre un conflit."
         },
@@ -5117,8 +5117,8 @@
           "prompt": "Dans Le Cid, Rodrigue hésite entre son amour et son honneur. À quelle situation est-il confronté ?",
           "answer": "Un dilemme entre deux valeurs opposées",
           "distractors": [
-            "Un obstacle matériel à son projet amoureux",
-            "Une rivalité entre deux prétendants amoureux",
+            "Un obstacle matériel",
+            "Une rivalité entre deux prétendants",
             "Une hésitation entre deux moyens de se venger"
           ],
           "explanation": "Venger son père menace son amour ; y renoncer compromet son honneur."
@@ -5137,11 +5137,11 @@
         {
           "id": "la-tonalite-tragique-4",
           "prompt": "Dans un récit où un personnage meurt, quel indice permet surtout de reconnaître le tragique ?",
-          "answer": "L’impossibilité d’échapper à un conflit destructeur",
+          "answer": "Un conflit destructeur auquel le personnage ne peut échapper",
           "distractors": [
-            "La description de la souffrance physique",
+            "Une souffrance physique",
             "Le regret exprimé par les proches",
-            "La dénonciation des responsables"
+            "Une dénonciation détaillée des responsables de sa mort"
           ],
           "explanation": "La mort ne suffit pas à reconnaître le tragique. Il faut montrer que le personnage se trouve dans une situation sans issue."
         },
@@ -5159,11 +5159,11 @@
         {
           "id": "la-tonalite-tragique-6",
           "prompt": "Un roman présente un héros qui ne peut échapper à un destin destructeur. Peut-on parler de tonalité tragique ?",
-          "answer": "Oui, un roman peut produire un effet tragique",
+          "answer": "Oui, la tonalité tragique existe aussi dans les romans",
           "distractors": [
-            "Non, seul le genre théâtral peut produire cet effet",
+            "Non, elle est réservée au théâtre",
             "Oui, mais seulement si le roman se termine par une mort",
-            "Non, un récit en prose produit plutôt un effet pathétique"
+            "Non, la prose produit uniquement un effet pathétique"
           ],
           "explanation": "La tragédie est un genre théâtral. La tonalité tragique peut apparaître dans différents genres littéraires."
         },
@@ -5248,9 +5248,9 @@
           "prompt": "Dans un récit inquiétant, quel effet produit l’expression « il me sembla » ?",
           "answer": "La modalisation exprime le doute",
           "distractors": [
-            "La modalisation exprime la certitude",
-            "Le verbe introduit une explication confirmée",
-            "Le verbe exprime un jugement moral"
+            "Elle exprime une certitude",
+            "Elle introduit une explication confirmée",
+            "Elle exprime un jugement moral"
           ],
           "explanation": "Le verbe sembler montre que le narrateur n’est pas certain de ce qu’il a vu. C’est un indice de modalisation."
         },
@@ -5270,8 +5270,8 @@
           "prompt": "Dans Le Horla de 1887, pourquoi le journal intime renforce-t-il le fantastique ?",
           "answer": "Le lecteur partage les perceptions limitées du narrateur",
           "distractors": [
-            "Le lecteur dispose de témoignages indépendants du narrateur",
-            "Le lecteur connaît les causes des événements avant le narrateur",
+            "Le lecteur dispose de témoignages indépendants",
+            "Le lecteur connaît les causes avant le narrateur",
             "Le lecteur reçoit une explication certaine de chaque événement"
           ],
           "explanation": "Le lecteur ne peut pas vérifier si les observations du narrateur correspondent à la réalité."
@@ -5279,10 +5279,10 @@
         {
           "id": "la-tonalite-fantastique-6",
           "prompt": "Un événement effrayant reçoit finalement une explication rationnelle. Le récit a-t-il pu créer un effet fantastique ?",
-          "answer": "Oui, si le doute a été entretenu pendant le récit",
+          "answer": "Oui, si le récit a entretenu une hésitation entre deux explications",
           "distractors": [
-            "Non, si le phénomène reçoit une explication rationnelle",
-            "Oui, dès qu’un personnage éprouve une peur intense",
+            "Non, puisque la fin est rationnelle",
+            "Oui, dès qu’un personnage éprouve de la peur",
             "Non, sauf si le narrateur affirme croire au surnaturel"
           ],
           "explanation": "Un récit peut faire naître le doute entre une explication rationnelle et surnaturelle avant de le résoudre."
@@ -5292,9 +5292,9 @@
           "prompt": "Dans Le Horla, quelle manière de raconter les événements entretient le doute ?",
           "answer": "Un récit limité aux perceptions du narrateur",
           "distractors": [
-            "Un récit qui confirme les hypothèses du narrateur",
+            "Un récit qui confirme ses hypothèses",
             "Un récit qui révèle les pensées de tous les personnages",
-            "Un récit qui explique les causes de chaque événement"
+            "Un récit qui explique chaque événement"
           ],
           "explanation": "Le lecteur ne dispose pas d’un autre point de vue pour vérifier les perceptions du narrateur."
         },
@@ -5357,9 +5357,9 @@
           "prompt": "Dans Le Lac, « Ô temps ! suspends ton vol » : quel désir le poète exprime-t-il ?",
           "answer": "Retenir un bonheur menacé par le temps",
           "distractors": [
-            "Retrouver un bonheur en accélérant le temps",
+            "Accélérer le temps",
             "Oublier les souvenirs d’une relation passée",
-            "Accepter sereinement la disparition du bonheur"
+            "Accepter la disparition du bonheur"
           ],
           "explanation": "Le poète s’adresse au temps (apostrophe) et lui demande de s’arrêter (impératif). Il souhaite prolonger son bonheur."
         },
@@ -5368,9 +5368,9 @@
           "prompt": "Dans Heureux qui, comme Ulysse, quel sentiment donne au sonnet une tonalité élégiaque ?",
           "answer": "La nostalgie du pays natal",
           "distractors": [
-            "L’admiration pour la grandeur de Rome",
+            "L’admiration pour Rome",
             "La joie de découvrir des paysages nouveaux",
-            "Le désir de gloire comparable à celui d’Ulysse"
+            "Le désir de gloire d’Ulysse"
           ],
           "explanation": "Le contraste entre l’ailleurs et le foyer exprime le désir du retour."
         },
@@ -5379,8 +5379,8 @@
           "prompt": "Dans Le Lac, quel rôle joue l’apostrophe « Ô lac ! » ?",
           "answer": "Faire du lac le témoin d’un bonheur passé",
           "distractors": [
-            "Présenter le lac comme la cause de la séparation",
-            "Exprimer le désir de découvrir un nouveau paysage",
+            "Accuser le lac de la séparation",
+            "Découvrir un paysage nouveau",
             "Célébrer la beauté du lac indépendamment des souvenirs"
           ],
           "explanation": "En s’adressant au lac, le poète fait revivre le souvenir des moments heureux passés auprès de lui."
@@ -5390,9 +5390,9 @@
           "prompt": "Dans Demain, dès l’aube, « Je ne puis demeurer loin de toi plus longtemps » : que comprend-on à la fin du poème ?",
           "answer": "Il se rend sur la tombe d’un être aimé",
           "distractors": [
-            "Il retrouve un être aimé après une séparation",
-            "Il quitte définitivement un lieu associé à son enfance",
-            "Il accomplit un voyage pour oublier un amour perdu"
+            "Il retrouve un être aimé",
+            "Il quitte définitivement un lieu de son enfance",
+            "Il voyage pour oublier un amour perdu"
           ],
           "explanation": "La mention de la tombe à la fin du poème permet de comprendre que le voyage exprime le deuil."
         },
@@ -5401,9 +5401,9 @@
           "prompt": "Un exilé regrette son pays sans évoquer la mort d’un proche. Peut-on parler de tonalité élégiaque ?",
           "answer": "Oui, le regret d’un lieu aimé peut être élégiaque",
           "distractors": [
-            "Non, la plainte élégiaque concerne seulement le deuil",
+            "Non, seul le deuil est élégiaque",
             "Oui, mais uniquement si le retour au pays est impossible",
-            "Non, le regret du pays natal relève seulement du pathétique"
+            "Non, ce regret relève uniquement du pathétique"
           ],
           "explanation": "La tonalité élégiaque peut exprimer le regret d’un lieu, d’une personne ou d’une époque passée."
         },
@@ -5412,9 +5412,9 @@
           "prompt": "Un poète emploie l’imparfait pour évoquer son bonheur passé et le présent pour évoquer sa solitude. Quel effet ?",
           "answer": "Le contraste souligne la perte du bonheur passé",
           "distractors": [
-            "Le contraste montre que la solitude appartient au passé",
+            "La solitude appartient au passé",
             "Le présent exprime le retour du bonheur autrefois perdu",
-            "L’imparfait montre que le bonheur se poursuit dans le présent"
+            "Le bonheur se poursuit dans le présent"
           ],
           "explanation": "L’opposition des temps montre que le bonheur appartient désormais au passé. Exemple construit."
         },
@@ -5468,7 +5468,7 @@
           "distractors": [
             "Faire sentir une fatalité sans issue",
             "Exprimer le regret d’un bonheur passé",
-            "Provoquer l’admiration devant un exploit"
+            "Faire admirer un exploit exceptionnel accompli par un héros"
           ],
           "explanation": "Le pathétique cherche à émouvoir le lecteur et à lui faire éprouver de la compassion pour un être qui souffre."
         },
@@ -5486,11 +5486,11 @@
         {
           "id": "la-tonalite-pathetique-3",
           "prompt": "Quel indice permet surtout de reconnaître la tonalité pathétique ?",
-          "answer": "La fragilité d’un personnage qui suscite la compassion",
+          "answer": "Une fragilité qui éveille la compassion",
           "distractors": [
             "Un conflit de devoirs insoluble",
-            "La plainte devant la fuite du temps",
-            "La caricature d’un comportement injuste"
+            "Une plainte devant la fuite du temps",
+            "Une caricature destinée à dénoncer un comportement injuste"
           ],
           "explanation": "Le pathétique insiste sur la souffrance et cherche à émouvoir le lecteur."
         },
@@ -5521,9 +5521,9 @@
           "prompt": "Comment la tonalité pathétique aide-t-elle Hugo à dénoncer le travail des enfants dans Melancholia ?",
           "answer": "La souffrance des enfants sensibilise à l’injustice",
           "distractors": [
-            "La description de leur courage valorise leur travail",
+            "Leur courage valorise leur travail",
             "Le souvenir de leur enfance exprime une nostalgie personnelle",
-            "La description de leur destin présente le travail comme inévitable"
+            "Leur destin présente le travail comme inévitable"
           ],
           "explanation": "En émouvant le lecteur, Hugo l’invite à prendre conscience de l’injustice du travail des enfants."
         },
@@ -5532,8 +5532,8 @@
           "prompt": "Quel contraste renforce directement la compassion ?",
           "answer": "L’innocence de la victime et la violence subie",
           "distractors": [
-            "La grandeur du héros et la puissance de son adversaire",
-            "Le bonheur passé et la solitude du poète dans le présent",
+            "Le héros et son adversaire",
+            "Le bonheur passé et la solitude présente",
             "La prétention du personnage et le ridicule de ses actes"
           ],
           "explanation": "Le contraste entre la fragilité de la victime et la violence qu’elle subit souligne l’injustice."
@@ -5597,8 +5597,8 @@
           "prompt": "Dans L’Expiation, « Waterloo ! Waterloo ! Waterloo ! morne plaine ! » : quel effet produit la répétition ?",
           "answer": "Elle donne une dimension impressionnante à l’événement",
           "distractors": [
-            "Elle souligne principalement le caractère comique de la défaite",
-            "Elle réduit la bataille à un souvenir personnel du poète",
+            "Elle souligne le comique de la défaite",
+            "Elle réduit la bataille à un souvenir personnel",
             "Elle présente la bataille comme un événement sans importance"
           ],
           "explanation": "La répétition et les exclamations soulignent l’importance et la gravité de la défaite."
@@ -5608,20 +5608,20 @@
           "prompt": "Un roman compare une foule en lutte à des forces de la nature. Pourquoi cette description peut-elle être épique ?",
           "answer": "Elle donne une puissance extraordinaire à la foule",
           "distractors": [
-            "Elle souligne surtout la fragilité individuelle des combattants",
-            "Elle transforme la lutte en événement surnaturel inexpliqué",
-            "Elle présente la foule comme un groupe ridicule et désordonné"
+            "Elle souligne la fragilité des combattants",
+            "Elle transforme la lutte en phénomène surnaturel inexpliqué",
+            "Elle ridiculise le désordre de la foule"
           ],
           "explanation": "La tonalité épique peut apparaître dans un roman et mettre en valeur une action collective."
         },
         {
           "id": "la-tonalite-epique-4",
           "prompt": "« Ils courent, bondissent, franchissent les remparts » : quel effet possible ?",
-          "answer": "Les verbes accumulés donnent du rythme et de l’ampleur à l’action",
+          "answer": "L’accumulation donne du rythme et de l’ampleur à l’action",
           "distractors": [
-            "Les verbes accumulés ralentissent le récit pour décrire le décor",
-            "Les verbes accumulés soulignent l’immobilité des personnages",
-            "Les verbes accumulés mettent surtout en valeur leurs hésitations"
+            "Elle ralentit le récit pour décrire le décor",
+            "Elle souligne l’immobilité des personnages",
+            "Elle met en valeur les hésitations successives des personnages"
           ],
           "explanation": "Les verbes d’action successifs créent un rythme dynamique. Exemple construit."
         },
@@ -5641,9 +5641,9 @@
           "prompt": "Deux récits décrivent une bataille, l’un sobrement, l’autre avec des hyperboles. Pourquoi le second peut-il être épique ?",
           "answer": "Les hyperboles amplifient la grandeur de la bataille",
           "distractors": [
-            "Les hyperboles rendent la description plus exacte historiquement",
-            "Les hyperboles expriment surtout le doute sur la réalité du combat",
-            "Les hyperboles réduisent la bataille à la souffrance d’un individu"
+            "Elles rendent le récit historiquement exact",
+            "Elles expriment surtout le doute sur la réalité du combat",
+            "Elles privilégient la souffrance individuelle"
           ],
           "explanation": "Le sujet ne suffit pas à reconnaître la tonalité. Il faut aussi étudier la manière dont l’événement est raconté."
         },
@@ -5652,9 +5652,9 @@
           "prompt": "Une armée est comparée à une vague immense. Quel effet possible ?",
           "answer": "Elle souligne la puissance du mouvement collectif",
           "distractors": [
-            "Elle souligne surtout la fragilité des soldats isolés",
+            "Elle souligne la fragilité des soldats",
             "Elle insiste sur la lenteur et l’immobilité de l’armée",
-            "Elle exprime le doute sur l’existence réelle de l’armée"
+            "Elle met en doute l’existence de l’armée"
           ],
           "explanation": "La comparaison avec une force naturelle donne une impression de puissance exceptionnelle. Exemple construit."
         },
@@ -5726,11 +5726,11 @@
         {
           "id": "la-tonalite-satirique-3",
           "prompt": "Pourquoi le personnage ridicule d’Harpagon permet-il à Molière de faire une satire ?",
-          "answer": "Le ridicule d’Harpagon permet de critiquer l’avarice",
+          "answer": "Son ridicule permet de critiquer l’avarice",
           "distractors": [
-            "Le ridicule d’Harpagon permet de condamner toute richesse",
-            "Le ridicule d’Harpagon permet de valoriser sa prudence",
-            "Le ridicule d’Harpagon permet de dénoncer la pauvreté"
+            "Son ridicule condamne toute richesse",
+            "Son ridicule permet de valoriser sa prudence",
+            "Son ridicule permet de dénoncer les effets de la pauvreté"
           ],
           "explanation": "L’obsession de l’argent dégrade les relations humaines."
         },
@@ -5770,11 +5770,11 @@
         {
           "id": "la-tonalite-satirique-7",
           "prompt": "Un personnage inventé rassemble les défauts d’un groupe social. Quel peut être le but de l’auteur ?",
-          "answer": "Critiquer un groupe social à travers un personnage représentatif",
+          "answer": "Critiquer un groupe social à travers un personnage type",
           "distractors": [
-            "Présenter un individu sans établir de lien avec son milieu",
-            "Défendre les valeurs du groupe en exagérant ses qualités",
-            "Susciter la compassion pour les difficultés de ce groupe"
+            "Présenter un individu indépendamment de son milieu",
+            "Défendre les valeurs du groupe",
+            "Susciter la compassion pour les difficultés de ce groupe social"
           ],
           "explanation": "Un personnage fictif peut représenter les défauts d’un groupe que l’auteur souhaite dénoncer."
         },
@@ -5826,9 +5826,9 @@
           "prompt": "Quel est le but principal de la tonalité polémique, par opposition à la tonalité didactique ?",
           "answer": "Combattre vivement une idée ou une position adverse",
           "distractors": [
-            "Transmettre des connaissances de manière claire et organisée",
+            "Transmettre des connaissances",
             "Exprimer des sentiments personnels à travers des images",
-            "Faire admirer une action en lui donnant une grandeur exceptionnelle"
+            "Faire admirer une action exceptionnelle"
           ],
           "explanation": "La tonalité polémique cherche à dénoncer ou à combattre une idée, tandis que la tonalité didactique cherche à instruire."
         },
@@ -5837,9 +5837,9 @@
           "prompt": "Dans J’accuse…!, Zola s’adresse au président de la République. Quel effet produit cette lettre ouverte ?",
           "answer": "Elle rend publique la dénonciation de Zola",
           "distractors": [
-            "Elle réserve la dénonciation au seul président",
+            "Elle réserve l’accusation au président",
             "Elle transforme l’accusation en récit autobiographique",
-            "Elle présente les faits sans prendre position"
+            "Elle expose les faits sans jugement"
           ],
           "explanation": "Zola interpelle le président, mais sa lettre s’adresse aussi à l’ensemble des lecteurs."
         },
@@ -5881,9 +5881,9 @@
           "prompt": "« Comment pourrait-on accepter une telle injustice ? » Quel effet produit cette question ?",
           "answer": "Elle invite le lecteur à rejeter cette injustice",
           "distractors": [
-            "Elle demande au lecteur une explication objective des faits",
+            "Elle demande une explication objective",
             "Elle invite le lecteur à accepter la situation dénoncée",
-            "Elle exprime une hésitation sur la gravité de l’injustice"
+            "Elle exprime un doute sur la gravité des faits"
           ],
           "explanation": "Cette interrogation rhétorique n’attend pas de réponse : elle suggère que personne ne devrait accepter cette injustice. Exemple construit."
         },
@@ -6012,20 +6012,20 @@
           "prompt": "Quel effet le discours direct peut-il produire lors d’une dispute dans un roman ?",
           "answer": "Donner l’impression d’entendre les personnages parler",
           "distractors": [
-            "Résumer les échanges pour accélérer le déroulement du récit",
+            "Résumer les échanges",
             "Présenter les paroles uniquement du point de vue du narrateur",
-            "Rapporter les pensées des personnages sans citer leurs paroles"
+            "Rapporter les pensées sans citer les paroles"
           ],
           "explanation": "Le lecteur découvre directement les paroles des personnages. Cela ne garantit pas qu’ils disent la vérité."
         },
         {
           "id": "les-paroles-rapportees-8",
           "prompt": "Elle se retourna. Il osait encore lui mentir ! Quel indice permet de reconnaître le discours indirect libre ?",
-          "answer": "L’exclamation traduit la réaction du personnage en conservant les temps du récit",
+          "answer": "L’exclamation exprime la réaction du personnage aux temps du récit",
           "distractors": [
-            "L’exclamation rapporte ses paroles exactes entre guillemets",
-            "L’exclamation est introduite par une conjonction de subordination",
-            "L’exclamation résume un échange sans en rapporter le contenu"
+            "Elle rapporte des paroles entre guillemets",
+            "Elle est introduite par une conjonction de subordination",
+            "Elle résume un échange sans en rapporter le contenu précis"
           ],
           "explanation": "La pensée du personnage se mêle à la voix du narrateur sans guillemets ni verbe introducteur. Exemple construit."
         }
@@ -6077,7 +6077,7 @@
           "prompt": "Un personnage aide un inconnu sans que le narrateur le décrive comme généreux. Comment est-il caractérisé ?",
           "answer": "Caractérisation indirecte par les actes",
           "distractors": [
-            "Caractérisation directe par un jugement moral",
+            "Caractérisation directe par un jugement",
             "Caractérisation directe par un portrait physique",
             "Caractérisation indirecte par les paroles"
           ],
@@ -6088,9 +6088,9 @@
           "prompt": "Deux portraits du même personnage, avant et après une épreuve, sont différents. Que faut-il étudier ?",
           "answer": "Son évolution et les effets de l’épreuve",
           "distractors": [
-            "Les différences entre les deux narrateurs supposés",
+            "Un changement de narrateur",
             "Les ressemblances physiques en ignorant les changements",
-            "Les erreurs de description supposées de l’auteur"
+            "Les erreurs supposées de l’auteur"
           ],
           "explanation": "Comparer les deux portraits permet de comprendre comment l’épreuve a changé le personnage, physiquement ou moralement."
         },
@@ -6099,9 +6099,9 @@
           "prompt": "Dans Thérèse Raquin, le narrateur raconte les actes de Thérèse. Quelle différence faut-il faire entre eux ?",
           "answer": "Thérèse agit ; le narrateur raconte ses actions",
           "distractors": [
-            "Thérèse raconte nécessairement ses propres actions",
+            "Thérèse raconte sa propre histoire",
             "Le narrateur participe forcément aux actions de Thérèse",
-            "Zola intervient comme personnage auprès de Thérèse"
+            "Zola intervient auprès de Thérèse"
           ],
           "explanation": "Un récit peut suivre un personnage sans que celui-ci raconte lui-même son histoire."
         },
@@ -6110,9 +6110,9 @@
           "prompt": "Un personnage change de vocabulaire selon la personne à laquelle il parle. Que peut-on apprendre sur lui ?",
           "answer": "Ses paroles peuvent révéler son milieu et ses intentions",
           "distractors": [
-            "Ses paroles révèlent forcément ses pensées les plus secrètes",
-            "Ses paroles permettent seulement de décrire son apparence",
-            "Ses paroles prouvent que le narrateur change à chaque échange"
+            "Elles révèlent forcément ses pensées secrètes",
+            "Elles décrivent son apparence",
+            "Elles prouvent que le narrateur change à chaque échange"
           ],
           "explanation": "Le langage peut renseigner sur le milieu, les relations et les intentions du personnage."
         },
