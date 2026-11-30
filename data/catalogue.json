@@ -2637,16 +2637,17 @@
         {
           "id": "cours",
           "title": "Revoir la fiche méthodologique",
-          "url": "https://missionbacfrancais.fr/lexplication-de-texte/"
+          "url": "https://missionbacfrancais.fr/lexplication-de-texte/#lire-relire"
         },
         {
           "id": "exercices",
           "title": "S’entraîner à partir des ressources",
-          "url": "https://missionbacfrancais.fr/atelier-commentaire-hernani/"
+          "url": "https://missionbacfrancais.fr/atelier-commentaire-hernani/#texte-hernani"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les étapes de la méthode et les appliquer"
+          "title": "Reformuler les étapes de la méthode et les appliquer",
+          "url": "https://missionbacfrancais.fr/lexplication-de-texte/#pratique"
         }
       ],
       "questions": [
@@ -2762,16 +2763,17 @@
         {
           "id": "cours",
           "title": "Revoir la fiche méthodologique",
-          "url": "https://missionbacfrancais.fr/methode-dissertation-bac-francais/"
+          "url": "https://missionbacfrancais.fr/methode-dissertation-bac-francais/#analyser-sujet"
         },
         {
           "id": "exercices",
-          "title": "S’entraîner à partir des ressources",
-          "url": "https://missionbacfrancais.fr/automatismes-de-la-dissertation/"
+          "title": "Répondre aux questions de méthode de la fiche",
+          "url": "https://missionbacfrancais.fr/methode-dissertation-bac-francais/#revision"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les étapes de la méthode et les appliquer"
+          "title": "Récapituler les étapes de la dissertation et vérifier ses connaissances",
+          "url": "https://missionbacfrancais.fr/methode-dissertation-bac-francais/#revision"
         }
       ],
       "questions": [
@@ -3061,16 +3063,17 @@
         {
           "id": "cours",
           "title": "Revoir la fiche méthodologique",
-          "url": "https://missionbacfrancais.fr/analyse-lineaire/"
+          "url": "https://missionbacfrancais.fr/analyse-lineaire/#travail-annee"
         },
         {
           "id": "exercices",
           "title": "S’entraîner à partir des ressources",
-          "url": "https://missionbacfrancais.fr/analyser-un-texte-litteraire-pas-a-pas/"
+          "url": "https://missionbacfrancais.fr/analyser-un-texte-litteraire-pas-a-pas/#pratique"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les étapes de la méthode et les appliquer"
+          "title": "Reformuler les étapes de la méthode et les appliquer",
+          "url": "https://missionbacfrancais.fr/analyse-lineaire/#conseils-oral"
         }
       ],
       "questions": [
@@ -3187,16 +3190,17 @@
         {
           "id": "cours",
           "title": "Revoir la fiche méthodologique",
-          "url": "https://missionbacfrancais.fr/lire-a-haute-voix/"
+          "url": "https://missionbacfrancais.fr/lire-a-haute-voix/#etape-1"
         },
         {
           "id": "exercices",
-          "title": "Reprendre les exemples et appliquer la méthode",
-          "url": "https://missionbacfrancais.fr/lire-a-haute-voix/"
+          "title": "Préparer et lire un extrait en suivant les quatre étapes",
+          "url": "https://missionbacfrancais.fr/lire-a-haute-voix/#etape-1"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les étapes de la méthode et les appliquer"
+          "title": "Évaluer sa lecture à l’aide des critères de réussite",
+          "url": "https://missionbacfrancais.fr/lire-a-haute-voix/#criteres"
         }
       ],
       "questions": [
@@ -5127,7 +5131,7 @@
         {
           "id": "cours",
           "title": "Revoir la fiche méthodologique",
-          "url": "https://missionbacfrancais.fr/methode-question-grammaire-oral/"
+          "url": "https://missionbacfrancais.fr/methode-question-grammaire-oral/#identifier-notion"
         },
         {
           "id": "exercices",
@@ -5137,7 +5141,7 @@
         {
           "id": "synthese",
           "title": "Reformuler les étapes de la méthode et les appliquer",
-          "url": "https://missionbacfrancais.fr/methode-question-grammaire-oral/"
+          "url": "https://missionbacfrancais.fr/methode-question-grammaire-oral/#reponse"
         }
       ],
       "questions": [
@@ -5252,16 +5256,17 @@
         {
           "id": "cours",
           "title": "Revoir la fiche méthodologique",
-          "url": "https://missionbacfrancais.fr/methode-essai-bac-francais/"
+          "url": "https://missionbacfrancais.fr/methode-essai-bac-francais/#etape-1"
         },
         {
           "id": "exercices",
-          "title": "S’entraîner à partir des ressources",
-          "url": "https://missionbacfrancais.fr/la-litterature-d-idees/"
+          "title": "Rechercher des arguments en suivant les conseils de la fiche",
+          "url": "https://missionbacfrancais.fr/methode-essai-bac-francais/#etape-2"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les étapes de la méthode et les appliquer"
+          "title": "Reformuler les étapes de la méthode et les appliquer",
+          "url": "https://missionbacfrancais.fr/methode-essai-bac-francais/#etape-3"
         }
       ],
       "questions": [
