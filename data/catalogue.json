@@ -3783,88 +3783,88 @@
         {
           "id": "les-cahiers-de-douai-1",
           "prompt": "Pourquoi les vingt-deux poèmes ne racontent-ils pas seulement les fugues de Rimbaud ?",
-          "answer": "Rimbaud transforme ses expériences et les modèles littéraires en créations poétiques",
+          "answer": "Ils transforment des expériences et des modèles littéraires en poésie",
           "distractors": [
-            "Ils suivent tous une chronologie autobiographique explicite",
-            "Ils racontent exclusivement des voyages imaginaires",
-            "Ils renoncent à toute expérience personnelle"
+            "Ils retracent les fugues dans l’ordre exact des événements vécus",
+            "Ils privilégient les voyages imaginaires sans lien avec le vécu",
+            "Ils constituent principalement un journal des déplacements du poète"
           ],
           "explanation": "Le recueil aborde des sujets variés et reprend des formes littéraires que Rimbaud renouvelle."
         },
         {
           "id": "les-cahiers-de-douai-2",
           "prompt": "Dans Ma Bohème, que suggère « Mon auberge était à la Grande-Ourse » ?",
-          "answer": "Le poète transforme sa pauvreté en une expérience de liberté",
+          "answer": "La pauvreté devient une expérience de liberté poétique",
           "distractors": [
-            "Le voyageur aspire principalement au confort bourgeois",
-            "Le ciel représente une menace contre le voyageur",
-            "Le poète regrette exclusivement son foyer"
+            "Le voyageur rêve de retrouver le confort d’un foyer bourgeois",
+            "Le ciel devient le symbole des dangers de la vie errante",
+            "La nuit rappelle au voyageur les contraintes de son enfance"
           ],
           "explanation": "La métaphore présente le ciel étoilé comme une auberge et valorise la liberté du voyageur."
         },
         {
           "id": "les-cahiers-de-douai-3",
           "prompt": "Quel effet produit la chute du Dormeur du val ?",
-          "answer": "Elle fait comprendre que les signes du sommeil étaient en réalité des signes de mort",
+          "answer": "Elle transforme rétrospectivement le sommeil apparent en signes de mort",
           "distractors": [
-            "Elle oppose deux soldats aux destins différents",
-            "Elle confirme le repos réparateur du soldat",
-            "Elle introduit une dénonciation politique explicite"
+            "Elle confirme que la nature protège le soldat des dangers du combat",
+            "Elle révèle que le soldat souffre mais qu’il peut encore guérir",
+            "Elle fait passer la description du paysage à un discours politique explicite"
           ],
           "explanation": "La chute invite à relire les détails du poème : l’immobilité, la pâleur et le froid du soldat."
         },
         {
           "id": "les-cahiers-de-douai-4",
           "prompt": "Dans À la musique, pourquoi caricaturer les bourgeois ?",
-          "answer": "Pour critiquer leurs comportements et leurs valeurs",
+          "answer": "Critiquer leurs comportements et leurs valeurs sociales",
           "distractors": [
-            "Pour dénoncer principalement la musique militaire",
-            "Pour exprimer une admiration pour leur respectabilité",
-            "Pour présenter une scène provinciale sans jugement"
+            "Critiquer principalement les goûts musicaux des habitants",
+            "Opposer les bourgeois cultivés aux jeunes gens ignorants",
+            "Exprimer une nostalgie des habitudes de la vie provinciale"
           ],
           "explanation": "Rimbaud se moque des bourgeois en exagérant leurs défauts : c’est la satire sociale."
         },
         {
           "id": "les-cahiers-de-douai-5",
           "prompt": "Comment Le Châtiment de Tartufe illustre-t-il l’émancipation créatrice ?",
-          "answer": "Rimbaud reprend et transforme le personnage du faux dévot pour dénoncer l’hypocrisie",
+          "answer": "Il transforme le faux dévot hérité de Molière pour dénoncer l’hypocrisie",
           "distractors": [
-            "Le rejet de toute référence à Molière",
-            "La défense de la dévotion hypocrite",
-            "La reproduction fidèle de l’intrigue de Tartuffe"
+            "Il reprend le faux dévot pour défendre la sincérité de sa foi",
+            "Il transpose fidèlement toute l’intrigue de la comédie de Molière",
+            "Il abandonne la satire du faux dévot au profit du portrait lyrique"
           ],
           "explanation": "Rimbaud s’inspire du Tartuffe de Molière et reprend cette figure dans un sonnet satirique."
         },
         {
           "id": "les-cahiers-de-douai-6",
           "prompt": "Pourquoi le sonnet peut-il servir l’émancipation créatrice ?",
-          "answer": "Rimbaud maîtrise une forme traditionnelle et peut la renouveler",
+          "answer": "Il permet de renouveler une forme poétique traditionnelle",
           "distractors": [
-            "La régularité métrique garantit une poésie conformiste",
-            "L’émancipation suppose nécessairement le vers libre",
-            "Le sonnet interdit les sujets quotidiens"
+            "Il impose de conserver les sujets habituels de la poésie",
+            "Il permet de s’affranchir de toute règle de versification",
+            "Il garantit une rupture complète avec les modèles anciens"
           ],
           "explanation": "Dans Au Cabaret-Vert, Rimbaud utilise le sonnet pour évoquer un repas et des sensations quotidiennes."
         },
         {
           "id": "les-cahiers-de-douai-7",
           "prompt": "Dans Sensation, quel rapport entre nature et liberté se construit ?",
-          "answer": "Le plaisir des sensations dans la nature accompagne le désir de liberté",
+          "answer": "Le plaisir des sensations accompagne le désir de liberté",
           "distractors": [
-            "La nature impose une discipline intellectuelle au locuteur",
-            "Le paysage nourrit principalement une satire politique",
-            "Le voyage conduit à renoncer à toute sensation"
+            "La contemplation du paysage remplace le désir de partir",
+            "Le contact avec la nature nourrit surtout la satire sociale",
+            "La liberté exige de renoncer aux plaisirs des sensations"
           ],
           "explanation": "Le futur, la marche et les sensations expriment le désir de partir librement."
         },
         {
           "id": "les-cahiers-de-douai-8",
           "prompt": "Quel plan répond le mieux à un sujet sur les formes de révolte du recueil ?",
-          "answer": "La révolte contre la société et la politique ; la remise en question des règles poétiques",
+          "answer": "La révolte sociale et politique ; le renouvellement des règles poétiques",
           "distractors": [
-            "Les fugues de Rimbaud ; sa carrière après la poésie",
-            "Les sonnets ; les autres formes sans examen de leur sens",
-            "Les paysages ; les personnages sans lien avec la révolte"
+            "La révolte contre la guerre ; la description des paysages sans lien avec elle",
+            "Les fugues du poète ; les étapes de sa carrière après les Cahiers",
+            "Les formes régulières ; leur classement sans étude de leur portée"
           ],
           "explanation": "Le plan doit montrer ce que Rimbaud critique et comment son écriture exprime cette révolte."
         }
@@ -3905,9 +3905,9 @@
           "prompt": "Quel thème essentiel traverse les sonnets amoureux de Louise Labé ?",
           "answer": "Le désir amoureux et les sentiments contradictoires qu’il provoque",
           "distractors": [
-            "La célébration uniforme d’un amour apaisé",
-            "La condamnation systématique de toute passion",
-            "La description impersonnelle de la société lyonnaise"
+            "Le souvenir amoureux et la disparition progressive de toute passion",
+            "La célébration d’un amour réciproque qui apaise les souffrances",
+            "La condamnation morale du désir et le refus de toute passion"
           ],
           "explanation": "La voix lyrique exprime à la fois le plaisir, la souffrance et le désir amoureux."
         },
@@ -3916,53 +3916,53 @@
           "prompt": "Dans « Je vis, je meurs ; je me brûle et me noie », quel procédé domine ?",
           "answer": "Des antithèses exprimant les contradictions de la passion",
           "distractors": [
-            "Des euphémismes atténuant la souffrance",
-            "Des comparaisons explicites avec un paysage",
-            "Des gradations décrivant une guérison"
+            "Des gradations exprimant l’apaisement progressif de la passion",
+            "Des comparaisons associant la passion aux éléments naturels",
+            "Des euphémismes atténuant les souffrances de la passion"
           ],
           "explanation": "Les oppositions entre vie et mort, feu et eau montrent les sentiments contradictoires provoqués par l’amour."
         },
         {
           "id": "louise-labe-3",
           "prompt": "Quel lien peut-on établir entre les sonnets de Louise Labé et la poésie de la Renaissance ?",
-          "answer": "Elle reprend la tradition de Pétrarque et affirme une voix lyrique personnelle",
+          "answer": "Elle reprend la tradition de Pétrarque en affirmant une voix personnelle",
           "distractors": [
-            "L’application des règles de la tragédie classique",
-            "La recherche naturaliste des déterminismes (les facteurs qui influencent les comportements)",
-            "Le rejet de toute tradition poétique européenne"
+            "Elle reprend les modèles antiques pour établir les règles de la tragédie",
+            "Elle privilégie la perfection formelle en effaçant toute expression personnelle",
+            "Elle rejette les formes héritées pour inventer une poésie sans contraintes"
           ],
           "explanation": "Louise Labé reprend des thèmes et des formes de la poésie amoureuse inspirée de Pétrarque."
         },
         {
           "id": "louise-labe-4",
           "prompt": "Pourquoi étudier le passage des quatrains aux tercets ?",
-          "answer": "Pour repérer un changement possible dans l’expression des sentiments",
+          "answer": "Repérer une éventuelle évolution dans l’expression des sentiments",
           "distractors": [
-            "Pour supposer que le sens change toujours exactement au neuvième vers",
-            "Pour isoler les rimes sans examiner leur effet",
-            "Pour prouver que tous les sonnets suivent le même raisonnement"
+            "Déterminer si la passion disparaît nécessairement au neuvième vers",
+            "Vérifier que les tercets contredisent toujours les quatrains",
+            "Classer les rimes sans les relier à l’évolution des sentiments"
           ],
           "explanation": "Le passage aux tercets peut marquer une évolution de la réflexion ou des sentiments. Il faut le vérifier dans chaque sonnet."
         },
         {
           "id": "louise-labe-5",
           "prompt": "Quel rôle joue la première personne dans ces sonnets ?",
-          "answer": "Elle permet d’exprimer et d’interroger les sentiments amoureux",
+          "answer": "Elle exprime et interroge les sentiments amoureux",
           "distractors": [
-            "Elle garantit que chaque événement est autobiographique",
-            "Elle exclut les conventions pétrarquistes",
-            "Elle transforme nécessairement le poème en récit chronologique"
+            "Elle garantit la vérité autobiographique des événements racontés",
+            "Elle permet de s’affranchir de toute convention pétrarquiste",
+            "Elle organise les événements selon leur ordre chronologique"
           ],
           "explanation": "Le je lyrique est une voix dans le poème : il ne correspond pas forcément à la vie réelle de Louise Labé."
         },
         {
           "id": "louise-labe-6",
           "prompt": "Pourquoi les oppositions sont-elles importantes dans ces sonnets ?",
-          "answer": "Elles expriment les sentiments contradictoires provoqués par le désir",
+          "answer": "Elles traduisent les sentiments contradictoires liés au désir",
           "distractors": [
-            "Elles établissent une chronologie précise de la relation",
-            "Elles prouvent que le sujet ne ressent aucun sentiment",
-            "Elles servent exclusivement à respecter les rimes"
+            "Elles montrent le passage définitif de la passion à l’indifférence",
+            "Elles opposent systématiquement les sentiments de deux amants",
+            "Elles servent à distinguer les étapes chronologiques de la relation"
           ],
           "explanation": "Les antithèses font comprendre que la passion peut provoquer à la fois du plaisir et de la souffrance."
         },
@@ -3971,20 +3971,20 @@
           "prompt": "Comment Louise Labé renouvelle-t-elle la tradition amoureuse inspirée de Pétrarque ?",
           "answer": "Une voix féminine affirme son désir et sa souffrance",
           "distractors": [
-            "La disparition de toute forme héritée",
-            "Le remplacement du lyrisme par un récit réaliste",
-            "La disparition systématique du sujet amoureux"
+            "Une voix féminine renonce à exprimer son propre désir",
+            "La forme du sonnet disparaît au profit du récit amoureux",
+            "La description de l’être aimé remplace toute expression du désir"
           ],
           "explanation": "Une voix féminine exprime son propre désir, alors que la tradition pétrarquiste met souvent en scène un homme amoureux."
         },
         {
           "id": "louise-labe-8",
           "prompt": "Quelle démarche convient à l’analyse d’un sonnet amoureux ?",
-          "answer": "Expliquer comment la construction du poème, les images et les sons expriment les sentiments",
+          "answer": "Relier la construction, les images et les sons aux sentiments exprimés",
           "distractors": [
-            "Inventorier les figures sans interprétation",
-            "Résumer la biographie de l’autrice",
-            "Attribuer chaque image à un événement vécu certain"
+            "Classer les images et les sons sans examiner les sentiments exprimés",
+            "Expliquer les sentiments par la seule biographie de l’autrice",
+            "Attribuer chaque image à un événement réel de sa vie"
           ],
           "explanation": "Il faut relier les procédés au sens du poème sans supposer que tout correspond à la vie de l’autrice."
         }
@@ -4025,9 +4025,9 @@
           "prompt": "Qu’est-ce qui empêche Camille et Perdican de vivre pleinement leur amour ?",
           "answer": "Leurs sentiments se heurtent à leur méfiance et à leur orgueil",
           "distractors": [
-            "L’absence de tout sentiment réciproque",
-            "Une interdiction familiale de leur mariage",
-            "Une rivalité exclusivement financière"
+            "Leurs sentiments disparaissent à cause de leur longue séparation",
+            "Leurs sentiments se heurtent à une interdiction de mariage du Baron",
+            "Leurs sentiments sont dominés par une rivalité pour leur héritage"
           ],
           "explanation": "Camille et Perdican cherchent notamment à se protéger et à ne pas montrer leur vulnérabilité."
         },
@@ -4036,42 +4036,42 @@
           "prompt": "Pourquoi l’éducation de Camille au couvent importe-t-elle ?",
           "answer": "Les récits de souffrance amoureuse renforcent sa méfiance",
           "distractors": [
-            "Elle lui interdit juridiquement de parler à Perdican",
-            "Elle explique à elle seule toutes ses décisions",
-            "Elle lui fait ignorer entièrement la question de l’amour"
+            "Les récits de souffrance amoureuse renforcent sa confiance en Perdican",
+            "Son éducation explique son ignorance des dangers de la passion",
+            "Son éducation lui impose une interdiction juridique de se marier"
           ],
           "explanation": "Les récits entendus au couvent contribuent à la peur de Camille d’être trahie en amour."
         },
         {
           "id": "on-ne-badine-pas-avec-l-amour-3",
           "prompt": "Quel rôle Rosette joue-t-elle dans les jeux du cœur et de la parole ?",
-          "answer": "Elle devient la victime des manipulations de Camille et de Perdican",
+          "answer": "Elle devient la victime des manipulations des deux cousins",
           "distractors": [
-            "Elle organise seule la rivalité entre les cousins",
-            "Elle maîtrise les sous-entendus mieux que Perdican",
-            "Elle demeure extérieure aux conséquences du conflit"
+            "Elle organise la rivalité pour obtenir l’amour de Perdican",
+            "Elle utilise les confidences de Camille pour manipuler Perdican",
+            "Elle sert de médiatrice et apaise le conflit entre les cousins"
           ],
           "explanation": "Rosette croit à la sincérité des sentiments de Perdican. Les deux cousins utilisent sa confiance dans leur conflit."
         },
         {
           "id": "on-ne-badine-pas-avec-l-amour-4",
           "prompt": "Pourquoi Perdican parle-t-il à Rosette alors que Camille écoute cachée ?",
-          "answer": "Pour rendre Camille jalouse en déclarant son amour à Rosette",
+          "answer": "Rendre Camille jalouse en déclarant son amour à Rosette",
           "distractors": [
-            "Pour confier à Rosette un secret ignoré du public",
-            "Pour mettre fin à toute ambiguïté entre les cousins",
-            "Pour réconcilier directement les deux jeunes femmes"
+            "Rassurer Camille en expliquant à Rosette son amour pour sa cousine",
+            "Convaincre Rosette de servir de médiatrice entre les deux cousins",
+            "Révéler à Camille que Rosette connaît déjà leurs véritables sentiments"
           ],
           "explanation": "Perdican parle à Rosette, mais il sait que Camille l’écoute. Il cherche à provoquer une réaction chez elle."
         },
         {
           "id": "on-ne-badine-pas-avec-l-amour-5",
           "prompt": "Que révèle la mort de Rosette au dénouement ?",
-          "answer": "Les jeux amoureux et les manipulations par la parole peuvent avoir des conséquences tragiques",
+          "answer": "Les jeux amoureux et les manipulations peuvent conduire au drame",
           "distractors": [
-            "La sincérité finale suffit à réparer les blessures",
-            "Le conflit se résout conformément au modèle de la comédie",
-            "La parole n’a joué aucun rôle dans le drame"
+            "La sincérité des aveux permet de réparer les conséquences des jeux amoureux",
+            "La mort de Rosette résulte d’un conflit indépendant des paroles des cousins",
+            "Le dénouement confirme que les jeux amoureux n’ont pas de conséquences durables"
           ],
           "explanation": "Camille et Perdican finissent par s’avouer leur amour, mais il est trop tard pour réparer le mal causé à Rosette."
         },
@@ -4080,31 +4080,31 @@
           "prompt": "Comment le titre éclaire-t-il la pièce ?",
           "answer": "Il met en garde contre les dangers de traiter l’amour comme un jeu",
           "distractors": [
-            "Il annonce une condamnation de tout sentiment amoureux",
-            "Il promet un dénouement léger sans conséquences",
-            "Il désigne uniquement les plaisanteries des personnages secondaires"
+            "Il condamne le sentiment amoureux lui-même comme source de souffrance",
+            "Il invite à dissimuler ses sentiments pour éviter toute souffrance",
+            "Il annonce une comédie dans laquelle les jeux amoureux restent sans danger"
           ],
           "explanation": "Le dénouement tragique donne tout son sens au proverbe du titre."
         },
         {
           "id": "on-ne-badine-pas-avec-l-amour-7",
           "prompt": "Pourquoi rapprocher la pièce du théâtre romantique ?",
-          "answer": "Elle mélange les tonalités et prend des libertés avec les règles du théâtre",
+          "answer": "Elle mêle les tonalités et prend des libertés avec les règles classiques",
           "distractors": [
-            "Elle respecte strictement toutes les unités classiques",
-            "Elle exclut les personnages comiques",
-            "Elle suit exclusivement le modèle de la farce"
+            "Elle mêle les tonalités tout en respectant strictement les trois unités",
+            "Elle privilégie le tragique en supprimant les personnages comiques",
+            "Elle reprend la farce en excluant toute réflexion sur les sentiments"
           ],
           "explanation": "Musset associe des scènes comiques à un conflit amoureux grave qui se termine tragiquement."
         },
         {
           "id": "on-ne-badine-pas-avec-l-amour-8",
           "prompt": "Quel plan convient à « La parole permet-elle de révéler les sentiments ? » ?",
-          "answer": "La parole permet d’exprimer les sentiments ; elle permet aussi de les cacher et de manipuler les autres",
+          "answer": "La parole révèle les sentiments ; elle peut aussi les masquer et manipuler",
           "distractors": [
-            "Les paroles de Camille ; celles de Perdican sans problématique",
-            "Le couvent ; le château sans analyse du langage",
-            "Les personnages comiques ; les lieux de la pièce"
+            "La parole de Camille ; la parole de Perdican, sans examiner leurs effets",
+            "Les déclarations amoureuses ; les personnages secondaires sans lien avec elles",
+            "Les paroles sincères ; les aveux qui résolvent définitivement les conflits"
           ],
           "explanation": "Il faut étudier les différents usages de la parole pour répondre à la question de manière nuancée."
         }
@@ -4143,33 +4143,33 @@
         {
           "id": "pour-un-oui-pour-un-non-1",
           "prompt": "Pourquoi Sarraute désigne-t-elle les personnages par H.1 et H.2 ?",
-          "answer": "Pour attirer l’attention sur leurs échanges et leurs relations plutôt que sur leur identité",
+          "answer": "Mettre l’accent sur leurs échanges plutôt que sur leur identité",
           "distractors": [
-            "Elles établissent précisément leur identité sociale",
-            "Elles garantissent que les deux personnages pensent pareil",
-            "Elles suppriment toute individualité dans leurs réactions"
+            "Indiquer que les personnages appartiennent au même milieu social",
+            "Montrer que les personnages ont des réactions parfaitement identiques",
+            "Dissimuler leur identité pour préparer une révélation finale"
           ],
           "explanation": "L’absence de noms propres invite à observer les paroles des personnages et les tensions entre eux."
         },
         {
           "id": "pour-un-oui-pour-un-non-2",
           "prompt": "Pourquoi « C’est bien… ça… » devient-il un motif de dispute ?",
-          "answer": "L’intonation et les pauses peuvent donner l’impression que H.1 se croit supérieur à H.2",
+          "answer": "Les pauses et l’intonation peuvent suggérer une attitude de supériorité",
           "distractors": [
-            "Le sens lexical constitue une insulte explicite",
-            "Les personnages ignorent la signification du mot bien",
-            "La phrase contient une accusation juridiquement formulée"
+            "Le sens des mots exprime directement une accusation de supériorité",
+            "Les pauses montrent que H.1 ignore le sens des mots employés",
+            "L’intonation confirme que H.1 veut explicitement rompre leur amitié"
           ],
           "explanation": "H.2 entend dans la manière de prononcer cette formule une forme de mépris ou de supériorité : c’est ce qui déclenche la dispute."
         },
         {
           "id": "pour-un-oui-pour-un-non-3",
           "prompt": "Que désignent les tropismes chez Sarraute ?",
-          "answer": "De petites réactions intérieures rapides et difficiles à exprimer",
+          "answer": "Des réactions intérieures rapides et difficiles à formuler",
           "distractors": [
-            "Des sentiments toujours clairement formulés",
-            "Des gestes scéniques sans dimension intérieure",
-            "Des arguments logiques préparés à l’avance"
+            "Des sentiments durables que les personnages expriment clairement",
+            "Des gestes visibles qui remplacent les réactions intérieures",
+            "Des raisonnements préparés avant chaque échange de paroles"
           ],
           "explanation": "Sarraute cherche à montrer des réactions intérieures qui apparaissent parfois avant même que les personnages puissent les formuler."
         },
@@ -4178,53 +4178,53 @@
           "prompt": "Pourquoi les personnages reviennent-ils sans cesse sur la même formule ?",
           "answer": "Ils cherchent à comprendre les tensions cachées derrière les mots",
           "distractors": [
-            "Ils cherchent seulement à corriger une faute de syntaxe",
-            "Ils veulent restituer une conversation sans l’interpréter",
-            "Ils parviennent immédiatement à une explication commune"
+            "Ils cherchent à déterminer la définition exacte de chaque mot",
+            "Ils cherchent à restituer les paroles sans examiner leur intonation",
+            "Ils cherchent à corriger les erreurs grammaticales de leur échange"
           ],
           "explanation": "En répétant la formule, ils montrent qu’ils ne la comprennent pas de la même façon, ce qui prolonge leur dispute."
         },
         {
           "id": "pour-un-oui-pour-un-non-5",
           "prompt": "Que montre la différence entre ce que H.1 veut dire et ce que H.2 comprend ?",
-          "answer": "Le sens d’une parole dépend aussi de la façon dont elle est entendue",
+          "answer": "Le sens dépend aussi de la manière dont la parole est reçue",
           "distractors": [
-            "Le destinataire interprète toujours correctement les mots",
-            "L’intention du locuteur est nécessairement malveillante",
-            "Le sens lexical suffit à résoudre toute dispute"
+            "Le sens dépend uniquement de l’intention de celui qui parle",
+            "Le sens dépend exclusivement de la définition des mots employés",
+            "Le sens dépend toujours d’une volonté consciente de blesser"
           ],
           "explanation": "L’intonation et la relation entre les personnages influencent la manière dont une parole est comprise."
         },
         {
           "id": "pour-un-oui-pour-un-non-6",
           "prompt": "Quel paradoxe le titre Pour un oui pour un non met-il en évidence ?",
-          "answer": "Une raison apparemment sans importance peut révéler un conflit profond",
+          "answer": "Un motif apparemment insignifiant peut révéler un conflit profond",
           "distractors": [
-            "Une dispute grave est toujours fondée sur une insulte explicite",
-            "Le dialogue se réduit à des réponses affirmatives ou négatives",
-            "Les personnages se réconcilient grâce à une formule simple"
+            "Un conflit profond disparaît dès que son motif est clairement formulé",
+            "Une dispute grave suppose toujours une insulte clairement exprimée",
+            "Un désaccord sur les mots ne révèle aucune tension dans les relations"
           ],
           "explanation": "Le titre oppose la banalité du motif de la dispute à la gravité du conflit."
         },
         {
           "id": "pour-un-oui-pour-un-non-7",
           "prompt": "Pourquoi le conflit ne se limite-t-il pas au sens des mots ?",
-          "answer": "La dispute révèle aussi les jugements et les différences de valeurs entre les personnages",
+          "answer": "Elle révèle les jugements et les différences de valeurs des personnages",
           "distractors": [
-            "Il porte exclusivement sur des définitions de dictionnaire",
-            "Il disparaît dès que la syntaxe est expliquée",
-            "Il repose uniquement sur une erreur de mémoire"
+            "Elle révèle uniquement une divergence sur la définition des mots",
+            "Elle révèle une erreur de mémoire sans conséquence sur leur relation",
+            "Elle révèle un désaccord grammatical qui explique entièrement le conflit"
           ],
           "explanation": "Les sous-entendus révèlent ce que chacun pense de l’autre et de sa manière de vivre."
         },
         {
           "id": "pour-un-oui-pour-un-non-8",
           "prompt": "Quelle idée peut-on développer dans une dissertation sur le parcours « Théâtre et dispute » ?",
-          "answer": "La dispute révèle des tensions cachées et montre les difficultés de communication",
+          "answer": "La dispute révèle les tensions cachées et les difficultés de communication",
           "distractors": [
-            "La dispute constitue seulement un obstacle à supprimer de l’intrigue",
-            "Le théâtre exige une action physique pour représenter un conflit",
-            "La parole théâtrale garantit toujours la compréhension mutuelle"
+            "La dispute permet de résoudre progressivement tous les malentendus",
+            "La dispute repose principalement sur les actions physiques des personnages",
+            "La dispute oppose des idées sans révéler les relations entre les personnages"
           ],
           "explanation": "Chez Sarraute, les échanges de paroles constituent l’action même de la pièce."
         }
@@ -4261,88 +4261,88 @@
         {
           "id": "pot-bouille-1",
           "prompt": "Pourquoi Zola fait-il arriver Octave Mouret dans l’immeuble au début du roman ?",
-          "answer": "Son parcours permet de découvrir les relations et les ambitions des bourgeois",
+          "answer": "Son parcours révèle les relations et les ambitions des bourgeois",
           "distractors": [
-            "Il découvre un milieu entièrement étranger à toute stratégie sociale",
-            "Il devient le narrateur omniscient du roman",
-            "Il observe les habitants sans jamais participer à leurs relations"
+            "Son parcours présente un milieu sans rivalités ni stratégies sociales",
+            "Son parcours permet de raconter l’histoire à la première personne",
+            "Son parcours le maintient à l’écart des relations entre les habitants"
           ],
           "explanation": "Octave participe aux intrigues et permet au lecteur de découvrir le milieu bourgeois."
         },
         {
           "id": "pot-bouille-2",
           "prompt": "Pourquoi l’immeuble constitue-t-il davantage qu’un décor ?",
-          "answer": "Il organise les rencontres et montre les différences sociales entre les habitants",
+          "answer": "Il organise les rencontres et révèle les différences sociales",
           "distractors": [
-            "Il garantit l’indépendance de toutes les intrigues",
-            "Il efface les différences entre habitants et domestiques",
-            "Il sert uniquement à situer Paris géographiquement"
+            "Il sépare les intrigues et empêche les rencontres entre habitants",
+            "Il rapproche les habitants en effaçant les différences de condition",
+            "Il situe les événements sans influencer les relations entre personnages"
           ],
           "explanation": "Les appartements, les escaliers et les espaces réservés aux domestiques rendent visibles les différences sociales."
         },
         {
           "id": "pot-bouille-3",
           "prompt": "Quel lien unit Pot-Bouille aux Rougon-Macquart ?",
-          "answer": "Le roman étudie un milieu bourgeois dans un ensemble de romans consacrés à une famille et à la société",
+          "answer": "Il étudie la bourgeoisie dans un cycle consacré à une famille et à la société",
           "distractors": [
-            "Il constitue une autobiographie indépendante de Zola",
-            "Il raconte exclusivement l’histoire des mineurs",
-            "Il abandonne tout lien avec la société du Second Empire"
+            "Il étudie les bourgeois en dehors du cycle consacré au Second Empire",
+            "Il raconte la vie des mineurs dans un cycle consacré aux milieux populaires",
+            "Il présente les souvenirs personnels de Zola sous forme autobiographique"
           ],
           "explanation": "Les Rougon-Macquart suivent les membres d’une famille dans différents milieux sociaux sous le Second Empire."
         },
         {
           "id": "pot-bouille-4",
           "prompt": "Quel contraste permet à Zola de dénoncer l’hypocrisie bourgeoise ?",
-          "answer": "Le contraste entre la moralité affichée et les comportements dans la vie privée",
+          "answer": "La moralité affichée s’oppose aux comportements de la vie privée",
           "distractors": [
-            "L’opposition entre tous les habitants riches et tous les habitants pauvres",
-            "La parfaite cohérence entre discours et comportements",
-            "Le refus de toute distinction entre espaces publics et privés"
+            "La richesse affichée s’oppose à la pauvreté de tous les habitants",
+            "Les discours des bourgeois correspondent à leurs comportements privés",
+            "Les comportements privés sont présentés comme exempts de jugement moral"
           ],
           "explanation": "Les habitants cherchent à paraître respectables, mais leurs actes révèlent souvent le contraire."
         },
         {
           "id": "pot-bouille-5",
           "prompt": "Pourquoi les mariages sont-ils un enjeu social dans le roman ?",
-          "answer": "Ils révèlent l’importance de l’argent et des ambitions familiales",
+          "answer": "Ils révèlent les intérêts financiers et les ambitions familiales",
           "distractors": [
-            "Ils sont présentés exclusivement comme des choix sentimentaux",
-            "Ils abolissent systématiquement les hiérarchies sociales",
-            "Ils restent sans rapport avec la réputation"
+            "Ils révèlent des choix amoureux indépendants des intérêts familiaux",
+            "Ils permettent aux personnages d’effacer les hiérarchies sociales",
+            "Ils protègent les familles sans mettre en jeu leur réputation"
           ],
           "explanation": "Les mariages montrent le poids de la fortune et de la position sociale dans les décisions des familles."
         },
         {
           "id": "pot-bouille-6",
           "prompt": "Quel rôle critique jouent les domestiques ?",
-          "answer": "Leurs conversations révèlent ce que les bourgeois cherchent à cacher",
+          "answer": "Leurs conversations dévoilent ce que les bourgeois veulent cacher",
           "distractors": [
-            "Ils confirment uniformément la vertu de leurs maîtres",
-            "Ils restent sans contact avec les secrets des familles",
-            "Ils constituent uniquement un décor pittoresque"
+            "Leurs conversations renforcent l’image respectable de leurs maîtres",
+            "Leurs conversations concernent uniquement leurs propres conditions de vie",
+            "Leurs conversations restent étrangères aux secrets des familles"
           ],
           "explanation": "Les domestiques connaissent les secrets de leurs maîtres et en parlent entre eux."
         },
         {
           "id": "pot-bouille-7",
           "prompt": "Pourquoi rapprocher Pot-Bouille du naturalisme ?",
-          "answer": "Le roman montre comment le milieu et les conditions de vie influencent les comportements",
+          "answer": "Il montre l’influence du milieu sur les comportements",
           "distractors": [
-            "Il reproduit une expérience scientifique contrôlée",
-            "Il renonce à toute construction fictionnelle",
-            "Il explique chaque conduite par la seule hérédité"
+            "Il explique les comportements par la seule hérédité biologique",
+            "Il décrit les comportements sans examiner leurs causes sociales",
+            "Il reproduit des observations scientifiques sans invention romanesque"
           ],
           "explanation": "Zola observe les relations sociales et montre l’influence du milieu sur les personnages."
         },
         {
           "id": "pot-bouille-8",
           "prompt": "Comment exploiter l’organisation de l’immeuble dans une dissertation ?",
-          "answer": "Montrer comment les différents espaces révèlent les différences sociales et les secrets des habitants",
+          "answer": "Relier les espaces aux différences sociales et aux secrets des habitants",
           "distractors": [
-            "Décrire uniquement le nombre d’étages",
-            "Énumérer les appartements sans examiner les relations",
-            "Assimiler chaque habitant à une classe sociale sans nuance"
+            "Décrire les espaces en suivant les étages sans étudier les relations sociales",
+            "Classer les habitants selon leur richesse sans analyser leurs comportements",
+            "Étudier les déplacements des personnages sans examiner leurs motivations"
           ],
           "explanation": "Il faut expliquer ce que l’organisation de l’immeuble révèle des relations entre les personnages."
         }
@@ -4380,22 +4380,22 @@
         {
           "id": "therese-raquin-1",
           "prompt": "Que représente pour Thérèse son mariage avec Camille ?",
-          "answer": "Une vie monotone dans laquelle elle manque de liberté",
+          "answer": "Une existence monotone qui limite sa liberté",
           "distractors": [
-            "Il réalise pleinement ses aspirations passionnelles",
-            "Il résulte d’une rivalité entre Camille et Laurent",
-            "Il lui assure une indépendance complète"
+            "Une existence passionnée qui répond à ses aspirations",
+            "Une existence indépendante à l’abri des contraintes familiales",
+            "Une existence marquée par une rivalité entre Camille et Laurent"
           ],
           "explanation": "Sa vie familiale et conjugale l’empêche de s’épanouir."
         },
         {
           "id": "therese-raquin-2",
           "prompt": "Pourquoi la rencontre avec Laurent bouleverse-t-elle Thérèse ?",
-          "answer": "Elle réveille un désir que Thérèse avait longtemps réprimé",
+          "answer": "Elle réveille un désir longtemps réprimé",
           "distractors": [
-            "Elle rétablit l’équilibre de son mariage",
-            "Elle lui permet de quitter immédiatement Paris",
-            "Elle supprime toute influence des circonstances"
+            "Elle apaise les désirs qui troublent son mariage",
+            "Elle lui permet de quitter définitivement le milieu familial",
+            "Elle rétablit l’équilibre de sa relation avec Camille"
           ],
           "explanation": "La passion pour Laurent bouleverse la vie monotone de Thérèse."
         },
@@ -4404,9 +4404,9 @@
           "prompt": "Pourquoi le meurtre de Camille ne libère-t-il pas durablement les amants ?",
           "answer": "Le souvenir du crime et leurs réactions physiques détruisent leur relation",
           "distractors": [
-            "Leur mariage efface immédiatement leurs inquiétudes",
-            "Ils cessent de se voir dès la disparition de Camille",
-            "Le crime reste sans effet sur leurs comportements"
+            "Leur mariage efface les inquiétudes provoquées par le meurtre",
+            "Le souvenir du crime renforce progressivement leur complicité",
+            "Leurs réactions physiques restent sans rapport avec le meurtre"
           ],
           "explanation": "Après le meurtre, le souvenir de Camille provoque chez les amants une angoisse et une hostilité de plus en plus fortes."
         },
@@ -4415,53 +4415,53 @@
           "prompt": "Quel projet Zola formule-t-il dans la préface de la deuxième édition ?",
           "answer": "Étudier des tempéraments plutôt que des caractères",
           "distractors": [
-            "Présenter les personnages comme des modèles moraux",
-            "Démontrer que le milieu ne joue aucun rôle",
-            "Raconter une expérience de laboratoire réellement menée"
+            "Étudier des caractères indépendamment de leurs tempéraments",
+            "Présenter des personnages qui servent de modèles moraux",
+            "Rapporter les résultats d’une expérience réellement menée"
           ],
           "explanation": "Zola cherche à étudier les tempéraments, c’est-à-dire notamment les dispositions physiques et nerveuses qui influencent les comportements."
         },
         {
           "id": "therese-raquin-5",
           "prompt": "Quel effet produit la description initiale du passage du Pont-Neuf ?",
-          "answer": "Elle crée une atmosphère étouffante qui caractérise le milieu des personnages",
+          "answer": "Elle crée une atmosphère étouffante liée au milieu des personnages",
           "distractors": [
-            "Elle annonce un espace de liberté et d’épanouissement",
-            "Elle fournit uniquement des informations géographiques",
-            "Elle oppose un paysage naturel à la ville"
+            "Elle annonce un espace qui favorise la liberté des personnages",
+            "Elle décrit un lieu sans lien avec les conditions de vie des personnages",
+            "Elle souligne le contraste entre la beauté du passage et la laideur de Paris"
           ],
           "explanation": "L’obscurité, l’humidité et l’étroitesse du passage créent une impression d’enfermement."
         },
         {
           "id": "therese-raquin-6",
           "prompt": "Pourquoi la paralysie de Mme Raquin intensifie-t-elle le drame ?",
-          "answer": "Elle découvre le crime mais ne peut pas facilement dénoncer les coupables",
+          "answer": "Elle découvre le crime sans pouvoir facilement dénoncer les coupables",
           "distractors": [
-            "Elle perd toute conscience des événements",
-            "Elle devient capable de quitter seule les meurtriers",
-            "Elle ignore définitivement la mort de Camille"
+            "Elle perd conscience des événements et ne découvre jamais le crime",
+            "Elle découvre le crime et peut aussitôt dénoncer les deux amants",
+            "Elle retrouve son autonomie et échappe à la présence des meurtriers"
           ],
           "explanation": "Mme Raquin comprend ce qui s’est passé, mais sa paralysie l’empêche de parler et limite ses mouvements."
         },
         {
           "id": "therese-raquin-7",
           "prompt": "Comment le corps permet-il d’étudier les passions dans le parcours « Anatomie des passions » ?",
-          "answer": "Les réactions physiques montrent les effets destructeurs du désir et de la peur",
+          "answer": "Les réactions physiques révèlent les effets du désir et de la peur",
           "distractors": [
-            "Le corps demeure étranger à la vie affective",
-            "Les passions sont toujours maîtrisées par la raison",
-            "Les réactions physiques prouvent une théorie scientifique universelle"
+            "Les réactions physiques restent indépendantes des sentiments des amants",
+            "Les réactions physiques montrent que la raison maîtrise les passions",
+            "Les réactions physiques constituent des preuves scientifiques universelles"
           ],
           "explanation": "Zola décrit les sensations et les réactions du corps pour montrer les effets des passions sur les personnages."
         },
         {
           "id": "therese-raquin-8",
           "prompt": "Que révèle le dénouement du roman ?",
-          "answer": "L’union que les amants recherchaient les conduit finalement à leur destruction",
+          "answer": "L’union recherchée par les amants les conduit à leur destruction",
           "distractors": [
-            "Le mariage permet finalement leur réconciliation durable",
-            "Mme Raquin retrouve sa mobilité et les pardonne",
-            "Le crime assure leur émancipation sociale"
+            "L’union des amants leur permet de surmonter les conséquences du crime",
+            "Le pardon de Mme Raquin met fin à la culpabilité des amants",
+            "Le crime permet aux amants de conquérir durablement leur liberté"
           ],
           "explanation": "Le suicide des deux amants montre l’échec de leur quête de liberté."
         }
@@ -4505,44 +4505,44 @@
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-1",
           "prompt": "Pourquoi Fontenelle organise-t-il son œuvre en six entretiens dans sa version définitive ?",
-          "answer": "Pour faire découvrir progressivement les questions astronomiques",
+          "answer": "Faire découvrir progressivement les questions astronomiques",
           "distractors": [
-            "Elle juxtapose six démonstrations sans progression",
-            "Elle impose une répétition identique des mêmes connaissances",
-            "Elle remplace le raisonnement par six intrigues autonomes"
+            "Présenter les théories sans organiser leur découverte",
+            "Reprendre les mêmes connaissances sans les approfondir",
+            "Séparer les connaissances en six intrigues indépendantes"
           ],
           "explanation": "Chaque soirée apporte de nouvelles explications et relance la curiosité de la Marquise."
         },
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-2",
           "prompt": "Pourquoi choisir un philosophe et une marquise comme interlocuteurs ?",
-          "answer": "Le philosophe transmet son savoir à une Marquise curieuse qui lui pose des questions",
+          "answer": "Mettre en scène un savant qui répond aux questions d’une femme curieuse",
           "distractors": [
-            "Les deux personnages possèdent dès le départ le même savoir spécialisé",
-            "La Marquise reste silencieuse pendant toutes les explications",
-            "Le philosophe renonce à toute démonstration"
+            "Mettre en scène deux spécialistes qui possèdent les mêmes connaissances",
+            "Mettre en scène une élève silencieuse qui reçoit un savoir sans discuter",
+            "Mettre en scène un philosophe qui renonce à expliquer ses hypothèses"
           ],
           "explanation": "Les questions et les réactions de la Marquise aident le philosophe à expliquer les sciences progressivement."
         },
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-3",
           "prompt": "Quel autre objectif Fontenelle poursuit-il en plus de présenter l’astronomie ?",
-          "answer": "Apprendre au lecteur à examiner les hypothèses et à remettre en question les idées reçues",
+          "answer": "Encourager l’examen des hypothèses et la critique des idées reçues",
           "distractors": [
-            "Imposer une croyance sans justification",
-            "Remplacer l’observation par une intrigue sentimentale",
-            "Établir une fois pour toutes les connaissances astronomiques modernes"
+            "Encourager l’acceptation des hypothèses sans examiner leurs justifications",
+            "Établir des connaissances définitives qui excluent toute interrogation future",
+            "Remplacer l’étude des phénomènes naturels par une réflexion sentimentale"
           ],
           "explanation": "Les conversations invitent le lecteur à réfléchir par lui-même et à changer son regard sur le monde."
         },
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-4",
           "prompt": "Pourquoi les conversations se déroulent-elles le soir dans un jardin ?",
-          "answer": "Ce cadre favorise l’observation du ciel, la rêverie et le plaisir de discuter",
+          "answer": "Favoriser l’observation du ciel, la rêverie et le plaisir de discuter",
           "distractors": [
-            "Il empêche les interlocuteurs de s’intéresser aux astres",
-            "Il reproduit les conditions d’un laboratoire moderne",
-            "Il sert uniquement à dater les conversations"
+            "Favoriser une discussion mondaine sans rapport avec l’observation du ciel",
+            "Reproduire les conditions d’une expérience scientifique en laboratoire",
+            "Créer un cadre sentimental qui remplace les explications astronomiques"
           ],
           "explanation": "Le jardin permet d’observer les astres tout en créant une atmosphère agréable, favorable à la curiosité."
         },
@@ -4551,42 +4551,42 @@
           "prompt": "Que signifie éviter une philosophie « trop sèche pour les gens du monde » ?",
           "answer": "Rendre le savoir accessible et agréable aux non-spécialistes",
           "distractors": [
-            "Supprimer toute difficulté en abandonnant les explications",
-            "Réserver la philosophie aux savants professionnels",
-            "Transformer les connaissances en plaisanteries sans contenu"
+            "Simplifier le savoir en supprimant les explications scientifiques",
+            "Réserver les explications difficiles aux seuls lecteurs spécialistes",
+            "Divertir les lecteurs sans chercher à transmettre de connaissances"
           ],
           "explanation": "Fontenelle veut éviter des explications trop arides pour les gens du monde, c’est-à-dire un public cultivé mais non spécialiste."
         },
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-6",
           "prompt": "Pourquoi éviter aussi une philosophie « trop badine pour les savants » ?",
-          "answer": "Conserver des explications sérieuses malgré le ton agréable et plaisant",
+          "answer": "Conserver le sérieux des explications malgré le ton plaisant",
           "distractors": [
-            "Éliminer toute forme d’humour du dialogue",
-            "Réserver les explications scientifiques à la Marquise",
-            "Privilégier la séduction au détriment de la connaissance"
+            "Conserver le sérieux des explications en supprimant toute plaisanterie",
+            "Réserver les connaissances sérieuses aux passages sans dialogue",
+            "Privilégier le plaisir de la conversation sur la justesse des explications"
           ],
           "explanation": "Fontenelle veut plaire sans sacrifier la qualité des explications scientifiques : il ne veut pas paraître trop léger aux yeux des savants."
         },
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-7",
           "prompt": "Quel rôle joue la comparaison du monde à un spectacle d’opéra ?",
-          "answer": "Elle aide à distinguer ce que l’on voit des mécanismes qui expliquent ce que l’on voit",
+          "answer": "Distinguer les apparences visibles des mécanismes qui les expliquent",
           "distractors": [
-            "Elle démontre que le monde est littéralement un théâtre",
-            "Elle remplace toute réflexion sur les causes naturelles",
-            "Elle présente les astronomes comme des acteurs sans savoir"
+            "Montrer que les phénomènes naturels résultent d’illusions théâtrales",
+            "Expliquer que les apparences suffisent à comprendre les phénomènes",
+            "Présenter les mécanismes naturels sans chercher à expliquer leurs effets"
           ],
           "explanation": "Comme le spectateur d’un opéra, on voit les effets sans connaître les mécanismes cachés. Le philosophe cherche à comprendre les causes des phénomènes."
         },
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-8",
           "prompt": "Quel plan convient à un sujet sur plaire et instruire chez Fontenelle ?",
-          "answer": "Les moyens de rendre les conversations agréables ; la manière dont ils facilitent l’apprentissage et la réflexion",
+          "answer": "Les moyens de plaire ; leur rôle dans l’apprentissage et la réflexion",
           "distractors": [
-            "La biographie de Fontenelle ; les titres des six soirées",
-            "Les plaisanteries ; les connaissances sans examiner leurs rapports",
-            "La Marquise ; le philosophe sans analyser leur échange"
+            "Les plaisanteries ; les connaissances, sans étudier les liens entre elles",
+            "Les six soirées ; les événements de la vie de Fontenelle",
+            "Le philosophe ; la Marquise, sans analyser leur manière de dialoguer"
           ],
           "explanation": "Il faut montrer comment Fontenelle utilise le plaisir de la conversation pour transmettre des connaissances et développer l’esprit critique."
         }
