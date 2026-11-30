@@ -1640,9 +1640,9 @@
           "prompt": "« Il pleut. » Pourquoi la forme est-elle impersonnelle ?",
           "answer": "Le pronom il ne désigne personne ni rien",
           "distractors": [
-            "Il reprend un nom masculin implicite",
-            "Il est le complément du verbe",
-            "Il désigne l’agent du phénomène"
+            "Le pronom il reprend un nom masculin sous-entendu",
+            "Le verbe ne possède aucun sujet grammatical",
+            "Le pronom il désigne celui qui accomplit l’action"
           ],
           "explanation": "Le pronom il est un sujet grammatical, mais il ne désigne ni une personne ni un objet. On ne peut pas le remplacer par un nom en gardant le même sens."
         },
@@ -1652,7 +1652,7 @@
           "answer": "Exclamative et impersonnelle",
           "distractors": [
             "Exclamative et emphatique",
-            "Impersonnelle et passive",
+            "Impersonnelle et affirmative",
             "Exclamative et négative"
           ],
           "explanation": "Comme et le point d’exclamation marquent l’intensité ; dans il fait beau, il est impersonnel. Plusieurs formes peuvent se cumuler."
@@ -1729,7 +1729,7 @@
           "answer": "Subordination : parce que introduit une circonstancielle",
           "distractors": [
             "Coordination : parce que relie deux indépendantes",
-            "Juxtaposition : les deux verbes se suivent",
+            "Subordination : parce que introduit une complétive",
             "Subordination : parce que introduit une relative"
           ],
           "explanation": "Parce que est une locution conjonctive de subordination. Elle introduit la proposition subordonnée circonstancielle de cause « parce qu’il arrive »."
@@ -1769,14 +1769,14 @@
         },
         {
           "id": "la-phrase-complexe-7",
-          "prompt": "« Il faut que tu partes. » Quelle analyse de que tu partes ?",
-          "answer": "Conjonctive complétive, complément essentiel de falloir",
+          "prompt": "« Il faut que tu partes. » Quelle est la nature de que tu partes ?",
+          "answer": "Subordonnée conjonctive complétive",
           "distractors": [
-            "Relative, complément de il",
-            "Circonstancielle de but",
-            "Indépendante juxtaposée"
+            "Subordonnée relative explicative",
+            "Subordonnée circonstancielle de but",
+            "Subordonnée circonstancielle de conséquence"
           ],
-          "explanation": "Que introduit une complétive exigée par la construction impersonnelle il faut. Le verbe partes est au subjonctif. Selon la terminologie adoptée en classe, cette complétive peut être analysée comme COD de falloir ou sujet réel de la construction impersonnelle."
+          "explanation": "Que tu partes est une proposition subordonnée conjonctive complétive introduite par la conjonction que. Elle complète la construction impersonnelle il faut."
         },
         {
           "id": "la-phrase-complexe-8",
@@ -1876,9 +1876,9 @@
           "prompt": "« La ville où je me promène est ancienne. » Quelle fonction a où ?",
           "answer": "Complément circonstanciel de lieu de me promène",
           "distractors": [
-            "COI de me promène",
-            "Complément de l’antécédent ville",
-            "Attribut du sujet ville"
+            "Complément circonstanciel de manière de me promène",
+            "Complément du nom ville dans la proposition principale",
+            "Complément d’objet indirect du verbe me promène"
           ],
           "explanation": "On reconstruit « Je me promène dans cette ville ». Le groupe de lieu est supprimable et déplaçable : « Dans cette ville, je me promène. »"
         },
@@ -1887,9 +1887,9 @@
           "prompt": "« Le livre que je lis est passionnant. » Quelle fonction a que je lis ?",
           "answer": "Complément de l’antécédent livre",
           "distractors": [
-            "COD de lis",
-            "Sujet de est",
-            "Attribut du sujet livre"
+            "Complément d’objet direct du verbe lis",
+            "Complément d’objet direct du verbe est",
+            "Attribut du sujet le livre"
           ],
           "explanation": "La relative complète le nom livre. Ne pas confondre cette fonction avec celle de que, COD de lis à l’intérieur de la relative."
         },
@@ -1898,20 +1898,20 @@
           "prompt": "« Je crois que tu viens. » Pourquoi que n’est-il pas relatif ?",
           "answer": "Il ne reprend aucun antécédent et n’a pas de fonction dans tu viens",
           "distractors": [
-            "Il est COD de crois",
-            "Il reprend le sujet je",
-            "Il est sujet de viens"
+            "Il reprend le sujet je et exerce la fonction de COD de viens",
+            "Il reprend un antécédent sous-entendu et exerce la fonction de sujet",
+            "Il introduit une relative et exerce la fonction de COD de crois"
           ],
           "explanation": "Que est une conjonction de subordination. La proposition tu viens est complète ; la complétive entière est COD de crois (« Je le crois »)."
         },
         {
           "id": "la-subordonnee-relative-8",
           "prompt": "« Les élèves qui travaillent réussissent. » Que nous apprend la relative sans virgules ?",
-          "answer": "Déterminative : elle sélectionne les élèves qui travaillent",
+          "answer": "Déterminative : seuls les élèves qui travaillent sont concernés",
           "distractors": [
-            "Explicative : elle indique que tous les élèves travaillent",
-            "Complétive : elle est COD de réussissent",
-            "Circonstancielle : elle exprime la cause"
+            "Explicative : tous les élèves sont présentés comme travailleurs",
+            "Déterminative : tous les élèves sont présentés comme travailleurs",
+            "Explicative : seuls les élèves qui travaillent sont concernés"
           ],
           "explanation": "La relative déterminative précise de quels élèves on parle : ceux qui travaillent. Avec des virgules, la relative explicative apporte une information supplémentaire sur tous les élèves concernés."
         }
@@ -2011,11 +2011,11 @@
         {
           "id": "la-subordonnee-circonstancielle-6",
           "prompt": "« Il crie si fort que je l’entends. » Pourquoi la subordonnée est-elle difficile à déplacer ?",
-          "answer": "Elle est liée à si fort et exprime une conséquence",
+          "answer": "Elle dépend de si fort et exprime une conséquence",
           "distractors": [
-            "Elle est COD de crie",
-            "Elle est une relative introduite par que",
-            "Elle exprime une condition introduite par si"
+            "Elle dépend du verbe crie et exprime une cause",
+            "Elle complète le nom sous-entendu par fort",
+            "Elle dépend de si et exprime une condition"
           ],
           "explanation": "La construction si… que relie l’intensité du cri à sa conséquence. On ne peut pas déplacer « que je l’entends » seule. Le test du déplacement ne fonctionne donc pas pour toutes les circonstancielles."
         },
@@ -2036,8 +2036,8 @@
           "answer": "Je pars à cause de l’heure tardive.",
           "distractors": [
             "Je pars malgré l’heure tardive.",
-            "Je pars avant une heure tardive.",
-            "Je pars en cas de retard."
+            "Je pars avant cette heure tardive.",
+            "Je pars pour éviter une heure tardive."
           ],
           "explanation": "À cause de introduit un groupe prépositionnel de cause. Malgré exprimerait une concession, avant le temps et en cas de une condition."
         }
@@ -2095,9 +2095,9 @@
           "prompt": "« Je ne vois personne. » Quelle analyse de personne ?",
           "answer": "Pronom indéfini négatif, COD ; négation partielle",
           "distractors": [
-            "Adverbe négatif de temps ; négation partielle",
-            "Pronom indéfini sujet ; négation totale",
-            "Adverbe restrictif ; restriction"
+            "Pronom indéfini négatif, COD ; négation totale",
+            "Adverbe négatif, complément de temps ; négation partielle",
+            "Pronom indéfini négatif, sujet ; négation partielle"
           ],
           "explanation": "Personne occupe la place du COD : « Je vois quelqu’un ». La négation porte sur l’être vu ; personne n’est pas un adverbe."
         },
@@ -2115,11 +2115,11 @@
         {
           "id": "la-negation-4",
           "prompt": "Dans impossible, quel procédé exprime la négation ?",
-          "answer": "Ajout d’un préfixe négatif au mot possible",
+          "answer": "Ajout du préfixe négatif im- à possible",
           "distractors": [
-            "Suffixation négative de possible",
-            "Antonymie sans préfixation",
-            "Négation syntaxique du groupe adjectival"
+            "Ajout d’un suffixe négatif à possible",
+            "Remplacement par un antonyme sans préfixe",
+            "Ajout d’un adverbe négatif à possible"
           ],
           "explanation": "Le préfixe im-, variante de in- devant p, forme l’antonyme de possible. Il s’agit d’une négation lexicale, non d’une négation de phrase."
         },
@@ -2137,10 +2137,10 @@
         {
           "id": "la-negation-6",
           "prompt": "« Ni Paul ni Léa ne viennent. » Quels éléments sont coordonnés ?",
-          "answer": "Deux groupes nominaux sujets sous la négation",
+          "answer": "Deux groupes nominaux sujets",
           "distractors": [
-            "Deux propositions indépendantes négatives",
-            "Deux COD du verbe viennent",
+            "Deux propositions indépendantes",
+            "Deux groupes nominaux COD",
             "Deux compléments circonstanciels"
           ],
           "explanation": "Ni… ni coordonne Paul et Léa, tous deux sujets de viennent. La reformulation « Paul ne vient pas et Léa ne vient pas » explicite la double exclusion."
@@ -2159,11 +2159,11 @@
         {
           "id": "la-negation-8",
           "prompt": "« Il ne boit que de l’eau. » Quelle différence avec « Il ne boit pas d’eau » ?",
-          "answer": "La première affirme qu’il boit de l’eau, la seconde le nie",
+          "answer": "La première limite la boisson ; la seconde exclut l’eau",
           "distractors": [
-            "Les deux nient qu’il boive de l’eau",
-            "La première nie toute boisson, la seconde la limite",
-            "Les deux affirment qu’il boit exclusivement de l’eau"
+            "La première exclut l’eau ; la seconde limite la boisson",
+            "Les deux excluent l’eau mais avec des marques différentes",
+            "Les deux limitent la boisson à l’eau"
           ],
           "explanation": "Ne… que équivaut à seulement : l’eau est la seule boisson admise. Ne… pas nie au contraire le fait de boire de l’eau."
         }
@@ -2243,9 +2243,9 @@
           "prompt": "« Je demande pourquoi tu pars. » Quelle analyse de pourquoi ?",
           "answer": "Adverbe interrogatif, complément circonstanciel de cause",
           "distractors": [
-            "Conjonction de subordination de cause",
-            "Pronom interrogatif COD",
-            "Adverbe interrogatif de manière"
+            "Adverbe interrogatif, complément circonstanciel de manière",
+            "Pronom interrogatif, complément d’objet direct de pars",
+            "Conjonction de subordination introduisant une cause"
           ],
           "explanation": "Pourquoi interroge la raison du départ : « Pour quelle raison pars-tu ? ». La subordonnée est interrogative indirecte partielle, non circonstancielle de cause."
         },
@@ -2351,11 +2351,11 @@
         {
           "id": "les-fonctions-liees-au-verbe-3",
           "prompt": "« Léa semble heureuse. » Pourquoi heureuse est-il attribut du sujet ?",
-          "answer": "Il caractérise Léa par le verbe attributif sembler",
+          "answer": "Il caractérise Léa par le verbe sembler",
           "distractors": [
-            "Il complète directement sembler comme un objet",
-            "Il caractérise un COD implicite",
-            "Il complète le nom Léa sans intermédiaire verbal"
+            "Il désigne l’objet de l’action de Léa",
+            "Il caractérise un COD du verbe sembler",
+            "Il complète directement le nom Léa"
           ],
           "explanation": "Heureuse s’accorde avec Léa et indique comment elle semble être. On peut remplacer sembler par être : « Léa est heureuse. »"
         },
@@ -2375,8 +2375,8 @@
           "prompt": "« Il devient médecin. » Quelle fonction a médecin ?",
           "answer": "Attribut du sujet",
           "distractors": [
-            "COD",
-            "COI",
+            "Complément d’objet direct",
+            "Complément d’objet indirect",
             "Attribut du COD"
           ],
           "explanation": "Devenir est ici un verbe attributif : médecin indique la profession du sujet il. On peut établir le lien « Il est médecin. »"
