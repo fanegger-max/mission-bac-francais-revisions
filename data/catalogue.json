@@ -857,11 +857,11 @@
         {
           "id": "la-double-enonciation-1",
           "prompt": "Deux personnages dialoguent sur scène. À qui leurs paroles sont-elles destinées ?",
-          "answer": "Aux autres personnages et au public",
+          "answer": "Aux personnages et au public",
           "distractors": [
-            "Aux interlocuteurs uniquement",
-            "Au public uniquement",
-            "Au dramaturge et aux acteurs uniquement"
+            "Aux personnages présents uniquement",
+            "Au public sans interlocuteur fictif",
+            "Aux acteurs en dehors de leur rôle"
           ],
           "explanation": "Au théâtre, les personnages se parlent, mais leurs paroles sont aussi destinées aux spectateurs : c’est la double énonciation."
         },
@@ -871,19 +871,19 @@
           "answer": "Le public, mais pas le personnage visé",
           "distractors": [
             "Le personnage visé, mais pas le public",
-            "Tous les personnages présents",
-            "Le dramaturge seul"
+            "Le public et tous les personnages présents",
+            "Le public et le personnage visé seulement"
           ],
           "explanation": "L’aparté permet au public d’entendre des paroles que les autres personnages ne sont pas censés entendre."
         },
         {
           "id": "la-double-enonciation-3",
           "prompt": "Dans Tartuffe, Orgon écoute sous la table les avances de Tartuffe à Elmire. Que sait le public que Tartuffe ignore ?",
-          "answer": "Orgon est caché sous la table et entend ses paroles",
+          "answer": "Orgon entend les paroles de Tartuffe sous la table",
           "distractors": [
-            "Orgon ignore ce que Tartuffe sait de sa présence",
-            "Le public ignore la présence d’Orgon",
-            "Elmire ignore entièrement le stratagème"
+            "Orgon est parti sans entendre les paroles de Tartuffe",
+            "Tartuffe a demandé à Orgon de se cacher sous la table",
+            "Elmire ignore qu’Orgon écoute leur conversation"
           ],
           "explanation": "Le public sait qu’Orgon écoute Tartuffe à son insu. Cette situation permet de révéler son hypocrisie."
         },
@@ -901,11 +901,11 @@
         {
           "id": "la-double-enonciation-5",
           "prompt": "Au début d’une pièce, deux personnages rappellent un événement qu’ils connaissent déjà. À quoi sert cet échange ?",
-          "answer": "À informer le public à travers le dialogue des personnages",
+          "answer": "Informer le public sur les événements passés",
           "distractors": [
-            "Supprimer la double énonciation",
-            "Introduire nécessairement un quiproquo",
-            "Remplacer le dialogue par une didascalie"
+            "Montrer que les personnages découvrent ces événements",
+            "Annoncer un événement qui se produira après le dénouement",
+            "Créer un malentendu entre les deux personnages"
           ],
           "explanation": "Les informations sont utiles au spectateur même si elles sont déjà connues des interlocuteurs."
         },
@@ -923,22 +923,22 @@
         {
           "id": "la-double-enonciation-7",
           "prompt": "Dans un texte théâtral, l’indication « à voix basse » précède une réplique. À quoi sert cette indication ?",
-          "answer": "Une didascalie précise la manière de jouer la scène",
+          "answer": "Préciser le volume de la voix de l’acteur",
           "distractors": [
-            "Une réplique renseigne directement le personnage",
-            "Un aparté garantit que personne ne l’entend",
-            "Une tirade développe une argumentation"
+            "Indiquer que la réplique est forcément un aparté",
+            "Préciser les paroles à ajouter à la réplique",
+            "Indiquer que le personnage s’adresse uniquement au public"
           ],
           "explanation": "La didascalie donne une indication aux acteurs sur la manière de jouer. Parler à voix basse ne signifie pas forcément qu’il s’agit d’un aparté."
         },
         {
           "id": "la-double-enonciation-8",
           "prompt": "Dans On ne badine pas avec l’amour, Perdican parle à Rosette en sachant que Camille est cachée. Pourquoi agit-il ainsi ?",
-          "answer": "Il cherche à provoquer la jalousie de Camille en parlant à Rosette",
+          "answer": "Il cherche à rendre Camille jalouse en séduisant Rosette",
           "distractors": [
-            "Il ignore la présence de Camille",
-            "Il adresse un monologue au public seul",
-            "Il cherche à réconcilier ouvertement les deux jeunes femmes"
+            "Il cherche à obtenir de Rosette des informations sur Camille",
+            "Il veut faire croire à Rosette que Camille est absente",
+            "Il veut réconcilier les deux jeunes femmes par ses paroles"
           ],
           "explanation": "Perdican s’adresse à Rosette, mais ses paroles visent aussi Camille. Le public comprend cette stratégie de manipulation."
         }
@@ -1035,31 +1035,31 @@
           "prompt": "Une intrigue secondaire prépare le dénouement principal. Est-elle contraire à l’unité d’action ?",
           "answer": "Non, si elle contribue à l’intrigue principale",
           "distractors": [
-            "Oui, toute intrigue secondaire est interdite",
-            "Oui, si elle implique un autre personnage",
-            "Non, seulement si elle se déroule hors scène"
+            "Oui, même si elle prépare le dénouement principal",
+            "Oui, si elle concerne des personnages secondaires",
+            "Non, si elle se déroule dans un autre lieu"
           ],
           "explanation": "Une intrigue secondaire respecte l’unité d’action si elle aide à faire progresser l’intrigue principale."
         },
         {
           "id": "les-regles-du-theatre-classique-7",
           "prompt": "Pourquoi limiter les changements de lieu dans le théâtre classique ?",
-          "answer": "Pour rendre l’action représentée plus cohérente et crédible",
+          "answer": "Pour rendre l’action représentée plus vraisemblable",
           "distractors": [
-            "Pour interdire toute évocation d’un autre lieu",
-            "Pour supprimer les récits de messagers",
-            "Pour imposer une intrigue sans déplacement des personnages"
+            "Pour empêcher les personnages d’évoquer des lieux éloignés",
+            "Pour limiter la durée de chaque réplique des personnages",
+            "Pour réserver les déplacements aux personnages secondaires"
           ],
           "explanation": "Le lieu scénique reste stable, mais les paroles peuvent évoquer des événements extérieurs."
         },
         {
           "id": "les-regles-du-theatre-classique-8",
           "prompt": "Dans Hernani, Hugo ne respecte pas toutes les unités classiques. Pourquoi ce choix est-il caractéristique du romantisme ?",
-          "answer": "Il traduit la volonté de renouveler le théâtre et ses règles",
+          "answer": "Hugo revendique une plus grande liberté de création",
           "distractors": [
-            "Il démontre que toute règle dramatique disparaît",
-            "Il transforme nécessairement la pièce en comédie",
-            "Il reproduit strictement le modèle racinien"
+            "Hugo cherche à appliquer plus strictement les règles antiques",
+            "Hugo souhaite remplacer le drame par la tragédie classique",
+            "Hugo considère que toute intrigue doit rester comique"
           ],
           "explanation": "Les auteurs du drame romantique revendiquent une plus grande liberté dans la construction de leurs pièces."
         }
@@ -1099,33 +1099,33 @@
         {
           "id": "le-narrateur-et-la-focalisation-1",
           "prompt": "« Je traversai la rue et reconnus mon frère. » Que peut-on affirmer à propos du narrateur ?",
-          "answer": "Le narrateur participe à l’histoire racontée",
+          "answer": "Le narrateur participe aux événements racontés",
           "distractors": [
-            "Le narrateur est nécessairement l’auteur réel",
-            "Le narrateur connaît toutes les pensées",
-            "Le narrateur est extérieur à l’histoire"
+            "Le narrateur observe les événements sans y participer",
+            "Le narrateur est forcément la personne réelle qui écrit",
+            "Le narrateur connaît les pensées de tous les personnages"
           ],
           "explanation": "Le pronom je désigne ici un personnage qui raconte une action à laquelle il participe. Cela ne signifie pas forcément que l’auteur raconte sa propre vie."
         },
         {
           "id": "le-narrateur-et-la-focalisation-2",
-          "prompt": "« Paul ignorait le projet de Léa ; elle redoutait sa réaction. » Quel indice suggère une focalisation zéro ?",
-          "answer": "Le narrateur donne accès aux pensées de deux personnages",
+          "prompt": "« Paul ignorait le projet de Léa ; elle redoutait sa réaction. » Quel indice peut suggérer une focalisation zéro ?",
+          "answer": "L’accès aux pensées de deux personnages",
           "distractors": [
-            "La troisième personne suffit à établir l’omniscience",
-            "Le narrateur décrit uniquement des gestes",
-            "Le lecteur ne connaît que les perceptions de Paul"
+            "La présence de verbes conjugués à la troisième personne",
+            "La description des gestes visibles des personnages",
+            "L’accès aux seules perceptions de Paul"
           ],
           "explanation": "Le narrateur en sait plus que Paul. Il faut lire le reste du passage pour savoir s’il s’agit d’une focalisation zéro ou de plusieurs points de vue internes successifs."
         },
         {
           "id": "le-narrateur-et-la-focalisation-3",
           "prompt": "« Léa vit une ombre et crut reconnaître Paul. » Quel indice suggère une focalisation interne ?",
-          "answer": "Ce que Léa voit et croit reconnaître",
+          "answer": "Les perceptions incertaines de Léa",
           "distractors": [
-            "La seule présence de la troisième personne",
-            "La connaissance certaine de l’identité de l’ombre",
-            "La description extérieure des gestes seuls"
+            "La description des gestes visibles de Léa",
+            "La connaissance certaine de l’identité de Paul",
+            "L’emploi de la troisième personne du singulier"
           ],
           "explanation": "Les verbes vit et crut montrent que le lecteur découvre la scène à travers les perceptions de Léa."
         },
@@ -1143,22 +1143,22 @@
         {
           "id": "le-narrateur-et-la-focalisation-5",
           "prompt": "Un récit à la troisième personne rapporte uniquement les pensées de Thérèse. Quelle focalisation peut-on reconnaître ?",
-          "answer": "Une focalisation interne est possible",
+          "answer": "Une focalisation interne centrée sur Thérèse",
           "distractors": [
-            "La troisième personne impose la focalisation zéro",
-            "Le narrateur devient nécessairement Thérèse",
-            "Le récit adopte forcément une focalisation externe"
+            "Une focalisation zéro liée à la troisième personne",
+            "Une focalisation externe centrée sur ses gestes",
+            "Une focalisation interne centrée sur le narrateur"
           ],
           "explanation": "Un récit à la troisième personne peut adopter le point de vue interne d’un personnage. Il ne faut pas confondre la personne grammaticale et la focalisation."
         },
         {
           "id": "le-narrateur-et-la-focalisation-6",
           "prompt": "Dans Le Horla, le lecteur ne connaît que ce que le narrateur perçoit. Quel effet cela produit-il ?",
-          "answer": "Elle entretient le doute sur les phénomènes",
+          "answer": "Le lecteur doute de la réalité des phénomènes",
           "distractors": [
-            "Elle garantit la réalité de chaque perception",
-            "Elle permet de connaître toutes les pensées",
-            "Elle supprime la subjectivité"
+            "Le lecteur connaît les causes exactes des phénomènes",
+            "Le lecteur découvre les pensées des autres personnages",
+            "Le lecteur observe les faits sans connaître les impressions du héros"
           ],
           "explanation": "Le lecteur ne peut pas vérifier ce que le narrateur croit voir ou ressentir. Cela entretient le doute."
         },
@@ -1167,9 +1167,9 @@
           "prompt": "Dans un roman de Zola, qui est le narrateur ?",
           "answer": "La voix qui raconte l’histoire",
           "distractors": [
-            "Zola nécessairement en tant que personne réelle",
-            "Le personnage principal dans tous les cas",
-            "Le lecteur qui interprète le récit"
+            "La personne réelle qui écrit le roman",
+            "Le héros qui accomplit les actions",
+            "Le lecteur qui interprète les événements"
           ],
           "explanation": "L’auteur est la personne réelle qui écrit le roman. Le narrateur est la voix qui raconte l’histoire dans le texte."
         },
@@ -1179,8 +1179,8 @@
           "answer": "Une focalisation interne variable",
           "distractors": [
             "Une focalisation externe constante",
-            "Un changement obligatoire de narrateur",
-            "Une autobiographie à deux voix"
+            "Deux narrateurs nécessairement distincts",
+            "Une focalisation interne fixe"
           ],
           "explanation": "Le récit peut adopter successivement le point de vue de plusieurs personnages sans changer de narrateur."
         }
@@ -1286,11 +1286,11 @@
         {
           "id": "les-rythmes-du-recit-7",
           "prompt": "Pourquoi raconter une dispute importante en détail, sous forme de scène, plutôt que de la résumer ?",
-          "answer": "Pour développer les réactions et la tension de l’échange",
+          "answer": "Développer les réactions et la tension de l’échange",
           "distractors": [
-            "Pour omettre entièrement la confrontation",
-            "Pour accélérer nécessairement le récit",
-            "Pour supprimer tout dialogue"
+            "Résumer les conséquences de la dispute sur plusieurs années",
+            "Mettre l’accent sur le décor plutôt que sur les paroles",
+            "Passer rapidement sur les étapes de la confrontation"
           ],
           "explanation": "La scène permet de suivre les paroles, les gestes et les réactions des personnages. Elle peut renforcer la tension."
         },
@@ -1299,9 +1299,9 @@
           "prompt": "« Enfant, il avait vécu dix ans à Lyon. » Dans un récit de sa vie adulte, quels procédés peuvent se combiner ?",
           "answer": "Analepse et sommaire",
           "distractors": [
-            "Prolepse et scène",
-            "Analepse et ellipse totale",
-            "Pause et prolepse"
+            "Prolepse et sommaire",
+            "Analepse et ellipse",
+            "Prolepse et scène"
           ],
           "explanation": "Le retour sur l’enfance est une analepse. Le résumé de dix années en quelques mots est un sommaire."
         }
@@ -1352,44 +1352,44 @@
         {
           "id": "l-argumentation-directe-2",
           "prompt": "Dans « Il faut protéger les forêts, car elles abritent de nombreuses espèces », quelle fonction a la proposition introduite par car ?",
-          "answer": "Un argument justifiant la thèse",
+          "answer": "Un argument qui justifie la thèse",
           "distractors": [
-            "Un exemple particulier illustrant une espèce",
-            "Une objection à la thèse",
-            "Une concession à un adversaire"
+            "Un exemple qui illustre un cas particulier",
+            "Une objection qui conteste la thèse",
+            "Une concession qui reconnaît un argument adverse"
           ],
           "explanation": "L’auteur explique pourquoi il faut protéger les forêts : elles abritent de nombreuses espèces. C’est un argument."
         },
         {
           "id": "l-argumentation-directe-3",
           "prompt": "Un auteur défend l’accès à l’éducation puis raconte le parcours d’un élève. À quoi sert ce récit ?",
-          "answer": "Illustrer concrètement un argument",
+          "answer": "Illustrer un argument par un cas concret",
           "distractors": [
-            "Remplacer nécessairement la thèse",
-            "Constituer automatiquement une preuve universelle",
-            "Introduire une objection sans rapport"
+            "Présenter une nouvelle thèse sans rapport avec la première",
+            "Prouver que tous les élèves vivent la même situation",
+            "Présenter une objection à l’accès à l’éducation"
           ],
           "explanation": "L’exemple illustre l’argument par un cas concret. Il doit être bien choisi pour aider à convaincre le lecteur."
         },
         {
           "id": "l-argumentation-directe-4",
           "prompt": "Pourquoi J’accuse…! relève-t-il principalement de l’argumentation directe ?",
-          "answer": "Zola expose publiquement ses accusations et sa position",
+          "answer": "Zola expose directement ses accusations et sa position",
           "distractors": [
-            "Zola confie sa thèse à des animaux fictifs",
-            "Le lecteur doit déduire toute la thèse d’une intrigue",
-            "Le texte renonce à défendre une position"
+            "Zola fait défendre sa position par un personnage fictif",
+            "Zola laisse le lecteur déduire sa position d’une intrigue",
+            "Zola présente les faits sans exprimer de jugement"
           ],
           "explanation": "Dans sa lettre ouverte, Zola exprime clairement sa position et désigne les personnes qu’il accuse."
         },
         {
           "id": "l-argumentation-directe-5",
           "prompt": "Un discours s’appuie sur des chiffres et un raisonnement logique. Quelle stratégie argumentative domine ?",
-          "answer": "Convaincre en sollicitant la raison",
+          "answer": "Convaincre en faisant appel à la raison",
           "distractors": [
-            "Persuader uniquement par la compassion",
-            "Délibérer sans défendre aucune position",
-            "Ridiculiser nécessairement un adversaire"
+            "Persuader en faisant appel aux émotions",
+            "Délibérer en confrontant plusieurs choix possibles",
+            "Ridiculiser en exagérant les défauts d’un adversaire"
           ],
           "explanation": "Convaincre consiste à faire appel à la raison du lecteur grâce à des arguments logiques et des preuves."
         },
@@ -1398,9 +1398,9 @@
           "prompt": "Dans Melancholia, Hugo décrit la souffrance des enfants au travail. Quelle stratégie argumentative utilise-t-il ?",
           "answer": "Persuader en suscitant la compassion",
           "distractors": [
-            "Convaincre exclusivement par des statistiques",
-            "Délibérer sans jugement moral",
-            "Divertir sans visée critique"
+            "Convaincre par une démonstration chiffrée",
+            "Délibérer en présentant deux choix sans trancher",
+            "Faire rire en caricaturant les enfants"
           ],
           "explanation": "Hugo cherche à persuader le lecteur en suscitant sa compassion. La tonalité pathétique sert à dénoncer le travail des enfants."
         },
@@ -1409,9 +1409,9 @@
           "prompt": "« Certes, cette mesure coûte cher, mais elle est nécessaire. » Quelle démarche argumentative reconnaît-on ?",
           "answer": "Une concession suivie du rappel de la thèse",
           "distractors": [
-            "Réfutation intégrale de la thèse initiale",
-            "Exemple suivi d’une définition",
-            "Deux arguments indépendants sans opposition"
+            "Une réfutation de l’objection sur le coût",
+            "Deux arguments qui défendent la même idée sans opposition",
+            "Un exemple concret suivi d’une généralisation"
           ],
           "explanation": "Certes reconnaît un argument adverse. Mais introduit l’idée que l’auteur continue de défendre."
         },
@@ -1420,9 +1420,9 @@
           "prompt": "Un discours associe preuves chiffrées et témoignage émouvant. Quelle analyse ?",
           "answer": "Convaincre et persuader peuvent se compléter",
           "distractors": [
-            "Les preuves excluent toute émotion",
-            "Le témoignage rend les preuves inutiles",
-            "Le discours devient nécessairement indirect"
+            "Les chiffres relèvent uniquement de la persuasion",
+            "Le témoignage transforme le discours en apologue",
+            "Les émotions empêchent de construire un raisonnement"
           ],
           "explanation": "Un auteur peut faire appel à la fois à la raison et aux émotions du lecteur pour défendre une même idée."
         }
@@ -1462,44 +1462,44 @@
         {
           "id": "l-argumentation-indirecte-1",
           "prompt": "Dans Le Loup et l’Agneau, le loup multiplie les accusations malgré les réponses de l’agneau. Que dénonce La Fontaine ?",
-          "answer": "Le plus fort cherche des prétextes pour justifier une injustice",
+          "answer": "Le plus fort invente des prétextes pour justifier une injustice",
           "distractors": [
-            "La logique permet toujours de vaincre le plus fort",
-            "L’agneau est puni pour une faute démontrée",
-            "Le dialogue établit une justice impartiale"
+            "Le plus faible peut toujours triompher grâce à ses arguments",
+            "Le plus fort punit une faute démontrée par le dialogue",
+            "Le dialogue permet aux deux adversaires de parvenir à un accord"
           ],
           "explanation": "Le loup a déjà décidé de dévorer l’agneau. Il cherche des excuses pour justifier son acte, même si l’agneau répond à ses accusations."
         },
         {
           "id": "l-argumentation-indirecte-2",
           "prompt": "La morale du Loup et l’Agneau annonce que « La raison du plus fort est toujours la meilleure ». Pourquoi la fable reste-t-elle indirecte ?",
-          "answer": "L’histoire du loup et de l’agneau illustre la morale",
+          "answer": "Le récit fictif met en scène l’idée exprimée dans la morale",
           "distractors": [
-            "La morale est nécessairement cachée",
-            "La fable ne défend aucune idée",
-            "Les animaux rendent toute argumentation directe impossible"
+            "La morale est implicite et doit être entièrement devinée",
+            "La morale constitue un argument indépendant de l’histoire",
+            "Le récit présente des faits réels pour démontrer la morale"
           ],
           "explanation": "Une fable peut exprimer clairement sa morale tout en utilisant une histoire inventée pour faire réfléchir le lecteur."
         },
         {
           "id": "l-argumentation-indirecte-3",
           "prompt": "Dans Candide, les catastrophes contredisent les leçons optimistes de Pangloss. Comment Voltaire critique-t-il l’optimisme ?",
-          "answer": "Il oppose les idées de Pangloss aux événements vécus par Candide",
+          "answer": "Il confronte les idées de Pangloss aux malheurs de Candide",
           "distractors": [
-            "Les aventures démontrent systématiquement la théorie",
-            "Le récit expose seulement une doctrine sans la mettre à l’épreuve",
-            "Le personnage de Pangloss exprime nécessairement la pensée de Voltaire"
+            "Il confirme les idées de Pangloss par les aventures de Candide",
+            "Il laisse Pangloss réfuter lui-même sa théorie dès le début",
+            "Il expose sa propre théorie sans utiliser les événements du récit"
           ],
           "explanation": "Les aventures de Candide montrent que la théorie optimiste de Pangloss ne permet pas d’expliquer toutes les souffrances du monde."
         },
         {
           "id": "l-argumentation-indirecte-4",
           "prompt": "Pourquoi La Fontaine met-il en scène des animaux personnifiés ?",
-          "answer": "Pour représenter des comportements humains à travers des animaux",
+          "answer": "Représenter des comportements humains à travers les animaux",
           "distractors": [
-            "Pour proposer exclusivement une étude zoologique",
-            "Pour empêcher toute généralisation morale",
-            "Pour garantir une lecture unique de chaque personnage"
+            "Décrire les habitudes naturelles des animaux sans jugement",
+            "Limiter la morale aux relations entre les espèces animales",
+            "Présenter les animaux comme des modèles toujours vertueux"
           ],
           "explanation": "Les animaux de la fable se comportent comme des humains. Le lecteur peut reconnaître dans leurs relations des situations de la société."
         },
@@ -1517,33 +1517,33 @@
         {
           "id": "l-argumentation-indirecte-6",
           "prompt": "Pangloss défend l’optimisme dans Candide. Peut-on attribuer directement sa thèse à Voltaire ?",
-          "answer": "Non, il faut étudier le personnage et les événements qui contredisent ses idées",
+          "answer": "Non, les événements du récit remettent ses idées en question",
           "distractors": [
-            "Oui, tout personnage exprime la pensée de l’auteur",
-            "Oui, puisqu’il enseigne la philosophie",
-            "Non, une fiction ne peut jamais défendre une idée"
+            "Oui, ses fonctions de philosophe garantissent qu’il représente Voltaire",
+            "Oui, ses paroles ne sont jamais contredites dans le récit",
+            "Non, les personnages de fiction ne peuvent défendre aucune idée"
           ],
           "explanation": "Les paroles d’un personnage ne correspondent pas forcément à la pensée de l’auteur. Dans Candide, l’ironie et les aventures du héros remettent en question les idées de Pangloss."
         },
         {
           "id": "l-argumentation-indirecte-7",
           "prompt": "Dans les Entretiens de Fontenelle, pourquoi recourir à une conversation fictive ?",
-          "answer": "Pour faciliter la compréhension grâce aux questions et aux réactions des personnages",
+          "answer": "Rendre les explications accessibles grâce aux échanges",
           "distractors": [
-            "Pour remplacer tout raisonnement par une intrigue",
-            "Pour dissimuler systématiquement les connaissances scientifiques",
-            "Pour réserver la philosophie aux spécialistes"
+            "Réserver les explications à des lecteurs déjà spécialistes",
+            "Éviter de présenter des arguments scientifiques précis",
+            "Faire passer l’intrigue amoureuse avant les connaissances"
           ],
           "explanation": "Le dialogue rend les explications scientifiques plus accessibles. Le philosophe peut aussi y présenter directement des arguments."
         },
         {
           "id": "l-argumentation-indirecte-8",
           "prompt": "Quelle est la principale différence entre l’argumentation directe et l’argumentation indirecte ?",
-          "answer": "L’argumentation indirecte passe principalement par une histoire ou une situation inventée",
+          "answer": "L’indirecte utilise principalement une fiction pour faire réfléchir",
           "distractors": [
-            "La seconde ne comporte jamais de thèse explicite",
-            "La première exclut tout exemple narratif",
-            "La première vise seulement la raison et la seconde seulement l’émotion"
+            "L’indirecte exclut toute morale formulée de manière explicite",
+            "La directe exclut tout exemple tiré d’un récit fictif",
+            "La directe fait appel aux émotions et l’indirecte à la raison"
           ],
           "explanation": "Dans l’argumentation directe, l’auteur expose ses idées. Dans l’argumentation indirecte, il passe principalement par un récit ou une situation fictive pour faire réfléchir le lecteur. Les deux peuvent faire appel à la raison et aux émotions."
         }
@@ -5944,22 +5944,22 @@
         {
           "id": "les-paroles-rapportees-1",
           "prompt": "« Je partirai demain », dit-il. Quel indice permet de reconnaître le discours direct ?",
-          "answer": "Les paroles sont rapportées telles que le personnage les prononce",
+          "answer": "Les paroles conservent les marques de la situation d’énonciation",
           "distractors": [
-            "Les paroles sont intégrées par une conjonction que",
-            "Le contenu est seulement résumé",
-            "Le narrateur transpose demain en le lendemain"
+            "Les paroles sont introduites par une conjonction de subordination",
+            "Les paroles sont résumées sans conserver leur formulation",
+            "Les paroles sont adaptées au temps et aux pronoms du récit"
           ],
           "explanation": "Les mots je et demain ainsi que le futur partirai correspondent à la situation du personnage qui parle."
         },
         {
           "id": "les-paroles-rapportees-2",
           "prompt": "Il annonça qu’il partirait le lendemain. Quel type de discours rapporté reconnaît-on ?",
-          "answer": "Le discours indirect",
+          "answer": "Discours indirect",
           "distractors": [
-            "Discours direct sans guillemets",
-            "Discours indirect libre sans subordination",
-            "Discours narrativisé sans contenu précis"
+            "Discours direct",
+            "Discours indirect libre",
+            "Discours narrativisé"
           ],
           "explanation": "La conjonction que introduit les paroles rapportées. Le futur devient un conditionnel et demain devient le lendemain."
         },
@@ -5968,8 +5968,8 @@
           "prompt": "Il regarda la porte. Pourquoi devait-il partir si tôt ? Si cette question exprime sa pensée, quel type de discours reconnaît-on ?",
           "answer": "Discours indirect libre",
           "distractors": [
-            "Discours indirect introduit par que",
-            "Discours direct nécessairement",
+            "Discours indirect",
+            "Discours direct",
             "Discours narrativisé"
           ],
           "explanation": "La question exprime la pensée du personnage sans guillemets ni verbe introducteur. Elle conserve les temps et les pronoms du récit : c’est le discours indirect libre."
@@ -5980,7 +5980,7 @@
           "answer": "Discours narrativisé",
           "distractors": [
             "Discours indirect libre",
-            "Discours indirect avec complétive",
+            "Discours indirect",
             "Discours direct"
           ],
           "explanation": "Le narrateur indique que le personnage a parlé de son voyage, mais ne rapporte pas précisément ses paroles."
@@ -6012,20 +6012,20 @@
           "prompt": "Quel effet le discours direct peut-il produire lors d’une dispute dans un roman ?",
           "answer": "Donner l’impression d’entendre les personnages parler",
           "distractors": [
-            "Garantir la vérité de toutes leurs affirmations",
-            "Supprimer entièrement le rôle du narrateur",
-            "Résumer systématiquement les paroles"
+            "Résumer les échanges pour accélérer le déroulement du récit",
+            "Présenter les paroles uniquement du point de vue du narrateur",
+            "Rapporter les pensées des personnages sans citer leurs paroles"
           ],
           "explanation": "Le lecteur découvre directement les paroles des personnages. Cela ne garantit pas qu’ils disent la vérité."
         },
         {
           "id": "les-paroles-rapportees-8",
           "prompt": "Elle se retourna. Il osait encore lui mentir ! Quel indice permet de reconnaître le discours indirect libre ?",
-          "answer": "L’exclamation exprime la réaction du personnage tout en conservant les temps et pronoms du récit",
+          "answer": "L’exclamation traduit la réaction du personnage en conservant les temps du récit",
           "distractors": [
-            "La présence d’une complétive introduite par que",
-            "La citation encadrée de guillemets",
-            "Le résumé neutre d’un acte de parole"
+            "L’exclamation rapporte ses paroles exactes entre guillemets",
+            "L’exclamation est introduite par une conjonction de subordination",
+            "L’exclamation résume un échange sans en rapporter le contenu"
           ],
           "explanation": "La pensée du personnage se mêle à la voix du narrateur sans guillemets ni verbe introducteur. Exemple construit."
         }
@@ -6064,88 +6064,88 @@
         {
           "id": "les-personnages-du-recit-1",
           "prompt": "Dans Pot-Bouille, les portraits des habitants évoquent leur logement, leurs revenus et leurs projets de mariage. À quoi servent ces informations ?",
-          "answer": "À situer les personnages dans un milieu social",
+          "answer": "Situer les personnages dans leur milieu social",
           "distractors": [
-            "Décrire exclusivement leur apparence physique",
-            "Établir leur identité avec le narrateur",
-            "Supprimer toute dimension critique"
+            "Décrire les personnages sur le plan physique",
+            "Présenter les événements du point de vue du héros",
+            "Expliquer uniquement les liens de parenté entre les habitants"
           ],
           "explanation": "Le logement, l’argent et les projets des personnages permettent de comprendre leur place dans la société."
         },
         {
           "id": "les-personnages-du-recit-2",
           "prompt": "Un personnage aide un inconnu sans que le narrateur le décrive comme généreux. Comment est-il caractérisé ?",
-          "answer": "Indirecte, par les actes",
+          "answer": "Caractérisation indirecte par les actes",
           "distractors": [
-            "Directe, par un adjectif moral",
-            "Directe, par un portrait physique",
-            "Indirecte, par le seul nom"
+            "Caractérisation directe par un jugement moral",
+            "Caractérisation directe par un portrait physique",
+            "Caractérisation indirecte par les paroles"
           ],
           "explanation": "Le lecteur comprend que le personnage est généreux grâce à son comportement. C’est une caractérisation indirecte."
         },
         {
           "id": "les-personnages-du-recit-3",
           "prompt": "Deux portraits du même personnage, avant et après une épreuve, sont différents. Que faut-il étudier ?",
-          "answer": "Examiner son évolution et les effets de l’épreuve",
+          "answer": "Son évolution et les effets de l’épreuve",
           "distractors": [
-            "Conclure nécessairement à une incohérence",
-            "Identifier un changement obligatoire de narrateur",
-            "Établir que le second portrait est objectif"
+            "Les différences entre les deux narrateurs supposés",
+            "Les ressemblances physiques en ignorant les changements",
+            "Les erreurs de description supposées de l’auteur"
           ],
           "explanation": "Comparer les deux portraits permet de comprendre comment l’épreuve a changé le personnage, physiquement ou moralement."
         },
         {
           "id": "les-personnages-du-recit-4",
           "prompt": "Dans Thérèse Raquin, le narrateur raconte les actes de Thérèse. Quelle différence faut-il faire entre eux ?",
-          "answer": "Thérèse est un personnage ; le narrateur raconte son histoire",
+          "answer": "Thérèse agit ; le narrateur raconte ses actions",
           "distractors": [
-            "Thérèse est nécessairement la narratrice",
-            "Zola est un personnage de l’intrigue",
-            "Le narrateur est toujours le héros"
+            "Thérèse raconte nécessairement ses propres actions",
+            "Le narrateur participe forcément aux actions de Thérèse",
+            "Zola intervient comme personnage auprès de Thérèse"
           ],
           "explanation": "Un récit peut suivre un personnage sans que celui-ci raconte lui-même son histoire."
         },
         {
           "id": "les-personnages-du-recit-5",
           "prompt": "Un personnage change de vocabulaire selon la personne à laquelle il parle. Que peut-on apprendre sur lui ?",
-          "answer": "Ses paroles peuvent révéler son milieu social et ses intentions",
+          "answer": "Ses paroles peuvent révéler son milieu et ses intentions",
           "distractors": [
-            "Son vocabulaire révèle nécessairement toute sa pensée",
-            "Ses paroles constituent toujours un portrait physique",
-            "Le changement de registre prouve un changement de narrateur"
+            "Ses paroles révèlent forcément ses pensées les plus secrètes",
+            "Ses paroles permettent seulement de décrire son apparence",
+            "Ses paroles prouvent que le narrateur change à chaque échange"
           ],
           "explanation": "Le langage peut renseigner sur le milieu, les relations et les intentions du personnage."
         },
         {
           "id": "les-personnages-du-recit-6",
           "prompt": "Dans Thérèse Raquin, pourquoi Mme Raquin est-elle essentielle après le crime ?",
-          "answer": "Sa présence et sa connaissance du crime renforcent la tension",
+          "answer": "Elle connaît le crime et sa présence renforce la tension",
           "distractors": [
-            "Elle devient la narratrice de tout le roman",
-            "Elle efface la culpabilité des meurtriers",
-            "Elle remplace Laurent dans le couple"
+            "Elle ignore le crime et rassure les deux meurtriers",
+            "Elle pardonne le crime et met fin à leur culpabilité",
+            "Elle raconte le crime en devenant la narratrice du roman"
           ],
           "explanation": "Même si Mme Raquin n’est pas au centre de la relation amoureuse, elle joue un rôle essentiel dans le conflit qui suit le meurtre."
         },
         {
           "id": "les-personnages-du-recit-7",
           "prompt": "Un personnage se dit généreux mais refuse toujours d’aider les autres. Que révèle cette opposition ?",
-          "answer": "Le contraste entre paroles et actes révèle une contradiction",
+          "answer": "Ses actes contredisent l’image qu’il donne de lui-même",
           "distractors": [
-            "Les paroles suffisent à établir sa générosité",
-            "Les actes n’ont aucune valeur de caractérisation",
-            "La contradiction prouve un changement de focalisation"
+            "Ses paroles prouvent sa générosité malgré son comportement",
+            "Ses actes confirment les qualités qu’il s’attribue",
+            "Ses paroles montrent que le narrateur a changé de point de vue"
           ],
           "explanation": "Comparer ce que le personnage dit et ce qu’il fait permet de s’interroger sur sa sincérité."
         },
         {
           "id": "les-personnages-du-recit-8",
           "prompt": "Comment analyser Octave Mouret sans réduire son personnage à un adjectif ?",
-          "answer": "Relier ses actes, ses ambitions et ses rapports au milieu bourgeois",
+          "answer": "Relier ses actes et ses ambitions à son milieu social",
           "distractors": [
-            "Énumérer seulement ses traits physiques",
-            "Assimiler ses opinions à celles de Zola",
-            "Résumer uniquement son arrivée à Paris"
+            "Étudier son portrait physique sans examiner ses actions",
+            "Expliquer ses opinions comme si elles étaient celles de Zola",
+            "Résumer ses déplacements sans étudier ses motivations"
           ],
           "explanation": "Il faut étudier le portrait du personnage, ses actions, son évolution, ses relations avec les autres et son rôle dans le roman."
         }
