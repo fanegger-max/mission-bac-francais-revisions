@@ -744,7 +744,12 @@
             "Deux mots de sens proche sont associés pour renforcer une idée",
             "Deux réalités différentes sont rapprochées par un outil de comparaison"
           ],
-          "explanation": "L’adjectif obscure contredit le nom clarté qu’il qualifie. L’opposition est concentrée dans le même groupe."
+          "explanation": "L’adjectif obscure et le nom clarté associent deux idées opposées dans un même groupe nominal. Cet oxymore évoque la faible lumière des étoiles. Référence : Pierre Corneille, Le Cid, acte IV, scène 3, v. 1273, édition Marty-Laveaux, Hachette, 1862.",
+          "source": {
+            "reference": "Pierre Corneille, Le Cid, acte IV, scène 3, v. 1273, édition Marty-Laveaux, Hachette, 1862.",
+            "url": "https://fr.wikisource.org/wiki/Le_Cid/%C3%89dition_Marty-Laveaux/Le_Cid",
+            "verified": true
+          }
         },
         {
           "id": "les-figures-de-style-2",
@@ -884,7 +889,12 @@
             "La négation exprime une indifférence totale à l’égard de Rodrigue",
             "La négation oppose deux sentiments explicitement nommés dans la réplique"
           ],
-          "explanation": "Chimène ne déclare pas directement son amour à Rodrigue ; elle dit moins pour laisser entendre davantage."
+          "explanation": "Chimène nie haïr Rodrigue pour lui faire comprendre qu’elle l’aime encore, malgré son devoir de venger son père. Cette litote suggère davantage que ce qui est exprimé. Référence : Pierre Corneille, Le Cid, acte III, scène 4, v. 963, édition Marty-Laveaux, Hachette, 1862.",
+          "source": {
+            "reference": "Pierre Corneille, Le Cid, acte III, scène 4, v. 963, édition Marty-Laveaux, Hachette, 1862.",
+            "url": "https://fr.wikisource.org/wiki/Le_Cid/%C3%89dition_Marty-Laveaux/Le_Cid",
+            "verified": true
+          }
         },
         {
           "id": "les-figures-de-style-12",
