@@ -526,14 +526,18 @@
         },
         {
           "id": "le-lyrisme-8",
-          "prompt": "« Ô temps ! suspends ton vol » (Lamartine) : comment l’apostrophe participe-t-elle au lyrisme ?",
+          "prompt": "« Ô temps, suspends ton vol ! » (Lamartine) : comment l’apostrophe participe-t-elle au lyrisme ?",
           "answer": "Elle exprime le désir d’arrêter le temps pour prolonger le bonheur",
           "distractors": [
             "Elle exprime le regret de ne pas avoir profité du passé",
             "Elle traduit le désir de retrouver un lieu aimé",
             "Elle exprime l’impatience de voir arriver un bonheur futur"
           ],
-          "explanation": "Le poète s’adresse au temps comme à un être capable d’agir. L’impératif exprime son désir impossible d’arrêter le temps."
+          "explanation": "Le poète s’adresse au temps comme à un être capable d’agir. L’impératif exprime son désir impossible d’arrêter le temps. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
+          "source": {
+            "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
+            "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac"
+          }
         },
         {
           "id": "le-lyrisme-9",
@@ -5354,14 +5358,18 @@
         },
         {
           "id": "la-tonalite-elegiaque-2",
-          "prompt": "Dans Le Lac, « Ô temps ! suspends ton vol » : quel désir le poète exprime-t-il ?",
+          "prompt": "Dans Le Lac, « Ô temps, suspends ton vol ! » : quel désir le poète exprime-t-il ?",
           "answer": "Retenir un bonheur menacé par le temps",
           "distractors": [
             "Accélérer le temps",
             "Oublier les souvenirs d’une relation passée",
             "Accepter la disparition du bonheur"
           ],
-          "explanation": "Le poète s’adresse au temps (apostrophe) et lui demande de s’arrêter (impératif). Il souhaite prolonger son bonheur."
+          "explanation": "Le poète s’adresse au temps (apostrophe) et lui demande de s’arrêter (impératif). Il souhaite prolonger son bonheur. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
+          "source": {
+            "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 21 (édition 1860).",
+            "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac"
+          }
         },
         {
           "id": "la-tonalite-elegiaque-3",
@@ -5383,7 +5391,11 @@
             "Découvrir un paysage nouveau",
             "Célébrer la beauté du lac indépendamment des souvenirs"
           ],
-          "explanation": "En s’adressant au lac, le poète fait revivre le souvenir des moments heureux passés auprès de lui."
+          "explanation": "En s’adressant au lac, le poète fait revivre le souvenir des moments heureux passés auprès de lui. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 5 (édition 1860).",
+          "source": {
+            "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 5 (édition 1860).",
+            "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac"
+          }
         },
         {
           "id": "la-tonalite-elegiaque-5",
@@ -6365,7 +6377,11 @@
             "La description réaliste d’un paysage",
             "La gradation de sensations classées par intensité"
           ],
-          "explanation": "Baudelaire rapproche des sensations liées à l’odorat, à la vue et à l’ouïe pour suggérer des liens entre elles."
+          "explanation": "Baudelaire rapproche des sensations liées à l’odorat, à la vue et à l’ouïe pour suggérer des liens entre elles. Référence : Charles Baudelaire, Les Fleurs du mal, « Correspondances », v. 8 (édition 1857).",
+          "source": {
+            "reference": "Charles Baudelaire, Les Fleurs du mal, « Correspondances », v. 8 (édition 1857).",
+            "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(%C3%A9d._1857)/Correspondances"
+          }
         },
         {
           "id": "le-symbolisme-7",
@@ -6376,7 +6392,11 @@
             "Privilégier le récit au détriment des sons",
             "Privilégier la démonstration explicite d’une idée"
           ],
-          "explanation": "Verlaine souhaite une poésie musicale qui suggère des impressions et des émotions."
+          "explanation": "Verlaine souhaite une poésie musicale qui suggère des impressions et des émotions. Référence : Paul Verlaine, Jadis et naguère, « Art poétique », v. 1 (édition 1891).",
+          "source": {
+            "reference": "Paul Verlaine, Jadis et naguère, « Art poétique », v. 1 (édition 1891).",
+            "url": "https://fr.wikisource.org/wiki/Jadis_et_nagu%C3%A8re_(1891)/Jadis/Art_Po%C3%A9tique"
+          }
         },
         {
           "id": "le-symbolisme-8",
