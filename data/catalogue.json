@@ -3714,9 +3714,11 @@
             "Étudier principalement les effets de l’hérédité selon un modèle expérimental",
             "Reconstituer la société antique à partir de personnages historiques"
           ],
-          "explanation": "Balzac étudie les personnages, leurs ambitions et leur place dans la société. Référence : Honoré de Balzac, La Comédie humaine, Avant-propos (1842).",
+          "explanation": "Balzac souhaite représenter la société française du XIXe siècle, ses différents milieux, ses comportements et ses valeurs. Il entend écrire une histoire des mœurs. Référence : Honoré de Balzac, Avant-propos (1842), édition Houssiaux, 1855, p. 17–32.",
           "source": {
-            "reference": "Honoré de Balzac, La Comédie humaine, Avant-propos (1842)."
+            "url": "https://fr.wikisource.org/wiki/Avant-Propos_de_La_Com%C3%A9die_humaine",
+            "reference": "Honoré de Balzac, Avant-propos (1842), édition Houssiaux, 1855, p. 17–32.",
+            "verified": true
           }
         },
         {
@@ -3739,9 +3741,11 @@
             "La description d’une vie idéale éloignée des contraintes matérielles",
             "L’étude de l’hérédité d’Emma selon un protocole expérimental"
           ],
-          "explanation": "Flaubert montre le décalage entre les rêves nourris par les lectures d’Emma et la réalité de sa vie. Référence : Gustave Flaubert, Madame Bovary, première partie, chapitre VI (lectures d’Emma).",
+          "explanation": "Flaubert montre comment les lectures romanesques d’Emma nourrissent ses attentes idéalisées. Leur contraste avec sa vie quotidienne contribue à la critique des illusions romantiques. Référence : Gustave Flaubert, Madame Bovary, première partie, chapitre VI, Conard, 1910, p. 48–55.",
           "source": {
-            "reference": "Gustave Flaubert, Madame Bovary, première partie, chapitre VI (lectures d’Emma)."
+            "url": "https://fr.wikisource.org/wiki/Madame_Bovary/Premi%C3%A8re_partie/6",
+            "reference": "Gustave Flaubert, Madame Bovary, première partie, chapitre VI, Conard, 1910, p. 48–55.",
+            "verified": true
           }
         },
         {
@@ -4371,9 +4375,11 @@
             "Les pauses montrent que H.1 ignore le sens des mots employés",
             "L’intonation confirme que H.1 veut explicitement rompre leur amitié"
           ],
-          "explanation": "H.2 entend dans la manière de prononcer cette formule une forme de mépris ou de supériorité : c’est ce qui déclenche la dispute. Référence : Nathalie Sarraute, Pour un oui ou pour un non, début du dialogue, évocation par H.2 de la formule prononcée par H.1.",
+          "explanation": "H.2 perçoit dans l’intonation de H.1 une marque de supériorité. La dispute naît de l’interprétation du ton et des sous-entendus, plutôt que des mots eux-mêmes. Référence : Nathalie Sarraute, Pour un oui ou pour un non, Gallimard, Folio+Lycée, 2024, présentation éditoriale ; début du dialogue.",
           "source": {
-            "reference": "Nathalie Sarraute, Pour un oui ou pour un non, début du dialogue, évocation par H.2 de la formule prononcée par H.1."
+            "url": "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Folio-Lycee/Pour-un-oui-ou-pour-un-non",
+            "reference": "Nathalie Sarraute, Pour un oui ou pour un non, Gallimard, Folio+Lycée, 2024, présentation éditoriale ; début du dialogue.",
+            "verified": true
           }
         },
         {
@@ -4508,9 +4514,11 @@
             "Il raconte la vie des mineurs dans un cycle consacré aux milieux populaires",
             "Il présente les souvenirs personnels de Zola sous forme autobiographique"
           ],
-          "explanation": "Les Rougon-Macquart suivent les membres d’une famille dans différents milieux sociaux sous le Second Empire. Référence : Émile Zola, Pot-Bouille (1882), dixième roman des Rougon-Macquart.",
+          "explanation": "Pot-Bouille, publié en 1882, est le dixième roman des Rougon-Macquart. Ce cycle étudie une famille dans différents milieux sociaux sous le Second Empire. Référence : BnF, notice de titre conventionnel Pot-Bouille, FRBNF13537058.",
           "source": {
-            "reference": "Émile Zola, Pot-Bouille (1882), dixième roman des Rougon-Macquart."
+            "url": "https://catalogue.bnf.fr/ark:/12148/cb135370582.public",
+            "reference": "BnF, notice de titre conventionnel Pot-Bouille, FRBNF13537058.",
+            "verified": true
           }
         },
         {
@@ -5893,9 +5901,11 @@
             "Elle réduit la bataille à un souvenir personnel",
             "Elle présente la bataille comme un événement sans importance"
           ],
-          "explanation": "La répétition et les exclamations soulignent l’importance et la gravité de la défaite. Référence : Victor Hugo, Les Châtiments, livre V, XIII, « L’Expiation », II, premier vers.",
+          "explanation": "La triple répétition du nom de Waterloo et les exclamations donnent une ampleur dramatique à l’évocation de la défaite. La tonalité épique se mêle ici au pathétique. Référence : Victor Hugo, Les Châtiments, livre V, XIII, L’Expiation, II, v. 1, Hetzel, 1880.",
           "source": {
-            "reference": "Victor Hugo, Les Châtiments, livre V, XIII, « L’Expiation », II, premier vers."
+            "url": "https://fr.wikisource.org/wiki/Page%3AHugo_-_Les_Ch%C3%A2timents_%28Hetzel%2C_1880%29.djvu/290",
+            "reference": "Victor Hugo, Les Châtiments, livre V, XIII, L’Expiation, II, v. 1, Hetzel, 1880.",
+            "verified": true
           }
         },
         {
