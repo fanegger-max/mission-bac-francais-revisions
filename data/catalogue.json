@@ -885,7 +885,7 @@
             "Le public ignore la présence d’Orgon",
             "Elmire ignore entièrement le stratagème"
           ],
-          "explanation": "La fait de cacher la vérité d’Orgon crée une inégalité de savoir qui permet de dévoiler l’hypocrisie de Tartuffe."
+          "explanation": "La présence cachée d’Orgon crée une inégalité de savoir qui permet de dévoiler l’hypocrisie de Tartuffe."
         },
         {
           "id": "la-double-enonciation-4",
@@ -923,7 +923,7 @@
         {
           "id": "la-double-enonciation-7",
           "prompt": "Dans un texte théâtral, l’indication « à voix basse » précède une réplique. Quelle fonction ?",
-          "answer": "Une didascalie précise les manière de jouer la scène",
+          "answer": "Une didascalie précise la manière de jouer la scène",
           "distractors": [
             "Une réplique renseigne directement le personnage",
             "Un aparté garantit que personne ne l’entend",
@@ -1165,7 +1165,7 @@
         {
           "id": "le-narrateur-et-la-focalisation-7",
           "prompt": "Dans un roman de Zola, qui est le narrateur ?",
-          "answer": "L’voix du récit qui raconte l’histoire",
+          "answer": "La voix qui raconte l’histoire",
           "distractors": [
             "Zola nécessairement en tant que personne réelle",
             "Le personnage principal dans tous les cas",
@@ -1303,7 +1303,7 @@
             "Analepse et ellipse totale",
             "Pause et prolepse"
           ],
-          "explanation": "Le retour en arrière concerne l’ordre ; la résumé de dix ans concerne le rythme."
+          "explanation": "Le retour en arrière concerne l’ordre ; le résumé de dix ans concerne le rythme."
         }
       ]
     },
@@ -2597,7 +2597,7 @@
             "Examiner comment le dialogue rend le savoir agréable",
             "Interroger la tension éventuelle entre plaisir et rigueur"
           ],
-          "explanation": "Le sujet invite à examiner l’articulation des deux objectifs, pas seulement à les juxtaposer."
+          "explanation": "Le sujet invite à examiner le lien entre les deux objectifs, pas seulement à les présenter séparément."
         },
         {
           "id": "la-dissertation-4",
@@ -3462,7 +3462,7 @@
           "prompt": "Quel lien unit les Méditations poétiques de Lamartine au romantisme ?",
           "answer": "La mise en forme lyrique de l’expérience intime",
           "distractors": [
-            "La recherche exclusive de l’effacement de l’expression personnelle",
+            "La recherche exclusive de la volonté de ne pas exprimer ses sentiments personnels",
             "La description expérimentale des tempéraments",
             "La satire systématique des institutions"
           ],
@@ -3614,7 +3614,7 @@
         {
           "id": "le-realisme-8",
           "prompt": "Quel rapport entre réalisme et naturalisme est pertinent ?",
-          "answer": "Le naturalisme prolonge certains enjeux réalistes en accentuant les facteurs qui influencent les comportements",
+          "answer": "Le naturalisme prolonge certains enjeux réalistes en accentuant les déterminismes (les facteurs qui influencent les comportements)",
           "distractors": [
             "Le réalisme apparaît après le naturalisme comme son contraire absolu",
             "Les deux excluent l’observation des milieux sociaux",
@@ -3675,7 +3675,7 @@
             "Suggestion, mystère et musicalité",
             "Imitation antique et idéal chevaleresque"
           ],
-          "explanation": "Ces facteurs éclairent les facteurs qui influencent les comportements que le roman met en scène."
+          "explanation": "Ces facteurs éclairent les déterminismes (les facteurs qui influencent les comportements) que le roman met en scène."
         },
         {
           "id": "le-naturalisme-3",
@@ -3702,7 +3702,7 @@
         {
           "id": "le-naturalisme-5",
           "prompt": "Quelle différence distingue le projet naturaliste du réalisme au sens large ?",
-          "answer": "L’accent théorique sur les facteurs qui influencent les comportements et le modèle expérimental",
+          "answer": "L’accent théorique sur les déterminismes (les facteurs qui influencent les comportements) et le modèle expérimental",
           "distractors": [
             "L’abandon de toute description sociale",
             "L’obligation de raconter des faits réellement survenus",
@@ -3928,7 +3928,7 @@
           "answer": "L’appropriation de la tradition pétrarquiste et l’affirmation d’une voix lyrique",
           "distractors": [
             "L’application des règles de la tragédie classique",
-            "La recherche naturaliste des facteurs qui influencent les comportements",
+            "La recherche naturaliste des déterminismes (les facteurs qui influencent les comportements)",
             "Le rejet de toute tradition poétique européenne"
           ],
           "explanation": "La poétesse réutilise les conventions amoureuses de la Renaissance."
@@ -6188,7 +6188,7 @@
           "distractors": [
             "La confidence intime comme unique finalité",
             "La rupture systématique avec toute forme régulière",
-            "L’étude des facteurs qui influencent les comportements sociaux"
+            "L’étude des déterminismes (les facteurs qui influencent les comportements) sociaux"
           ],
           "explanation": "Les parnassiens valorisent notamment la maîtrise du vers et la précision des images."
         },
@@ -6212,7 +6212,7 @@
             "Le poète doit ignorer tout travail de composition",
             "L’art doit reproduire exactement la réalité sociale"
           ],
-          "explanation": "Cette formule valorise l’liberté de créer pour la beauté de l’œuvre ; elle ne signifie pas que les œuvres sont dépourvues de sens."
+          "explanation": "Cette formule valorise la liberté de créer pour la beauté de l’œuvre ; elle ne signifie pas que les œuvres sont dépourvues de sens."
         },
         {
           "id": "le-parnasse-4",
