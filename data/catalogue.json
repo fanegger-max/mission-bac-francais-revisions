@@ -870,49 +870,867 @@
       "title": "Les types et formes de phrase",
       "category": "Grammaire",
       "group": "Phrase et propositions",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Identifier les types et les formes et justifier leur identification.",
+      "summary": "Trois types : déclaratif, interrogatif, impératif. Les formes négative, passive, emphatique, impersonnelle et exclamative peuvent se combiner avec un type.",
+      "example": "« Ne ferme pas la porte ! » : type impératif, forme négative.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/la-grammaire-au-lycee/"
+        },
+        {
+          "id": "exercices",
+          "title": "Faire les exercices interactifs",
+          "url": "https://missionbacfrancais.fr/entrainement-types-et-formes-de-phrase/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la règle et justifier une analyse"
+        }
+      ],
+      "questions": [
+        {
+          "id": "les-types-et-formes-de-phrase-1",
+          "prompt": "« Ferme la porte. » : type ?",
+          "answer": "Impératif",
+          "distractors": [
+            "Déclaratif",
+            "Interrogatif",
+            "Passif"
+          ],
+          "explanation": "Le verbe est à l’impératif."
+        },
+        {
+          "id": "les-types-et-formes-de-phrase-2",
+          "prompt": "« Viendras-tu ? » : type ?",
+          "answer": "Interrogatif",
+          "distractors": [
+            "Impératif",
+            "Déclaratif",
+            "Négatif"
+          ],
+          "explanation": "L’inversion et le point d’interrogation signalent une question."
+        },
+        {
+          "id": "les-types-et-formes-de-phrase-3",
+          "prompt": "« Il ne vient pas. » : forme ?",
+          "answer": "Négative",
+          "distractors": [
+            "Passive",
+            "Emphatique",
+            "Impersonnelle"
+          ],
+          "explanation": "Ne… pas encadre le verbe."
+        },
+        {
+          "id": "les-types-et-formes-de-phrase-4",
+          "prompt": "« Le livre est lu par Paul. » : forme ?",
+          "answer": "Passive",
+          "distractors": [
+            "Négative",
+            "Emphatique",
+            "Impersonnelle"
+          ],
+          "explanation": "Le sujet subit l’action ; Paul est complément d’agent."
+        },
+        {
+          "id": "les-types-et-formes-de-phrase-5",
+          "prompt": "« C’est Paul qui parle. » : forme ?",
+          "answer": "Emphatique",
+          "distractors": [
+            "Passive",
+            "Négative",
+            "Impersonnelle"
+          ],
+          "explanation": "C’est… qui met Paul en relief."
+        },
+        {
+          "id": "les-types-et-formes-de-phrase-6",
+          "prompt": "« Il pleut. » : forme ?",
+          "answer": "Impersonnelle",
+          "distractors": [
+            "Passive",
+            "Emphatique",
+            "Négative"
+          ],
+          "explanation": "Il ne désigne aucun référent."
+        },
+        {
+          "id": "les-types-et-formes-de-phrase-7",
+          "prompt": "« Comme il fait beau ! » : forme ?",
+          "answer": "Exclamative",
+          "distractors": [
+            "Passive",
+            "Négative",
+            "Impersonnelle"
+          ],
+          "explanation": "Comme et le point d’exclamation expriment une intensité."
+        },
+        {
+          "id": "les-types-et-formes-de-phrase-8",
+          "prompt": "« Ne partez pas ! » : type et forme ?",
+          "answer": "Impératif et négative",
+          "distractors": [
+            "Interrogatif et passive",
+            "Déclaratif et passive",
+            "Impératif et passive"
+          ],
+          "explanation": "L’impératif donne un ordre ; ne… pas le nie."
+        }
+      ]
     },
     {
       "id": "la-phrase-complexe",
       "title": "La phrase complexe",
       "category": "Grammaire",
       "group": "Phrase et propositions",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Délimiter les propositions et identifier leurs relations.",
+      "summary": "Une phrase complexe comporte plusieurs propositions. Elles peuvent être juxtaposées (ponctuation), coordonnées (coordonnant) ou liées par subordination. Une subordonnée dépend d’une autre proposition.",
+      "example": "« Je crois qu’il viendra » : principale Je crois ; subordonnée conjonctive COD qu’il viendra.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        },
+        {
+          "id": "exercices",
+          "title": "Faire les exercices interactifs",
+          "url": "https://missionbacfrancais.fr/entrainement-la-phrase-complexe-seconde/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la règle et justifier une analyse"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-phrase-complexe-1",
+          "prompt": "« Il arrive et je pars. » : liaison ?",
+          "answer": "Coordination",
+          "distractors": [
+            "Juxtaposition",
+            "Subordination",
+            "Aucune"
+          ],
+          "explanation": "Et relie deux propositions indépendantes."
+        },
+        {
+          "id": "la-phrase-complexe-2",
+          "prompt": "« Il arrive, je pars. » : liaison ?",
+          "answer": "Juxtaposition",
+          "distractors": [
+            "Coordination",
+            "Subordination",
+            "Aucune"
+          ],
+          "explanation": "La virgule relie les propositions sans mot de liaison."
+        },
+        {
+          "id": "la-phrase-complexe-3",
+          "prompt": "« Je pars parce qu’il arrive. » : liaison ?",
+          "answer": "Subordination",
+          "distractors": [
+            "Coordination",
+            "Juxtaposition",
+            "Aucune"
+          ],
+          "explanation": "Parce que introduit une subordonnée."
+        },
+        {
+          "id": "la-phrase-complexe-4",
+          "prompt": "« Il a fini son travail. » : nombre de propositions ?",
+          "answer": "Une",
+          "distractors": [
+            "Deux",
+            "Trois",
+            "Quatre"
+          ],
+          "explanation": "A fini est un seul verbe conjugué à un temps composé."
+        },
+        {
+          "id": "la-phrase-complexe-5",
+          "prompt": "« Je sais qu’il dort. » : nature de qu’il dort ?",
+          "answer": "Subordonnée conjonctive",
+          "distractors": [
+            "Relative",
+            "Indépendante",
+            "Principale"
+          ],
+          "explanation": "Que est une conjonction de subordination."
+        },
+        {
+          "id": "la-phrase-complexe-6",
+          "prompt": "« Le livre que je lis est passionnant. » : relative ?",
+          "answer": "que je lis",
+          "distractors": [
+            "Le livre",
+            "est passionnant",
+            "je lis est"
+          ],
+          "explanation": "Que reprend l’antécédent livre."
+        },
+        {
+          "id": "la-phrase-complexe-7",
+          "prompt": "« Il faut que tu partes. » : nombre de verbes conjugués ?",
+          "answer": "Deux",
+          "distractors": [
+            "Un",
+            "Trois",
+            "Quatre"
+          ],
+          "explanation": "Faut et partes sont conjugués."
+        },
+        {
+          "id": "la-phrase-complexe-8",
+          "prompt": "« Il travaille mais il se fatigue. » : coordonnant ?",
+          "answer": "mais",
+          "distractors": [
+            "il",
+            "travaille",
+            "se"
+          ],
+          "explanation": "Mais relie deux propositions."
+        }
+      ]
     },
     {
       "id": "la-subordonnee-relative",
       "title": "La subordonnée relative",
       "category": "Grammaire",
       "group": "Phrase et propositions",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Identifier l’antécédent, le pronom relatif et sa fonction.",
+      "summary": "La relative est introduite par un pronom relatif qui possède une fonction dans la subordonnée. La relative adjective complète généralement un antécédent nominal ; elle peut être déterminative ou explicative.",
+      "example": "« Le livre que je lis » : que reprend livre et est COD de lis (je lis le livre).",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        },
+        {
+          "id": "exercices",
+          "title": "Faire les exercices interactifs",
+          "url": "https://missionbacfrancais.fr/entrainement-la-subordonnee-relative/"
+        },
+        {
+          "id": "oral",
+          "title": "S’entraîner à la question de grammaire du bac",
+          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la règle et justifier une analyse"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-subordonnee-relative-1",
+          "prompt": "« Le chat qui dort » : antécédent ?",
+          "answer": "chat",
+          "distractors": [
+            "qui",
+            "dort",
+            "le"
+          ],
+          "explanation": "Qui reprend chat."
+        },
+        {
+          "id": "la-subordonnee-relative-2",
+          "prompt": "« Le chat qui dort » : fonction de qui ?",
+          "answer": "Sujet de dort",
+          "distractors": [
+            "COD de dort",
+            "COI de dort",
+            "Attribut"
+          ],
+          "explanation": "Le chat dort."
+        },
+        {
+          "id": "la-subordonnee-relative-3",
+          "prompt": "« Le livre que je lis » : fonction de que ?",
+          "answer": "COD de lis",
+          "distractors": [
+            "Sujet de lis",
+            "COI de lis",
+            "Complément du nom"
+          ],
+          "explanation": "Je lis le livre."
+        },
+        {
+          "id": "la-subordonnee-relative-4",
+          "prompt": "« L’ami dont je parle » : fonction de dont ?",
+          "answer": "COI de parle",
+          "distractors": [
+            "Sujet de parle",
+            "COD de parle",
+            "Attribut"
+          ],
+          "explanation": "Je parle de cet ami."
+        },
+        {
+          "id": "la-subordonnee-relative-5",
+          "prompt": "« La ville où je vis » : fonction de où ?",
+          "answer": "Complément circonstanciel de lieu",
+          "distractors": [
+            "Sujet",
+            "COD",
+            "Attribut"
+          ],
+          "explanation": "Je vis dans cette ville."
+        },
+        {
+          "id": "la-subordonnee-relative-6",
+          "prompt": "« Le livre que je lis » : fonction de la relative ?",
+          "answer": "Complément de l’antécédent livre",
+          "distractors": [
+            "COD de lis",
+            "Sujet de lis",
+            "COI de lis"
+          ],
+          "explanation": "Il faut distinguer fonction du pronom et fonction de la proposition."
+        },
+        {
+          "id": "la-subordonnee-relative-7",
+          "prompt": "« Je crois que tu viens » : que est…",
+          "answer": "Une conjonction",
+          "distractors": [
+            "Un pronom relatif",
+            "Un adverbe",
+            "Un déterminant"
+          ],
+          "explanation": "Que ne reprend aucun antécédent et n’a pas de fonction dans la subordonnée."
+        },
+        {
+          "id": "la-subordonnee-relative-8",
+          "prompt": "« Les élèves qui travaillent réussissent » : rôle de la relative ?",
+          "answer": "Déterminatif",
+          "distractors": [
+            "Explicatif nécessairement",
+            "Interrogatif",
+            "Circonstanciel"
+          ],
+          "explanation": "Elle restreint ici l’ensemble des élèves concernés."
+        }
+      ]
     },
     {
       "id": "la-subordonnee-circonstancielle",
       "title": "La subordonnée circonstancielle",
       "category": "Grammaire",
       "group": "Phrase et propositions",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Identifier la circonstance, la fonction et justifier le mode par des manipulations.",
+      "summary": "La subordonnée conjonctive circonstancielle est introduite par une conjonction ou locution conjonctive. Elle exprime notamment temps, cause, conséquence, but, concession, condition ou comparaison. Les tests de déplacement, suppression et remplacement sont à interpréter selon le contexte ; certaines constructions corrélatives résistent à ces tests.",
+      "example": "« Bien qu’il pleuve, je sors » : concession, subjonctif ; déplacement possible : Je sors bien qu’il pleuve.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        },
+        {
+          "id": "exercices",
+          "title": "Faire les exercices interactifs",
+          "url": "https://missionbacfrancais.fr/entrainement-la-subordonnee-circonstancielle/"
+        },
+        {
+          "id": "oral",
+          "title": "S’entraîner à la question de grammaire du bac",
+          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la règle et justifier une analyse"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-subordonnee-circonstancielle-1",
+          "prompt": "« Je reste parce qu’il pleut » : circonstance ?",
+          "answer": "Cause",
+          "distractors": [
+            "But",
+            "Concession",
+            "Condition"
+          ],
+          "explanation": "Parce que introduit la raison."
+        },
+        {
+          "id": "la-subordonnee-circonstancielle-2",
+          "prompt": "« Je parle pour que tu comprennes » : circonstance ?",
+          "answer": "But",
+          "distractors": [
+            "Cause",
+            "Temps",
+            "Conséquence"
+          ],
+          "explanation": "Pour que exprime un objectif."
+        },
+        {
+          "id": "la-subordonnee-circonstancielle-3",
+          "prompt": "« Bien qu’il pleuve, je sors » : mode de pleuve ?",
+          "answer": "Subjonctif",
+          "distractors": [
+            "Indicatif",
+            "Impératif",
+            "Infinitif"
+          ],
+          "explanation": "Bien que commande le subjonctif."
+        },
+        {
+          "id": "la-subordonnee-circonstancielle-4",
+          "prompt": "« Quand il arrivera, je partirai » : circonstance ?",
+          "answer": "Temps",
+          "distractors": [
+            "Cause",
+            "But",
+            "Concession"
+          ],
+          "explanation": "Quand situe le départ dans le temps."
+        },
+        {
+          "id": "la-subordonnee-circonstancielle-5",
+          "prompt": "« Si tu viens, je serai heureux » : circonstance ?",
+          "answer": "Condition",
+          "distractors": [
+            "Conséquence",
+            "Cause",
+            "But"
+          ],
+          "explanation": "Si pose une condition."
+        },
+        {
+          "id": "la-subordonnee-circonstancielle-6",
+          "prompt": "« Il crie si fort que je l’entends » : circonstance ?",
+          "answer": "Conséquence",
+          "distractors": [
+            "Condition",
+            "But",
+            "Temps"
+          ],
+          "explanation": "Si fort… que est une construction corrélative de conséquence."
+        },
+        {
+          "id": "la-subordonnee-circonstancielle-7",
+          "prompt": "Quel déplacement est possible pour « Quand il pleut, je reste » ?",
+          "answer": "Je reste quand il pleut",
+          "distractors": [
+            "Quand je reste il pleut",
+            "Je quand il pleut reste",
+            "Il pleut quand je reste"
+          ],
+          "explanation": "On déplace la subordonnée entière sans inverser le sens."
+        },
+        {
+          "id": "la-subordonnee-circonstancielle-8",
+          "prompt": "« Je pars parce qu’il est tard » : remplacement pertinent ?",
+          "answer": "Je pars à cause de l’heure tardive",
+          "distractors": [
+            "Je pars pour être tard",
+            "Je pars malgré l’heure tardive",
+            "Je pars demain"
+          ],
+          "explanation": "À cause de conserve la relation causale."
+        }
+      ]
     },
     {
       "id": "la-negation",
       "title": "La négation",
       "category": "Grammaire",
       "group": "Phrase et propositions",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Identifier la négation syntaxique ou lexicale, sa portée et ses marques.",
+      "summary": "La négation syntaxique peut être totale (ne… pas), partielle (ne… jamais, ne… rien, ne… personne selon la portée), ou restrictive (ne… que, équivalent de seulement). La négation lexicale repose notamment sur un préfixe ou un antonyme. Le ne explétif n’exprime pas une négation.",
+      "example": "« Je ne lis que des romans » : restriction ; Je lis seulement des romans.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/galerie/"
+        },
+        {
+          "id": "exercices",
+          "title": "Faire les exercices interactifs",
+          "url": "https://missionbacfrancais.fr/entrainement-la-negation/"
+        },
+        {
+          "id": "oral",
+          "title": "S’entraîner à la question de grammaire du bac",
+          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la règle et justifier une analyse"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-negation-1",
+          "prompt": "« Je ne viens pas » : portée ?",
+          "answer": "Totale",
+          "distractors": [
+            "Restrictive",
+            "Lexicale",
+            "Explétive"
+          ],
+          "explanation": "La négation porte sur la proposition."
+        },
+        {
+          "id": "la-negation-2",
+          "prompt": "« Je ne vois personne » : portée ?",
+          "answer": "Partielle",
+          "distractors": [
+            "Restrictive",
+            "Explétive",
+            "Lexicale"
+          ],
+          "explanation": "Personne nie l’existence d’un être vu."
+        },
+        {
+          "id": "la-negation-3",
+          "prompt": "« Je ne lis que des romans » : valeur ?",
+          "answer": "Restrictive",
+          "distractors": [
+            "Totale",
+            "Lexicale",
+            "Explétive"
+          ],
+          "explanation": "On peut remplacer ne… que par seulement."
+        },
+        {
+          "id": "la-negation-4",
+          "prompt": "« Impossible » : procédé ?",
+          "answer": "Négation lexicale par préfixe",
+          "distractors": [
+            "Négation syntaxique",
+            "Restriction",
+            "Ne explétif"
+          ],
+          "explanation": "Im- inverse le sens de possible."
+        },
+        {
+          "id": "la-negation-5",
+          "prompt": "« Je crains qu’il ne vienne » : valeur de ne ?",
+          "answer": "Explétive",
+          "distractors": [
+            "Totale",
+            "Partielle",
+            "Restrictive"
+          ],
+          "explanation": "La phrase signifie que je crains sa venue."
+        },
+        {
+          "id": "la-negation-6",
+          "prompt": "« Ni Paul ni Léa ne viennent » : procédé ?",
+          "answer": "Coordination négative",
+          "distractors": [
+            "Restriction",
+            "Négation lexicale",
+            "Ne explétif"
+          ],
+          "explanation": "Ni coordonne deux éléments sous la négation."
+        },
+        {
+          "id": "la-negation-7",
+          "prompt": "« Je ne viens jamais » : quel élément est nié ?",
+          "answer": "Le moment ou la fréquence",
+          "distractors": [
+            "Le lieu",
+            "La personne",
+            "La manière"
+          ],
+          "explanation": "Jamais exclut toute occurrence temporelle."
+        },
+        {
+          "id": "la-negation-8",
+          "prompt": "Quel test confirme la restriction dans « Il ne boit que de l’eau » ?",
+          "answer": "Il boit seulement de l’eau",
+          "distractors": [
+            "Il ne boit pas d’eau",
+            "Il ne boit jamais",
+            "Il boit tout"
+          ],
+          "explanation": "Seulement conserve le sens restrictif."
+        }
+      ]
     },
     {
       "id": "l-interrogation",
       "title": "L’interrogation",
       "category": "Grammaire",
       "group": "Phrase et propositions",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Distinguer interrogation directe et indirecte, totale et partielle.",
+      "summary": "L’interrogation directe constitue une question autonome ; l’indirecte est intégrée à une phrase complexe. L’interrogation totale appelle oui ou non ; la partielle porte sur un élément précis. Dans l’indirecte totale, si introduit la subordonnée.",
+      "example": "« Je me demande où il va » : interrogative indirecte partielle, COD de me demande.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/parcours-linterrogation/"
+        },
+        {
+          "id": "exercices",
+          "title": "Faire les exercices interactifs",
+          "url": "https://missionbacfrancais.fr/entrainement-l-interrogation/"
+        },
+        {
+          "id": "oral",
+          "title": "S’entraîner à la question de grammaire du bac",
+          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la règle et justifier une analyse"
+        }
+      ],
+      "questions": [
+        {
+          "id": "l-interrogation-1",
+          "prompt": "« Viens-tu ? » : type d’interrogation ?",
+          "answer": "Directe totale",
+          "distractors": [
+            "Directe partielle",
+            "Indirecte totale",
+            "Indirecte partielle"
+          ],
+          "explanation": "On peut répondre oui ou non."
+        },
+        {
+          "id": "l-interrogation-2",
+          "prompt": "« Où vas-tu ? » : type ?",
+          "answer": "Directe partielle",
+          "distractors": [
+            "Directe totale",
+            "Indirecte totale",
+            "Indirecte partielle"
+          ],
+          "explanation": "Où interroge le lieu."
+        },
+        {
+          "id": "l-interrogation-3",
+          "prompt": "« Je demande si tu viens » : type ?",
+          "answer": "Indirecte totale",
+          "distractors": [
+            "Directe totale",
+            "Directe partielle",
+            "Indirecte partielle"
+          ],
+          "explanation": "Si introduit une question intégrée appelant oui ou non."
+        },
+        {
+          "id": "l-interrogation-4",
+          "prompt": "« Je demande pourquoi tu pars » : type ?",
+          "answer": "Indirecte partielle",
+          "distractors": [
+            "Directe partielle",
+            "Indirecte totale",
+            "Directe totale"
+          ],
+          "explanation": "Pourquoi interroge la cause."
+        },
+        {
+          "id": "l-interrogation-5",
+          "prompt": "Transformer « Où vas-tu ? » en interrogation indirecte.",
+          "answer": "Je demande où tu vas.",
+          "distractors": [
+            "Je demande où vas-tu.",
+            "Je demande si où tu vas.",
+            "Je demande que tu vas."
+          ],
+          "explanation": "L’ordre sujet-verbe est rétabli."
+        },
+        {
+          "id": "l-interrogation-6",
+          "prompt": "« Qui vient ? » : fonction de qui ?",
+          "answer": "Sujet",
+          "distractors": [
+            "COD",
+            "COI",
+            "Attribut"
+          ],
+          "explanation": "Qui désigne celui qui vient."
+        },
+        {
+          "id": "l-interrogation-7",
+          "prompt": "« Que lis-tu ? » : fonction de que ?",
+          "answer": "COD",
+          "distractors": [
+            "Sujet",
+            "COI",
+            "Attribut"
+          ],
+          "explanation": "Tu lis quelque chose."
+        },
+        {
+          "id": "l-interrogation-8",
+          "prompt": "« Est-ce que tu viens ? » : portée ?",
+          "answer": "Totale",
+          "distractors": [
+            "Partielle",
+            "Restrictive",
+            "Indirecte"
+          ],
+          "explanation": "La question porte sur l’ensemble de la proposition."
+        }
+      ]
     },
     {
       "id": "les-fonctions-liees-au-verbe",
       "title": "Les fonctions liées au verbe",
       "category": "Grammaire",
       "group": "Phrase et propositions",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Distinguer COD, COI, attribut du sujet et attribut du COD.",
+      "summary": "Le COD complète directement le verbe ; le COI est généralement introduit par une préposition. L’attribut du sujet caractérise le sujet par un verbe attributif ; l’attribut du COD caractérise le COD. La pronominalisation et les relations de sens aident à les distinguer.",
+      "example": "« Je trouve ce livre intéressant » : ce livre est COD de trouve ; intéressant est attribut du COD.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/les-fonctions-grammaticales/"
+        },
+        {
+          "id": "exercices",
+          "title": "Faire les exercices interactifs",
+          "url": "https://missionbacfrancais.fr/entrainement-nature-et-fonctions/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la règle et justifier une analyse"
+        }
+      ],
+      "questions": [
+        {
+          "id": "les-fonctions-liees-au-verbe-1",
+          "prompt": "« Je lis un roman » : fonction de un roman ?",
+          "answer": "COD",
+          "distractors": [
+            "COI",
+            "Attribut du sujet",
+            "Attribut du COD"
+          ],
+          "explanation": "Je le lis."
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-2",
+          "prompt": "« Je parle à Léa » : fonction de à Léa ?",
+          "answer": "COI",
+          "distractors": [
+            "COD",
+            "Attribut du sujet",
+            "Attribut du COD"
+          ],
+          "explanation": "Je lui parle."
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-3",
+          "prompt": "« Léa semble heureuse » : fonction de heureuse ?",
+          "answer": "Attribut du sujet",
+          "distractors": [
+            "COD",
+            "COI",
+            "Attribut du COD"
+          ],
+          "explanation": "Heureuse caractérise Léa par semble."
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-4",
+          "prompt": "« Je trouve Léa heureuse » : fonction de heureuse ?",
+          "answer": "Attribut du COD",
+          "distractors": [
+            "Attribut du sujet",
+            "COD",
+            "COI"
+          ],
+          "explanation": "Heureuse caractérise Léa, COD de trouve."
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-5",
+          "prompt": "« Il devient médecin » : fonction de médecin ?",
+          "answer": "Attribut du sujet",
+          "distractors": [
+            "COD",
+            "COI",
+            "Complément circonstanciel"
+          ],
+          "explanation": "Devenir est attributif ici."
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-6",
+          "prompt": "« Elle pense à son avenir » : pronominalisation ?",
+          "answer": "Elle y pense",
+          "distractors": [
+            "Elle le pense",
+            "Elle lui pense",
+            "Elle en pense"
+          ],
+          "explanation": "Y reprend à son avenir."
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-7",
+          "prompt": "« On a élu Léa présidente » : fonction de Léa ?",
+          "answer": "COD",
+          "distractors": [
+            "COI",
+            "Attribut du sujet",
+            "Attribut du COD"
+          ],
+          "explanation": "On l’a élue présidente."
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-8",
+          "prompt": "« On a élu Léa présidente » : fonction de présidente ?",
+          "answer": "Attribut du COD",
+          "distractors": [
+            "COD",
+            "COI",
+            "Attribut du sujet"
+          ],
+          "explanation": "Présidente caractérise Léa, COD."
+        }
+      ]
     },
     {
       "id": "le-commentaire",
