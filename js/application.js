@@ -5,16 +5,22 @@ const el=(tag,text,parent)=>{const n=document.createElement(tag);if(text)n.textC
 try{
 const r=await fetch("./data/catalogue.json");if(!r.ok)throw Error("Catalogue indisponible");
 const data=await r.json();if(data.schemaVersion!==1||!Array.isArray(data.modules))throw Error("Catalogue incompatible");
-const modules=data.modules, selected=new Set();let category="Toutes", query=""; const completed=new Set();
+const modules=data.modules, selected=new Set();let category="Toutes", query=""; const completed=new Set(); const assessments=new Map();
+const storageKey="mission-bac-francais-revisions-v1";
+let storageOK=true, restoredPlan=false, planOpen=false;
+try{const raw=localStorage.getItem(storageKey);if(raw){const saved=JSON.parse(raw);if(saved.version===1){const valid=new Set(modules.map(m=>m.id));for(const id of saved.selected||[])if(valid.has(id))selected.add(id);for(const key of saved.completed||[])if(typeof key==="string"&&valid.has(key.split("|")[0]))completed.add(key);for(const [id,state] of saved.assessments||[]){const m=modules.find(x=>x.id===id);if(m?.questions&&state?.items?.length===5&&Number.isInteger(state.index)&&state.index>=0&&state.index<=5&&Array.isArray(state.answers)&&state.answers.length>=state.index&&state.answers.length<=Math.min(5,state.index+1)&&state.items.every(q=>m.questions.some(x=>x.id===q.id&&x.answer===q.answer)&&Array.isArray(q.options)))assessments.set(id,state)}restoredPlan=!!saved.planOpen;}}}catch(e){storageOK=false;console.warn(e)}
+function save(){try{localStorage.setItem(storageKey,JSON.stringify({version:1,selected:[...selected],completed:[...completed],assessments:[...assessments],planOpen}));storageOK=true}catch(e){storageOK=false}if(typeof saveStatus!=="undefined")saveStatus.textContent=storageOK?"Progression sauvegardée sur cet appareil.":"Sauvegarde locale indisponible : garde cette page ouverte.";}
 app.replaceChildren();
 const notice=el("p","Prototype : crée ton parcours et suis tes étapes. Les ressources et tests seront ajoutés progressivement.",app);notice.className="notice";
+const saveStatus=el("p",storageOK?"Sauvegarde automatique sur cet appareil.":"Sauvegarde locale indisponible.",app);saveStatus.setAttribute("role","status");
+const controls=el("div","",app);controls.className="tabs";const resume=el("button","Reprendre mes révisions",controls);resume.disabled=!selected.size;resume.onclick=()=>renderPlan();const reset=el("button","Réinitialiser mes révisions",controls);reset.onclick=()=>{if(!confirm("Effacer les sélections, activités et résultats enregistrés sur cet appareil ?"))return;selected.clear();completed.clear();assessments.clear();planOpen=false;renderResults();renderSummary();save()};
 const searchLabel=el("label","Rechercher une notion",app);const search=el("input","",searchLabel);search.type="search";search.placeholder="Ex. sonnet, négation…";
 const nav=el("div","",app);nav.className="tabs";const categories=["Toutes",...new Set(modules.map(m=>m.category))];
 const results=el("div","",app);const summary=el("section","",app);summary.className="selection";
 const normalize=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-function renderSummary(){summary.replaceChildren();el("h2","Ma sélection ("+selected.size+")",summary);if(!selected.size)el("p","Choisis au moins une notion.",summary);const chips=el("div","",summary);chips.className="tabs";for(const m of modules.filter(m=>selected.has(m.id))){const b=el("button",m.title+" ×",chips);b.setAttribute("aria-label","Retirer "+m.title);b.onclick=()=>{selected.delete(m.id);renderResults();renderSummary()}}const clear=el("button","Vider ma sélection",summary);clear.disabled=!selected.size;clear.onclick=()=>{selected.clear();renderResults();renderSummary()};const next=el("button","Créer mon parcours",summary);next.disabled=!selected.size;next.onclick=renderPlan;const old=document.getElementById("preview");if(old)old.remove()}
+function renderSummary(){planOpen=false;resume.disabled=!selected.size;save();summary.replaceChildren();el("h2","Ma sélection ("+selected.size+")",summary);if(!selected.size)el("p","Choisis au moins une notion.",summary);const chips=el("div","",summary);chips.className="tabs";for(const m of modules.filter(m=>selected.has(m.id))){const b=el("button",m.title+" ×",chips);b.setAttribute("aria-label","Retirer "+m.title);b.onclick=()=>{selected.delete(m.id);renderResults();renderSummary()}}const clear=el("button","Vider ma sélection",summary);clear.disabled=!selected.size;clear.onclick=()=>{selected.clear();renderResults();renderSummary()};const next=el("button","Créer mon parcours",summary);next.disabled=!selected.size;next.onclick=renderPlan;const old=document.getElementById("preview");if(old)old.remove()}
 
-const assessments=new Map();
+
 function shuffle(items){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function renderAssessment(m,article){
 const panel=el("section","",article);panel.className="assessment";el("h4","Vérifier mes connaissances",panel);
@@ -31,15 +37,16 @@ const retry=el("button","Refaire un mini-test",content);retry.onclick=begin;retu
 const q=state.items[state.index];el("p","Question "+(state.index+1)+" / "+state.items.length,content);const field=el("fieldset","",content);field.className="quiz-options";el("legend",q.prompt,field);
 let choice=null;const radios=[];for(const option of q.options){const label=el("label","",field);label.className="choice";const radio=el("input","",label);radio.type="radio";radio.name="quiz-"+m.id;radio.value=option;radios.push(radio);el("span",option,label);radio.onchange=()=>{choice=option;validate.disabled=false}}
 const feedback=el("div","",content);feedback.setAttribute("role","status");const validate=el("button","Valider ma réponse",content);validate.disabled=true;
-function reveal(a){for(const radio of radios){radio.disabled=true;radio.checked=radio.value===a.choice}validate.remove();el("p",a.correct?"Bonne réponse !":"Réponse incorrecte. Bonne réponse : "+q.answer,feedback);el("p",q.explanation,feedback);const next=el("button",state.index===state.items.length-1?"Voir mon résultat":"Question suivante",content);next.onclick=()=>{state.index++;show()}}
-validate.onclick=()=>{if(choice===null||state.answers[state.index])return;const a={id:q.id,prompt:q.prompt,choice,correct:choice===q.answer,explanation:q.explanation};state.answers.push(a);reveal(a)};
+function reveal(a){for(const radio of radios){radio.disabled=true;radio.checked=radio.value===a.choice}validate.remove();el("p",a.correct?"Bonne réponse !":"Réponse incorrecte. Bonne réponse : "+q.answer,feedback);el("p",q.explanation,feedback);const next=el("button",state.index===state.items.length-1?"Voir mon résultat":"Question suivante",content);next.onclick=()=>{state.index++;save();show()}}
+validate.onclick=()=>{if(choice===null||state.answers[state.index])return;const a={id:q.id,prompt:q.prompt,choice,correct:choice===q.answer,explanation:q.explanation};state.answers.push(a);save();reveal(a)};
 if(state.answers[state.index])reveal(state.answers[state.index]);
 }
-function begin(){assessments.set(m.id,{index:0,items:shuffle(m.questions).slice(0,5).map(q=>({...q,options:shuffle([q.answer,...q.distractors])})),answers:[]});show()}
+function begin(){assessments.set(m.id,{index:0,items:shuffle(m.questions).slice(0,5).map(q=>({...q,options:shuffle([q.answer,...q.distractors])})),answers:[]});save();show()}
 show();
 }
 
 function renderPlan(){
+planOpen=true;save();
 const old=document.getElementById("preview");if(old)old.remove();
 const p=el("section","",app);p.id="preview";el("h2","Mon parcours personnalisé",p);
 const chosen=modules.filter(m=>selected.has(m.id));el("p",chosen.length+" notion(s) à travailler",p);
@@ -49,14 +56,14 @@ function update(){const count=tasks.filter(t=>completed.has(t.module+"|"+t.id)).
 for(const [i,m] of chosen.entries()){
 const article=el("article","",p);article.className="revision-step";el("h3",(i+1)+". "+m.title,article);el("p",m.objective||"Objectif : revoir les connaissances essentielles de cette notion.",article);
 if(m.status==="preview")el("p","Ressources en préparation : les activités ci-dessous sont une liste de travail provisoire.",article);
-for(const t of tasks.filter(t=>t.module===m.id)){const label=el("label","",article);label.className="choice";const c=el("input","",label);c.type="checkbox";const key=m.id+"|"+t.id;c.checked=completed.has(key);el("span",t.title,label);c.onchange=()=>{if(c.checked)completed.add(key);else completed.delete(key);update()};if(t.url){const url=new URL(t.url,location.href);if(url.protocol==="https:"||url.protocol==="http:"){const a=el("a","Accéder à la ressource",article);a.href=url.href;a.target="_blank";a.rel="noopener noreferrer"}}}
+for(const t of tasks.filter(t=>t.module===m.id)){const label=el("label","",article);label.className="choice";const c=el("input","",label);c.type="checkbox";const key=m.id+"|"+t.id;c.checked=completed.has(key);el("span",t.title,label);c.onchange=()=>{if(c.checked)completed.add(key);else completed.delete(key);update();save()};if(t.url){const url=new URL(t.url,location.href);if(url.protocol==="https:"||url.protocol==="http:"){const a=el("a","Accéder à la ressource",article);a.href=url.href;a.target="_blank";a.rel="noopener noreferrer"}}}
 if(Array.isArray(m.questions)&&m.questions.length>=5)renderAssessment(m,article);else el("p","Évaluation des connaissances : à venir.",article);
 }
-update();el("p","La progression indique les activités cochées, pas la maîtrise des connaissances. Elle est conservée pendant cette session uniquement.",p);const back=el("button","Modifier ma sélection",p);back.onclick=()=>search.focus();p.scrollIntoView({block:"start"});
+update();el("p","La progression indique les activités cochées, pas la maîtrise des connaissances. Elle est sauvegardée automatiquement dans ce navigateur lorsque le stockage local est disponible.",p);const back=el("button","Modifier ma sélection",p);back.onclick=()=>search.focus();p.scrollIntoView({block:"start"});
 }
 
 function renderResults(){results.replaceChildren();const visible=modules.filter(m=>(category==="Toutes"||m.category===category)&&normalize(m.title+" "+m.group).includes(normalize(query)));if(!visible.length)el("p","Aucune notion trouvée.",results);for(const group of new Set(visible.map(m=>m.category+" — "+m.group))){const field=el("fieldset","",results);el("legend",group,field);for(const m of visible.filter(m=>m.category+" — "+m.group===group)){const label=el("label","",field);label.className="choice";const c=el("input","",label);c.type="checkbox";c.checked=selected.has(m.id);el("span",m.title,label);c.onchange=()=>{if(c.checked)selected.add(m.id);else selected.delete(m.id);renderSummary()}}}}
 function renderNav(){nav.replaceChildren();for(const name of categories){const b=el("button",name,nav);b.setAttribute("aria-pressed",String(name===category));b.onclick=()=>{category=name;renderNav();renderResults()}}}
-search.oninput=()=>{query=search.value;renderResults()};renderNav();renderResults();renderSummary();
+search.oninput=()=>{query=search.value;renderResults()};renderNav();renderResults();renderSummary();if(restoredPlan&&selected.size)renderPlan();
 }catch(e){app.textContent="Impossible de charger le catalogue. Recharge la page.";console.error(e)}
 })();
