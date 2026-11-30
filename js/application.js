@@ -8,12 +8,35 @@ const data=await r.json();if(data.schemaVersion!==1||!Array.isArray(data.modules
 const modules=data.modules, selected=new Set();let category="Toutes", query=""; const completed=new Set(); const assessments=new Map();
 const storageKey="mission-bac-francais-revisions-v1";
 let storageOK=true, restoredPlan=false, planOpen=false;
-try{const raw=localStorage.getItem(storageKey);if(raw){const saved=JSON.parse(raw);if(saved.version===1){const valid=new Set(modules.map(m=>m.id));for(const id of saved.selected||[])if(valid.has(id))selected.add(id);for(const key of saved.completed||[])if(typeof key==="string"&&valid.has(key.split("|")[0]))completed.add(key);for(const [id,state] of saved.assessments||[]){const m=modules.find(x=>x.id===id);if(m?.questions&&state?.items?.length===5&&Number.isInteger(state.index)&&state.index>=0&&state.index<=5&&Array.isArray(state.answers)&&state.answers.length>=state.index&&state.answers.length<=Math.min(5,state.index+1)&&state.items.every(q=>m.questions.some(x=>x.id===q.id&&x.answer===q.answer)&&Array.isArray(q.options)))assessments.set(id,state)}restoredPlan=!!saved.planOpen;}}}catch(e){storageOK=false;console.warn(e)}
-function save(){try{localStorage.setItem(storageKey,JSON.stringify({version:1,selected:[...selected],completed:[...completed],assessments:[...assessments],planOpen}));storageOK=true}catch(e){storageOK=false}if(typeof saveStatus!=="undefined")saveStatus.textContent=storageOK?"Progression sauvegardée sur cet appareil.":"Sauvegarde locale indisponible : garde cette page ouverte.";}
+function snapshot(){return {version:1,selected:[...selected],completed:[...completed],assessments:[...assessments],planOpen}}
+function validateBackup(saved){
+if(!saved||saved.version!==1||!Array.isArray(saved.selected)||!Array.isArray(saved.completed)||!Array.isArray(saved.assessments)||typeof saved.planOpen!=="boolean")throw Error("Format de sauvegarde incompatible.");
+const byId=new Map(modules.map(m=>[m.id,m]));
+const ids=new Set(saved.selected);if(ids.size!==saved.selected.length||[...ids].some(id=>!byId.has(id)))throw Error("Certaines notions ne sont plus disponibles.");
+const keys=new Set(modules.flatMap(m=>(m.tasks||[{id:"cours"},{id:"exercices"},{id:"synthese"}]).map(t=>m.id+"|"+t.id)));
+if(saved.completed.some(k=>!keys.has(k)))throw Error("Certaines activités ne sont plus disponibles.");
+const states=new Map();
+for(const entry of saved.assessments){
+if(!Array.isArray(entry)||entry.length!==2)throw Error("Test invalide.");
+const [id,state]=entry,m=byId.get(id);
+if(states.has(id)||!m?.questions||!state||!Array.isArray(state.items)||state.items.length!==5||!Number.isInteger(state.index)||state.index<0||state.index>5||!Array.isArray(state.answers)||state.answers.length<state.index||state.answers.length>Math.min(5,state.index+1))throw Error("Test incompatible.");
+const seen=new Set();const items=state.items.map(q=>{const current=m.questions.find(x=>x.id===q?.id);if(!current||seen.has(q.id)||q.answer!==current.answer||!Array.isArray(q.options)||q.options.length!==4||new Set(q.options).size!==4||q.options.some(o=>![current.answer,...current.distractors].includes(o)))throw Error("Questions modifiées ou invalides.");seen.add(q.id);return {...current,options:[...q.options]}});
+const answers=state.answers.map((answer,i)=>{const q=items[i];if(!answer||answer.id!==q.id||!q.options.includes(answer.choice))throw Error("Réponse invalide.");return {id:q.id,prompt:q.prompt,choice:answer.choice,correct:answer.choice===q.answer,explanation:q.explanation}});
+states.set(id,{index:state.index,items,answers});
+}
+return {ids,keys:new Set(saved.completed),states,planOpen:saved.planOpen&&ids.size>0};
+}
+function applyBackup(valid){selected.clear();completed.clear();assessments.clear();for(const id of valid.ids)selected.add(id);for(const key of valid.keys)completed.add(key);for(const [id,state] of valid.states)assessments.set(id,state);planOpen=valid.planOpen}
+try{const raw=localStorage.getItem(storageKey);if(raw){applyBackup(validateBackup(JSON.parse(raw)));restoredPlan=planOpen}}catch(e){storageOK=false;console.warn(e)}
+function save(){try{localStorage.setItem(storageKey,JSON.stringify(snapshot()));storageOK=true}catch(e){storageOK=false}saveStatus.textContent=storageOK?"Progression sauvegardée sur cet appareil.":"Sauvegarde locale indisponible : télécharge ta progression.";}
 app.replaceChildren();
 const notice=el("p","Prototype : crée ton parcours et suis tes étapes. Les ressources et tests seront ajoutés progressivement.",app);notice.className="notice";
 const saveStatus=el("p",storageOK?"Sauvegarde automatique sur cet appareil.":"Sauvegarde locale indisponible.",app);saveStatus.setAttribute("role","status");
 const controls=el("div","",app);controls.className="tabs";const resume=el("button","Reprendre mes révisions",controls);resume.disabled=!selected.size;resume.onclick=()=>renderPlan();const reset=el("button","Réinitialiser mes révisions",controls);reset.onclick=()=>{if(!confirm("Effacer les sélections, activités et résultats enregistrés sur cet appareil ?"))return;selected.clear();completed.clear();assessments.clear();planOpen=false;renderResults();renderSummary();save()};
+const transferStatus=el("p","",app);transferStatus.setAttribute("role","status");
+const download=el("button","Télécharger ma progression",controls);download.onclick=()=>{try{const blob=new Blob([JSON.stringify(snapshot(),null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const link=document.createElement("a");link.href=url;link.download="mission-bac-francais-revisions-"+new Date().toISOString().slice(0,10)+".json";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);transferStatus.textContent="Téléchargement demandé. Conserve le fichier pour reprendre tes révisions."}catch(e){transferStatus.textContent="Impossible de télécharger la progression."}};
+const upload=el("button","Importer ma progression",controls);const picker=el("input","",controls);picker.type="file";picker.accept=".json,application/json";picker.hidden=true;upload.onclick=()=>picker.click();
+picker.onchange=async()=>{const file=picker.files?.[0];picker.value="";if(!file)return;try{if(file.size>2000000)throw Error("Fichier trop volumineux (2 Mo maximum).");const valid=validateBackup(JSON.parse(await file.text()));if((selected.size||completed.size||assessments.size)&&!confirm("Remplacer la progression actuelle par celle du fichier ?")){transferStatus.textContent="Import annulé : progression inchangée.";return}applyBackup(valid);renderResults();renderSummary();if(valid.planOpen)renderPlan();transferStatus.textContent="Progression importée : "+selected.size+" notion(s)."+(storageOK?"":" Télécharge une copie avant de quitter.")}catch(e){transferStatus.textContent="Import impossible : "+e.message+" La progression actuelle est conservée."}};
 const searchLabel=el("label","Rechercher une notion",app);const search=el("input","",searchLabel);search.type="search";search.placeholder="Ex. sonnet, négation…";
 const nav=el("div","",app);nav.className="tabs";const categories=["Toutes",...new Set(modules.map(m=>m.category))];
 const results=el("div","",app);const summary=el("section","",app);summary.className="selection";
