@@ -396,9 +396,11 @@
             "Un enjambement sans mise en valeur particulière",
             "Une césure entre les deux groupes de mots"
           ],
-          "explanation": "Le complément D’ail dépend du nom gousse, placé à la fin du vers précédent. Ce bref groupe rejeté au début du vers suivant attire l’attention sur un détail concret du repas. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13.",
+          "explanation": "Le complément D’ail dépend du nom gousse, placé à la fin du vers précédent. Ce bref groupe rejeté au début du vers suivant attire l’attention sur un détail concret du repas. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958.",
           "source": {
-            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13."
+            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, édition Hartmann, 1958.",
+            "url": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Au_Cabaret-vert",
+            "verified": true
           }
         },
         {
@@ -4515,9 +4517,11 @@
             "Une existence indépendante à l’abri des contraintes familiales",
             "Une existence marquée par une rivalité entre Camille et Laurent"
           ],
-          "explanation": "Sa vie familiale et conjugale l’empêche de s’épanouir. Référence : Émile Zola, Thérèse Raquin (1867), chapitre II.",
+          "explanation": "Sa vie familiale et conjugale l’empêche de s’épanouir. Référence : Émile Zola, Thérèse Raquin, chapitre II, édition de 1868.",
           "source": {
-            "reference": "Émile Zola, Thérèse Raquin (1867), chapitre II."
+            "reference": "Émile Zola, Thérèse Raquin, chapitre II, édition de 1868.",
+            "url": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/2",
+            "verified": true
           }
         },
         {
@@ -4543,7 +4547,12 @@
             "Le souvenir du crime renforce progressivement leur complicité",
             "Leurs réactions physiques restent sans rapport avec le meurtre"
           ],
-          "explanation": "Après le meurtre, le souvenir de Camille provoque chez les amants une angoisse et une hostilité de plus en plus fortes."
+          "explanation": "Après le meurtre, le souvenir de Camille provoque chez les amants une angoisse et une hostilité de plus en plus fortes. Référence : Émile Zola, Thérèse Raquin, chapitre XXVIII, édition de 1868.",
+          "source": {
+            "reference": "Émile Zola, Thérèse Raquin, chapitre XXVIII, édition de 1868.",
+            "url": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/28",
+            "verified": true
+          }
         },
         {
           "id": "therese-raquin-4",
