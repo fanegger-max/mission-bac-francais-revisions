@@ -3024,42 +3024,726 @@
       "title": "L’humanisme",
       "category": "Histoire littéraire",
       "group": "Mouvements",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Situer le mouvement, reconnaître ses caractéristiques et les mobiliser dans une analyse.",
+      "summary": "À la Renaissance, notamment au XVIe siècle, les humanistes redécouvrent les textes antiques, valorisent l’éducation, l’exercice du jugement et la dignité humaine. L’imprimerie favorise la circulation des savoirs. Rabelais, Érasme et Montaigne illustrent différentes formes de cette pensée.",
+      "example": "Dans Gargantua, Rabelais oppose une éducation mécanique à une formation diversifiée du corps et de l’esprit.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir les repères historiques et littéraires",
+          "url": "https://missionbacfrancais.fr/humanisme-cours/"
+        },
+        {
+          "id": "exercices",
+          "title": "Étudier un exemple ou une ressource d’application",
+          "url": "https://missionbacfrancais.fr/gargantua/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les caractéristiques et les illustrer par une œuvre"
+        }
+      ],
+      "questions": [
+        {
+          "id": "l-humanisme-1",
+          "prompt": "Pourquoi les humanistes étudient-ils les textes antiques ?",
+          "answer": "Pour renouveler les savoirs et exercer leur jugement",
+          "distractors": [
+            "Pour interdire toute innovation",
+            "Pour abandonner l’éducation",
+            "Pour imposer les règles du théâtre classique"
+          ],
+          "explanation": "La redécouverte critique des sources nourrit la réflexion."
+        },
+        {
+          "id": "l-humanisme-2",
+          "prompt": "Quel idéal domine l’éducation de Gargantua par Ponocrates ?",
+          "answer": "Former le corps et l’esprit par des activités variées",
+          "distractors": [
+            "Mémoriser sans comprendre",
+            "Écarter toute observation",
+            "Se limiter à la rhétorique judiciaire"
+          ],
+          "explanation": "Rabelais valorise une formation complète."
+        },
+        {
+          "id": "l-humanisme-3",
+          "prompt": "Quel ouvrage est associé à Montaigne ?",
+          "answer": "Les Essais",
+          "distractors": [
+            "Les Misérables",
+            "Les Rougon-Macquart",
+            "Phèdre"
+          ],
+          "explanation": "Montaigne examine l’expérience humaine et son propre jugement."
+        },
+        {
+          "id": "l-humanisme-4",
+          "prompt": "Quel changement favorise la diffusion des textes à la Renaissance ?",
+          "answer": "Le développement de l’imprimerie",
+          "distractors": [
+            "La naissance du cinéma",
+            "La photographie",
+            "La presse numérique"
+          ],
+          "explanation": "L’imprimerie facilite la circulation des livres."
+        },
+        {
+          "id": "l-humanisme-5",
+          "prompt": "L’humanisme implique-t-il nécessairement le rejet de la religion ?",
+          "answer": "Non, il peut s’articuler à une réflexion chrétienne",
+          "distractors": [
+            "Oui, sans exception",
+            "Oui, chez tous les auteurs français",
+            "Non, car il interdit toute réflexion religieuse"
+          ],
+          "explanation": "Érasme illustre notamment l’humanisme chrétien."
+        },
+        {
+          "id": "l-humanisme-6",
+          "prompt": "Quel principe rapproche Montaigne de l’idéal humaniste ?",
+          "answer": "Examiner ses certitudes et confronter les expériences",
+          "distractors": [
+            "Imposer une doctrine sans discussion",
+            "Rechercher uniquement la perfection métrique",
+            "Décrire expérimentalement l’hérédité"
+          ],
+          "explanation": "Le jugement critique est central."
+        },
+        {
+          "id": "l-humanisme-7",
+          "prompt": "Pourquoi le rire est-il important chez Rabelais ?",
+          "answer": "Il peut instruire et mettre en question les habitudes",
+          "distractors": [
+            "Il exclut toute réflexion",
+            "Il impose les trois unités",
+            "Il garantit une description documentaire"
+          ],
+          "explanation": "Le comique accompagne la critique."
+        },
+        {
+          "id": "l-humanisme-8",
+          "prompt": "Quel siècle correspond principalement à la Renaissance humaniste française ?",
+          "answer": "XVIe",
+          "distractors": [
+            "XVIIe",
+            "XVIIIe",
+            "XIXe"
+          ],
+          "explanation": "L’humanisme français s’épanouit notamment au XVIe siècle."
+        }
+      ]
     },
     {
       "id": "le-classicisme",
       "title": "Le classicisme",
       "category": "Histoire littéraire",
       "group": "Mouvements",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Situer le mouvement, reconnaître ses caractéristiques et les mobiliser dans une analyse.",
+      "summary": "Au XVIIe siècle, particulièrement sous Louis XIV, le classicisme recherche mesure, clarté, ordre et maîtrise de la composition. Les modèles antiques, la vraisemblance et les bienséances jouent un rôle important. Molière, Racine, La Fontaine et Boileau en illustrent différentes formes.",
+      "example": "Dans Phèdre, Racine met en scène le conflit entre passion, devoir et culpabilité.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir les repères historiques et littéraires",
+          "url": "https://missionbacfrancais.fr/le-classicisme-cours/"
+        },
+        {
+          "id": "exercices",
+          "title": "Étudier un exemple ou une ressource d’application",
+          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les caractéristiques et les illustrer par une œuvre"
+        }
+      ],
+      "questions": [
+        {
+          "id": "le-classicisme-1",
+          "prompt": "Quel idéal esthétique caractérise le classicisme ?",
+          "answer": "La mesure et la clarté",
+          "distractors": [
+            "La rupture systématique avec toute règle",
+            "L’expérimentation sur l’hérédité",
+            "L’écriture automatique"
+          ],
+          "explanation": "La composition classique recherche ordre et maîtrise."
+        },
+        {
+          "id": "le-classicisme-2",
+          "prompt": "Quel auteur a écrit Phèdre ?",
+          "answer": "Racine",
+          "distractors": [
+            "Hugo",
+            "Zola",
+            "Voltaire"
+          ],
+          "explanation": "Phèdre est une tragédie de Racine."
+        },
+        {
+          "id": "le-classicisme-3",
+          "prompt": "Pourquoi les classiques s’inspirent-ils des Anciens ?",
+          "answer": "Pour travailler à partir de modèles reconnus",
+          "distractors": [
+            "Pour reproduire tous les textes à l’identique",
+            "Pour refuser toute création",
+            "Pour supprimer le théâtre"
+          ],
+          "explanation": "L’imitation des modèles permet une création renouvelée."
+        },
+        {
+          "id": "le-classicisme-4",
+          "prompt": "Quel conflit est central dans Phèdre ?",
+          "answer": "La passion opposée au devoir et à la culpabilité",
+          "distractors": [
+            "La lutte des ouvriers contre les patrons",
+            "La conquête scientifique de l’espace",
+            "La critique de l’optimisme philosophique"
+          ],
+          "explanation": "La tragédie explore les contradictions humaines."
+        },
+        {
+          "id": "le-classicisme-5",
+          "prompt": "Quelle exigence concerne la crédibilité de l’action ?",
+          "answer": "La vraisemblance",
+          "distractors": [
+            "L’ellipse",
+            "La focalisation externe",
+            "La diérèse"
+          ],
+          "explanation": "La vraisemblance vise une action crédible."
+        },
+        {
+          "id": "le-classicisme-6",
+          "prompt": "Pourquoi Molière met-il en scène des défauts humains ?",
+          "answer": "Pour les rendre visibles par le comique et la critique",
+          "distractors": [
+            "Pour interdire le rire",
+            "Pour mener une enquête médicale",
+            "Pour supprimer toute intrigue"
+          ],
+          "explanation": "La comédie peut corriger les mœurs par le rire."
+        },
+        {
+          "id": "le-classicisme-7",
+          "prompt": "Quel siècle est associé au classicisme français ?",
+          "answer": "XVIIe",
+          "distractors": [
+            "XVIe",
+            "XVIIIe",
+            "XIXe"
+          ],
+          "explanation": "Le mouvement s’épanouit au XVIIe siècle."
+        },
+        {
+          "id": "le-classicisme-8",
+          "prompt": "La Fontaine appartient-il au classicisme malgré le recours aux animaux ?",
+          "answer": "Oui, ses fables associent modèles antiques et réflexion morale",
+          "distractors": [
+            "Non, toute fiction animale est romantique",
+            "Non, il appartient au naturalisme",
+            "Oui, uniquement parce qu’il écrit en prose"
+          ],
+          "explanation": "Les fables renouvellent notamment des modèles antiques."
+        }
+      ]
     },
     {
       "id": "les-lumieres",
       "title": "Les Lumières",
       "category": "Histoire littéraire",
       "group": "Mouvements",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Situer le mouvement, reconnaître ses caractéristiques et les mobiliser dans une analyse.",
+      "summary": "Au XVIIIe siècle, les Lumières valorisent la raison, l’examen critique, la diffusion des connaissances et la lutte contre les préjugés et l’intolérance. Voltaire, Diderot, Montesquieu et Rousseau défendent des positions diverses. Fontenelle annonce plusieurs de ces préoccupations dès la fin du XVIIe siècle.",
+      "example": "Dans les Entretiens sur la pluralité des mondes, Fontenelle rend les savoirs astronomiques accessibles par une conversation plaisante.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir les repères historiques et littéraires",
+          "url": "https://missionbacfrancais.fr/les-lumieres-cours/"
+        },
+        {
+          "id": "exercices",
+          "title": "Étudier un exemple ou une ressource d’application",
+          "url": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les caractéristiques et les illustrer par une œuvre"
+        }
+      ],
+      "questions": [
+        {
+          "id": "les-lumieres-1",
+          "prompt": "Quel objectif caractérise les Lumières ?",
+          "answer": "Développer l’esprit critique",
+          "distractors": [
+            "Interdire la diffusion des savoirs",
+            "Imposer l’acceptation aveugle des traditions",
+            "Rechercher exclusivement la beauté formelle"
+          ],
+          "explanation": "La raison permet d’examiner les préjugés."
+        },
+        {
+          "id": "les-lumieres-2",
+          "prompt": "Quel projet est dirigé notamment par Diderot et d’Alembert ?",
+          "answer": "L’Encyclopédie",
+          "distractors": [
+            "Les Rougon-Macquart",
+            "La Comédie humaine",
+            "Les Contemplations"
+          ],
+          "explanation": "L’Encyclopédie organise et diffuse les connaissances."
+        },
+        {
+          "id": "les-lumieres-3",
+          "prompt": "Pourquoi Fontenelle choisit-il une conversation avec une marquise ?",
+          "answer": "Pour rendre les savoirs accessibles et plaisants",
+          "distractors": [
+            "Pour réserver l’astronomie aux spécialistes",
+            "Pour supprimer toute explication",
+            "Pour respecter les trois unités"
+          ],
+          "explanation": "Le dialogue favorise la vulgarisation."
+        },
+        {
+          "id": "les-lumieres-4",
+          "prompt": "Quel procédé domine dans la critique de l’optimisme dans Candide ?",
+          "answer": "L’ironie et le décalage entre théorie et expérience",
+          "distractors": [
+            "La description expérimentale de l’hérédité",
+            "La célébration de Pangloss sans réserve",
+            "La suppression de toute fiction"
+          ],
+          "explanation": "Voltaire met les idées à l’épreuve du récit."
+        },
+        {
+          "id": "les-lumieres-5",
+          "prompt": "Quel auteur a écrit Les Lettres persanes ?",
+          "answer": "Montesquieu",
+          "distractors": [
+            "Racine",
+            "Zola",
+            "Rabelais"
+          ],
+          "explanation": "Le regard étranger permet une critique des mœurs."
+        },
+        {
+          "id": "les-lumieres-6",
+          "prompt": "Les philosophes des Lumières défendent-ils tous les mêmes idées ?",
+          "answer": "Non, leurs positions peuvent diverger",
+          "distractors": [
+            "Oui, sur tous les sujets",
+            "Oui, car ils écrivent tous des romans",
+            "Non, car ils refusent toute réflexion commune"
+          ],
+          "explanation": "Ils partagent des préoccupations sans constituer une doctrine uniforme."
+        },
+        {
+          "id": "les-lumieres-7",
+          "prompt": "Pourquoi recourir à un conte philosophique ?",
+          "answer": "Faire réfléchir par une fiction plaisante",
+          "distractors": [
+            "Éviter toute critique",
+            "Remplacer la raison par la seule magie",
+            "Respecter la règle des unités"
+          ],
+          "explanation": "Le récit peut transmettre une argumentation indirecte."
+        },
+        {
+          "id": "les-lumieres-8",
+          "prompt": "Fontenelle publie ses Entretiens en 1686. Comment le situer ?",
+          "answer": "Comme un précurseur des Lumières",
+          "distractors": [
+            "Comme un naturaliste",
+            "Comme un romantique",
+            "Comme un auteur du milieu du XVIIIe siècle"
+          ],
+          "explanation": "La vulgarisation scientifique annonce des préoccupations des Lumières."
+        }
+      ]
     },
     {
       "id": "le-romantisme",
       "title": "Le romantisme",
       "category": "Histoire littéraire",
       "group": "Mouvements",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Situer le mouvement, reconnaître ses caractéristiques et les mobiliser dans une analyse.",
+      "summary": "Au début du XIXe siècle, le romantisme valorise la subjectivité, l’imagination, la liberté créatrice, la nature, l’histoire et les aspirations de l’individu. Hugo, Lamartine, Musset et Chateaubriand illustrent des sensibilités diverses.",
+      "example": "Dans Hernani, Hugo remet en question les conventions du théâtre classique et mêle les registres.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir les repères historiques et littéraires",
+          "url": "https://missionbacfrancais.fr/le-romantisme-cours/"
+        },
+        {
+          "id": "exercices",
+          "title": "Étudier un exemple ou une ressource d’application",
+          "url": "https://missionbacfrancais.fr/atelier-commentaire-hernani/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les caractéristiques et les illustrer par une œuvre"
+        }
+      ],
+      "questions": [
+        {
+          "id": "le-romantisme-1",
+          "prompt": "Quel idéal caractérise le romantisme ?",
+          "answer": "La liberté créatrice et l’expression de la subjectivité",
+          "distractors": [
+            "Le respect absolu des règles classiques",
+            "La seule observation expérimentale",
+            "Le refus de toute émotion"
+          ],
+          "explanation": "Le romantisme revendique la liberté artistique."
+        },
+        {
+          "id": "le-romantisme-2",
+          "prompt": "Quel auteur a écrit Hernani ?",
+          "answer": "Victor Hugo",
+          "distractors": [
+            "Racine",
+            "Balzac",
+            "Zola"
+          ],
+          "explanation": "Hernani est un drame romantique."
+        },
+        {
+          "id": "le-romantisme-3",
+          "prompt": "Pourquoi la nature occupe-t-elle une place importante dans la poésie romantique ?",
+          "answer": "Elle peut refléter les émotions et la méditation",
+          "distractors": [
+            "Elle sert toujours de décor neutre",
+            "Elle interdit le lyrisme",
+            "Elle prouve nécessairement une théorie scientifique"
+          ],
+          "explanation": "Le paysage peut devenir le miroir d’une sensibilité."
+        },
+        {
+          "id": "le-romantisme-4",
+          "prompt": "Quel principe défend le drame romantique ?",
+          "answer": "Le mélange des registres et la liberté de composition",
+          "distractors": [
+            "L’interdiction du grotesque",
+            "L’unité stricte de lieu dans tous les cas",
+            "La suppression des conflits"
+          ],
+          "explanation": "Le drame romantique conteste les frontières classiques."
+        },
+        {
+          "id": "le-romantisme-5",
+          "prompt": "Quel recueil est associé à Lamartine ?",
+          "answer": "Méditations poétiques",
+          "distractors": [
+            "Les Fleurs du mal",
+            "Les Châtiments",
+            "Les Trophées"
+          ],
+          "explanation": "Les Méditations illustrent le lyrisme romantique."
+        },
+        {
+          "id": "le-romantisme-6",
+          "prompt": "Le romantisme se limite-t-il à la poésie amoureuse ?",
+          "answer": "Non, il comprend aussi des enjeux historiques et politiques",
+          "distractors": [
+            "Oui, exclusivement",
+            "Oui, sauf dans les sonnets",
+            "Non, car il exclut la poésie"
+          ],
+          "explanation": "Le mouvement traverse les genres et les engagements."
+        },
+        {
+          "id": "le-romantisme-7",
+          "prompt": "Quel siècle voit l’essor du romantisme français ?",
+          "answer": "XIXe",
+          "distractors": [
+            "XVIe",
+            "XVIIe",
+            "XVIIIe"
+          ],
+          "explanation": "Il s’affirme surtout au début du XIXe siècle."
+        },
+        {
+          "id": "le-romantisme-8",
+          "prompt": "Dans un poème, le souvenir d’un bonheur perdu domine. Quel lien avec le romantisme ?",
+          "answer": "La méditation sur le temps et la subjectivité",
+          "distractors": [
+            "La preuve d’une hérédité biologique",
+            "L’application des trois unités",
+            "La disparition du sujet lyrique"
+          ],
+          "explanation": "Le temps, la mémoire et la perte sont des motifs fréquents."
+        }
+      ]
     },
     {
       "id": "le-realisme",
       "title": "Le réalisme",
       "category": "Histoire littéraire",
       "group": "Mouvements",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Situer le mouvement, reconnaître ses caractéristiques et les mobiliser dans une analyse.",
+      "summary": "Au XIXe siècle, le réalisme cherche à représenter de manière crédible la société, les milieux sociaux et les comportements, sans idéalisation systématique. Balzac, Flaubert et Maupassant en illustrent des formes variées. Les détails et les points de vue participent à une construction littéraire du réel.",
+      "example": "Dans Madame Bovary, Flaubert confronte les aspirations romanesques d’Emma aux réalités de son existence.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir les repères historiques et littéraires",
+          "url": "https://missionbacfrancais.fr/le-realisme-cours/"
+        },
+        {
+          "id": "exercices",
+          "title": "Étudier un exemple ou une ressource d’application",
+          "url": "https://missionbacfrancais.fr/atelier-analyse-nais-micoulin/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les caractéristiques et les illustrer par une œuvre"
+        }
+      ],
+      "questions": [
+        {
+          "id": "le-realisme-1",
+          "prompt": "Quel objectif caractérise le réalisme ?",
+          "answer": "Représenter de façon crédible les réalités sociales",
+          "distractors": [
+            "Idéaliser systématiquement les héros",
+            "Éliminer toute description",
+            "Reproduire exclusivement les mythes antiques"
+          ],
+          "explanation": "Le réalisme s’intéresse aux conditions concrètes de l’existence."
+        },
+        {
+          "id": "le-realisme-2",
+          "prompt": "Quel ensemble romanesque est associé à Balzac ?",
+          "answer": "La Comédie humaine",
+          "distractors": [
+            "Les Rougon-Macquart",
+            "Les Essais",
+            "Les Contemplations"
+          ],
+          "explanation": "Balzac explore les milieux de la société."
+        },
+        {
+          "id": "le-realisme-3",
+          "prompt": "Pourquoi détailler un intérieur bourgeois ?",
+          "answer": "Caractériser un milieu et ses occupants",
+          "distractors": [
+            "Suspendre nécessairement toute signification",
+            "Éviter les enjeux sociaux",
+            "Garantir une neutralité absolue"
+          ],
+          "explanation": "Les objets peuvent révéler le statut et les valeurs des personnages."
+        },
+        {
+          "id": "le-realisme-4",
+          "prompt": "Quel auteur a écrit Madame Bovary ?",
+          "answer": "Flaubert",
+          "distractors": [
+            "Maupassant",
+            "Zola",
+            "Stendhal"
+          ],
+          "explanation": "Flaubert met notamment en tension rêves et réalité."
+        },
+        {
+          "id": "le-realisme-5",
+          "prompt": "Un roman réaliste est-il une copie exacte du monde ?",
+          "answer": "Non, il sélectionne et organise les détails",
+          "distractors": [
+            "Oui, sans intervention de l’écriture",
+            "Oui, il doit être documentaire",
+            "Non, car il refuse le réel"
+          ],
+          "explanation": "Le réalisme construit un effet de réel."
+        },
+        {
+          "id": "le-realisme-6",
+          "prompt": "Quel type de personnage peut intéresser un romancier réaliste ?",
+          "answer": "Un personnage ordinaire inscrit dans un milieu social",
+          "distractors": [
+            "Uniquement un roi antique",
+            "Uniquement un héros surnaturel",
+            "Uniquement un poète idéal"
+          ],
+          "explanation": "Les vies ordinaires deviennent des sujets littéraires."
+        },
+        {
+          "id": "le-realisme-7",
+          "prompt": "Pourquoi étudier le rapport à l’argent dans un roman réaliste ?",
+          "answer": "Il éclaire les rapports sociaux et les motivations",
+          "distractors": [
+            "Il prouve que le récit est une fable",
+            "Il exclut toute psychologie",
+            "Il impose un narrateur interne"
+          ],
+          "explanation": "Les conditions économiques peuvent structurer les comportements."
+        },
+        {
+          "id": "le-realisme-8",
+          "prompt": "Quel siècle correspond à l’essor du réalisme français ?",
+          "answer": "XIXe",
+          "distractors": [
+            "XVIe",
+            "XVIIe",
+            "XVIIIe"
+          ],
+          "explanation": "Le réalisme se développe au XIXe siècle."
+        }
+      ]
     },
     {
       "id": "le-naturalisme",
       "title": "Le naturalisme",
       "category": "Histoire littéraire",
       "group": "Mouvements",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Situer le mouvement, reconnaître ses caractéristiques et les mobiliser dans une analyse.",
+      "summary": "Dans la seconde moitié du XIXe siècle, le naturalisme prolonge le réalisme en s’inspirant des sciences contemporaines. Zola étudie les interactions entre tempéraments, hérédité et milieu, dans une démarche romanesque d’observation et d’expérimentation revendiquée. Le roman n’est toutefois pas une expérience scientifique au sens strict.",
+      "example": "Dans Thérèse Raquin, Zola présente les personnages comme des tempéraments soumis à des passions et à des réactions physiques.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir les repères historiques et littéraires",
+          "url": "https://missionbacfrancais.fr/evolution-du-genre-romanesque/"
+        },
+        {
+          "id": "exercices",
+          "title": "Étudier un exemple ou une ressource d’application",
+          "url": "https://missionbacfrancais.fr/therese-raquin/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les caractéristiques et les illustrer par une œuvre"
+        }
+      ],
+      "questions": [
+        {
+          "id": "le-naturalisme-1",
+          "prompt": "Quel auteur théorise le roman expérimental ?",
+          "answer": "Émile Zola",
+          "distractors": [
+            "Victor Hugo",
+            "Jean Racine",
+            "Michel de Montaigne"
+          ],
+          "explanation": "Zola expose sa conception dans Le Roman expérimental."
+        },
+        {
+          "id": "le-naturalisme-2",
+          "prompt": "Quels facteurs intéressent particulièrement le naturalisme ?",
+          "answer": "Le milieu et l’hérédité",
+          "distractors": [
+            "Les seules règles de versification",
+            "La seule imitation des Anciens",
+            "Les seules aventures merveilleuses"
+          ],
+          "explanation": "Zola examine les déterminations des comportements."
+        },
+        {
+          "id": "le-naturalisme-3",
+          "prompt": "Quel ensemble romanesque étudie une famille sous le Second Empire ?",
+          "answer": "Les Rougon-Macquart",
+          "distractors": [
+            "La Comédie humaine",
+            "Les Essais",
+            "Les Fables"
+          ],
+          "explanation": "Zola construit un cycle familial et social."
+        },
+        {
+          "id": "le-naturalisme-4",
+          "prompt": "Dans Thérèse Raquin, pourquoi insister sur les réactions physiques ?",
+          "answer": "Pour explorer les tempéraments et les effets des passions",
+          "distractors": [
+            "Pour exclure toute étude des personnages",
+            "Pour appliquer les unités classiques",
+            "Pour transformer le roman en traité médical exact"
+          ],
+          "explanation": "Le corps participe à l’analyse naturaliste."
+        },
+        {
+          "id": "le-naturalisme-5",
+          "prompt": "Quel rapport unit réalisme et naturalisme ?",
+          "answer": "Le naturalisme prolonge le réalisme avec une ambition scientifique",
+          "distractors": [
+            "Ils sont sans aucun rapport",
+            "Le réalisme succède au naturalisme",
+            "Le naturalisme refuse toute observation sociale"
+          ],
+          "explanation": "Les deux représentent le réel, avec des ambitions distinctes."
+        },
+        {
+          "id": "le-naturalisme-6",
+          "prompt": "Un roman naturaliste constitue-t-il une expérience scientifique au sens strict ?",
+          "answer": "Non, il reste une construction fictionnelle",
+          "distractors": [
+            "Oui, ses résultats sont reproductibles en laboratoire",
+            "Oui, il remplace la médecine",
+            "Non, car il ne s’inspire jamais des sciences"
+          ],
+          "explanation": "L’analogie expérimentale ne supprime pas la fiction."
+        },
+        {
+          "id": "le-naturalisme-7",
+          "prompt": "Pourquoi Zola enquête-t-il sur les milieux sociaux ?",
+          "answer": "Pour nourrir la représentation et l’analyse des conditions de vie",
+          "distractors": [
+            "Pour éviter les détails concrets",
+            "Pour supprimer les personnages",
+            "Pour respecter la bienséance classique"
+          ],
+          "explanation": "La documentation nourrit la construction romanesque."
+        },
+        {
+          "id": "le-naturalisme-8",
+          "prompt": "À quelle période se développe le naturalisme ?",
+          "answer": "Seconde moitié du XIXe siècle",
+          "distractors": [
+            "Début du XVIe siècle",
+            "Milieu du XVIIe siècle",
+            "Début du XVIIIe siècle"
+          ],
+          "explanation": "Le mouvement se développe notamment dans les années 1870 et 1880."
+        }
+      ]
     },
     {
       "id": "les-cahiers-de-douai",
