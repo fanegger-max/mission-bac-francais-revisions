@@ -338,7 +338,11 @@
             "Plates (AABB)",
             "Monorime (AAAA)"
           ],
-          "explanation": "Rivière rime avec fière, haillons avec rayons : les deux sons alternent."
+          "explanation": "Rivière rime avec fière, haillons avec rayons : les deux sons alternent. Référence : Arthur Rimbaud, « Le Dormeur du Val », v. 1–4, éd. Hartmann, 1958.",
+          "source": {
+            "reference": "Arthur Rimbaud, « Le Dormeur du Val », v. 1–4, éd. Hartmann, 1958.",
+            "url": "https://fr.wikisource.org/wiki/Œuvres_(Rimbaud)/Poésies/Le_Dormeur_du_Val"
+          }
         },
         {
           "id": "la-versification-8",
@@ -382,9 +386,10 @@
             "Une diérèse après ouvert",
             "Une coupe après quatre syllabes"
           ],
-          "explanation": "Le(1) buf(2) fet(3) est(4) ou(5) vert(6) ; et(1) ver(2) se(3) dans(4) son(5) ombre(6). La césure sépare les deux moitiés de six syllabes, appelées hémistiches. Référence : Arthur Rimbaud, « Le Buffet », v. 3.",
+          "explanation": "Le(1) buf(2) fet(3) est(4) ou(5) vert(6) ; et(1) ver(2) se(3) dans(4) son(5) ombre(6). La césure sépare les deux moitiés de six syllabes, appelées hémistiches. Référence : Arthur Rimbaud, « Le Buffet », v. 3, éd. Hartmann, 1958.",
           "source": {
-            "reference": "Arthur Rimbaud, « Le Buffet », v. 3."
+            "reference": "Arthur Rimbaud, « Le Buffet », v. 3, éd. Hartmann, 1958.",
+            "url": "https://fr.wikisource.org/wiki/Œuvres_(Rimbaud)/Poésies/Le_Buffet"
           }
         },
         {
@@ -518,9 +523,10 @@
             "La terreur devant une fatalité",
             "La compassion envers une victime"
           ],
-          "explanation": "Le futur et la répétition de loin expriment le désir de partir librement. Référence : Arthur Rimbaud, « Sensation », v. 7.",
+          "explanation": "Le futur et la répétition de loin expriment le désir de partir librement. Référence : Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 7."
+            "reference": "Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958.",
+            "url": "https://fr.wikisource.org/wiki/Œuvres_(Rimbaud)/Poésies/Sensation"
           }
         },
         {
@@ -605,9 +611,10 @@
             "Elle marque un retour nostalgique vers le passé",
             "Elle introduit une hésitation sur le trajet"
           ],
-          "explanation": "La reprise renforcée par bien amplifie l’élan vers un espace ouvert et une vie libre. Référence : Arthur Rimbaud, « Sensation », v. 7.",
+          "explanation": "La reprise renforcée par bien amplifie l’élan vers un espace ouvert et une vie libre. Référence : Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 7."
+            "reference": "Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958.",
+            "url": "https://fr.wikisource.org/wiki/Œuvres_(Rimbaud)/Poésies/Sensation"
           }
         },
         {
@@ -641,9 +648,10 @@
             "Le poète exprime sa volonté de renoncer à toute sensation physique",
             "Le poète exprime son refus de communiquer avec les autres hommes"
           ],
-          "explanation": "Les deux négations montrent que le poète souhaite cesser de parler et de penser pour profiter pleinement de la nature. Référence : Arthur Rimbaud, « Sensation », v. 5.",
+          "explanation": "Les deux négations montrent que le poète souhaite cesser de parler et de penser pour profiter pleinement de la nature. Référence : Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 5."
+            "reference": "Arthur Rimbaud, « Sensation », v. 5, éd. Hartmann, 1958.",
+            "url": "https://fr.wikisource.org/wiki/Œuvres_(Rimbaud)/Poésies/Sensation"
           }
         },
         {
@@ -2840,9 +2848,10 @@
             "Étudier la valeur du futur sans examiner les mots répétés",
             "Relier la citation à la biographie sans analyser son écriture"
           ],
-          "explanation": "La répétition, renforcée par bien, insiste sur le désir de partir du poète. Référence : Arthur Rimbaud, « Sensation », v. 7.",
+          "explanation": "La répétition, renforcée par bien, insiste sur le désir de partir du poète. Référence : Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958.",
           "source": {
-            "reference": "Arthur Rimbaud, « Sensation », v. 7."
+            "reference": "Arthur Rimbaud, « Sensation », v. 7, éd. Hartmann, 1958.",
+            "url": "https://fr.wikisource.org/wiki/Œuvres_(Rimbaud)/Poésies/Sensation"
           }
         },
         {
@@ -3944,7 +3953,11 @@
             "Elle révèle que le soldat souffre mais qu’il peut encore guérir",
             "Elle fait passer la description du paysage à un discours politique explicite"
           ],
-          "explanation": "La chute invite à relire les détails du poème : l’immobilité, la pâleur et le froid du soldat."
+          "explanation": "La chute invite à relire les détails du poème : l’immobilité, la pâleur et le froid du soldat. Référence : Arthur Rimbaud, « Le Dormeur du Val », v. 9–14, éd. Hartmann, 1958.",
+          "source": {
+            "reference": "Arthur Rimbaud, « Le Dormeur du Val », v. 9–14, éd. Hartmann, 1958.",
+            "url": "https://fr.wikisource.org/wiki/Œuvres_(Rimbaud)/Poésies/Le_Dormeur_du_Val"
+          }
         },
         {
           "id": "les-cahiers-de-douai-4",
