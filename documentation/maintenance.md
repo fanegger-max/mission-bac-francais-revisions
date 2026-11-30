@@ -1,0 +1,2 @@
+# Maintenance
+Le moteur JavaScript est indépendant des données pédagogiques. Le catalogue JSON versionné référence les modules à venir. Chaque notion devra avoir un identifiant stable, un niveau, des objectifs, des ressources vérifiées, une synthèse et des questions corrigées. Les réponses et corrections sont publiques : outil de révision, non dispositif d'examen sécurisé. Ne pas renommer les identifiants sans migration. Aucun compte élève ni collecte de données prévue.
