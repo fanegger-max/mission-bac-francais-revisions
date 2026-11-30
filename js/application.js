@@ -5,10 +5,10 @@ const el=(tag,text,parent)=>{const n=document.createElement(tag);if(text)n.textC
 try{
 const r=await fetch("./data/catalogue.json");if(!r.ok)throw Error("Catalogue indisponible");
 const data=await r.json();if(data.schemaVersion!==1||!Array.isArray(data.modules))throw Error("Catalogue incompatible");
-const modules=data.modules, selected=new Set();let category="Toutes", query="", level="Tous les niveaux"; const completed=new Set(); const assessments=new Map();
+const modules=data.modules, selected=new Set();let category="Toutes", query="", level="Tous les niveaux"; const completed=new Set(); const assessments=new Map(); const history=new Map();
 const storageKey="mission-bac-francais-revisions-v1";
 let storageOK=true, restoredPlan=false, planOpen=false, planTitle="", protectBackup=false;let outdatedTests=[];
-function snapshot(){return {version:1,selected:[...selected],completed:[...completed],assessments:[...assessments],planOpen,planTitle}}
+function snapshot(){return {version:1,selected:[...selected],completed:[...completed],assessments:[...assessments],history:[...history],planOpen,planTitle}}
 function validateBackup(saved){
 if(!saved||saved.version!==1||!Array.isArray(saved.selected)||!Array.isArray(saved.completed)||!Array.isArray(saved.assessments)||typeof saved.planOpen!=="boolean")throw Error("Format de sauvegarde incompatible.");
 const byId=new Map(modules.map(m=>[m.id,m]));
@@ -25,15 +25,15 @@ if(changed){outdated.push(m.title);continue;}
 const answers=state.answers.map((answer,i)=>{const q=items[i];if(!answer||answer.id!==q.id||!q.options.includes(answer.choice))throw Error("Réponse invalide.");return {id:q.id,prompt:q.prompt,choice:answer.choice,correct:answer.choice===q.answer,explanation:q.explanation}});
 states.set(id,{index:state.index,items,answers});
 }
-return {ids,keys:new Set(saved.completed),states,outdated,planOpen:saved.planOpen&&ids.size>0,planTitle:typeof saved.planTitle==="string"?saved.planTitle.slice(0,120):""};
+const records=new Map(); const known=new Set(modules.flatMap(m=>m.questions.map(q=>q.id))); if(saved.history!==undefined){if(!Array.isArray(saved.history))throw Error("Historique invalide.");for(const entry of saved.history){if(!Array.isArray(entry)||entry.length!==2)throw Error("Historique invalide.");const [id,h]=entry;if(!known.has(id))continue;if(!h||!Number.isInteger(h.attempts)||h.attempts<1||!Number.isInteger(h.correct)||h.correct<0||h.correct>h.attempts||typeof h.lastCorrect!=="boolean")throw Error("Historique invalide.");records.set(id,h);}}else{for(const state of states.values())for(const a of state.answers)records.set(a.id,{attempts:1,correct:Number(a.correct),lastCorrect:a.correct});} return {ids,keys:new Set(saved.completed),states,records,outdated,planOpen:saved.planOpen&&ids.size>0,planTitle:typeof saved.planTitle==="string"?saved.planTitle.slice(0,120):""};
 }
-function applyBackup(valid){outdatedTests=valid.outdated;selected.clear();completed.clear();assessments.clear();for(const id of valid.ids)selected.add(id);for(const key of valid.keys)completed.add(key);for(const [id,state] of valid.states)assessments.set(id,state);planOpen=valid.planOpen;planTitle=valid.planTitle}
+function applyBackup(valid){outdatedTests=valid.outdated;history.clear();for(const [id,h] of valid.records)history.set(id,h);selected.clear();completed.clear();assessments.clear();for(const id of valid.ids)selected.add(id);for(const key of valid.keys)completed.add(key);for(const [id,state] of valid.states)assessments.set(id,state);planOpen=valid.planOpen;planTitle=valid.planTitle}
 try{const raw=localStorage.getItem(storageKey);if(raw){applyBackup(validateBackup(JSON.parse(raw)));restoredPlan=planOpen}}catch(e){storageOK=false;protectBackup=true;console.warn(e)}
 function save(){document.getElementById("revision-report")?.remove();if(protectBackup){saveStatus.textContent="Ancienne sauvegarde illisible : elle est conservée. Exporte tes nouvelles révisions ou réinitialise pour réactiver la sauvegarde.";return}try{localStorage.setItem(storageKey,JSON.stringify(snapshot()));storageOK=true}catch(e){storageOK=false}saveStatus.textContent=storageOK?"Progression sauvegardée sur cet appareil.":"Sauvegarde locale indisponible : télécharge ta progression.";}
 app.replaceChildren();
 const notice=el("p","Crée ton parcours, révise les notions et vérifie tes connaissances.",app);notice.className="notice";
 const saveStatus=el("p",storageOK?"Sauvegarde automatique sur cet appareil.":"Sauvegarde locale indisponible.",app);saveStatus.setAttribute("role","status");
-const controls=el("div","",app);controls.className="tabs";const resume=el("button","Reprendre mes révisions",controls);resume.disabled=!selected.size;resume.onclick=()=>renderPlan();const reset=el("button","Réinitialiser mes révisions",controls);reset.onclick=()=>{if(!confirm("Effacer les sélections, activités et résultats enregistrés sur cet appareil ?"))return;protectBackup=false;outdatedTests=[];transferStatus.textContent="";selected.clear();completed.clear();assessments.clear();planTitle="";planOpen=false;renderResults();renderSummary();save()};
+const controls=el("div","",app);controls.className="tabs";const resume=el("button","Reprendre mes révisions",controls);resume.disabled=!selected.size;resume.onclick=()=>renderPlan();const reset=el("button","Réinitialiser mes révisions",controls);reset.onclick=()=>{if(!confirm("Effacer les sélections, activités et résultats enregistrés sur cet appareil ?"))return;protectBackup=false;outdatedTests=[];transferStatus.textContent="";selected.clear();completed.clear();assessments.clear();history.clear();planTitle="";planOpen=false;renderResults();renderSummary();save()};
 const transferStatus=el("p",outdatedTests.length?"Tests actualisés à refaire : "+outdatedTests.join(", ")+". Tes autres activités et résultats sont conservés.":"",app);transferStatus.setAttribute("role","status");
 const download=el("button","Télécharger ma progression",controls);download.onclick=()=>{try{const blob=new Blob([JSON.stringify(snapshot(),null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const link=document.createElement("a");link.href=url;link.download="mission-bac-francais-revisions-"+new Date().toISOString().slice(0,10)+".json";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);transferStatus.textContent="Téléchargement demandé. Conserve le fichier pour reprendre tes révisions."}catch(e){transferStatus.textContent="Impossible de télécharger la progression."}};
 const upload=el("button","Importer ma progression",controls);const picker=el("input","",controls);picker.type="file";picker.accept=".json,application/json";picker.hidden=true;upload.onclick=()=>picker.click();
@@ -51,7 +51,7 @@ const copy=el("button","Copier le lien pour Pronote",teacherPanel);copy.hidden=t
 const teacherStatus=el("p","",teacherPanel);teacherStatus.setAttribute("role","status");
 generate.onclick=()=>{if(!selected.size){teacherStatus.textContent="Sélectionne au moins une notion.";return}const url=new URL(location.href);url.search="";url.hash="";url.searchParams.set("parcours",[...selected].join(","));url.searchParams.set("titre",titleInput.value.trim()||"Parcours de révision");output.value=url.href;output.hidden=false;copy.hidden=false;teacherStatus.textContent="Lien prêt. Il contient "+selected.size+" notion(s)."};
 copy.onclick=async()=>{try{await navigator.clipboard.writeText(output.value);teacherStatus.textContent="Lien copié."}catch(e){output.focus();output.select();teacherStatus.textContent="Copie le lien sélectionné manuellement."}};
-function receiveTeacherLink(){const params=new URLSearchParams(location.search);if(!params.has("parcours"))return false;const ids=[...new Set((params.get("parcours")||"").split(",").filter(Boolean))];if(!ids.length||ids.some(id=>!modules.some(m=>m.id===id))){teacherStatus.textContent="Ce lien de parcours est invalide ou incompatible.";teacherPanel.hidden=false;toggleTeacher.setAttribute("aria-expanded","true");return false}const title=(params.get("titre")||"Parcours de révision").slice(0,120);const same=ids.length===selected.size&&ids.every(id=>selected.has(id));if(!same&&selected.size&&!confirm("Ouvrir le parcours « "+title+" » ? Ta sélection changera, mais tes activités et résultats enregistrés seront conservés."))return false;selected.clear();for(const id of ids)selected.add(id);planTitle=title;try{const clean=new URL(location.href);clean.searchParams.delete("parcours");clean.searchParams.delete("titre");history.replaceState(null,"",clean.href)}catch(e){}return true}
+function receiveTeacherLink(){const params=new URLSearchParams(location.search);if(!params.has("parcours"))return false;const ids=[...new Set((params.get("parcours")||"").split(",").filter(Boolean))];if(!ids.length||ids.some(id=>!modules.some(m=>m.id===id))){teacherStatus.textContent="Ce lien de parcours est invalide ou incompatible.";teacherPanel.hidden=false;toggleTeacher.setAttribute("aria-expanded","true");return false}const title=(params.get("titre")||"Parcours de révision").slice(0,120);const same=ids.length===selected.size&&ids.every(id=>selected.has(id));if(!same&&selected.size&&!confirm("Ouvrir le parcours « "+title+" » ? Ta sélection changera, mais tes activités et résultats enregistrés seront conservés."))return false;selected.clear();for(const id of ids)selected.add(id);planTitle=title;try{const clean=new URL(location.href);clean.searchParams.delete("parcours");clean.searchParams.delete("titre");window.history.replaceState(null,"",clean.href)}catch(e){}return true}
 
 const searchLabel=el("label","Rechercher une notion",app);const search=el("input","",searchLabel);search.type="search";search.placeholder="Ex. sonnet, négation…";
 const levelLabel=el("label","Niveau scolaire",app);const levelSelect=el("select","",levelLabel);for(const name of ["Tous les niveaux","Seconde","Première générale","Première technologique"]){const option=el("option",name,levelSelect);option.value=name}levelSelect.onchange=()=>{level=levelSelect.value;renderResults()};el("p","Le filtre ne modifie pas les notions déjà sélectionnées.",app);
@@ -62,12 +62,13 @@ function renderSummary(){output.hidden=true;copy.hidden=true;teacherStatus.textC
 
 
 function shuffle(items){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function priority(q){const h=history.get(q.id);return !h?1:!h.lastCorrect?0:2;}
 function renderAssessment(m,article){
 const panel=el("section","",article);panel.className="assessment";el("h4","Vérifier mes connaissances",panel);
 const content=el("div","",panel);
 function show(){
 content.replaceChildren();const state=assessments.get(m.id);
-if(!state){el("p","5 questions tirées au hasard. Réponds sans consulter le cours.",content);const start=el("button","Commencer le mini-test",content);start.onclick=begin;return}
+if(!state){el("p","5 questions adaptées à tes réponses précédentes : erreurs, questions inédites, puis réactivation. Réponds sans consulter le cours.",content);const start=el("button","Commencer le mini-test",content);start.onclick=begin;return}
 if(state.index>=state.items.length){
 const score=state.answers.filter(a=>a.correct).length;el("h4","Résultat : "+score+" / "+state.items.length,content);
 el("p",score===5?"Toutes les réponses sont justes dans ce test.":score>=3?"Revois les points sur lesquels tu t’es trompé.":"Reprends le cours puis entraîne-toi à nouveau.",content);
@@ -78,10 +79,10 @@ const q=state.items[state.index];el("p","Question "+(state.index+1)+" / "+state.
 let choice=null;const radios=[];for(const option of q.options){const label=el("label","",field);label.className="choice";const radio=el("input","",label);radio.type="radio";radio.name="quiz-"+m.id;radio.value=option;radios.push(radio);el("span",option,label);radio.onchange=()=>{choice=option;validate.disabled=false}}
 const feedback=el("div","",content);feedback.setAttribute("role","status");const validate=el("button","Valider ma réponse",content);validate.disabled=true;
 function reveal(a){for(const radio of radios){radio.disabled=true;radio.checked=radio.value===a.choice}validate.remove();el("p",a.correct?"Bonne réponse !":"Réponse incorrecte. Bonne réponse : "+q.answer,feedback);el("p",q.explanation,feedback);const next=el("button",state.index===state.items.length-1?"Voir mon résultat":"Question suivante",content);next.onclick=()=>{state.index++;save();show()}}
-validate.onclick=()=>{if(choice===null||state.answers[state.index])return;const a={id:q.id,prompt:q.prompt,choice,correct:choice===q.answer,explanation:q.explanation};state.answers.push(a);save();reveal(a)};
+validate.onclick=()=>{if(choice===null||state.answers[state.index])return;const a={id:q.id,prompt:q.prompt,choice,correct:choice===q.answer,explanation:q.explanation};state.answers.push(a);const h=history.get(q.id)||{attempts:0,correct:0};history.set(q.id,{attempts:h.attempts+1,correct:h.correct+Number(a.correct),lastCorrect:a.correct});save();reveal(a)};
 if(state.answers[state.index])reveal(state.answers[state.index]);
 }
-function begin(){assessments.set(m.id,{index:0,items:shuffle(m.questions).slice(0,5).map(q=>({...q,options:shuffle([q.answer,...q.distractors])})),answers:[]});save();show()}
+function begin(){assessments.set(m.id,{index:0,items:shuffle(m.questions).sort((a,b)=>priority(a)-priority(b)).slice(0,5).map(q=>({...q,options:shuffle([q.answer,...q.distractors])})),answers:[]});save();show()}
 show();
 }
 
@@ -102,7 +103,7 @@ if(!state){el("p",m.questions?"Mini-test non commencé.":"Mini-test en préparat
 else{const n=state.answers.length;const score=state.answers.filter(a=>a.correct).length;el("p",n===5?"Résultat du dernier test : "+score+"/5":"Test en cours : "+n+"/5 réponses validées, dont "+score+" justes.",part);const errors=state.answers.filter(a=>!a.correct);if(errors.length){el("h3","Mes priorités de révision",part);const ul=el("ul","",part);for(const a of errors){const li=el("li","",ul);el("strong",a.prompt,li);el("p",a.explanation,li)}}else if(n===5){el("p","Aucune erreur dans ce test. Poursuis l’entraînement.",part)}}
 const resources=tasks.filter(t=>t.url);if(resources.length){el("h3","Ressources utiles",part);const ul=el("ul","",part);for(const t of resources){const li=el("li","",ul);const a=el("a",t.title,li);a.href=t.url;a.target="_blank";a.rel="noopener noreferrer";const url=el("span"," — "+t.url,li);url.className="report-url"}}
 }
-el("p","La progression est déclarative ; les résultats reflètent uniquement les questions du dernier mini-test.",report);report.scrollIntoView({block:"start"});print.focus();
+el("p","La progression est déclarative ; le bilan détaillé présente le dernier mini-test. Les entraînements suivants tiennent compte de l’historique des réponses.",report);report.scrollIntoView({block:"start"});print.focus();
 }
 
 function renderPlan(){
