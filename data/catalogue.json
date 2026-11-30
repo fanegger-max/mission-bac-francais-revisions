@@ -3317,16 +3317,17 @@
         {
           "id": "cours",
           "title": "Revoir la fiche méthodologique",
-          "url": "https://missionbacfrancais.fr/presenter-son-oeuvre-preferee-oral/"
+          "url": "https://missionbacfrancais.fr/presenter-son-oeuvre-preferee-oral/#preparation-annee"
         },
         {
           "id": "exercices",
-          "title": "S’entraîner à partir des ressources",
-          "url": "https://missionbacfrancais.fr/les-oeuvres-en-1ere/"
+          "title": "Répondre aux questions types de l’entretien à partir de l’œuvre choisie",
+          "url": "https://missionbacfrancais.fr/presenter-son-oeuvre-preferee-oral/#questions-entretien"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les étapes de la méthode et les appliquer"
+          "title": "Préparer sa présentation et justifier son choix à voix haute",
+          "url": "https://missionbacfrancais.fr/presenter-son-oeuvre-preferee-oral/#jour-oral"
         }
       ],
       "questions": [
@@ -5376,16 +5377,17 @@
         {
           "id": "cours",
           "title": "Revoir la fiche méthodologique",
-          "url": "https://missionbacfrancais.fr/methode-contraction-de-texte/"
+          "url": "https://missionbacfrancais.fr/methode-contraction-de-texte/#etape-1"
         },
         {
           "id": "exercices",
-          "title": "Reprendre les exemples et appliquer la méthode",
-          "url": "https://missionbacfrancais.fr/methode-contraction-de-texte/"
+          "title": "Appliquer les conseils de reformulation à un court passage",
+          "url": "https://missionbacfrancais.fr/methode-contraction-de-texte/#conseils"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les étapes de la méthode et les appliquer"
+          "title": "Vérifier le décompte des mots et les règles de contraction",
+          "url": "https://missionbacfrancais.fr/methode-contraction-de-texte/#etape-4"
         }
       ],
       "questions": [
