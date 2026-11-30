@@ -27,7 +27,8 @@
         },
         {
           "id": "synthese",
-          "title": "Restituer de mémoire la structure et les schémas de rimes"
+          "title": "Restituer de mémoire la structure et les schémas de rimes",
+          "url": "https://missionbacfrancais.fr/la-versification/#sonnet"
         }
       ],
       "levels": [
@@ -245,7 +246,8 @@
         },
         {
           "id": "synthese",
-          "title": "Restituer les règles essentielles sans le cours"
+          "title": "Restituer les règles essentielles sans le cours",
+          "url": "https://missionbacfrancais.fr/la-versification/#v0"
         }
       ],
       "levels": [
@@ -493,7 +495,8 @@
         },
         {
           "id": "synthese",
-          "title": "Restituer la définition et cinq indices"
+          "title": "Restituer la définition et cinq indices",
+          "url": "https://missionbacfrancais.fr/la-tonalite-lyrique/#cours"
         }
       ],
       "levels": [
@@ -5472,15 +5475,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/la-tonalite-comique/"
+          "url": "https://missionbacfrancais.fr/la-tonalite-comique/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Faire les exercices de la fiche et justifier ses réponses",
+          "url": "https://missionbacfrancais.fr/la-tonalite-comique/#exercices"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Reformuler les points essentiels et les illustrer par un exemple",
+          "url": "https://missionbacfrancais.fr/la-tonalite-comique/#cours"
         }
       ],
       "questions": [
@@ -5602,15 +5607,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/la-tonalite-tragique/"
+          "url": "https://missionbacfrancais.fr/la-tonalite-tragique/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Faire les exercices de la fiche et justifier ses réponses",
+          "url": "https://missionbacfrancais.fr/la-tonalite-tragique/#exercices"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Reformuler les points essentiels et les illustrer par un exemple",
+          "url": "https://missionbacfrancais.fr/la-tonalite-tragique/#cours"
         }
       ],
       "questions": [
@@ -5727,15 +5734,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/la-tonalite-fantastique/"
+          "url": "https://missionbacfrancais.fr/la-tonalite-fantastique/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Faire les exercices de la fiche et justifier ses réponses",
+          "url": "https://missionbacfrancais.fr/la-tonalite-fantastique/#exercices"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Reformuler les points essentiels et les illustrer par un exemple",
+          "url": "https://missionbacfrancais.fr/la-tonalite-fantastique/#cours"
         }
       ],
       "questions": [
@@ -5847,15 +5856,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/la-tonalite-elegiaque/"
+          "url": "https://missionbacfrancais.fr/la-tonalite-elegiaque/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Faire les exercices de la fiche et justifier ses réponses",
+          "url": "https://missionbacfrancais.fr/la-tonalite-elegiaque/#exercices"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Reformuler les points essentiels et les illustrer par un exemple",
+          "url": "https://missionbacfrancais.fr/la-tonalite-elegiaque/#cours"
         }
       ],
       "questions": [
@@ -5987,15 +5998,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/la-tonalite-pathetique/"
+          "url": "https://missionbacfrancais.fr/la-tonalite-pathetique/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Faire les exercices de la fiche et justifier ses réponses",
+          "url": "https://missionbacfrancais.fr/la-tonalite-pathetique/#exercices"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Reformuler les points essentiels et les illustrer par un exemple",
+          "url": "https://missionbacfrancais.fr/la-tonalite-pathetique/#cours"
         }
       ],
       "questions": [
@@ -6117,15 +6130,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/la-tonalite-epique/"
+          "url": "https://missionbacfrancais.fr/la-tonalite-epique/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Faire les exercices de la fiche et justifier ses réponses",
+          "url": "https://missionbacfrancais.fr/la-tonalite-epique/#exercices"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Reformuler les points essentiels et les illustrer par un exemple",
+          "url": "https://missionbacfrancais.fr/la-tonalite-epique/#cours"
         }
       ],
       "questions": [
@@ -6242,15 +6257,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/la-tonalite-satirique/"
+          "url": "https://missionbacfrancais.fr/la-tonalite-satirique/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Faire les exercices de la fiche et justifier ses réponses",
+          "url": "https://missionbacfrancais.fr/la-tonalite-satirique/#exercices"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Reformuler les points essentiels et les illustrer par un exemple",
+          "url": "https://missionbacfrancais.fr/la-tonalite-satirique/#cours"
         }
       ],
       "questions": [
@@ -6377,15 +6394,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/la-tonalite-polemique/"
+          "url": "https://missionbacfrancais.fr/la-tonalite-polemique/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Faire les exercices de la fiche et justifier ses réponses",
+          "url": "https://missionbacfrancais.fr/la-tonalite-polemique/#exercices"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Reformuler les points essentiels et les illustrer par un exemple",
+          "url": "https://missionbacfrancais.fr/la-tonalite-polemique/#cours"
         }
       ],
       "questions": [
@@ -6997,7 +7016,7 @@
         {
           "id": "cours",
           "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/le-theatre-de-l-absurde-cours/"
+          "url": "https://missionbacfrancais.fr/le-theatre-de-l-absurde-cours/#theatre"
         },
         {
           "id": "exercices",
@@ -7005,7 +7024,8 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Reformuler les points essentiels et les illustrer par un exemple",
+          "url": "https://missionbacfrancais.fr/le-theatre-de-l-absurde-cours/#bilan"
         }
       ],
       "questions": [
