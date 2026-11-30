@@ -3749,10 +3749,10 @@
             "Étudier principalement les effets de l’hérédité selon un modèle expérimental",
             "Reconstituer la société antique à partir de personnages historiques"
           ],
-          "explanation": "Balzac souhaite représenter la société française du XIXe siècle, ses différents milieux, ses comportements et ses valeurs. Il entend écrire une histoire des mœurs. Référence : Honoré de Balzac, Avant-propos (1842), édition Houssiaux, 1855, p. 17–32.",
+          "explanation": "Balzac veut représenter les comportements, les passions et les différents milieux de la société française du XIXe siècle. Dans son avant-propos, il présente la société comme l’historien dont il serait le secrétaire : son projet est d’écrire une histoire des mœurs. Référence : Honoré de Balzac, Avant-propos de La Comédie humaine (1842), transcription Wikisource.",
           "source": {
             "url": "https://fr.wikisource.org/wiki/Avant-Propos_de_La_Com%C3%A9die_humaine",
-            "reference": "Honoré de Balzac, Avant-propos (1842), édition Houssiaux, 1855, p. 17–32.",
+            "reference": "Honoré de Balzac, Avant-propos de La Comédie humaine (1842), transcription Wikisource.",
             "verified": true
           }
         },
@@ -3776,11 +3776,11 @@
             "La description d’une vie idéale éloignée des contraintes matérielles",
             "L’étude de l’hérédité d’Emma selon un protocole expérimental"
           ],
-          "explanation": "Flaubert montre comment les lectures romanesques d’Emma nourrissent ses attentes idéalisées. Leur contraste avec sa vie quotidienne contribue à la critique des illusions romantiques. Référence : Gustave Flaubert, Madame Bovary, première partie, chapitre VI, Conard, 1910, p. 48–55.",
+          "explanation": "Les lectures romanesques d’Emma au couvent nourrissent ses rêves amoureux. Leur contraste avec la banalité de sa vie conjugale permet à Flaubert de mettre en question ces idéaux. Référence : Gustave Flaubert, Madame Bovary, première partie, chapitre VI, Conard, 1910, p. 48–55.",
           "source": {
             "url": "https://fr.wikisource.org/wiki/Madame_Bovary/Premi%C3%A8re_partie/6",
             "reference": "Gustave Flaubert, Madame Bovary, première partie, chapitre VI, Conard, 1910, p. 48–55.",
-            "verified": true
+            "verified": false
           }
         },
         {
@@ -3869,11 +3869,11 @@
             "Étudier les passions selon les règles de la tragédie classique",
             "Remplacer la fiction par un rapport de laboratoire"
           ],
-          "explanation": "Zola adapte au roman la méthode expérimentale de Claude Bernard : il observe les comportements et imagine des situations permettant d’étudier l’influence des circonstances sur les personnages. Référence : Émile Zola, Le Roman expérimental, éd. Charpentier-Fasquelle, 1902, p. 1–53 (essai publié en 1880).",
+          "explanation": "Zola s’inspire de Claude Bernard : le romancier observe les êtres humains et construit des situations fictives pour étudier l’influence de leur tempérament et de leur milieu sur leurs actes. Il ne réalise pas une expérience scientifique au sens strict. Référence : Émile Zola, Le Roman expérimental, éd. Charpentier-Fasquelle, 1902, p. 1–53 (essai publié en 1880).",
           "source": {
             "reference": "Émile Zola, Le Roman expérimental, éd. Charpentier-Fasquelle, 1902, p. 1–53 (essai publié en 1880).",
             "url": "https://fr.wikisource.org/wiki/Le_Roman_exp%C3%A9rimental",
-            "verified": true
+            "verified": false
           }
         },
         {
@@ -3907,10 +3907,10 @@
             "Décrire les réactions physiques sans les relier aux conséquences du crime",
             "Présenter les réactions des amants comme des résultats médicaux vérifiés"
           ],
-          "explanation": "Zola interprète les remords de Thérèse et Laurent comme des troubles physiques et nerveux. Cette lecture correspond à son projet d’étude des tempéraments. Référence : Émile Zola, Thérèse Raquin, préface de la deuxième édition, 1868, p. i–ix.",
+          "explanation": "Dans sa préface, Zola présente les remords des amants comme un dérèglement du système nerveux. Il cherche ainsi à expliquer leurs comportements par leur tempérament et les conséquences du crime, selon les conceptions scientifiques de son époque. Référence : Émile Zola, Thérèse Raquin, préface de la deuxième édition (1868), reproduite dans les Cahiers de la Quinzaine, IV-5.",
           "source": {
-            "reference": "Émile Zola, Thérèse Raquin, préface de la deuxième édition, 1868, p. i–ix.",
-            "url": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/Pr%C3%A9face_de_la_deuxi%C3%A8me_%C3%A9dition",
+            "reference": "Émile Zola, Thérèse Raquin, préface de la deuxième édition (1868), reproduite dans les Cahiers de la Quinzaine, IV-5.",
+            "url": "https://fr.wikisource.org/wiki/Cahiers_de_la_Quinzaine_-_IV-5/Texte_entier",
             "verified": true
           }
         },
@@ -4704,10 +4704,10 @@
             "Présenter des personnages qui servent de modèles moraux",
             "Rapporter les résultats d’une expérience réellement menée"
           ],
-          "explanation": "Zola écrit : « j’ai voulu étudier des tempéraments et non des caractères ». Il cherche à montrer l’influence des dispositions physiques et nerveuses sur les comportements, selon les conceptions de son époque. Référence : Émile Zola, Thérèse Raquin, préface de la deuxième édition, 1868, p. i–ix.",
+          "explanation": "Zola affirme : « j’ai voulu étudier des tempéraments et non des caractères ». Il privilégie l’étude des dispositions physiques, des instincts et des réactions nerveuses plutôt que celle des qualités morales. Il s’agit d’un projet romanesque inspiré des sciences de son époque, non d’une expérience scientifique réelle. Référence : Émile Zola, Thérèse Raquin, préface de la deuxième édition (1868), reproduite dans les Cahiers de la Quinzaine, IV-5.",
           "source": {
-            "reference": "Émile Zola, Thérèse Raquin, préface de la deuxième édition, 1868, p. i–ix.",
-            "url": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/Pr%C3%A9face_de_la_deuxi%C3%A8me_%C3%A9dition",
+            "reference": "Émile Zola, Thérèse Raquin, préface de la deuxième édition (1868), reproduite dans les Cahiers de la Quinzaine, IV-5.",
+            "url": "https://fr.wikisource.org/wiki/Cahiers_de_la_Quinzaine_-_IV-5/Texte_entier",
             "verified": true
           }
         },
