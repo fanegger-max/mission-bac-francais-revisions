@@ -4199,7 +4199,7 @@
         {
           "id": "cours",
           "title": "Revoir le cours sur l’œuvre",
-          "url": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+          "url": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/#cours"
         },
         {
           "id": "exercices",
@@ -4208,7 +4208,8 @@
         },
         {
           "id": "synthese",
-          "title": "Préparer trois exemples précis et expliquer leur lien avec les enjeux"
+          "title": "Préparer trois exemples précis et expliquer leur lien avec les enjeux",
+          "url": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/#pistes-dissertation"
         },
         {
           "id": "citations",
@@ -4349,16 +4350,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours sur l’œuvre",
-          "url": "https://missionbacfrancais.fr/sonnets-louise-labe-cours-et-explications/"
+          "url": "https://missionbacfrancais.fr/sonnets-louise-labe-cours-et-explications/#cours"
         },
         {
           "id": "exercices",
-          "title": "Travailler les ressources d’application",
-          "url": "https://missionbacfrancais.fr/la-tonalite-lyrique/"
+          "title": "Étudier les sonnets et relever des exemples précis",
+          "url": "https://missionbacfrancais.fr/sonnets-louise-labe-cours-et-explications/#lecture"
         },
         {
           "id": "synthese",
-          "title": "Préparer trois exemples précis et expliquer leur lien avec les enjeux"
+          "title": "Préparer trois exemples précis et expliquer leur lien avec les enjeux",
+          "url": "https://missionbacfrancais.fr/sonnets-louise-labe-cours-et-explications/#parole-amoureuse"
         }
       ],
       "questions": [
@@ -4474,7 +4476,7 @@
         {
           "id": "cours",
           "title": "Revoir le cours sur l’œuvre",
-          "url": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+          "url": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
         },
         {
           "id": "exercices",
@@ -4483,7 +4485,8 @@
         },
         {
           "id": "synthese",
-          "title": "Préparer trois exemples précis et expliquer leur lien avec les enjeux"
+          "title": "Préparer trois exemples précis en reprenant les questions sur les trois actes",
+          "url": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#acte-1"
         }
       ],
       "questions": [
@@ -4604,16 +4607,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours sur l’œuvre",
-          "url": "https://missionbacfrancais.fr/pour-un-oui-pour-un-non-cours-et-explications/"
+          "url": "https://missionbacfrancais.fr/pour-un-oui-pour-un-non-cours-et-explications/#comprehension"
         },
         {
           "id": "exercices",
-          "title": "Travailler les ressources d’application",
-          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/"
+          "title": "Répondre aux questions de révision sur l’œuvre",
+          "url": "https://missionbacfrancais.fr/pour-un-oui-pour-un-non-cours-et-explications/#revision"
         },
         {
           "id": "synthese",
-          "title": "Préparer trois exemples précis et expliquer leur lien avec les enjeux"
+          "title": "Préparer trois exemples précis et expliquer leur lien avec les enjeux",
+          "url": "https://missionbacfrancais.fr/pour-un-oui-pour-un-non-cours-et-explications/#enjeux"
         }
       ],
       "questions": [
@@ -4856,16 +4860,17 @@
         {
           "id": "cours",
           "title": "Revoir le cours sur l’œuvre",
-          "url": "https://missionbacfrancais.fr/therese-raquin/"
+          "url": "https://missionbacfrancais.fr/therese-raquin/#therese-raquin-premier-roman-de-zola"
         },
         {
           "id": "exercices",
-          "title": "Travailler les ressources d’application",
-          "url": "https://missionbacfrancais.fr/evolution-du-genre-romanesque/"
+          "title": "Répondre aux questions de révision sur l’œuvre",
+          "url": "https://missionbacfrancais.fr/therese-raquin/#revision"
         },
         {
           "id": "synthese",
-          "title": "Préparer trois exemples précis et expliquer leur lien avec les enjeux"
+          "title": "Préparer trois exemples précis et expliquer leur lien avec les enjeux",
+          "url": "https://missionbacfrancais.fr/therese-raquin/#les-themes-du-roman"
         }
       ],
       "questions": [
@@ -4996,7 +5001,7 @@
         {
           "id": "cours",
           "title": "Revoir le cours sur l’œuvre",
-          "url": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+          "url": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/#cours"
         },
         {
           "id": "exercices",
@@ -5005,7 +5010,8 @@
         },
         {
           "id": "synthese",
-          "title": "Préparer trois exemples précis et expliquer leur lien avec les enjeux"
+          "title": "Préparer trois exemples précis et expliquer leur lien avec les enjeux",
+          "url": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/#construction"
         },
         {
           "id": "atelier",
