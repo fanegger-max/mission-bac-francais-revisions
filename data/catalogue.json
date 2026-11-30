@@ -828,42 +828,726 @@
       "title": "La double énonciation",
       "category": "Notions littéraires",
       "group": "Théâtre",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Comprendre les destinataires de la parole théâtrale et ses effets.",
+      "summary": "La parole théâtrale fonctionne sur deux plans : les personnages communiquent dans la fiction et le public reçoit les informations transmises par la représentation. L’aparté, le monologue et les malentendus exploitent cette particularité.",
+      "example": "Dans Tartuffe de Molière (IV, 5), Orgon caché sous la table entend Tartuffe courtiser Elmire : le public connaît le piège.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer les notions à partir des ressources",
+          "url": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la définition et justifier une analyse à partir du texte"
+        }
+      ],
+      "questions": [
+        {
+          "id": "la-double-enonciation-1",
+          "prompt": "Deux personnages dialoguent sans regarder le public. Y a-t-il double énonciation ?",
+          "answer": "Oui, le public reçoit aussi leur échange",
+          "distractors": [
+            "Non, il faut regarder le public",
+            "Non, seul le monologue le permet",
+            "Oui, uniquement si les acteurs improvisent"
+          ],
+          "explanation": "Le dialogue renseigne simultanément les personnages et les spectateurs."
+        },
+        {
+          "id": "la-double-enonciation-2",
+          "prompt": "Un personnage dit à part : « Il ignore mon secret. » Qui doit entendre ?",
+          "answer": "Le public, mais pas les autres personnages",
+          "distractors": [
+            "Tous les personnages uniquement",
+            "Le dramaturge seul",
+            "Le personnage visé uniquement"
+          ],
+          "explanation": "L’aparté crée une complicité avec le public."
+        },
+        {
+          "id": "la-double-enonciation-3",
+          "prompt": "Dans Tartuffe, Orgon se cache pour écouter Tartuffe. Quel effet produit ce dispositif ?",
+          "answer": "Le public connaît le piège que Tartuffe ignore",
+          "distractors": [
+            "Le public ignore tout comme Tartuffe",
+            "Le dialogue disparaît",
+            "La scène devient un récit à la première personne"
+          ],
+          "explanation": "L’inégalité des informations crée une tension dramatique."
+        },
+        {
+          "id": "la-double-enonciation-4",
+          "prompt": "Un personnage seul exprime son hésitation à voix haute. Quelle forme de parole ?",
+          "answer": "Monologue",
+          "distractors": [
+            "Stichomythie",
+            "Dialogue",
+            "Didascalie"
+          ],
+          "explanation": "Le monologue rend perceptibles les pensées du personnage."
+        },
+        {
+          "id": "la-double-enonciation-5",
+          "prompt": "Dans une exposition, un personnage rappelle à son valet un événement qu’ils connaissent déjà. Pourquoi ?",
+          "answer": "Informer le public",
+          "distractors": [
+            "Supprimer le contexte",
+            "Changer de narrateur",
+            "Interrompre la représentation"
+          ],
+          "explanation": "La réplique a une fonction informative pour les spectateurs."
+        },
+        {
+          "id": "la-double-enonciation-6",
+          "prompt": "Deux personnages comprennent différemment un même mot ; le public saisit les deux sens. Quel procédé ?",
+          "answer": "Quiproquo",
+          "distractors": [
+            "Ellipse narrative",
+            "Anaphore",
+            "Dénouement"
+          ],
+          "explanation": "Le décalage entre les interprétations produit souvent un effet comique."
+        },
+        {
+          "id": "la-double-enonciation-7",
+          "prompt": "Une indication « à voix basse » appartient à quelle catégorie ?",
+          "answer": "Didascalie",
+          "distractors": [
+            "Aparté nécessairement",
+            "Tirade",
+            "Réplique"
+          ],
+          "explanation": "Elle indique une modalité du jeu, sans déterminer à elle seule les destinataires."
+        },
+        {
+          "id": "la-double-enonciation-8",
+          "prompt": "Dans On ne badine pas avec l’amour, Perdican parle à Rosette pour être entendu de Camille cachée. Quel enjeu ?",
+          "answer": "Manipuler une destinataire indirecte",
+          "distractors": [
+            "Confier un secret au seul public",
+            "Supprimer tout destinataire",
+            "Raconter un événement sans agir"
+          ],
+          "explanation": "La parole agit sur plusieurs destinataires et sert un stratagème."
+        }
+      ]
     },
     {
       "id": "les-regles-du-theatre-classique",
       "title": "Les règles du théâtre classique",
       "category": "Notions littéraires",
       "group": "Théâtre",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Reconnaître les règles classiques et interpréter leur respect ou leur transgression.",
+      "summary": "Les trois unités concernent une action principale, un lieu et une durée approximativement limitée à une journée. La vraisemblance recherche la crédibilité ; les bienséances évitent de heurter les conventions morales et esthétiques du public.",
+      "example": "Dans Phèdre de Racine, la mort d’Hippolyte est racontée par Théramène plutôt que représentée sur scène.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer les notions à partir des ressources",
+          "url": "https://missionbacfrancais.fr/le-classicisme-cours/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la définition et justifier une analyse à partir du texte"
+        }
+      ],
+      "questions": [
+        {
+          "id": "les-regles-du-theatre-classique-1",
+          "prompt": "Une pièce se déroule sur dix ans. Quelle unité est transgressée ?",
+          "answer": "Temps",
+          "distractors": [
+            "Lieu",
+            "Action",
+            "Tonalité"
+          ],
+          "explanation": "La durée excède la journée traditionnellement attendue."
+        },
+        {
+          "id": "les-regles-du-theatre-classique-2",
+          "prompt": "Une intrigue passe de Paris à Rome. Quelle unité est transgressée ?",
+          "answer": "Lieu",
+          "distractors": [
+            "Temps",
+            "Action",
+            "Bienséance"
+          ],
+          "explanation": "Les lieux sont distincts et éloignés."
+        },
+        {
+          "id": "les-regles-du-theatre-classique-3",
+          "prompt": "Plusieurs intrigues sans rapport se développent. Quelle unité est menacée ?",
+          "answer": "Action",
+          "distractors": [
+            "Lieu",
+            "Temps",
+            "Versification"
+          ],
+          "explanation": "L’unité d’action exige une intrigue principale cohérente."
+        },
+        {
+          "id": "les-regles-du-theatre-classique-4",
+          "prompt": "Pourquoi raconter la mort d’Hippolyte dans Phèdre ?",
+          "answer": "Respecter notamment les bienséances",
+          "distractors": [
+            "Respecter la règle des rimes",
+            "Éviter toute émotion",
+            "Introduire une intrigue secondaire"
+          ],
+          "explanation": "Le récit permet de ne pas montrer directement une mort violente."
+        },
+        {
+          "id": "les-regles-du-theatre-classique-5",
+          "prompt": "Un événement paraît impossible dans l’univers représenté. Quelle exigence est concernée ?",
+          "answer": "Vraisemblance",
+          "distractors": [
+            "Unité de lieu",
+            "Unité de temps",
+            "Double énonciation"
+          ],
+          "explanation": "La vraisemblance vise la crédibilité de l’action."
+        },
+        {
+          "id": "les-regles-du-theatre-classique-6",
+          "prompt": "Une intrigue secondaire sert le conflit principal. Est-elle forcément contraire à l’unité d’action ?",
+          "answer": "Non, si elle contribue à l’action principale",
+          "distractors": [
+            "Oui, toute intrigue secondaire est interdite",
+            "Oui, sauf dans un monologue",
+            "Non, car l’unité concerne le décor"
+          ],
+          "explanation": "L’unité n’exclut pas les épisodes subordonnés à l’intrigue."
+        },
+        {
+          "id": "les-regles-du-theatre-classique-7",
+          "prompt": "Pourquoi limiter les changements de lieu ?",
+          "answer": "Renforcer la cohérence de la représentation",
+          "distractors": [
+            "Imposer des rimes suivies",
+            "Supprimer les personnages secondaires",
+            "Interdire les dialogues"
+          ],
+          "explanation": "L’unité de lieu contribue à la continuité scénique."
+        },
+        {
+          "id": "les-regles-du-theatre-classique-8",
+          "prompt": "Les règles classiques s’appliquent-elles à toutes les pièces de toutes les époques ?",
+          "answer": "Non, elles relèvent d’un modèle historique",
+          "distractors": [
+            "Oui, sans exception",
+            "Oui, uniquement en prose",
+            "Non, elles concernent uniquement le roman"
+          ],
+          "explanation": "Le théâtre évolue et remet en question ces conventions."
+        }
+      ]
     },
     {
       "id": "le-narrateur-et-la-focalisation",
       "title": "Le narrateur et la focalisation",
       "category": "Notions littéraires",
       "group": "Récit",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Distinguer statut du narrateur et point de vue, puis interpréter leurs effets.",
+      "summary": "Le narrateur est l’instance qui raconte, distincte de l’auteur. Il peut participer ou non à l’histoire. La focalisation interne limite l’information à la perception d’un personnage ; l’externe s’en tient aux manifestations observables ; la focalisation zéro permet un savoir narratif plus large.",
+      "example": "Exemple construit : « Léa ignorait que Paul, dans la pièce voisine, préparait son départ. » Le narrateur dispose d’informations qui dépassent le savoir de Léa.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/le-narrateur-et-les-points-de-vue/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer les notions à partir des ressources",
+          "url": "https://missionbacfrancais.fr/atelier-analyse-nais-micoulin/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la définition et justifier une analyse à partir du texte"
+        }
+      ],
+      "questions": [
+        {
+          "id": "le-narrateur-et-la-focalisation-1",
+          "prompt": "« Je traversai la rue et reconnus mon frère. » Le narrateur participe-t-il à l’histoire ?",
+          "answer": "Oui",
+          "distractors": [
+            "Non",
+            "Impossible car le récit est au passé",
+            "Non car il s’agit de l’auteur"
+          ],
+          "explanation": "Le je accomplit des actions dans l’histoire."
+        },
+        {
+          "id": "le-narrateur-et-la-focalisation-2",
+          "prompt": "« Paul ignorait ce que Léa préparait ; elle avait peur de sa réaction. » Quel indice de focalisation zéro ?",
+          "answer": "Accès au savoir et aux pensées de plusieurs personnages",
+          "distractors": [
+            "Présence du passé",
+            "Absence de dialogue",
+            "Description de deux gestes"
+          ],
+          "explanation": "Le narrateur dispose d’un savoir étendu."
+        },
+        {
+          "id": "le-narrateur-et-la-focalisation-3",
+          "prompt": "« Léa vit une ombre et crut reconnaître Paul. » Quel point de vue domine ?",
+          "answer": "Interne",
+          "distractors": [
+            "Externe",
+            "Zéro nécessairement",
+            "Aucun"
+          ],
+          "explanation": "La perception et l’incertitude de Léa orientent le passage."
+        },
+        {
+          "id": "le-narrateur-et-la-focalisation-4",
+          "prompt": "« Il entra, posa son sac et ressortit. » Aucun accès aux pensées : quel effet de focalisation ?",
+          "answer": "Externe",
+          "distractors": [
+            "Interne",
+            "Zéro nécessairement",
+            "Lyrique"
+          ],
+          "explanation": "Le passage se limite à des gestes observables."
+        },
+        {
+          "id": "le-narrateur-et-la-focalisation-5",
+          "prompt": "Un récit à la troisième personne peut-il adopter une focalisation interne ?",
+          "answer": "Oui",
+          "distractors": [
+            "Non",
+            "Seulement au présent",
+            "Seulement dans une autobiographie"
+          ],
+          "explanation": "La personne grammaticale ne détermine pas à elle seule la focalisation."
+        },
+        {
+          "id": "le-narrateur-et-la-focalisation-6",
+          "prompt": "Pourquoi limiter le savoir du lecteur à celui du personnage ?",
+          "answer": "Créer une proximité et partager son incertitude",
+          "distractors": [
+            "Garantir la vérité de ses jugements",
+            "Supprimer le suspense",
+            "Rendre le narrateur omniscient"
+          ],
+          "explanation": "Le lecteur découvre les événements avec le personnage."
+        },
+        {
+          "id": "le-narrateur-et-la-focalisation-7",
+          "prompt": "Qui est le narrateur ?",
+          "answer": "L’instance qui raconte l’histoire",
+          "distractors": [
+            "Toujours l’écrivain réel",
+            "Toujours le héros",
+            "Le lecteur"
+          ],
+          "explanation": "Auteur et narrateur doivent être distingués."
+        },
+        {
+          "id": "le-narrateur-et-la-focalisation-8",
+          "prompt": "La focalisation peut-elle changer dans un roman ?",
+          "answer": "Oui, selon les passages",
+          "distractors": [
+            "Non, elle est toujours fixe",
+            "Uniquement à la fin",
+            "Seulement si le narrateur dit je"
+          ],
+          "explanation": "Il faut analyser les indices propres au passage."
+        }
+      ]
     },
     {
       "id": "les-rythmes-du-recit",
       "title": "Les rythmes du récit",
       "category": "Notions littéraires",
       "group": "Récit",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Identifier les variations de vitesse et les ruptures chronologiques.",
+      "summary": "La scène rapproche durée racontée et durée de narration ; le sommaire condense une période ; l’ellipse passe sous silence une durée ; la pause suspend la progression de l’action. L’analepse revient en arrière ; la prolepse anticipe.",
+      "example": "Exemple construit : « Dix ans plus tard, il revint. » Une ellipse omet les événements des dix années.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/le-temps-et-le-rythme-du-recit/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer les notions à partir des ressources",
+          "url": "https://missionbacfrancais.fr/atelier-analyse-nais-micoulin/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la définition et justifier une analyse à partir du texte"
+        }
+      ],
+      "questions": [
+        {
+          "id": "les-rythmes-du-recit-1",
+          "prompt": "« Pendant trois ans, elle travailla chaque jour. » Quel rythme ?",
+          "answer": "Sommaire",
+          "distractors": [
+            "Scène",
+            "Pause",
+            "Ellipse pure"
+          ],
+          "explanation": "Une longue période est condensée en quelques mots."
+        },
+        {
+          "id": "les-rythmes-du-recit-2",
+          "prompt": "« Dix ans plus tard, il revint. » Quel procédé domine ?",
+          "answer": "Ellipse",
+          "distractors": [
+            "Pause",
+            "Scène",
+            "Sommaire détaillé"
+          ],
+          "explanation": "Les événements de l’intervalle sont omis."
+        },
+        {
+          "id": "les-rythmes-du-recit-3",
+          "prompt": "Un dialogue est rapporté réplique par réplique. Quel rythme domine ?",
+          "answer": "Scène",
+          "distractors": [
+            "Ellipse",
+            "Sommaire",
+            "Prolepse"
+          ],
+          "explanation": "Le récit tend à suivre le déroulement de l’échange."
+        },
+        {
+          "id": "les-rythmes-du-recit-4",
+          "prompt": "L’action s’interrompt pour une longue description immobile. Quel rythme ?",
+          "answer": "Pause",
+          "distractors": [
+            "Ellipse",
+            "Sommaire",
+            "Analepse nécessairement"
+          ],
+          "explanation": "Le temps de l’action ne progresse pas pendant la description."
+        },
+        {
+          "id": "les-rythmes-du-recit-5",
+          "prompt": "Le récit revient sur l’enfance du héros. Quel procédé chronologique ?",
+          "answer": "Analepse",
+          "distractors": [
+            "Prolepse",
+            "Ellipse nécessairement",
+            "Pause nécessairement"
+          ],
+          "explanation": "L’analepse raconte un événement antérieur."
+        },
+        {
+          "id": "les-rythmes-du-recit-6",
+          "prompt": "« Il ignorait qu’il reverrait cette maison vingt ans plus tard. » Quel procédé ?",
+          "answer": "Prolepse",
+          "distractors": [
+            "Analepse",
+            "Scène",
+            "Pause"
+          ],
+          "explanation": "Le récit annonce un événement futur."
+        },
+        {
+          "id": "les-rythmes-du-recit-7",
+          "prompt": "Pourquoi détailler une confrontation décisive au lieu de la résumer ?",
+          "answer": "Mettre en relief la tension et les enjeux",
+          "distractors": [
+            "Effacer l’événement",
+            "Accélérer nécessairement le récit",
+            "Supprimer les paroles"
+          ],
+          "explanation": "La scène accorde davantage de place au moment décisif."
+        },
+        {
+          "id": "les-rythmes-du-recit-8",
+          "prompt": "Une analepse peut-elle être racontée sous forme de sommaire ?",
+          "answer": "Oui, ordre et vitesse sont distincts",
+          "distractors": [
+            "Non, toute analepse est une scène",
+            "Non, toute analepse est une pause",
+            "Oui, mais seulement au présent"
+          ],
+          "explanation": "La chronologie et le rythme constituent deux axes d’analyse."
+        }
+      ]
     },
     {
       "id": "l-argumentation-directe",
       "title": "L’argumentation directe",
       "category": "Notions littéraires",
       "group": "Littérature d’idées",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Identifier la thèse, les arguments, les exemples et les stratégies explicites.",
+      "summary": "L’argumentation directe expose explicitement une position, notamment dans l’essai, le discours ou le pamphlet. La thèse est l’idée défendue ; les arguments la justifient et les exemples les illustrent. Convaincre mobilise le raisonnement, persuader sollicite notamment les émotions.",
+      "example": "Dans J’accuse… !, Zola prend publiquement position dans l’affaire Dreyfus et développe une dénonciation argumentée.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/la-litterature-d-idees/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer les notions à partir des ressources",
+          "url": "https://missionbacfrancais.fr/entrainement-la-litterature-d-idees/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la définition et justifier une analyse à partir du texte"
+        }
+      ],
+      "questions": [
+        {
+          "id": "l-argumentation-directe-1",
+          "prompt": "« Il faut protéger les forêts, car elles abritent de nombreuses espèces. » Quelle est la thèse ?",
+          "answer": "Il faut protéger les forêts",
+          "distractors": [
+            "Elles abritent de nombreuses espèces",
+            "Les espèces sont nombreuses",
+            "Toutes les forêts sont identiques"
+          ],
+          "explanation": "La thèse est la position soutenue ; car introduit sa justification."
+        },
+        {
+          "id": "l-argumentation-directe-2",
+          "prompt": "Dans cette phrase, « car elles abritent de nombreuses espèces » est…",
+          "answer": "Un argument",
+          "distractors": [
+            "La thèse principale",
+            "Une objection",
+            "Une conclusion indépendante"
+          ],
+          "explanation": "Cette proposition justifie la position."
+        },
+        {
+          "id": "l-argumentation-directe-3",
+          "prompt": "Après un argument, l’auteur cite un cas précis. Quelle fonction ?",
+          "answer": "Illustrer ou étayer l’argument",
+          "distractors": [
+            "Remplacer toute démonstration",
+            "Introduire nécessairement une objection",
+            "Dissimuler la thèse"
+          ],
+          "explanation": "L’exemple rend l’argument concret."
+        },
+        {
+          "id": "l-argumentation-directe-4",
+          "prompt": "Quel genre expose fréquemment une thèse de façon directe ?",
+          "answer": "Essai",
+          "distractors": [
+            "Conte merveilleux uniquement",
+            "Fable uniquement",
+            "Sonnet amoureux nécessairement"
+          ],
+          "explanation": "L’essai développe généralement une réflexion explicite."
+        },
+        {
+          "id": "l-argumentation-directe-5",
+          "prompt": "Un discours s’appuie sur des données comparées et un raisonnement. Quelle visée domine ?",
+          "answer": "Convaincre",
+          "distractors": [
+            "Divertir exclusivement",
+            "Créer un quiproquo",
+            "Décrire sans argumenter"
+          ],
+          "explanation": "La démarche sollicite le jugement rationnel."
+        },
+        {
+          "id": "l-argumentation-directe-6",
+          "prompt": "Un orateur décrit une injustice pour susciter l’indignation. Quelle stratégie ?",
+          "answer": "Persuader par les émotions",
+          "distractors": [
+            "Neutraliser toute émotion",
+            "Raconter sans visée argumentative",
+            "Employer une ellipse nécessairement"
+          ],
+          "explanation": "Les émotions soutiennent l’adhésion à la cause."
+        },
+        {
+          "id": "l-argumentation-directe-7",
+          "prompt": "« Certes, cette mesure coûte cher, mais elle est nécessaire. » Quel mouvement ?",
+          "answer": "Concession suivie d’une réfutation ou limitation",
+          "distractors": [
+            "Énumération sans lien",
+            "Analepse",
+            "Comparaison poétique"
+          ],
+          "explanation": "L’auteur admet une objection avant de défendre sa position."
+        },
+        {
+          "id": "l-argumentation-directe-8",
+          "prompt": "Peut-on convaincre et persuader dans un même discours ?",
+          "answer": "Oui, ces stratégies peuvent se combiner",
+          "distractors": [
+            "Non, elles s’excluent",
+            "Seulement dans une fable",
+            "Non, si la thèse est explicite"
+          ],
+          "explanation": "Raisonnement et émotions peuvent concourir à l’adhésion."
+        }
+      ]
     },
     {
       "id": "l-argumentation-indirecte",
       "title": "L’argumentation indirecte",
       "category": "Notions littéraires",
       "group": "Littérature d’idées",
-      "status": "preview"
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Interpréter la portée argumentative d’un récit fictif ou d’une mise en scène.",
+      "summary": "L’argumentation indirecte passe par une fiction, des personnages ou une situation exemplaire pour transmettre une réflexion. L’apologue, la fable et le conte philosophique permettent de divertir tout en instruisant. La thèse peut rester implicite ou être explicitée, notamment par une morale.",
+      "example": "Dans Le Loup et l’Agneau, La Fontaine met en scène un rapport de force injuste à travers un dialogue animalier.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/la-litterature-d-idees/"
+        },
+        {
+          "id": "exercices",
+          "title": "Appliquer les notions à partir des ressources",
+          "url": "https://missionbacfrancais.fr/entrainement-la-litterature-d-idees/"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler la définition et justifier une analyse à partir du texte"
+        }
+      ],
+      "questions": [
+        {
+          "id": "l-argumentation-indirecte-1",
+          "prompt": "Dans Le Loup et l’Agneau, le loup invente des reproches pour dévorer l’agneau. Quelle critique se dégage ?",
+          "answer": "Le puissant détourne la raison pour justifier sa violence",
+          "distractors": [
+            "La justice protège toujours les faibles",
+            "Le dialogue garantit l’accord",
+            "Les animaux représentent uniquement la nature"
+          ],
+          "explanation": "La fiction dénonce un usage intéressé du pouvoir."
+        },
+        {
+          "id": "l-argumentation-indirecte-2",
+          "prompt": "Une fable comporte une morale explicite. Reste-t-elle un apologue ?",
+          "answer": "Oui, le récit demeure porteur d’un enseignement",
+          "distractors": [
+            "Non, toute morale supprime la fiction",
+            "Non, elle devient un essai",
+            "Oui, uniquement si elle est en prose"
+          ],
+          "explanation": "Argumentation narrative et morale explicite peuvent coexister."
+        },
+        {
+          "id": "l-argumentation-indirecte-3",
+          "prompt": "Dans Candide, le héros traverse des catastrophes malgré les leçons optimistes de Pangloss. Quel effet ?",
+          "answer": "Mettre à l’épreuve et critiquer l’optimisme",
+          "distractors": [
+            "Confirmer systématiquement Pangloss",
+            "Supprimer toute réflexion",
+            "Établir un récit historique exact"
+          ],
+          "explanation": "Le décalage entre théorie et expérience nourrit la critique."
+        },
+        {
+          "id": "l-argumentation-indirecte-4",
+          "prompt": "Pourquoi utiliser des animaux personnifiés dans une fable ?",
+          "answer": "Représenter des comportements humains et les rendre lisibles",
+          "distractors": [
+            "Interdire toute interprétation sociale",
+            "Éviter les dialogues",
+            "Garantir un récit documentaire"
+          ],
+          "explanation": "Les animaux peuvent incarner des attitudes et rapports sociaux."
+        },
+        {
+          "id": "l-argumentation-indirecte-5",
+          "prompt": "Qu’est-ce qu’un apologue ?",
+          "answer": "Un récit à visée argumentative ou morale",
+          "distractors": [
+            "Une liste d’arguments sans récit",
+            "Une description sans enjeu",
+            "Une tirade nécessairement tragique"
+          ],
+          "explanation": "L’histoire sert de support à un enseignement."
+        },
+        {
+          "id": "l-argumentation-indirecte-6",
+          "prompt": "Un personnage exprime une opinion dans un conte. Est-ce forcément celle de l’auteur ?",
+          "answer": "Non, il faut examiner le contexte et l’ironie",
+          "distractors": [
+            "Oui, toujours",
+            "Oui, s’il parle longtemps",
+            "Non, aucune fiction ne défend de thèse"
+          ],
+          "explanation": "Le personnage peut incarner une idée que le texte critique."
+        },
+        {
+          "id": "l-argumentation-indirecte-7",
+          "prompt": "Pourquoi faire réfléchir par une fiction ?",
+          "answer": "Concrétiser une idée et solliciter l’interprétation du lecteur",
+          "distractors": [
+            "Éliminer toute idée abstraite",
+            "Empêcher toute émotion",
+            "Supprimer les arguments possibles"
+          ],
+          "explanation": "La fiction rend les enjeux sensibles et invite à dégager leur portée."
+        },
+        {
+          "id": "l-argumentation-indirecte-8",
+          "prompt": "Quelle différence essentielle entre argumentation directe et indirecte ?",
+          "answer": "Le recours à une médiation fictionnelle ou narrative",
+          "distractors": [
+            "La présence obligatoire de vers",
+            "La longueur du texte",
+            "L’absence totale de thèse dans l’indirecte"
+          ],
+          "explanation": "L’argumentation indirecte transmet une idée à travers une mise en scène."
+        }
+      ]
     },
     {
       "id": "les-types-et-formes-de-phrase",
