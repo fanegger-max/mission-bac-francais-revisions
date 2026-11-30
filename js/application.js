@@ -28,7 +28,7 @@ return {ids,keys:new Set(saved.completed),states,planOpen:saved.planOpen&&ids.si
 }
 function applyBackup(valid){selected.clear();completed.clear();assessments.clear();for(const id of valid.ids)selected.add(id);for(const key of valid.keys)completed.add(key);for(const [id,state] of valid.states)assessments.set(id,state);planOpen=valid.planOpen}
 try{const raw=localStorage.getItem(storageKey);if(raw){applyBackup(validateBackup(JSON.parse(raw)));restoredPlan=planOpen}}catch(e){storageOK=false;console.warn(e)}
-function save(){try{localStorage.setItem(storageKey,JSON.stringify(snapshot()));storageOK=true}catch(e){storageOK=false}saveStatus.textContent=storageOK?"Progression sauvegardée sur cet appareil.":"Sauvegarde locale indisponible : télécharge ta progression.";}
+function save(){document.getElementById("revision-report")?.remove();try{localStorage.setItem(storageKey,JSON.stringify(snapshot()));storageOK=true}catch(e){storageOK=false}saveStatus.textContent=storageOK?"Progression sauvegardée sur cet appareil.":"Sauvegarde locale indisponible : télécharge ta progression.";}
 app.replaceChildren();
 const notice=el("p","Prototype : crée ton parcours et suis tes étapes. Les ressources et tests seront ajoutés progressivement.",app);notice.className="notice";
 const saveStatus=el("p",storageOK?"Sauvegarde automatique sur cet appareil.":"Sauvegarde locale indisponible.",app);saveStatus.setAttribute("role","status");
@@ -68,6 +68,26 @@ function begin(){assessments.set(m.id,{index:0,items:shuffle(m.questions).slice(
 show();
 }
 
+
+function renderReport(){
+document.getElementById("revision-report")?.remove();
+const report=el("section","",document.body);report.id="revision-report";
+el("p","MISSION BAC FRANÇAIS",report);el("h1","Ma fiche de révision personnalisée",report);el("p","Bilan du "+new Date().toLocaleDateString("fr-FR"),report);
+const actions=el("div","",report);actions.className="no-print";const print=el("button","Imprimer / Enregistrer en PDF",actions);print.onclick=()=>window.print();const close=el("button","Fermer le bilan",actions);close.onclick=()=>{report.remove();document.getElementById("report-button")?.focus()};
+for(const m of modules.filter(m=>selected.has(m.id))){
+const part=el("article","",report);part.className="report-part";el("h2",m.title,part);
+el("h3","À retenir",part);el("p",m.summary||"Fiche de connaissances en préparation.",part);
+if(m.example){el("h3","Exemple littéraire",part);el("p",m.example,part)}
+el("h3","Mon travail",part);const tasks=m.tasks||[{id:"cours",title:"Relire le cours"},{id:"exercices",title:"Faire les exercices"},{id:"synthese",title:"Reformuler les points essentiels"}];const count=tasks.filter(t=>completed.has(m.id+"|"+t.id)).length;el("p",count+" / "+tasks.length+" activités déclarées réalisées",part);
+const list=el("ul","",part);for(const t of tasks)el("li",(completed.has(m.id+"|"+t.id)?"Réalisée — ":"À faire — ")+t.title,list);
+el("h3","Mon évaluation",part);const state=assessments.get(m.id);
+if(!state){el("p",m.questions?"Mini-test non commencé.":"Mini-test en préparation.",part)}
+else{const n=state.answers.length;const score=state.answers.filter(a=>a.correct).length;el("p",n===5?"Résultat du dernier test : "+score+"/5":"Test en cours : "+n+"/5 réponses validées, dont "+score+" justes.",part);const errors=state.answers.filter(a=>!a.correct);if(errors.length){el("h3","Mes priorités de révision",part);const ul=el("ul","",part);for(const a of errors){const li=el("li","",ul);el("strong",a.prompt,li);el("p",a.explanation,li)}}else if(n===5){el("p","Aucune erreur dans ce test. Poursuis l’entraînement.",part)}}
+const resources=tasks.filter(t=>t.url);if(resources.length){el("h3","Ressources utiles",part);const ul=el("ul","",part);for(const t of resources){const li=el("li","",ul);const a=el("a",t.title,li);a.href=t.url;a.target="_blank";a.rel="noopener noreferrer";const url=el("span"," — "+t.url,li);url.className="report-url"}}
+}
+el("p","La progression est déclarative ; les résultats reflètent uniquement les questions du dernier mini-test.",report);report.scrollIntoView({block:"start"});print.focus();
+}
+
 function renderPlan(){
 planOpen=true;save();
 const old=document.getElementById("preview");if(old)old.remove();
@@ -82,6 +102,7 @@ if(m.status==="preview")el("p","Ressources en préparation : les activités ci-d
 for(const t of tasks.filter(t=>t.module===m.id)){const label=el("label","",article);label.className="choice";const c=el("input","",label);c.type="checkbox";const key=m.id+"|"+t.id;c.checked=completed.has(key);el("span",t.title,label);c.onchange=()=>{if(c.checked)completed.add(key);else completed.delete(key);update();save()};if(t.url){const url=new URL(t.url,location.href);if(url.protocol==="https:"||url.protocol==="http:"){const a=el("a","Accéder à la ressource",article);a.href=url.href;a.target="_blank";a.rel="noopener noreferrer"}}}
 if(Array.isArray(m.questions)&&m.questions.length>=5)renderAssessment(m,article);else el("p","Évaluation des connaissances : à venir.",article);
 }
+const reportButton=el("button","Créer ma fiche de révision imprimable",p);reportButton.id="report-button";reportButton.onclick=renderReport;
 update();el("p","La progression indique les activités cochées, pas la maîtrise des connaissances. Elle est sauvegardée automatiquement dans ce navigateur lorsque le stockage local est disponible.",p);const back=el("button","Modifier ma sélection",p);back.onclick=()=>search.focus();p.scrollIntoView({block:"start"});
 }
 
