@@ -111,7 +111,7 @@
             "La pause médiane d’un alexandrin",
             "La reprise des mêmes rimes au second quatrain"
           ],
-          "explanation": "La pointe est un effet de clôture frappant, qui peut surprendre ou condenser le sens."
+          "explanation": "La pointe est un effet de clôture frappant, qui peut surprendre ou résumer le sens."
         },
         {
           "id": "le-sonnet-8",
@@ -697,7 +697,7 @@
             "L’hyperbole décrit le prix exorbitant du logement",
             "La litote atténue une description de la pauvreté"
           ],
-          "explanation": "Le poète assimile son hébergement au ciel étoilé sans outil comparatif. Le dénuement devient une expérience poétique de liberté."
+          "explanation": "Le poète assimile son hébergement au ciel étoilé sans outil comparatif. Le manque de ressources devient une expérience poétique de liberté."
         },
         {
           "id": "les-figures-de-style-5",
@@ -885,7 +885,7 @@
             "Le public ignore la présence d’Orgon",
             "Elmire ignore entièrement le stratagème"
           ],
-          "explanation": "La dissimulation d’Orgon crée une inégalité de savoir qui permet de dévoiler l’hypocrisie de Tartuffe."
+          "explanation": "La fait de cacher la vérité d’Orgon crée une inégalité de savoir qui permet de dévoiler l’hypocrisie de Tartuffe."
         },
         {
           "id": "la-double-enonciation-4",
@@ -896,7 +896,7 @@
             "Un aparté adressé à Chimène",
             "Un récit de messager"
           ],
-          "explanation": "Les stances de Rodrigue rendent accessible au public sa délibération intérieure."
+          "explanation": "Les stances de Rodrigue rendent accessible au public sa réflexion intérieure avant une décision."
         },
         {
           "id": "la-double-enonciation-5",
@@ -923,7 +923,7 @@
         {
           "id": "la-double-enonciation-7",
           "prompt": "Dans un texte théâtral, l’indication « à voix basse » précède une réplique. Quelle fonction ?",
-          "answer": "Une didascalie précise les modalités du jeu",
+          "answer": "Une didascalie précise les manière de jouer la scène",
           "distractors": [
             "Une réplique renseigne directement le personnage",
             "Un aparté garantit que personne ne l’entend",
@@ -1165,7 +1165,7 @@
         {
           "id": "le-narrateur-et-la-focalisation-7",
           "prompt": "Dans un roman de Zola, qui est le narrateur ?",
-          "answer": "L’instance textuelle qui raconte l’histoire",
+          "answer": "L’voix du récit qui raconte l’histoire",
           "distractors": [
             "Zola nécessairement en tant que personne réelle",
             "Le personnage principal dans tous les cas",
@@ -1303,7 +1303,7 @@
             "Analepse et ellipse totale",
             "Pause et prolepse"
           ],
-          "explanation": "Le retour en arrière concerne l’ordre ; la condensation de dix ans concerne le rythme."
+          "explanation": "Le retour en arrière concerne l’ordre ; la résumé de dix ans concerne le rythme."
         }
       ]
     },
@@ -1369,7 +1369,7 @@
             "Constituer automatiquement une preuve universelle",
             "Introduire une objection sans rapport"
           ],
-          "explanation": "L’exemple rend l’argument concret ; sa valeur probante dépend de sa pertinence."
+          "explanation": "L’exemple rend l’argument concret ; sa force de conviction dépend de sa pertinence."
         },
         {
           "id": "l-argumentation-directe-4",
@@ -1462,7 +1462,7 @@
         {
           "id": "l-argumentation-indirecte-1",
           "prompt": "Dans Le Loup et l’Agneau, le loup multiplie les accusations malgré les réponses de l’agneau. Quelle critique ?",
-          "answer": "La force instrumentalise le raisonnement pour justifier l’injustice",
+          "answer": "La force utilise à son avantage le raisonnement pour justifier l’injustice",
           "distractors": [
             "La logique permet toujours de vaincre le plus fort",
             "L’agneau est puni pour une faute démontrée",
@@ -2478,7 +2478,7 @@
             "Comment Rimbaud raconte-t-il sa propre enfance ?",
             "Pourquoi ce poème comporte-t-il quatorze vers ?"
           ],
-          "explanation": "La problématique articule une particularité de l’écriture et un enjeu de sens."
+          "explanation": "La problématique relie une particularité de l’écriture et un enjeu de sens."
         },
         {
           "id": "le-commentaire-4",
@@ -2595,9 +2595,9 @@
           "distractors": [
             "Définir plaire et instruire dans le contexte de l’œuvre",
             "Examiner comment le dialogue rend le savoir agréable",
-            "Interroger la tension éventuelle entre agrément et rigueur"
+            "Interroger la tension éventuelle entre plaisir et rigueur"
           ],
-          "explanation": "Le sujet invite à examiner l’articulation des deux finalités, pas seulement à les juxtaposer."
+          "explanation": "Le sujet invite à examiner l’articulation des deux objectifs, pas seulement à les juxtaposer."
         },
         {
           "id": "la-dissertation-4",
@@ -2608,12 +2608,12 @@
             "Les sonnets ; les autres poèmes, sans lien avec la liberté",
             "La nature ; l’amour, sans examiner la création"
           ],
-          "explanation": "Le plan doit articuler les différentes dimensions de l’émancipation et leur traduction poétique."
+          "explanation": "Le plan doit relier les différentes dimensions de l’émancipation et leur traduction poétique."
         },
         {
           "id": "la-dissertation-5",
           "prompt": "Pour montrer la liberté créatrice dans Ma Bohème, quelle exploitation est la plus pertinente ?",
-          "answer": "Analyser comment « Mon auberge était à la Grande-Ourse » transforme le dénuement en liberté poétique.",
+          "answer": "Analyser comment « Mon auberge était à la Grande-Ourse » transforme le manque de ressources en liberté poétique.",
           "distractors": [
             "Citer le titre puis passer à un autre poème.",
             "Raconter seulement les fugues de Rimbaud.",
@@ -2635,7 +2635,7 @@
         {
           "id": "la-dissertation-7",
           "prompt": "Sujet : « La parole permet-elle aux personnages de se comprendre ? » Quel plan est le plus pertinent pour Musset ?",
-          "answer": "La parole favorise le rapprochement ; elle devient aussi un instrument de dissimulation et de manipulation.",
+          "answer": "La parole favorise le rapprochement ; elle devient aussi un instrument de fait de cacher la vérité et de manipulation.",
           "distractors": [
             "Les personnages masculins ; les personnages féminins.",
             "Le premier acte ; le deuxième acte ; le troisième acte.",
@@ -2861,7 +2861,7 @@
             "Ralentir chaque syllabe de manière identique",
             "Accélérer uniquement aux signes de ponctuation"
           ],
-          "explanation": "Le débit doit rester intelligible et rendre perceptibles les variations du passage."
+          "explanation": "Le débit doit rester compréhensible et rendre perceptibles les variations du passage."
         },
         {
           "id": "la-lecture-a-voix-haute-6",
@@ -2890,7 +2890,7 @@
           "prompt": "Quelle méthode d’entraînement est la plus efficace ?",
           "answer": "S’enregistrer puis vérifier articulation, groupes de sens, débit et expressivité",
           "distractors": [
-            "Lire silencieusement sans jamais oraliser",
+            "Lire silencieusement sans jamais lire à voix haute",
             "Mémoriser une intonation identique pour tous les textes",
             "Évaluer uniquement la durée de lecture"
           ],
@@ -3059,7 +3059,7 @@
             "Remplacer toute connaissance par la rhétorique",
             "Réserver la lecture aux textes médiévaux"
           ],
-          "explanation": "Le retour aux sources nourrit la philologie, la réflexion et l’éducation."
+          "explanation": "Le retour aux sources nourrit la étude critique des textes anciens, la réflexion et l’éducation."
         },
         {
           "id": "l-humanisme-2",
@@ -3097,7 +3097,7 @@
         {
           "id": "l-humanisme-5",
           "prompt": "Érasme associe étude des textes et réflexion chrétienne. Quelle conclusion ?",
-          "answer": "Humanisme et foi chrétienne peuvent s’articuler",
+          "answer": "Humanisme et foi chrétienne peuvent s’relier",
           "distractors": [
             "L’humanisme impose l’athéisme",
             "La foi exclut toute critique des textes",
@@ -3185,7 +3185,7 @@
         {
           "id": "le-classicisme-2",
           "prompt": "Pourquoi Racine reprend-il un sujet antique dans Phèdre ?",
-          "answer": "Pour réélaborer un modèle antique et explorer les passions",
+          "answer": "Pour adapter un modèle antique et explorer les passions",
           "distractors": [
             "Pour restituer exactement un document historique",
             "Pour supprimer toute réflexion morale",
@@ -3251,7 +3251,7 @@
         {
           "id": "le-classicisme-8",
           "prompt": "Pourquoi les Fables de La Fontaine s’inscrivent-elles dans le classicisme ?",
-          "answer": "Elles réélaborent des modèles anciens et interrogent les comportements humains",
+          "answer": "Elles adaptent des modèles anciens et interrogent les comportements humains",
           "distractors": [
             "Elles refusent toute tradition antique",
             "Elles privilégient exclusivement la confidence autobiographique",
@@ -3339,7 +3339,7 @@
         {
           "id": "les-lumieres-5",
           "prompt": "Dans les Lettres persanes, quel intérêt présente le regard des voyageurs étrangers ?",
-          "answer": "Il rend les habitudes françaises discutables en les défamiliarisant",
+          "answer": "Il rend les habitudes françaises discutables en les présentant sous un regard nouveau",
           "distractors": [
             "Il garantit un jugement sans aucun préjugé",
             "Il transforme le récit en traité astronomique",
@@ -3418,8 +3418,8 @@
           "prompt": "Quel ensemble d’enjeux caractérise le romantisme ?",
           "answer": "Subjectivité, liberté créatrice et intérêt pour l’histoire",
           "distractors": [
-            "Impersonnalité stricte et perfection formelle exclusive",
-            "Codification des unités et imitation normative",
+            "effacement de l’expression personnelle stricte et perfection formelle exclusive",
+            "Codification des unités et imitation soumise à des règles",
             "Étude expérimentale du milieu et de l’hérédité"
           ],
           "explanation": "Le romantisme renouvelle les formes et valorise notamment l’expression subjective."
@@ -3462,7 +3462,7 @@
           "prompt": "Quel lien unit les Méditations poétiques de Lamartine au romantisme ?",
           "answer": "La mise en forme lyrique de l’expérience intime",
           "distractors": [
-            "La recherche exclusive de l’impersonnalité",
+            "La recherche exclusive de l’effacement de l’expression personnelle",
             "La description expérimentale des tempéraments",
             "La satire systématique des institutions"
           ],
@@ -3477,7 +3477,7 @@
             "Il exclut toute expression des sentiments",
             "Il concerne uniquement la poésie en prose"
           ],
-          "explanation": "Le mouvement traverse les genres et engage des enjeux esthétiques et sociaux."
+          "explanation": "Le mouvement traverse les genres et engage des questions liées à la création artistique et sociaux."
         },
         {
           "id": "le-romantisme-7",
@@ -3548,7 +3548,7 @@
         {
           "id": "le-realisme-2",
           "prompt": "Quel projet anime La Comédie humaine de Balzac ?",
-          "answer": "Représenter la société à travers des milieux et des trajectoires",
+          "answer": "Représenter la société à travers des milieux et des parcourss",
           "distractors": [
             "Réunir uniquement des récits autobiographiques",
             "Démontrer une théorie astronomique",
@@ -3614,7 +3614,7 @@
         {
           "id": "le-realisme-8",
           "prompt": "Quel rapport entre réalisme et naturalisme est pertinent ?",
-          "answer": "Le naturalisme prolonge certains enjeux réalistes en accentuant les déterminismes",
+          "answer": "Le naturalisme prolonge certains enjeux réalistes en accentuant les facteurs qui influencent les comportements",
           "distractors": [
             "Le réalisme apparaît après le naturalisme comme son contraire absolu",
             "Les deux excluent l’observation des milieux sociaux",
@@ -3675,7 +3675,7 @@
             "Suggestion, mystère et musicalité",
             "Imitation antique et idéal chevaleresque"
           ],
-          "explanation": "Ces facteurs éclairent les déterminismes que le roman met en scène."
+          "explanation": "Ces facteurs éclairent les facteurs qui influencent les comportements que le roman met en scène."
         },
         {
           "id": "le-naturalisme-3",
@@ -3702,7 +3702,7 @@
         {
           "id": "le-naturalisme-5",
           "prompt": "Quelle différence distingue le projet naturaliste du réalisme au sens large ?",
-          "answer": "L’accent théorique sur les déterminismes et le modèle expérimental",
+          "answer": "L’accent théorique sur les facteurs qui influencent les comportements et le modèle expérimental",
           "distractors": [
             "L’abandon de toute description sociale",
             "L’obligation de raconter des faits réellement survenus",
@@ -3794,7 +3794,7 @@
         {
           "id": "les-cahiers-de-douai-2",
           "prompt": "Dans Ma Bohème, que suggère « Mon auberge était à la Grande-Ourse » ?",
-          "answer": "Le dénuement devient une occasion de liberté poétique",
+          "answer": "Le manque de ressources devient une occasion de liberté poétique",
           "distractors": [
             "Le voyageur aspire principalement au confort bourgeois",
             "Le ciel représente une menace contre le voyageur",
@@ -3822,7 +3822,7 @@
             "Pour exprimer une admiration pour leur respectabilité",
             "Pour présenter une scène provinciale sans jugement"
           ],
-          "explanation": "Les portraits dépréciatifs nourrissent la satire sociale."
+          "explanation": "Les portraits dévalorisants nourrissent la satire sociale."
         },
         {
           "id": "les-cahiers-de-douai-5",
@@ -3866,7 +3866,7 @@
             "Les sonnets ; les autres formes sans examen de leur sens",
             "Les paysages ; les personnages sans lien avec la révolte"
           ],
-          "explanation": "Il faut articuler les cibles de la contestation et les moyens poétiques de l’exprimer."
+          "explanation": "Il faut relier les cibles de la contestation et les moyens poétiques de l’exprimer."
         }
       ]
     },
@@ -3928,15 +3928,15 @@
           "answer": "L’appropriation de la tradition pétrarquiste et l’affirmation d’une voix lyrique",
           "distractors": [
             "L’application des règles de la tragédie classique",
-            "La recherche naturaliste des déterminismes",
+            "La recherche naturaliste des facteurs qui influencent les comportements",
             "Le rejet de toute tradition poétique européenne"
           ],
-          "explanation": "La poétesse réinvestit les conventions amoureuses de la Renaissance."
+          "explanation": "La poétesse réutilise les conventions amoureuses de la Renaissance."
         },
         {
           "id": "louise-labe-4",
           "prompt": "Pourquoi étudier le passage des quatrains aux tercets ?",
-          "answer": "Pour repérer une inflexion éventuelle de la réflexion amoureuse",
+          "answer": "Pour repérer une changement possible de la réflexion amoureuse",
           "distractors": [
             "Pour supposer que le sens change toujours exactement au neuvième vers",
             "Pour isoler les rimes sans examiner leur effet",
@@ -3973,7 +3973,7 @@
           "distractors": [
             "La disparition de toute forme héritée",
             "Le remplacement du lyrisme par un récit réaliste",
-            "L’effacement systématique du sujet amoureux"
+            "L’disparition systématique du sujet amoureux"
           ],
           "explanation": "L’appropriation des conventions permet de déplacer la position du sujet désirant."
         },
@@ -3986,7 +3986,7 @@
             "Résumer la biographie de l’autrice",
             "Attribuer chaque image à un événement vécu certain"
           ],
-          "explanation": "L’analyse articule forme et sens sans réduire le texte à une confession documentaire."
+          "explanation": "L’analyse relie forme et sens sans réduire le texte à une confession documentaire."
         }
       ]
     },
@@ -4051,7 +4051,7 @@
             "Elle maîtrise les sous-entendus mieux que Perdican",
             "Elle demeure extérieure aux conséquences du conflit"
           ],
-          "explanation": "Son engagement affectif rend particulièrement douloureuse l’instrumentalisation de sa confiance."
+          "explanation": "Son engagement affectif rend particulièrement douloureuse l’utilisation à des fins personnelles de sa confiance."
         },
         {
           "id": "on-ne-badine-pas-avec-l-amour-4",
@@ -4160,7 +4160,7 @@
             "Les personnages ignorent la signification du mot bien",
             "La phrase contient une accusation juridiquement formulée"
           ],
-          "explanation": "Le conflit naît de la valeur relationnelle que H.2 attribue à la manière de prononcer la formule."
+          "explanation": "Le conflit naît de la sens dans la relation entre les personnages que H.2 attribue à la manière de prononcer la formule."
         },
         {
           "id": "pour-un-oui-pour-un-non-3",
@@ -4187,7 +4187,7 @@
         {
           "id": "pour-un-oui-pour-un-non-5",
           "prompt": "Que montre le décalage entre intention et réception d’une parole ?",
-          "answer": "Le sens relationnel ne dépend pas seulement de l’intention déclarée",
+          "answer": "Le sens relationnel ne dépend pas seulement de l’intention exprimée",
           "distractors": [
             "Le destinataire interprète toujours correctement les mots",
             "L’intention du locuteur est nécessairement malveillante",
@@ -4289,7 +4289,7 @@
             "Il raconte exclusivement l’histoire des mineurs",
             "Il abandonne tout lien avec la société du Second Empire"
           ],
-          "explanation": "Le cycle associe trajectoires individuelles et observation des milieux."
+          "explanation": "Le cycle associe parcours des personnages et observation des milieux."
         },
         {
           "id": "pot-bouille-4",
@@ -4419,7 +4419,7 @@
             "Démontrer que le milieu ne joue aucun rôle",
             "Raconter une expérience de laboratoire réellement menée"
           ],
-          "explanation": "La préface insiste sur les déterminations corporelles et les réactions des personnages."
+          "explanation": "La préface insiste sur les influences du corps et les réactions des personnages."
         },
         {
           "id": "therese-raquin-5",
@@ -4463,7 +4463,7 @@
             "Mme Raquin retrouve sa mobilité et les pardonne",
             "Le crime assure leur émancipation sociale"
           ],
-          "explanation": "Le suicide des deux amants clôt une trajectoire où le désir de liberté se retourne contre eux."
+          "explanation": "Le suicide des deux amants clôt une parcours où le désir de liberté se retourne contre eux."
         }
       ]
     },
@@ -4531,7 +4531,7 @@
           "distractors": [
             "Imposer une croyance sans justification",
             "Remplacer l’observation par une intrigue sentimentale",
-            "Établir définitivement toutes les connaissances astronomiques modernes"
+            "Établir une fois pour toutes les les connaissances astronomiques modernes"
           ],
           "explanation": "Les conversations invitent à modifier son regard sur le monde et à exercer son jugement."
         },
@@ -4555,12 +4555,12 @@
             "Réserver la philosophie aux savants professionnels",
             "Transformer les connaissances en plaisanteries sans contenu"
           ],
-          "explanation": "Fontenelle adapte la présentation du savoir à un public mondain sans renoncer à instruire."
+          "explanation": "Fontenelle adapte la présentation du savoir à un public cultivé mais non spécialiste sans renoncer à instruire."
         },
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-6",
           "prompt": "Pourquoi éviter aussi une philosophie « trop badine pour les savants » ?",
-          "answer": "Préserver le sérieux du propos malgré l’agrément de la conversation",
+          "answer": "Préserver le sérieux du propos malgré l’plaisir de la conversation",
           "distractors": [
             "Éliminer toute forme d’humour du dialogue",
             "Réserver les explications scientifiques à la Marquise",
@@ -4582,7 +4582,7 @@
         {
           "id": "entretiens-sur-la-pluralite-des-mondes-8",
           "prompt": "Quel plan convient à un sujet sur plaire et instruire chez Fontenelle ?",
-          "answer": "Les procédés d’agrément ; leur contribution à la transmission et à l’exercice du jugement",
+          "answer": "Les procédés d’plaisir ; leur contribution à la transmission et à l’exercice du jugement",
           "distractors": [
             "La biographie de Fontenelle ; les titres des six soirées",
             "Les plaisanteries ; les connaissances sans examiner leurs rapports",
@@ -4930,7 +4930,7 @@
         {
           "id": "la-contraction-de-texte-7",
           "prompt": "Un texte illustre un argument par trois exemples similaires. Quelle stratégie ?",
-          "answer": "Condenser les illustrations en conservant l’idée qu’elles soutiennent",
+          "answer": "résumer les illustrations en conservant l’idée qu’elles soutiennent",
           "distractors": [
             "Supprimer l’argument et conserver les trois exemples",
             "Remplacer les exemples par un souvenir personnel",
@@ -5737,7 +5737,7 @@
         {
           "id": "la-tonalite-satirique-4",
           "prompt": "Dans À la musique, « Tous les bourgeois poussifs qu’étranglent les chaleurs » : quel effet ?",
-          "answer": "Caricature dépréciative de la bourgeoisie",
+          "answer": "Caricature dévalorisante de la bourgeoisie",
           "distractors": [
             "Compassion devant leur fragilité",
             "Célébration de la convivialité",
@@ -5955,7 +5955,7 @@
         {
           "id": "les-paroles-rapportees-2",
           "prompt": "Il annonça qu’il partirait le lendemain. Quelle analyse ?",
-          "answer": "Discours indirect avec transposition des repères",
+          "answer": "Discours indirect avec adaptation des repères",
           "distractors": [
             "Discours direct sans guillemets",
             "Discours indirect libre sans subordination",
@@ -6013,7 +6013,7 @@
           "answer": "Rendre perceptibles les voix et les réactions des personnages",
           "distractors": [
             "Garantir la vérité de toutes leurs affirmations",
-            "Supprimer la médiation du récit entier",
+            "Supprimer la intervention du narrateur entier",
             "Résumer systématiquement les paroles"
           ],
           "explanation": "Les répliques donnent une impression d’immédiateté, sans garantir la sincérité des locuteurs."
@@ -6027,7 +6027,7 @@
             "La citation encadrée de guillemets",
             "Le résumé neutre d’un acte de parole"
           ],
-          "explanation": "La voix du personnage peut affleurer dans celle du narrateur sans marque introductrice explicite. Exemple construit."
+          "explanation": "La voix du personnage peut apparaître dans celle du narrateur sans marque introductrice explicite. Exemple construit."
         }
       ]
     },
@@ -6092,7 +6092,7 @@
             "Identifier un changement obligatoire de narrateur",
             "Établir que le second portrait est objectif"
           ],
-          "explanation": "La comparaison permet de relier les transformations physiques ou morales à la trajectoire narrative."
+          "explanation": "La comparaison permet de relier les transformations physiques ou morales à la évolution dans le récit."
         },
         {
           "id": "les-personnages-du-recit-4",
@@ -6147,7 +6147,7 @@
             "Assimiler ses opinions à celles de Zola",
             "Résumer uniquement son arrivée à Paris"
           ],
-          "explanation": "L’analyse articule caractérisation, évolution, relations et fonction dans le projet romanesque."
+          "explanation": "L’analyse relie caractérisation, évolution, relations et fonction dans le projet romanesque."
         }
       ]
     },
@@ -6188,7 +6188,7 @@
           "distractors": [
             "La confidence intime comme unique finalité",
             "La rupture systématique avec toute forme régulière",
-            "L’étude des déterminismes sociaux"
+            "L’étude des facteurs qui influencent les comportements sociaux"
           ],
           "explanation": "Les parnassiens valorisent notamment la maîtrise du vers et la précision des images."
         },
@@ -6206,24 +6206,24 @@
         {
           "id": "le-parnasse-3",
           "prompt": "Que signifie l’idéal de l’art pour l’art ?",
-          "answer": "La beauté artistique n’est pas subordonnée à une utilité immédiate",
+          "answer": "La beauté artistique n’est pas soumise à un objectif pratique immédiat",
           "distractors": [
             "L’œuvre doit nécessairement transmettre une morale explicite",
             "Le poète doit ignorer tout travail de composition",
             "L’art doit reproduire exactement la réalité sociale"
           ],
-          "explanation": "Cette formule valorise l’autonomie esthétique ; elle ne signifie pas que les œuvres sont dépourvues de sens."
+          "explanation": "Cette formule valorise l’liberté de créer pour la beauté de l’œuvre ; elle ne signifie pas que les œuvres sont dépourvues de sens."
         },
         {
           "id": "le-parnasse-4",
           "prompt": "Quel rapport le Parnasse entretient-il avec le lyrisme romantique ?",
-          "answer": "Il prend ses distances avec l’effusion personnelle",
+          "answer": "Il prend ses distances avec l’expression intense des sentiments personnels",
           "distractors": [
             "Il interdit absolument toute émotion",
             "Il reprend sans réserve tous les principes romantiques",
             "Il abandonne la poésie au profit du théâtre"
           ],
-          "explanation": "La recherche d’impersonnalité et de maîtrise formelle constitue une réaction à certaines tendances romantiques."
+          "explanation": "La recherche d’effacement de l’expression personnelle et de maîtrise formelle constitue une réaction à certaines tendances romantiques."
         },
         {
           "id": "le-parnasse-5",
@@ -6306,7 +6306,7 @@
           "prompt": "Quel principe caractérise l’esthétique symboliste ?",
           "answer": "Suggérer des réalités au-delà de leur désignation directe",
           "distractors": [
-            "Décrire exhaustivement les conditions matérielles",
+            "Décrire dans tous les détails les conditions matérielles",
             "Imposer une morale explicite à chaque poème",
             "Reproduire les règles du théâtre classique"
           ],
@@ -6381,7 +6381,7 @@
         {
           "id": "le-symbolisme-8",
           "prompt": "Comment analyser une image symbolique dans un poème ?",
-          "answer": "Relier ses résonances aux autres images et aux sonorités",
+          "answer": "Relier ses significations possibles aux autres images et aux sonorités",
           "distractors": [
             "Lui attribuer immédiatement un sens universel",
             "La traduire par un seul mot sans justification",
@@ -6463,7 +6463,7 @@
             "Résoudre automatiquement les malentendus",
             "Éliminer toute possibilité de comique"
           ],
-          "explanation": "Les répétitions peuvent associer comique, inquiétude et impression de stagnation."
+          "explanation": "Les répétitions peuvent associer comique, inquiétude et impression de absence de progression."
         },
         {
           "id": "le-theatre-de-l-absurde-5",
@@ -6474,7 +6474,7 @@
             "Elle interdit toute réflexion sur l’existence",
             "Elle supprime tout enjeu dramatique"
           ],
-          "explanation": "La stagnation peut devenir un principe dramaturgique porteur de sens."
+          "explanation": "La absence de progression peut devenir un principe de construction de la pièce porteur de sens."
         },
         {
           "id": "le-theatre-de-l-absurde-6",
@@ -6501,7 +6501,7 @@
         {
           "id": "le-theatre-de-l-absurde-8",
           "prompt": "Pourquoi ne pas assimiler automatiquement Pour un oui pour un non au théâtre de l’absurde ?",
-          "answer": "Sarraute explore spécifiquement les sous-entendus et les tensions microscopiques de la parole",
+          "answer": "Sarraute explore spécifiquement les sous-entendus et les tensions très discrètes de la parole",
           "distractors": [
             "Toute pièce fondée sur un malentendu appartient à l’absurde",
             "Sarraute respecte nécessairement toutes les règles classiques",
