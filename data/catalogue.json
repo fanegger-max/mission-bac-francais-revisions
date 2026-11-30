@@ -6490,11 +6490,11 @@
         {
           "id": "le-theatre-de-l-absurde-7",
           "prompt": "Quel contexte historique situe l’essor de ce théâtre ?",
-          "answer": "Le milieu du XXe siècle, notamment les années 1950",
+          "answer": "Le milieu du XXe siècle",
           "distractors": [
             "La Renaissance du XVIe siècle",
             "Le classicisme du XVIIe siècle",
-            "Le naturalisme des années 1870"
+            "La fin du XIXe siècle"
           ],
           "explanation": "Beckett et Ionesco renouvellent la scène dans le contexte de l’après-guerre."
         },
