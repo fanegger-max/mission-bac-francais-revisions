@@ -2714,11 +2714,12 @@
       "group": "Écrit",
       "status": "ready",
       "levels": [
+        "Seconde",
         "Première générale"
       ],
-      "objective": "Analyser le sujet et défendre une réponse nuancée à partir de l’œuvre.",
-      "summary": "La dissertation répond précisément à un sujet portant sur une œuvre et son parcours. Analyser les mots clés, dégager les enjeux, construire un plan argumenté et mobiliser des exemples précis expliqués.",
-      "example": "Pour un sujet sur l’émancipation chez Rimbaud, distinguer liberté vécue, révolte et renouvellement poétique.",
+      "objective": "Analyser un sujet littéraire et construire une réponse argumentée, organisée et nuancée.",
+      "summary": "La dissertation répond précisément à une question littéraire par un raisonnement organisé. Il faut analyser les mots clés, dégager les enjeux, construire un plan argumenté et mobiliser des exemples précis expliqués. En Première générale, la réflexion porte sur l’œuvre au programme et son parcours associé.",
+      "example": "Pour « Le roman doit-il nécessairement représenter la réalité ? », examiner ce que le roman emprunte au réel, puis ce que la fiction permet d’inventer.",
       "tasks": [
         {
           "id": "cours",
@@ -2745,7 +2746,8 @@
             "Le titre et le nombre de poèmes",
             "Les formes poétiques sans lien avec la question de l’âge"
           ],
-          "explanation": "Il faut chercher comment la jeunesse de Rimbaud apparaît dans ses poèmes, mais aussi se demander si elle suffit à les expliquer."
+          "explanation": "Il faut chercher comment la jeunesse de Rimbaud apparaît dans ses poèmes, mais aussi se demander si elle suffit à les expliquer.",
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "la-dissertation-2",
@@ -2761,7 +2763,8 @@
             "reference": "Arthur Rimbaud, « À la Musique », v. 3–4, Poésies complètes, Vanier, 1895, p. 66–68.",
             "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/%C3%80_la_musique",
             "verified": true
-          }
+          },
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "la-dissertation-3",
@@ -2772,7 +2775,8 @@
             "Étudier comment le dialogue rend le savoir agréable",
             "Examiner les limites du plaisir dans la transmission du savoir"
           ],
-          "explanation": "Le sujet invite à examiner le lien entre les deux objectifs, pas seulement à les présenter séparément."
+          "explanation": "Le sujet invite à examiner le lien entre les deux objectifs, pas seulement à les présenter séparément.",
+          "requiresModule": "entretiens-sur-la-pluralite-des-mondes"
         },
         {
           "id": "la-dissertation-4",
@@ -2783,7 +2787,8 @@
             "Les formes traditionnelles ; leur classement selon le nombre de vers",
             "Les sentiments amoureux ; les souvenirs personnels du jeune poète"
           ],
-          "explanation": "Le plan doit montrer comment la liberté recherchée par Rimbaud se traduit aussi dans son écriture."
+          "explanation": "Le plan doit montrer comment la liberté recherchée par Rimbaud se traduit aussi dans son écriture.",
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "la-dissertation-5",
@@ -2794,7 +2799,8 @@
             "Étudier le nombre de syllabes du vers sans le relier à la liberté créatrice.",
             "Présenter les fugues du poète sans expliquer le rôle de cette image."
           ],
-          "explanation": "L’exemple doit être précis, expliqué et relié à l’argument."
+          "explanation": "L’exemple doit être précis, expliqué et relié à l’argument.",
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "la-dissertation-6",
@@ -2805,7 +2811,8 @@
             "Il permet de privilégier les autres œuvres au détriment de la pièce.",
             "Il impose de traiter séparément le cœur et la parole."
           ],
-          "explanation": "Le parcours oriente la réflexion ; l’œuvre au programme reste centrale."
+          "explanation": "Le parcours oriente la réflexion ; l’œuvre au programme reste centrale.",
+          "requiresModule": "on-ne-badine-pas-avec-l-amour"
         },
         {
           "id": "la-dissertation-7",
@@ -2816,7 +2823,8 @@
             "Les déclarations sincères ; les déclarations qui résolvent tous les conflits.",
             "Les dialogues comiques ; les dialogues tragiques, sans examiner la compréhension."
           ],
-          "explanation": "Il faut examiner les différents rôles de la parole pour répondre à la question de manière nuancée."
+          "explanation": "Il faut examiner les différents rôles de la parole pour répondre à la question de manière nuancée.",
+          "requiresModule": "on-ne-badine-pas-avec-l-amour"
         },
         {
           "id": "la-dissertation-8",
@@ -2827,7 +2835,173 @@
             "Introduire une nouvelle opposition entre plaisir et savoir",
             "Rappeler les exemples sans répondre au sujet"
           ],
-          "explanation": "La conclusion rassemble les résultats de ton raisonnement et répond clairement au sujet."
+          "explanation": "La conclusion rassemble les résultats de ton raisonnement et répond clairement au sujet.",
+          "requiresModule": "entretiens-sur-la-pluralite-des-mondes"
+        },
+        {
+          "id": "la-dissertation-methode-1",
+          "prompt": "Quelle est la première étape face à un sujet de dissertation ?",
+          "answer": "Analyser les mots clés et les relations entre eux",
+          "distractors": [
+            "Chercher immédiatement trois citations",
+            "Choisir un plan appris à l’avance",
+            "Rédiger une introduction générale"
+          ],
+          "explanation": "Il faut comprendre précisément la question avant de chercher des arguments ou de choisir un plan."
+        },
+        {
+          "id": "la-dissertation-methode-2",
+          "prompt": "Dans « Le théâtre sert-il uniquement à divertir ? », quel mot invite à nuancer la réponse ?",
+          "answer": "Uniquement",
+          "distractors": [
+            "Théâtre",
+            "Sert",
+            "Divertir"
+          ],
+          "explanation": "Uniquement invite à examiner si le divertissement est la seule fonction du théâtre ou s’il en existe d’autres."
+        },
+        {
+          "id": "la-dissertation-methode-3",
+          "prompt": "Quel type de réflexion appelle généralement un sujet formulé avec « En quoi » ?",
+          "answer": "Expliquer les aspects et les raisons qui permettent de répondre au sujet",
+          "distractors": [
+            "Opposer systématiquement une thèse et son contraire",
+            "Raconter les événements de l’œuvre dans l’ordre",
+            "Définir chaque mot sans construire de réponse"
+          ],
+          "explanation": "Une question en quoi invite à développer une réponse explicative organisée en axes. Le plan dépend toujours du sujet précis."
+        },
+        {
+          "id": "la-dissertation-methode-4",
+          "prompt": "Quel plan convient le mieux à « Le roman doit-il nécessairement représenter la réalité ? » ?",
+          "answer": "Examiner son rapport au réel, puis montrer les possibilités offertes par la fiction",
+          "distractors": [
+            "Classer les romans selon leur date de publication",
+            "Décrire les personnages puis les lieux des romans",
+            "Présenter uniquement les techniques de description"
+          ],
+          "explanation": "La question invite à discuter une nécessité. Le plan examine la représentation du réel puis nuance cette exigence."
+        },
+        {
+          "id": "la-dissertation-methode-5",
+          "prompt": "Que faut-il faire pour reformuler un sujet ?",
+          "answer": "Exprimer la même question avec ses propres mots sans en modifier le sens",
+          "distractors": [
+            "Remplacer la question par un thème plus large",
+            "Supprimer les mots qui rendent le sujet difficile",
+            "Transformer la question en affirmation définitive"
+          ],
+          "explanation": "La reformulation vérifie la compréhension du sujet et conserve ses limites."
+        },
+        {
+          "id": "la-dissertation-methode-6",
+          "prompt": "À quoi sert la problématique ?",
+          "answer": "À formuler la question centrale à laquelle le raisonnement répondra",
+          "distractors": [
+            "À annoncer tous les exemples du développement",
+            "À présenter la biographie de l’auteur",
+            "À donner immédiatement une réponse sans discussion"
+          ],
+          "explanation": "La problématique guide le raisonnement et fait apparaître l’enjeu du sujet."
+        },
+        {
+          "id": "la-dissertation-methode-7",
+          "prompt": "Qu’est-ce qu’un argument dans une dissertation ?",
+          "answer": "Une idée qui contribue à justifier la réponse au sujet",
+          "distractors": [
+            "Une citation sans explication",
+            "Un résumé détaillé de l’intrigue",
+            "Une annonce de la partie suivante"
+          ],
+          "explanation": "Un argument défend une idée pertinente ; un exemple précis permet de l’illustrer et de la justifier."
+        },
+        {
+          "id": "la-dissertation-methode-8",
+          "prompt": "Comment utiliser un exemple littéraire dans un paragraphe ?",
+          "answer": "Le présenter précisément et expliquer son lien avec l’argument",
+          "distractors": [
+            "Le citer puis passer immédiatement à un autre exemple",
+            "Raconter toute l’intrigue pour situer le passage",
+            "Le choisir uniquement parce qu’il est facile à mémoriser"
+          ],
+          "explanation": "L’analyse de l’exemple montre pourquoi il soutient l’argument et répond au sujet."
+        },
+        {
+          "id": "la-dissertation-methode-9",
+          "prompt": "Quel critère permet de vérifier qu’une partie du plan est pertinente ?",
+          "answer": "Elle apporte une réponse identifiable à la question posée",
+          "distractors": [
+            "Elle contient autant de citations que les autres parties",
+            "Elle reprend exactement le titre d’un cours",
+            "Elle présente un maximum de connaissances sur l’auteur"
+          ],
+          "explanation": "Chaque partie doit contribuer à la réponse globale et non simplement réciter des connaissances."
+        },
+        {
+          "id": "la-dissertation-methode-10",
+          "prompt": "Que doit contenir l’introduction d’une dissertation ?",
+          "answer": "La présentation du sujet, sa problématisation et l’annonce du plan",
+          "distractors": [
+            "Le développement complet du premier argument",
+            "Une liste de citations et leur analyse",
+            "La réponse finale suivie d’une ouverture"
+          ],
+          "explanation": "L’introduction situe le sujet, en dégage les enjeux, formule la problématique et annonce le raisonnement."
+        },
+        {
+          "id": "la-dissertation-methode-11",
+          "prompt": "Quel est le rôle d’une transition entre deux grandes parties ?",
+          "answer": "Faire le bilan de la partie et justifier le passage à la suivante",
+          "distractors": [
+            "Répéter intégralement les arguments précédents",
+            "Introduire un exemple sans rapport avec le plan",
+            "Annoncer la conclusion générale dès la première partie"
+          ],
+          "explanation": "La transition rend visible la progression logique du raisonnement."
+        },
+        {
+          "id": "la-dissertation-methode-12",
+          "prompt": "Que doit faire la conclusion ?",
+          "answer": "Faire le bilan du raisonnement et répondre clairement au sujet",
+          "distractors": [
+            "Ajouter un nouvel argument essentiel",
+            "Reprendre mot pour mot l’introduction",
+            "Résumer toutes les œuvres citées"
+          ],
+          "explanation": "La conclusion répond à la problématique à partir des résultats du développement ; une ouverture pertinente peut éventuellement la prolonger."
+        },
+        {
+          "id": "la-dissertation-methode-13",
+          "prompt": "Dans « Pourquoi lit-on des récits de fiction ? », quel plan est le plus adapté ?",
+          "answer": "Explorer plusieurs raisons complémentaires de lire des récits",
+          "distractors": [
+            "Opposer obligatoirement oui et non",
+            "Classer les récits par longueur",
+            "Présenter seulement la définition de la fiction"
+          ],
+          "explanation": "La question pourquoi appelle une explication organisée en raisons complémentaires, et non une opposition artificielle."
+        },
+        {
+          "id": "la-dissertation-methode-14",
+          "prompt": "Un sujet demande si la poésie est avant tout l’expression des sentiments. Quel risque faut-il éviter ?",
+          "answer": "Traiter toutes les caractéristiques de la poésie sans discuter la place des sentiments",
+          "distractors": [
+            "Définir ce que signifie avant tout",
+            "Examiner d’autres fonctions de la poésie",
+            "S’appuyer sur des exemples de poèmes"
+          ],
+          "explanation": "Avant tout invite à examiner la place principale des sentiments et à envisager d’autres fonctions."
+        },
+        {
+          "id": "la-dissertation-methode-15",
+          "prompt": "Un plan de dissertation doit-il toujours comporter trois parties ?",
+          "answer": "Non, le nombre de parties dépend du raisonnement nécessaire pour répondre au sujet",
+          "distractors": [
+            "Oui, même si la troisième partie répète les précédentes",
+            "Non, une seule idée suffit toujours",
+            "Oui, chaque partie doit correspondre à une œuvre différente"
+          ],
+          "explanation": "Deux ou trois parties cohérentes peuvent convenir selon le sujet ; la progression du raisonnement prime sur un nombre imposé."
         }
       ]
     },
