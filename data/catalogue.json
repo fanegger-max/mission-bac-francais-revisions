@@ -2485,8 +2485,8 @@
           "prompt": "Un élève écrit : « Le soldat est dans l’herbe, puis on apprend qu’il est mort. » Que manque-t-il à son analyse ?",
           "answer": "Il résume les événements sans analyser leur mise en scène.",
           "distractors": [
-            "Il analyse la chute sans avoir résumé l’ensemble du recueil.",
-            "Il interprète les procédés sans avoir présenté la biographie.",
+            "Il analyse la chute sans résumer le recueil.",
+            "Il interprète les procédés sans présenter l’auteur.",
             "Il explique trop précisément le contraste entre vie et mort."
           ],
           "explanation": "Il s’agit de paraphrase : il faut expliquer comment les indices du sommeil prennent un autre sens à la fin du poème."
@@ -2529,8 +2529,8 @@
           "prompt": "Un élève relève cinq métaphores sans expliquer leurs effets. Comment améliorer son travail ?",
           "answer": "Choisir les métaphores utiles et expliquer leur effet",
           "distractors": [
-            "Classer les métaphores selon leur longueur dans le texte",
-            "Expliquer le sens littéral des citations sans les interpréter",
+            "Classer les métaphores par longueur",
+            "Expliquer le sens littéral des citations",
             "Attribuer aux métaphores un effet commun sans vérifier le contexte"
           ],
           "explanation": "Une analyse associe une citation précise, un procédé et une explication de son effet."
@@ -2571,8 +2571,8 @@
           "prompt": "Sujet : « La jeunesse de Rimbaud est-elle perceptible dans les Cahiers de Douai ? » Quels éléments analyser en priorité ?",
           "answer": "Les mots jeunesse et perceptible, et leur relation",
           "distractors": [
-            "Les dates de naissance et de rédaction comme seules pistes",
-            "Le titre du recueil et le nombre de poèmes uniquement",
+            "Les dates de naissance et de rédaction",
+            "Le titre et le nombre de poèmes",
             "Les formes poétiques sans lien avec la question de l’âge"
           ],
           "explanation": "Il faut chercher comment la jeunesse de Rimbaud apparaît dans ses poèmes, mais aussi se demander si elle suffit à les expliquer."
@@ -2582,8 +2582,8 @@
           "prompt": "Un sujet porte sur la révolte dans les Cahiers de Douai. Quel exemple permet de traiter directement le sujet ?",
           "answer": "À la musique, pour la caricature des bourgeois",
           "distractors": [
-            "Le Dormeur du val, pour la seule régularité des rimes",
-            "Ma Bohème, pour le nombre de strophes du sonnet",
+            "Le Dormeur du val, pour ses rimes",
+            "Ma Bohème, pour ses strophes",
             "Sensation, pour la seule description des saisons"
           ],
           "explanation": "Dans À la musique, Rimbaud se moque des bourgeois. Il faut expliquer comment cette caricature exprime sa révolte."
@@ -2648,9 +2648,9 @@
           "prompt": "Comment conclure une dissertation sur le rapport entre plaisir et savoir chez Fontenelle ?",
           "answer": "Répondre au sujet en faisant le bilan du raisonnement",
           "distractors": [
-            "Résumer les six entretiens dans leur ordre chronologique",
-            "Présenter une nouvelle opposition entre plaisir et savoir",
-            "Rappeler les exemples sans expliquer la réponse au sujet"
+            "Résumer les six entretiens",
+            "Introduire une nouvelle opposition entre plaisir et savoir",
+            "Rappeler les exemples sans répondre au sujet"
           ],
           "explanation": "La conclusion rassemble les résultats de ton raisonnement et répond clairement au sujet."
         }
@@ -2703,9 +2703,9 @@
           "prompt": "Dans une explication linéaire du Dormeur du val, quel ordre suivre ?",
           "answer": "Suivre le texte du paysage initial à la révélation finale",
           "distractors": [
-            "Étudier les figures de style puis les effets de versification",
+            "Étudier les figures puis la versification",
             "Commencer par la chute puis classer les indices par catégorie",
-            "Regrouper les descriptions de la nature avant celles du soldat"
+            "Regrouper les descriptions de la nature et du soldat"
           ],
           "explanation": "Suis l’ordre du texte en choisissant les mots et procédés qui permettent de comprendre son sens."
         },
@@ -2758,8 +2758,8 @@
           "prompt": "La conclusion n’a pas été rédigée au brouillon. Que faire à l’oral ?",
           "answer": "Reprendre le projet de lecture et improviser un bilan",
           "distractors": [
-            "Répéter la dernière analyse sans répondre au projet de lecture",
-            "Reprendre l’introduction entière pour remplacer la conclusion",
+            "Répéter la dernière analyse",
+            "Reprendre toute l’introduction",
             "Ajouter une interprétation nouvelle qui n’a pas été préparée"
           ],
           "explanation": "Il faut conclure même sans texte préparé : répondre avec ses mots au projet de lecture."
@@ -2868,9 +2868,9 @@
           "prompt": "Comment faire entendre la colère d’un personnage sans surjouer ?",
           "answer": "Adapter l’intonation aux indices de colère dans le texte",
           "distractors": [
-            "Augmenter le volume de toutes les répliques du personnage",
+            "Augmenter le volume de toutes les répliques",
             "Conserver une intonation neutre malgré les marques d’émotion",
-            "Accélérer systématiquement toutes les paroles du personnage"
+            "Accélérer toutes les paroles du personnage"
           ],
           "explanation": "Fais entendre la colère grâce aux indices du texte, sans exagérer ton jeu."
         },
@@ -2879,8 +2879,8 @@
           "prompt": "Tu trébuches sur un mot pendant la lecture. Quelle réaction ?",
           "answer": "Corriger rapidement le mot et poursuivre la lecture",
           "distractors": [
-            "Reprendre toute la phrase même si le sens reste clair",
-            "Interrompre la lecture pour commenter la difficulté rencontrée",
+            "Reprendre toute la phrase",
+            "Commenter la difficulté rencontrée",
             "Remplacer le mot difficile par un synonyme de même sens"
           ],
           "explanation": "Une correction discrète préserve la fidélité et la continuité de la lecture."
@@ -3000,8 +3000,8 @@
           "prompt": "Tu ne te souviens plus exactement d’une citation. Que faire ?",
           "answer": "Évoquer précisément le passage sans le citer mot à mot",
           "distractors": [
-            "Reconstituer la citation approximative et la mettre entre guillemets",
-            "Remplacer la citation oubliée par une citation sans rapport direct",
+            "Inventer une citation approximative",
+            "Choisir une citation sans rapport direct",
             "Éviter de mentionner le passage même si l’on connaît son contenu"
           ],
           "explanation": "Une référence précise et honnête est préférable à une citation inexacte."
@@ -3011,8 +3011,8 @@
           "prompt": "L’examinateur te pose une nouvelle question sur un personnage. Comment répondre ?",
           "answer": "Répondre à la question et justifier son avis par un passage",
           "distractors": [
-            "Reprendre la présentation initiale avant d’aborder la question",
-            "Présenter les traits du personnage sans tenir compte de la relance",
+            "Reprendre la présentation initiale",
+            "Décrire le personnage sans tenir compte de la relance",
             "Choisir la réponse qui semble correspondre à l’avis de l’examinateur"
           ],
           "explanation": "L’entretien est un échange : réponds à la question posée et explique ton avis à partir de passages précis."
@@ -3088,8 +3088,8 @@
           "prompt": "Quel effet l’imprimerie a-t-elle sur l’humanisme ?",
           "answer": "Elle facilite la diffusion des textes et des idées",
           "distractors": [
-            "Elle réserve les textes anciens aux lecteurs spécialistes",
-            "Elle rend les traductions des textes anciens inutiles",
+            "Elle réserve les textes aux spécialistes",
+            "Elle rend les traductions inutiles",
             "Elle uniformise les interprétations des textes antiques"
           ],
           "explanation": "L’imprimerie permet de produire davantage de livres et de diffuser les idées auprès d’un public plus large."
@@ -3111,8 +3111,8 @@
           "answer": "Une interrogation sur les limites du savoir",
           "distractors": [
             "Une affirmation de la supériorité du savoir antique",
-            "Une volonté de remplacer le doute par une doctrine",
-            "Une confiance dans les seules connaissances livresques"
+            "Un rejet du doute",
+            "Une confiance dans le seul savoir livresque"
           ],
           "explanation": "Montaigne invite à s’interroger sur ce que l’on sait plutôt qu’à croire que l’on détient la vérité."
         },
@@ -3121,9 +3121,9 @@
           "prompt": "Quel rôle le rire joue-t-il dans Gargantua ?",
           "answer": "Critiquer les abus tout en invitant à réfléchir",
           "distractors": [
-            "Divertir en évitant les questions liées à l’éducation",
+            "Divertir sans aborder l’éducation",
             "Défendre les traditions scolaires en ridiculisant leurs critiques",
-            "Présenter Gargantua comme un modèle toujours irréprochable"
+            "Présenter Gargantua comme un modèle irréprochable"
           ],
           "explanation": "Rabelais fait rire pour critiquer notamment certaines pratiques éducatives et inviter le lecteur à réfléchir."
         },
@@ -3132,8 +3132,8 @@
           "prompt": "Quel rapprochement entre humanisme et Lumières est pertinent ?",
           "answer": "Ils encouragent l’esprit critique à des époques différentes",
           "distractors": [
-            "Ils défendent les mêmes institutions à deux époques différentes",
-            "Ils se consacrent principalement à l’imitation des auteurs antiques",
+            "Ils défendent les mêmes institutions",
+            "Ils privilégient l’imitation des auteurs antiques",
             "Ils font de l’étude scientifique de l’hérédité leur objectif commun"
           ],
           "explanation": "L’humanisme se développe à la Renaissance et les Lumières au XVIIIe siècle. Ils partagent le goût de la réflexion personnelle."
@@ -3187,8 +3187,8 @@
           "prompt": "Pourquoi Racine reprend-il un sujet antique dans Phèdre ?",
           "answer": "Adapter un modèle antique pour étudier les passions",
           "distractors": [
-            "Reconstituer les événements historiques de la Grèce antique",
-            "Reprendre le modèle antique sans modifier sa composition",
+            "Reconstituer l’histoire grecque",
+            "Reprendre le modèle antique sans le modifier",
             "Utiliser le mythe pour décrire les conditions de vie grecques"
           ],
           "explanation": "Racine s’inspire des auteurs antiques, mais adapte leur sujet à sa propre tragédie."
@@ -3198,8 +3198,8 @@
           "prompt": "Quel rapport les classiques entretiennent-ils avec les Anciens ?",
           "answer": "Ils s’inspirent de modèles antiques qu’ils adaptent",
           "distractors": [
-            "Ils cherchent à reproduire exactement les textes antiques",
-            "Ils privilégient les modèles médiévaux plutôt que les antiques",
+            "Ils copient exactement les textes antiques",
+            "Ils privilégient les modèles médiévaux",
             "Ils rejettent les modèles antiques au nom de la liberté créatrice"
           ],
           "explanation": "Les classiques prennent les auteurs de l’Antiquité pour modèles sans forcément les copier."
@@ -3209,9 +3209,9 @@
           "prompt": "Quel conflit vécu par Phèdre illustre l’intérêt des classiques pour les passions ?",
           "answer": "Le conflit entre désir, devoir et interdits",
           "distractors": [
-            "Le conflit entre ambitions sociales et manque d’argent",
+            "Le conflit entre ambitions et pauvreté",
             "Le conflit entre idéal artistique et recherche de beauté",
-            "Le conflit entre croyance au surnaturel et raison"
+            "Le conflit entre surnaturel et raison"
           ],
           "explanation": "Phèdre éprouve un amour interdit qui entre en conflit avec son devoir."
         },
@@ -3231,9 +3231,9 @@
           "prompt": "Pourquoi Molière rend-il l’avarice d’Harpagon ridicule ?",
           "answer": "Divertir le public tout en critiquant un défaut humain",
           "distractors": [
-            "Divertir le public en présentant l’avarice comme une qualité",
+            "Présenter l’avarice comme une qualité",
             "Susciter l’admiration pour la réussite économique d’Harpagon",
-            "Susciter la compassion sans remettre en question son avarice"
+            "Émouvoir sans critiquer son avarice"
           ],
           "explanation": "La comédie cherche à faire rire tout en dénonçant certains défauts et comportements."
         },
@@ -3297,8 +3297,8 @@
           "prompt": "Quel projet caractérise les Lumières ?",
           "answer": "Examiner les préjugés en faisant appel à la raison",
           "distractors": [
-            "Étudier les textes antiques pour retrouver leurs règles artistiques",
-            "Exprimer les sentiments personnels en privilégiant la liberté créatrice",
+            "Retrouver les règles artistiques antiques",
+            "Exprimer librement ses sentiments personnels",
             "Étudier les comportements en s’inspirant des sciences expérimentales"
           ],
           "explanation": "Les philosophes des Lumières développent l’esprit critique et cherchent à diffuser les connaissances."
@@ -3319,8 +3319,8 @@
           "prompt": "Pourquoi Fontenelle choisit-il un dialogue avec une marquise ?",
           "answer": "Rendre le savoir accessible par un échange agréable",
           "distractors": [
-            "Présenter le savoir sous la forme d’un débat entre spécialistes",
-            "Mettre en scène une intrigue amoureuse plutôt que des explications",
+            "Réserver le savoir aux spécialistes",
+            "Privilégier l’intrigue amoureuse",
             "Faire de la Marquise une autorité scientifique incontestable"
           ],
           "explanation": "Les questions de la Marquise et les comparaisons du philosophe rendent les explications plus faciles à comprendre."
@@ -3374,8 +3374,8 @@
           "prompt": "Les Entretiens de Fontenelle paraissent en 1686. Comment les situer ?",
           "answer": "Une œuvre qui annonce les Lumières par la diffusion du savoir",
           "distractors": [
-            "Une œuvre contemporaine de l’Encyclopédie et de sa publication",
-            "Une œuvre naturaliste par son recours aux connaissances scientifiques",
+            "Une œuvre contemporaine de l’Encyclopédie",
+            "Une œuvre naturaliste par son recours aux sciences",
             "Une œuvre romantique par son cadre nocturne et ses conversations"
           ],
           "explanation": "Les Entretiens paraissent avant le XVIIIe siècle, mais Fontenelle annonce les Lumières par son souci de rendre les sciences accessibles."
@@ -3429,9 +3429,9 @@
           "prompt": "Pourquoi Hernani est-il associé au drame romantique ?",
           "answer": "La pièce remet en question certaines règles classiques",
           "distractors": [
-            "La pièce renouvelle les sujets en conservant toutes les unités",
-            "La pièce sépare strictement les tonalités comique et tragique",
-            "La pièce privilégie l’étude documentaire des conditions sociales"
+            "Elle conserve toutes les unités",
+            "Elle sépare le comique et le tragique",
+            "Elle privilégie l’étude documentaire des conditions sociales"
           ],
           "explanation": "Hugo défend la liberté de création, notamment en mélangeant des tonalités différentes."
         },
@@ -3440,9 +3440,9 @@
           "prompt": "Dans Le Lac, pourquoi la nature est-elle importante ?",
           "answer": "Elle rappelle le bonheur passé et le temps qui s’écoule",
           "distractors": [
-            "Elle constitue un décor indépendant des sentiments du poète",
-            "Elle permet de célébrer un bonheur présent sans évoquer le passé",
-            "Elle sert principalement à décrire les caractéristiques du paysage"
+            "Elle constitue un simple décor",
+            "Elle célèbre un bonheur présent sans évoquer le passé",
+            "Elle décrit les caractéristiques du paysage"
           ],
           "explanation": "Le lac est associé au souvenir amoureux et au désir de retenir les moments heureux."
         },
@@ -3463,8 +3463,8 @@
           "answer": "Elles expriment des sentiments et des réflexions personnels",
           "distractors": [
             "Elles privilégient la beauté formelle sans expression personnelle",
-            "Elles décrivent les milieux sociaux par une démarche documentaire",
-            "Elles défendent principalement les règles de la poésie classique"
+            "Elles décrivent les milieux sociaux",
+            "Elles défendent les règles classiques"
           ],
           "explanation": "Lamartine accorde une grande place à l’expression des émotions et à la réflexion sur l’existence."
         },
@@ -3539,9 +3539,9 @@
           "prompt": "Quel est le principal objectif du roman réaliste ?",
           "answer": "Représenter la société de manière crédible",
           "distractors": [
-            "Idéaliser la société pour proposer un modèle moral",
+            "Idéaliser la société",
             "Suggérer le réel par des images mystérieuses",
-            "Privilégier les aventures extraordinaires et merveilleuses"
+            "Privilégier les aventures merveilleuses"
           ],
           "explanation": "Les romanciers réalistes accordent une grande attention aux conditions de vie des personnages."
         },
@@ -3561,8 +3561,8 @@
           "prompt": "Pourquoi décrire précisément un intérieur bourgeois ?",
           "answer": "Le décor révèle le milieu social et les ambitions des habitants",
           "distractors": [
-            "Le décor permet de décrire les lieux indépendamment des habitants",
-            "Le décor garantit que les événements racontés ont réellement eu lieu",
+            "Le décor est indépendant des habitants",
+            "Le décor garantit la réalité historique des événements",
             "Le décor sert surtout à idéaliser les conditions de vie bourgeoises"
           ],
           "explanation": "Les meubles, les objets et le logement donnent des informations sur les personnages."
@@ -3583,9 +3583,9 @@
           "prompt": "Pourquoi un roman réaliste n’est-il pas une copie exacte du monde ?",
           "answer": "Le romancier sélectionne et organise les détails",
           "distractors": [
-            "Le romancier rapporte tous les faits dans leur ordre réel",
-            "Le romancier renonce aux descriptions pour privilégier la fiction",
-            "Le romancier reproduit uniquement des événements vécus"
+            "Il rapporte tous les faits dans leur ordre réel",
+            "Il renonce aux descriptions",
+            "Il reproduit uniquement des événements vécus"
           ],
           "explanation": "Le romancier choisit les détails et la manière de les présenter pour donner une impression de réalité."
         },
@@ -3605,8 +3605,8 @@
           "prompt": "Dans Pot-Bouille, pourquoi étudier l’argent et les mariages ?",
           "answer": "Ils éclairent les intérêts et les relations des bourgeois",
           "distractors": [
-            "Ils servent à idéaliser les relations entre les familles bourgeoises",
-            "Ils permettent d’étudier les sentiments sans tenir compte du milieu",
+            "Ils idéalisent les relations familiales",
+            "Ils isolent les sentiments du milieu social",
             "Ils constituent des détails sans lien avec les ambitions des personnages"
           ],
           "explanation": "Zola montre comment les intérêts financiers influencent les relations et les mariages."
@@ -3616,8 +3616,8 @@
           "prompt": "Quel rapport entre réalisme et naturalisme est pertinent ?",
           "answer": "Le naturalisme prolonge le réalisme en insistant sur les déterminismes",
           "distractors": [
-            "Le réalisme prolonge le naturalisme en abandonnant les descriptions sociales",
-            "Le naturalisme s’oppose au réalisme en privilégiant les héros idéalisés",
+            "Le réalisme est postérieur au naturalisme",
+            "Le naturalisme privilégie les héros idéalisés",
             "Le réalisme et le naturalisme suivent exactement le même projet théorique"
           ],
           "explanation": "Les deux mouvements cherchent à représenter le réel. Le naturalisme insiste davantage sur les facteurs qui influencent les comportements, comme le milieu et l’hérédité."
@@ -3660,9 +3660,9 @@
           "prompt": "Quel projet Zola expose-t-il dans Le Roman expérimental ?",
           "answer": "S’inspirer des sciences pour étudier les comportements",
           "distractors": [
-            "Décrire la société sans s’intéresser aux causes des comportements",
-            "Étudier les passions en suivant les règles de la tragédie classique",
-            "Remplacer le récit fictif par un compte rendu de laboratoire"
+            "Décrire sans rechercher les causes",
+            "Étudier les passions selon les règles de la tragédie classique",
+            "Remplacer la fiction par un rapport de laboratoire"
           ],
           "explanation": "Zola s’inspire des méthodes scientifiques de son époque pour construire ses romans."
         },
@@ -3671,8 +3671,8 @@
           "prompt": "Quels facteurs intéressent particulièrement le naturalisme zolien ?",
           "answer": "Milieu, hérédité et tempérament",
           "distractors": [
-            "Unités, bienséance et vraisemblance théâtrale",
-            "Suggestion, mystère et musicalité",
+            "Unités, bienséance, vraisemblance",
+            "Suggestion, mystère, musicalité",
             "Imitation antique et idéal chevaleresque"
           ],
           "explanation": "Le milieu de vie, les caractères hérités et le tempérament sont des facteurs qui peuvent influencer les comportements : ce sont des déterminismes."
@@ -3682,8 +3682,8 @@
           "prompt": "Quel projet structure Les Rougon-Macquart ?",
           "answer": "Étudier une famille et ses milieux sous le Second Empire",
           "distractors": [
-            "Raconter la vie de Zola à travers des souvenirs autobiographiques",
-            "Étudier les passions de héros antiques dans différents milieux",
+            "Raconter les souvenirs de Zola",
+            "Étudier les passions des héros antiques",
             "Représenter une famille idéale à travers plusieurs générations"
           ],
           "explanation": "Zola suit plusieurs générations d’une famille pour étudier l’hérédité et les différents milieux sociaux."
@@ -3715,9 +3715,9 @@
           "prompt": "Pourquoi Thérèse Raquin ne constitue-t-il pas une expérience scientifique au sens strict ?",
           "answer": "Le romancier invente les situations et leurs conséquences",
           "distractors": [
-            "Le romancier observe des personnages réels dans des conditions contrôlées",
-            "Le romancier vérifie ses hypothèses par des expériences reproductibles",
-            "Le romancier présente des résultats médicaux sans construire de fiction"
+            "Il observe des personnes réelles en laboratoire",
+            "Il mène des expériences reproductibles",
+            "Il présente des résultats médicaux sans construire de fiction"
           ],
           "explanation": "Un roman est une fiction. Il ne permet pas de vérifier une hypothèse comme le ferait une expérience en laboratoire."
         },
@@ -3726,9 +3726,9 @@
           "prompt": "Pourquoi Zola se documente-t-il sur les milieux qu’il représente ?",
           "answer": "Rendre crédibles les lieux et les relations sociales",
           "distractors": [
-            "Garantir que chaque événement raconté a réellement eu lieu",
+            "Garantir la réalité des événements",
             "Remplacer les personnages fictifs par des personnes réelles",
-            "Présenter les documents recueillis sans les transformer en récit"
+            "Présenter les documents sans les transformer"
           ],
           "explanation": "Zola utilise les informations recueillies pour construire un univers romanesque vraisemblable."
         },
@@ -4683,8 +4683,8 @@
           "prompt": "« Bien qu’il soit fatigué, il travaille. » Comment justifier le mode de soit ?",
           "answer": "Le subjonctif est imposé par la locution concessive bien que.",
           "distractors": [
-            "Le subjonctif est choisi parce que la fatigue est présentée comme irréelle.",
-            "Le subjonctif est imposé par le présent du verbe de la principale.",
+            "Le subjonctif marque une fatigue irréelle.",
+            "Le subjonctif est imposé par le présent de la principale.",
             "Le subjonctif est choisi parce que la subordonnée exprime un but."
           ],
           "explanation": "La locution conjonctive bien que impose le subjonctif, même si la fatigue est réelle."
@@ -4747,8 +4747,8 @@
           "prompt": "Sujet : « La littérature peut-elle rendre le savoir accessible à tous ? » Quel objectif ?",
           "answer": "Construire une réponse argumentée et nuancée au sujet",
           "distractors": [
-            "Présenter les idées de Fontenelle sans répondre à la question",
-            "Analyser les procédés du texte proposé pour la contraction",
+            "Présenter les idées de Fontenelle",
+            "Analyser les procédés du texte de contraction",
             "Retracer l’histoire de la diffusion du savoir sans défendre de position"
           ],
           "explanation": "L’essai développe une réflexion personnelle organisée en lien avec l’œuvre et le parcours."
@@ -4758,8 +4758,8 @@
           "prompt": "Quel exemple éclaire directement l’accessibilité du savoir chez Fontenelle ?",
           "answer": "Le dialogue et les analogies rendent les explications accessibles.",
           "distractors": [
-            "Les termes scientifiques sont employés sans explication pour les lecteurs.",
-            "Le cadre nocturne permet à lui seul de démontrer les théories astronomiques.",
+            "Les termes scientifiques restent inexpliqués.",
+            "Le cadre nocturne suffit à démontrer les théories.",
             "Les six entretiens présentent tous les savoirs scientifiques de l’époque."
           ],
           "explanation": "L’exemple doit illustrer un argument précis et être expliqué."
@@ -4780,8 +4780,8 @@
           "prompt": "Argument : le dialogue facilite l’apprentissage. Comment le développer ?",
           "answer": "Expliquer l’argument et l’illustrer par un exemple analysé",
           "distractors": [
-            "Reformuler plusieurs fois l’argument sans apporter de justification",
-            "Citer un dialogue sans expliquer son rôle dans l’apprentissage",
+            "Reformuler plusieurs fois l’argument",
+            "Citer un dialogue sans l’analyser",
             "Présenter un argument opposé avant d’avoir développé le premier"
           ],
           "explanation": "Un paragraphe développe une idée, la justifie et l’illustre."
@@ -4824,8 +4824,8 @@
           "prompt": "Quelle conclusion convient à un essai sur le plaisir d’apprendre ?",
           "answer": "Répondre à la question en faisant le bilan du raisonnement",
           "distractors": [
-            "Présenter une dernière référence culturelle sans l’avoir analysée",
-            "Rappeler le sujet et les titres des œuvres sans formuler de réponse",
+            "Introduire une nouvelle référence",
+            "Rappeler le sujet et les titres sans répondre",
             "Exprimer une préférence personnelle sans lien avec les arguments"
           ],
           "explanation": "La conclusion formule la réponse construite par l’ensemble du raisonnement."
@@ -4877,8 +4877,8 @@
           "prompt": "L’auteur critique une pratique que tu approuves. Que faire ?",
           "answer": "Reformuler fidèlement le point de vue de l’auteur",
           "distractors": [
-            "Nuancer les arguments en ajoutant sa propre opinion",
-            "Écarter les arguments avec lesquels on est en désaccord",
+            "Ajouter sa propre opinion",
+            "Écarter les arguments que l’on conteste",
             "Présenter une réfutation personnelle après chaque argument"
           ],
           "explanation": "La contraction restitue la pensée de l’auteur ; l’essai permet de développer sa propre réflexion."
@@ -4888,8 +4888,8 @@
           "prompt": "Le texte original emploie nous pour inclure ses lecteurs. Comment contracter ?",
           "answer": "Conserver le nous et les personnes qu’il désigne",
           "distractors": [
-            "Remplacer nous par l’auteur pour prendre de la distance",
-            "Employer ils pour désigner ensemble l’auteur et ses lecteurs",
+            "Remplacer nous par l’auteur",
+            "Employer ils pour désigner l’auteur et ses lecteurs",
             "Remplacer nous par je pour exprimer son propre point de vue"
           ],
           "explanation": "Respecte la situation d’énonciation du texte. N’ajoute pas de formule comme « l’auteur dit que »."
@@ -4921,8 +4921,8 @@
           "prompt": "Original : « La multiplication des informations ne garantit nullement leur compréhension. » Quelle reformulation fidèle ?",
           "answer": "L’abondance d’informations n’assure pas leur compréhension.",
           "distractors": [
-            "L’abondance d’informations empêche toujours leur compréhension.",
-            "La compréhension augmente nécessairement avec le nombre d’informations.",
+            "Trop d’informations empêchent toujours de comprendre.",
+            "Plus d’informations garantissent une meilleure compréhension.",
             "La compréhension exige de réduire le nombre d’informations disponibles."
           ],
           "explanation": "La phrase conserve l’idée de départ et la négation, sans ajouter d’opinion."
@@ -4932,8 +4932,8 @@
           "prompt": "Un texte illustre un argument par trois exemples similaires. Quelle stratégie ?",
           "answer": "Résumer les exemples en conservant l’idée qu’ils illustrent",
           "distractors": [
-            "Conserver les trois exemples en supprimant l’argument qu’ils illustrent",
-            "Remplacer les exemples de l’auteur par des exemples personnels",
+            "Conserver les exemples sans l’argument",
+            "Remplacer les exemples par des exemples personnels",
             "Conserver tous les détails en réduisant les étapes du raisonnement"
           ],
           "explanation": "Tu peux raccourcir les exemples secondaires, mais conserve ceux qui sont indispensables pour comprendre le raisonnement."
@@ -6186,8 +6186,8 @@
           "prompt": "Quel idéal poétique caractérise le Parnasse ?",
           "answer": "La maîtrise de la forme et la recherche de la beauté",
           "distractors": [
-            "L’expression spontanée des sentiments personnels du poète",
-            "La suggestion de réalités mystérieuses par la musicalité",
+            "L’expression spontanée des sentiments",
+            "La suggestion de réalités mystérieuses",
             "L’étude des comportements selon le milieu et l’hérédité"
           ],
           "explanation": "Les parnassiens travaillent particulièrement les vers, les rimes et la précision des images."
@@ -6208,8 +6208,8 @@
           "prompt": "Que signifie l’idéal de l’art pour l’art ?",
           "answer": "L’art peut rechercher la beauté sans devoir être utile",
           "distractors": [
-            "L’art doit rechercher la beauté pour transmettre une morale",
-            "L’art doit privilégier la sincérité des sentiments sur la forme",
+            "L’art doit transmettre une morale",
+            "L’art doit privilégier la sincérité des sentiments",
             "L’art doit représenter fidèlement les conditions de vie sociales"
           ],
           "explanation": "L’art pour l’art défend la liberté de créer pour la beauté de l’œuvre, sans obligation de transmettre une leçon."
@@ -6230,8 +6230,8 @@
           "prompt": "Pourquoi comparer le travail du poète à celui d’un sculpteur ?",
           "answer": "Souligner la précision et la maîtrise de la forme",
           "distractors": [
-            "Privilégier les émotions spontanées plutôt que le travail du vers",
-            "Montrer que la poésie doit reproduire fidèlement les objets réels",
+            "Privilégier les émotions spontanées",
+            "Reproduire fidèlement les objets réels",
             "Faire de la description des sculptures le seul sujet poétique"
           ],
           "explanation": "Comme un sculpteur, le poète travaille patiemment la forme de son œuvre."
@@ -6263,8 +6263,8 @@
           "prompt": "Rimbaud emploie des sonnets réguliers mais détourne leurs sujets. Quelle analyse ?",
           "answer": "Il reprend des formes traditionnelles tout en les renouvelant",
           "distractors": [
-            "Il respecte une forme régulière et reprend nécessairement les sujets traditionnels",
-            "Il renouvelle les sujets en abandonnant toutes les contraintes formelles",
+            "Il conserve les sujets traditionnels",
+            "Il abandonne toutes les contraintes formelles",
             "Il appartient au Parnasse du seul fait qu’il écrit des sonnets"
           ],
           "explanation": "Rimbaud maîtrise les formes poétiques héritées, mais peut les détourner pour exprimer sa liberté."
@@ -6306,9 +6306,9 @@
           "prompt": "Quel principe caractérise la poésie symboliste ?",
           "answer": "Suggérer des idées et des sensations plutôt que les nommer",
           "distractors": [
-            "Décrire précisément les conditions matérielles de la vie sociale",
-            "Exprimer directement ses sentiments sans recourir aux images",
-            "Rechercher la perfection formelle comme seul objectif du poème"
+            "Décrire les conditions matérielles de la vie sociale",
+            "Exprimer directement ses sentiments",
+            "Rechercher uniquement la perfection formelle"
           ],
           "explanation": "Les images et les sonorités permettent de suggérer plusieurs sens possibles."
         },
@@ -6317,9 +6317,9 @@
           "prompt": "Pourquoi la musicalité est-elle importante dans la poésie symboliste ?",
           "answer": "Elle aide à suggérer des sensations et des idées",
           "distractors": [
-            "Elle sert à imposer une interprétation précise des images",
-            "Elle permet de raconter les événements dans leur ordre chronologique",
-            "Elle sert principalement à respecter la régularité des alexandrins"
+            "Elle impose une interprétation précise",
+            "Elle organise les événements dans leur ordre chronologique",
+            "Elle sert à respecter la régularité des alexandrins"
           ],
           "explanation": "Les rythmes et les sons du poème contribuent aux impressions ressenties par le lecteur."
         },
@@ -6339,8 +6339,8 @@
           "prompt": "Pourquoi une image symbolique n’a-t-elle pas toujours un seul sens ?",
           "answer": "Son sens dépend des images et du contexte du poème",
           "distractors": [
-            "Son sens correspond à une définition universelle et fixe",
-            "Son sens se limite au sens littéral des mots employés",
+            "Son sens est universel et fixe",
+            "Son sens se limite au sens littéral des mots",
             "Son sens dépend uniquement de la biographie du poète"
           ],
           "explanation": "Il faut s’appuyer sur les mots du texte pour justifier son interprétation."
@@ -6361,8 +6361,8 @@
           "prompt": "Dans Correspondances, « Les parfums, les couleurs et les sons se répondent ». Quel procédé éclaire cet héritage ?",
           "answer": "Les correspondances entre différentes sensations",
           "distractors": [
-            "L’opposition entre les sensations agréables et désagréables",
-            "La description réaliste des éléments d’un paysage",
+            "L’opposition entre plaisir et déplaisir",
+            "La description réaliste d’un paysage",
             "La gradation de sensations classées par intensité"
           ],
           "explanation": "Baudelaire rapproche des sensations liées à l’odorat, à la vue et à l’ouïe pour suggérer des liens entre elles."
@@ -6372,8 +6372,8 @@
           "prompt": "Dans Art poétique, « De la musique avant toute chose » : que recherche Verlaine ?",
           "answer": "Privilégier la musicalité et la nuance",
           "distractors": [
-            "Privilégier la régularité métrique sans variation rythmique",
-            "Privilégier le récit au détriment des effets sonores",
+            "Privilégier la régularité métrique",
+            "Privilégier le récit au détriment des sons",
             "Privilégier la démonstration explicite d’une idée"
           ],
           "explanation": "Verlaine souhaite une poésie musicale qui suggère des impressions et des émotions."
@@ -6437,8 +6437,8 @@
           "prompt": "Dans En attendant Godot, quel effet produit l’attente prolongée ?",
           "answer": "L’action progresse peu et le sens de l’attente reste incertain",
           "distractors": [
-            "L’attente prépare une révélation qui explique l’identité de Godot",
-            "L’attente permet aux personnages de résoudre progressivement leur conflit",
+            "L’attente révèle finalement l’identité de Godot",
+            "L’attente permet de résoudre le conflit",
             "L’action progresse vers un dénouement qui justifie tous les événements"
           ],
           "explanation": "Les personnages attendent Godot, mais cette attente ne trouve pas la résolution espérée."
@@ -6448,8 +6448,8 @@
           "prompt": "Dans La Cantatrice chauve d’Ionesco, que révèlent les échanges remplis de phrases toutes faites ?",
           "answer": "Les difficultés des personnages à communiquer réellement",
           "distractors": [
-            "La capacité des personnages à transmettre clairement leurs idées",
-            "La résolution progressive des malentendus grâce au dialogue",
+            "La clarté des échanges",
+            "La résolution des malentendus grâce au dialogue",
             "La maîtrise des règles de politesse comme garantie de compréhension"
           ],
           "explanation": "Les phrases toutes faites et les réponses illogiques montrent que les personnages ne parviennent pas à véritablement échanger."
@@ -6459,8 +6459,8 @@
           "prompt": "Quel effet peuvent produire les répétitions de répliques ?",
           "answer": "Le dialogue tourne en rond et la communication échoue",
           "distractors": [
-            "Le dialogue progresse grâce à la clarification des idées répétées",
-            "Le dialogue permet aux personnages de résoudre leurs désaccords",
+            "Le dialogue clarifie les idées répétées",
+            "Le dialogue résout les désaccords",
             "Le dialogue perd toute dimension comique au fil des répétitions"
           ],
           "explanation": "Les répétitions peuvent faire rire tout en donnant une impression d’inquiétude et d’absence de progression."
@@ -6470,9 +6470,9 @@
           "prompt": "Pourquoi un auteur du théâtre de l’absurde peut-il choisir une action qui avance très peu ?",
           "answer": "Remettre en question les habitudes du spectateur",
           "distractors": [
-            "Préparer une résolution traditionnelle de tous les conflits",
-            "Faire passer les descriptions du décor avant les paroles",
-            "Respecter plus strictement les règles du théâtre classique"
+            "Préparer une résolution traditionnelle des conflits",
+            "Privilégier le décor",
+            "Respecter strictement les règles classiques"
           ],
           "explanation": "Le spectateur s’attend généralement à une intrigue qui progresse vers un dénouement. L’absence de progression peut l’amener à réfléchir."
         },
@@ -6503,8 +6503,8 @@
           "prompt": "Pourquoi Pour un oui pour un non n’appartient-il pas forcément au théâtre de l’absurde ?",
           "answer": "Sarraute explore surtout les sous-entendus et les tensions dans les paroles",
           "distractors": [
-            "Sarraute reprend les règles classiques pour résoudre les conflits par le dialogue",
-            "Sarraute met en scène des échanges qui excluent toute difficulté de communication",
+            "Sarraute reprend les règles classiques",
+            "Sarraute exclut les difficultés de communication",
             "Sarraute construit une intrigue dont le dénouement explique tous les malentendus"
           ],
           "explanation": "On peut rapprocher ces œuvres, mais Sarraute s’intéresse particulièrement aux tropismes, de petites réactions intérieures difficiles à exprimer."
