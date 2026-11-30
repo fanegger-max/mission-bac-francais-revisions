@@ -734,7 +734,8 @@
         },
         {
           "id": "synthese",
-          "title": "Restituer les définitions et expliquer les effets sur des exemples"
+          "title": "Expliquer les effets des figures d’image, puis vérifier avec les exercices corrigés",
+          "url": "https://missionbacfrancais.fr/les-figures-de-style/#exercices-images"
         }
       ],
       "levels": [
@@ -4078,7 +4079,8 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les caractéristiques et les illustrer par une œuvre"
+          "title": "Restituer les caractéristiques du naturalisme et les comparer au cours",
+          "url": "https://missionbacfrancais.fr/evolution-du-genre-romanesque/#roman-naturaliste"
         }
       ],
       "questions": [
@@ -6555,16 +6557,18 @@
       "tasks": [
         {
           "id": "cours",
-          "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/les-paroles-rapportees/"
+          "title": "Revoir les quatre formes de discours rapporté",
+          "url": "https://missionbacfrancais.fr/les-paroles-rapportees/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Faire les exercices sur les discours rapportés",
+          "url": "https://missionbacfrancais.fr/les-paroles-rapportees/#exercices"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Comparer les quatre formes de discours et justifier leurs différences",
+          "url": "https://missionbacfrancais.fr/les-paroles-rapportees/#exemples"
         }
       ],
       "questions": [
@@ -6797,16 +6801,18 @@
       "tasks": [
         {
           "id": "cours",
-          "title": "Revoir le cours et ses exemples",
-          "url": "https://missionbacfrancais.fr/le-parnasse-cours/"
+          "title": "Revoir les caractéristiques du Parnasse",
+          "url": "https://missionbacfrancais.fr/le-parnasse-cours/#cours"
         },
         {
           "id": "exercices",
-          "title": "Appliquer la notion à un exemple du cours en justifiant chaque observation"
+          "title": "Répondre aux questions de révision",
+          "url": "https://missionbacfrancais.fr/le-parnasse-cours/#revision"
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple"
+          "title": "Restituer les caractéristiques du Parnasse puis vérifier dans le cours",
+          "url": "https://missionbacfrancais.fr/le-parnasse-cours/#cours"
         }
       ],
       "questions": [
