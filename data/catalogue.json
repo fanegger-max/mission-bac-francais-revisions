@@ -1645,11 +1645,11 @@
             "Il laisse Pangloss réfuter lui-même sa théorie",
             "Il expose directement sa propre théorie sans utiliser le récit"
           ],
-          "explanation": "Les malheurs vécus par Candide, notamment la guerre et le tremblement de terre, mettent à l’épreuve la théorie optimiste de Pangloss. Le récit invite le lecteur à remettre cette théorie en question. Référence : Voltaire, Candide, chap. III–VI, Garnier, 1877.",
+          "explanation": "Les malheurs vécus par Candide, notamment la guerre et le tremblement de terre, mettent à l’épreuve la théorie optimiste de Pangloss. Le récit invite le lecteur à remettre cette théorie en question. Référence : Voltaire, Candide, chap. III–VI, p. 141–149, Œuvres complètes, t. 21, Garnier, 1877.",
           "source": {
             "url": "https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Texte_entier",
-            "reference": "Voltaire, Candide, chap. III–VI, Garnier, 1877.",
-            "verified": false
+            "reference": "Voltaire, Candide, chap. III–VI, p. 141–149, Œuvres complètes, t. 21, Garnier, 1877.",
+            "verified": true
           }
         },
         {
@@ -1683,11 +1683,11 @@
             "Oui, ses paroles ne sont jamais contredites dans le récit",
             "Non, les personnages de fiction ne peuvent défendre aucune idée"
           ],
-          "explanation": "Pangloss est un personnage fictif : ses paroles ne sont pas directement celles de Voltaire. Le décalage entre ses raisonnements optimistes et les malheurs racontés permet de critiquer sa doctrine. Référence : Voltaire, Candide, chap. I et VI, Garnier, 1877.",
+          "explanation": "Pangloss est un personnage fictif : ses paroles ne sont pas directement celles de Voltaire. Le décalage entre ses raisonnements optimistes et les malheurs racontés permet de critiquer sa doctrine. Référence : Voltaire, Candide, chap. I et VI, p. 137–139 et 148–149, Œuvres complètes, t. 21, Garnier, 1877.",
           "source": {
             "url": "https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Texte_entier",
-            "reference": "Voltaire, Candide, chap. I et VI, Garnier, 1877.",
-            "verified": false
+            "reference": "Voltaire, Candide, chap. I et VI, p. 137–139 et 148–149, Œuvres complètes, t. 21, Garnier, 1877.",
+            "verified": true
           }
         },
         {
@@ -3524,11 +3524,11 @@
             "Expliquer les malheurs par le milieu et l’hérédité",
             "Défendre une théorie en s’appuyant sur la tradition"
           ],
-          "explanation": "Le contraste entre la théorie de Pangloss et les événements pousse le lecteur à examiner les idées à la lumière des faits : il exerce ainsi son esprit critique. Référence : Voltaire, Candide, chap. III–VI, Garnier, 1877.",
+          "explanation": "Le contraste entre la théorie de Pangloss et les événements pousse le lecteur à examiner les idées à la lumière des faits : il exerce ainsi son esprit critique. Référence : Voltaire, Candide, chap. III–VI, p. 141–149, Œuvres complètes, t. 21, Garnier, 1877.",
           "source": {
             "url": "https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Texte_entier",
-            "reference": "Voltaire, Candide, chap. III–VI, Garnier, 1877.",
-            "verified": false
+            "reference": "Voltaire, Candide, chap. III–VI, p. 141–149, Œuvres complètes, t. 21, Garnier, 1877.",
+            "verified": true
           }
         },
         {
@@ -3780,7 +3780,7 @@
           "source": {
             "url": "https://fr.wikisource.org/wiki/Madame_Bovary/Premi%C3%A8re_partie/6",
             "reference": "Gustave Flaubert, Madame Bovary, première partie, chapitre VI, Conard, 1910, p. 48–55.",
-            "verified": false
+            "verified": true
           }
         },
         {
@@ -3873,7 +3873,7 @@
           "source": {
             "reference": "Émile Zola, Le Roman expérimental, éd. Charpentier-Fasquelle, 1902, p. 1–53 (essai publié en 1880).",
             "url": "https://fr.wikisource.org/wiki/Le_Roman_exp%C3%A9rimental",
-            "verified": false
+            "verified": true
           }
         },
         {
@@ -6227,11 +6227,11 @@
             "Une gradation qui atténue les accusations",
             "Une litote qui suggère les accusations sans les formuler"
           ],
-          "explanation": "La reprise de « J’accuse » au début de plusieurs paragraphes constitue une anaphore. Elle donne du rythme au réquisitoire, insiste sur les responsabilités dénoncées et renforce la tonalité polémique. Référence : Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
+          "explanation": "Dans la conclusion de sa lettre, Zola répète « J’accuse » au début de plusieurs paragraphes. Cette anaphore insiste sur les responsabilités dénoncées et renforce la tonalité polémique. Référence : Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898, conclusion de la lettre ouverte.",
           "source": {
-            "reference": "Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
+            "reference": "Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898, conclusion de la lettre ouverte.",
             "url": "https://fr.wikisource.org/wiki/J%E2%80%99accuse%E2%80%A6%21",
-            "verified": false
+            "verified": true
           }
         },
         {
