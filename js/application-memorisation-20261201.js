@@ -78,6 +78,8 @@ function chooseQuestions(m){
  take(rank(pool),5,false);
  return shuffle(picked);
 }
+function testStatus(m){const a=assessments.get(m.id);if(!a||a.index<a.items.length)return null;const score=a.answers.filter(x=>x.correct).length;const ratio=score/a.items.length;return {score,total:a.items.length,kind:ratio>=.8?"good":ratio>=.6?"medium":"low",label:ratio>=.8?"Notion maîtrisée lors du test":ratio>=.6?"Notion à consolider":"Notion à retravailler",advice:ratio>=.8?"Entretiens tes acquis avec ta fiche de mémorisation.":ratio>=.6?"Revois les points sur lesquels tu t’es trompé, puis refais un mini-test.":"Tu as terminé le test, mais la notion n’est pas encore maîtrisée. Reprends le cours, fais les exercices et refais un mini-test."}}
+function renderTestStatus(m,parent){const st=testStatus(m);if(!st)return;const box=el("div","",parent);box.className="test-status "+st.kind;el("strong",st.label+" — "+st.score+"/"+st.total,box);el("p",st.advice,box);}
 function renderAssessment(m,article){
 const existing=assessments.get(m.id);if(existing&&existing.items.some(q=>!eligibleQuestions(m).some(x=>x.id===q.id))){assessments.delete(m.id);save();}
 const panel=el("section","",article);panel.className="assessment";el("h4","Vérifier mes connaissances",panel);
@@ -87,14 +89,14 @@ content.replaceChildren();const state=assessments.get(m.id);
 if(!state){el("p","5 questions adaptées à tes réponses précédentes : erreurs, questions inédites, puis réactivation. Réponds sans consulter le cours.",content);const start=el("button","Commencer le mini-test",content);start.onclick=begin;return}
 if(state.index>=state.items.length){
 const score=state.answers.filter(a=>a.correct).length;el("h4","Résultat : "+score+" / "+state.items.length,content);
-el("p",score===5?"Toutes les réponses sont justes dans ce test.":score>=3?"Revois les points sur lesquels tu t’es trompé.":"Reprends le cours puis entraîne-toi à nouveau.",content);
+renderTestStatus(m,content);
 for(const a of state.answers.filter(a=>!a.correct)){el("p",a.prompt,content);el("p","À retenir : "+a.explanation,content)}
 const resource=m.tasks?.find(t=>t.url);if(resource){const link=el("a","Revoir la ressource de révision",content);link.href=resource.url;link.target="_blank";link.rel="noopener noreferrer"}
 const retry=el("button","Refaire un mini-test",content);retry.onclick=begin;return}
 const q=state.items[state.index];const counter=el("p","Question "+(state.index+1)+" / "+state.items.length,content);counter.className="quiz-counter";const quizProgress=el("progress","",content);quizProgress.max=state.items.length;quizProgress.value=state.index;quizProgress.setAttribute("aria-label","Questions terminées");const field=el("fieldset","",content);field.className="quiz-options";const prompt=el("p",q.prompt,field);prompt.className="quiz-prompt";prompt.id="quiz-prompt-"+m.id;field.setAttribute("aria-labelledby",prompt.id);
 let choice=null;const radios=[];for(const option of q.options){const label=el("label","",field);label.className="choice";const radio=el("input","",label);radio.type="radio";radio.name="quiz-"+m.id;radio.value=option;radios.push(radio);el("span",option,label);radio.onchange=()=>{choice=option;validate.disabled=false}}
 const feedback=el("div","",content);feedback.setAttribute("role","status");const validate=el("button","Valider ma réponse",content);validate.disabled=true;
-function reveal(a){feedback.className=a.correct?"quiz-feedback correct":"quiz-feedback retry";quizProgress.value=state.index+1;for(const radio of radios){radio.disabled=true;radio.checked=radio.value===a.choice}validate.remove();el("strong",a.correct?"Bravo, bonne réponse !":"À retenir : "+q.answer,feedback);el("p",q.explanation,feedback);const next=el("button",state.index===state.items.length-1?"Voir mon résultat":"Question suivante",content);next.onclick=()=>{state.index++;save();show()}}
+function reveal(a){feedback.className=a.correct?"quiz-feedback correct":"quiz-feedback retry";quizProgress.value=state.index+1;for(const radio of radios){radio.disabled=true;radio.checked=radio.value===a.choice}validate.remove();el("strong",a.correct?"Bravo, bonne réponse !":"À retenir : "+q.answer,feedback);el("p",q.explanation,feedback);const next=el("button",state.index===state.items.length-1?"Voir mon résultat":"Question suivante",content);next.onclick=()=>{state.index++;save();show();const plan=document.getElementById("preview");if(plan)renderDashboard(modules.filter(m=>selected.has(m.id)),plan)}}
 validate.onclick=()=>{if(choice===null||state.answers[state.index])return;const a={id:q.id,prompt:q.prompt,choice,correct:choice===q.answer,explanation:q.explanation};state.answers.push(a);const h=history.get(q.id)||{attempts:0,correct:0};history.set(q.id,{attempts:h.attempts+1,correct:h.correct+Number(a.correct),lastCorrect:a.correct});save();const plan=document.getElementById("preview");if(plan)renderDashboard(modules.filter(m=>selected.has(m.id)),plan);reveal(a)};
 if(state.answers[state.index])reveal(state.answers[state.index]);
 }
@@ -122,7 +124,7 @@ const mascot=el("img","",memoryIntro);mascot.src="https://missionbacfrancais.fr/
 const memoryAdvice=el("div","",memoryIntro);el("strong","À toi de jouer !",memoryAdvice);
 const memoryTip=el("p","Cache les colonnes Indice et Réponse. Réponds de mémoire, découvre l’indice si nécessaire, puis vérifie la réponse. Sur papier, utilise une feuille pour masquer les colonnes.",memoryAdvice);memoryTip.style.margin="4px 0 0";
 for(const m of modules.filter(m=>selected.has(m.id))){
-const part=el("article","",report);part.className="report-part";el("h2",m.title,part);
+const part=el("article","",report);part.className="report-part";el("h2",m.title,part);renderTestStatus(m,part);
 if(m.memorySheet?.length){renderMemorySheet(m,part);continue;}
 el("h3","À retenir",part);el("p",m.summary||"Fiche de connaissances en préparation.",part);
 for(const section of m.reportSections||[]){el("h3",section.title,part);const ul=el("ul","",part);for(const [heading,body] of section.items){const li=el("li","",ul);el("strong",heading+" : ",li);li.append(document.createTextNode(body));}}
@@ -157,7 +159,7 @@ const button=el("button","Travailler : "+x.m.title,priorityBox);
 button.onclick=()=>{const target=document.getElementById("revision-"+x.m.id);target?.scrollIntoView({block:"start"});target?.querySelector(".assessment button")?.focus()};
 }
 for(const x of ranked){
-const item=el("article","",panel);item.className="knowledge-item";el("h4",x.m.title,item);
+const item=el("article","",panel);item.className="knowledge-item";el("h4",x.m.title,item);renderTestStatus(x.m,item);
 const status=!x.seen?"À découvrir":x.errors?"À retravailler":x.seen<x.total?"À consolider":"Toutes les questions réussies au dernier essai";
 el("p",status+" — "+x.right+" / "+x.seen+" réponses justes parmi les questions vues ; "+x.seen+" / "+x.total+" questions découvertes.",item);
 const bar=el("progress","",item);bar.max=x.total;bar.value=x.right;bar.setAttribute("aria-label",x.m.title+" : questions réussies au dernier essai");
