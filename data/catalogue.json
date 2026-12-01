@@ -1759,7 +1759,7 @@
         "Première technologique"
       ],
       "objective": "Identifier les types et les formes et justifier leur identification.",
-      "summary": "Une phrase appartient à un seul type, qui correspond à l’intention du locuteur. Plusieurs formes peuvent s’ajouter à ce type.",
+      "summary": "Le type d’une phrase correspond à l’intention du locuteur : donner une information, poser une question ou formuler une injonction. Une phrase appartient à un seul type (déclaratif, interrogatif ou injonctif). Les formes de phrases sont des caractéristiques qui peuvent s’ajouter au type et se combiner entre elles.",
       "example": "« Ne ferme pas la porte ! » : type injonctif (verbe à l’impératif, sujet non exprimé), forme négative (ne… pas).",
       "tasks": [
         {
@@ -2392,7 +2392,7 @@
         "Première technologique"
       ],
       "objective": "Identifier la circonstance, la fonction et justifier le mode par des manipulations.",
-      "summary": "La subordonnée conjonctive circonstancielle est introduite par une conjonction ou locution conjonctive. Elle exprime notamment temps, cause, conséquence, but, concession, condition ou comparaison. Les tests de déplacement, suppression et remplacement sont à interpréter selon le contexte ; certaines constructions corrélatives résistent à ces tests.",
+      "summary": "La proposition subordonnée conjonctive circonstancielle est une proposition dépendante introduite par une conjonction ou une locution conjonctive de subordination. Elle exprime un rapport de temps, de cause, de conséquence, de but, d’opposition, de concession, de condition ou de comparaison. Les tests de déplacement, de suppression et de remplacement permettent de distinguer les différents groupes de circonstancielles.",
       "example": "« Bien qu’il pleuve, je sors » : concession, subjonctif ; déplacement possible : Je sors bien qu’il pleuve.",
       "tasks": [
         {
@@ -3053,7 +3053,7 @@
         "Première technologique"
       ],
       "objective": "Distinguer interrogation directe et indirecte, totale et partielle.",
-      "summary": "L’interrogation directe constitue une question autonome ; l’indirecte est intégrée à une phrase complexe. L’interrogation totale appelle oui ou non ; la partielle porte sur un élément précis. Dans l’indirecte totale, si introduit la subordonnée.",
+      "summary": "L’interrogation est un type de phrase qui permet de poser une question. Elle peut aussi servir à exprimer indirectement un ordre, une invitation ou une affirmation. L’interrogation directe constitue une question autonome ; l’interrogation indirecte est intégrée à une phrase complexe. L’interrogation totale appelle une réponse par oui ou non ; l’interrogation partielle porte sur un élément précis. Dans l’interrogation indirecte totale, si introduit la subordonnée.",
       "example": "« Je me demande où il va » : interrogative indirecte partielle, COD de me demande.",
       "tasks": [
         {
@@ -3282,7 +3282,7 @@
         "Première technologique"
       ],
       "objective": "Distinguer COD, COI, attribut du sujet et attribut du COD.",
-      "summary": "Le COD complète directement le verbe ; le COI est généralement introduit par une préposition. L’attribut du sujet caractérise le sujet par un verbe attributif ; l’attribut du COD caractérise le COD. La pronominalisation et les relations de sens aident à les distinguer.",
+      "summary": "Une fonction grammaticale désigne le rôle d’un mot ou d’un groupe de mots dans la phrase. Les fonctions liées au verbe comprennent notamment le sujet, les compléments d’objet, les attributs et le complément d’agent. Le sujet commande l’accord du verbe. Le COD complète directement le verbe ; le COI est généralement introduit par une préposition. L’attribut du sujet caractérise le sujet par un verbe attributif ; l’attribut du COD caractérise le COD. Le complément d’agent désigne l’agent dans une construction passive. Les manipulations grammaticales permettent de justifier ces fonctions.",
       "example": "« Je trouve ce livre intéressant. » → « Je le trouve intéressant. » Le groupe nominal « ce livre » est COD de « trouve » : il est remplacé par le pronom COD « le ». L’adjectif « intéressant » est attribut du COD : il reste présent après la pronominalisation et caractérise le livre.",
       "tasks": [
         {
