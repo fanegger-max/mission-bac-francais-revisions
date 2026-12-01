@@ -5518,7 +5518,7 @@
         },
         {
           "id": "le-commentaire-2",
-          "prompt": "Quel commentaire de « chante une rivière » est le plus abouti ?",
+          "prompt": "Dans Le Dormeur du val, la nature paraît vivante tandis que le soldat est en réalité mort. Quel commentaire de « chante une rivière » est le plus abouti ?",
           "answer": "La personnification anime le paysage, en contraste avec le soldat mort.",
           "distractors": [
             "La personnification montre que le soldat entend les bruits du paysage.",
@@ -5573,7 +5573,7 @@
         },
         {
           "id": "le-commentaire-6",
-          "prompt": "Quelle transition relie efficacement les deux axes précédents ?",
+          "prompt": "Un commentaire comporte deux axes : une nature accueillante, puis la révélation progressive de la mort du soldat. Quelle transition relie efficacement ces axes ?",
           "answer": "La nature semble protéger le soldat ; pourtant, des indices troublent cette impression.",
           "distractors": [
             "La nature protège le soldat ; nous verrons ensuite les autres procédés du poème.",
@@ -5637,7 +5637,7 @@
         [
           "Comment construire un paragraphe d’analyse ?",
           "Idée, citation, procédé, effet",
-          "Énoncer une idée, citer précisément le texte, identifier le procédé et interpréter son effet."
+          "Énoncer une idée, citer précisément le texte, identifier les procédés pertinents et expliquer comment ils construisent le sens."
         ],
         [
           "Comment éviter la paraphrase ?",
@@ -6119,7 +6119,7 @@
         },
         {
           "id": "l-explication-lineaire-3",
-          "prompt": "Quel projet de lecture convient à un extrait où Perdican manipule Rosette pour atteindre Camille ?",
+          "prompt": "Dans un extrait de théâtre, un personnage fait une déclaration amoureuse à une jeune femme pour rendre une autre femme jalouse. Quel projet de lecture convient à cet extrait ?",
           "answer": "Comment la déclaration amoureuse devient-elle un moyen de manipulation ?",
           "distractors": [
             "Comment cette déclaration résout-elle le conflit entre les deux cousins ?",
@@ -6496,7 +6496,7 @@
         },
         {
           "id": "la-presentation-de-l-uvre-4",
-          "prompt": "Comment préparer les questions de l’entretien sur On ne badine pas avec l’amour ?",
+          "prompt": "Comment préparer les questions de l’entretien sur l’œuvre que tu as choisie ?",
           "answer": "Réfléchir aux scènes, aux personnages et à ses réactions de lecteur",
           "distractors": [
             "Apprendre une présentation qui pourra servir de réponse à chaque question",
@@ -9117,13 +9117,13 @@
         {
           "id": "la-question-de-grammaire-5",
           "prompt": "« Quand il pleut, je reste chez moi. » Quelle justification de la circonstancielle ?",
-          "answer": "Subordonnée de temps : on peut la déplacer et la supprimer ici.",
+          "answer": "Subordonnée circonstancielle de temps : on peut la déplacer et la supprimer ici.",
           "distractors": [
             "Subordonnée de cause : on peut la remplacer par parce qu’il pleut.",
             "Subordonnée complétive : on peut la remplacer par le pronom le.",
             "Subordonnée relative : on peut retrouver son antécédent dans la principale."
           ],
-          "explanation": "On peut dire Je reste chez moi quand il pleut ou Je reste chez moi ; le sens temporel est introduit par quand.",
+          "explanation": "« Quand il pleut » est introduite par la conjonction de subordination quand et indique le moment de l’action. Déplacement : « Je reste chez moi quand il pleut. » Suppression : « Je reste chez moi. » Ces manipulations confirment ici sa fonction de complément circonstanciel de temps.",
           "topic": "la-question-de-grammaire-5"
         },
         {
@@ -9167,7 +9167,7 @@
         [
           "Par quoi commencer la réponse ?",
           "Définition",
-          "Définir la notion demandée."
+          "Définir la notion demandée, puis appliquer cette définition à la phrase étudiée."
         ],
         [
           "Que faire après la définition ?",
@@ -9533,7 +9533,7 @@
         [
           "Comment calculer la longueur autorisée ?",
           "± 10 %",
-          "Respecter la consigne et sa tolérance.\nEx. 200 mots ± 10 % : de 180 à 220 mots."
+          "Respecter le nombre de mots demandé et la tolérance de ± 10 %.\nEx. 200 mots : de 180 à 220 mots inclus."
         ],
         [
           "Que vérifier avant de rendre la copie ?",
