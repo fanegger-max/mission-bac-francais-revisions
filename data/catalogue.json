@@ -7508,8 +7508,13 @@
         },
         {
           "id": "exercices",
-          "title": "Étudier un exemple ou une ressource d’application",
-          "url": "https://missionbacfrancais.fr/therese-raquin/"
+          "title": "Choisir un exemple naturaliste dans le cours : expliquer comment le milieu influence un personnage",
+          "recall": [
+            {
+              "prompt": "Comment le milieu peut-il influencer un personnage dans un roman naturaliste ?",
+              "answer": "Ses conditions de vie, son environnement social et ses relations peuvent déterminer ses comportements. Justifie ta réponse par un exemple du cours."
+            }
+          ]
         },
         {
           "id": "synthese",
@@ -8459,7 +8464,7 @@
         },
         {
           "id": "exercices",
-          "title": "Travailler les ressources d’application",
+          "title": "Revoir le réalisme et appliquer ses caractéristiques à Pot-Bouille à partir de tes notes",
           "url": "https://missionbacfrancais.fr/le-realisme-cours/"
         },
         {
