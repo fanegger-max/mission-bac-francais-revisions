@@ -2139,7 +2139,7 @@
         "Première technologique"
       ],
       "objective": "Identifier l’antécédent, le pronom relatif et sa fonction.",
-      "summary": "La relative est introduite par un pronom relatif qui possède une fonction dans la subordonnée. La relative adjective complète généralement un antécédent nominal ; elle peut être déterminative ou explicative.",
+      "summary": "La relative est une proposition subordonnée introduite par un pronom relatif qui possède une fonction dans la subordonnée. La relative adjective complète généralement un antécédent nominal ; elle peut être déterminative ou explicative.",
       "example": "« Le livre que je lis » : que reprend livre et est COD de lis (je lis le livre).",
       "tasks": [
         {
