@@ -5543,7 +5543,8 @@
             "Comment le poète décrit-il les étapes d’une bataille ?"
           ],
           "explanation": "La problématique doit permettre de comprendre comment l’écriture du poème contribue à son sens.",
-          "topic": "le-commentaire-3"
+          "topic": "le-commentaire-3",
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "le-commentaire-4",
@@ -5567,7 +5568,8 @@
             "Les formes du sonnet ; les étapes de la vie de Rimbaud"
           ],
           "explanation": "Chaque axe doit développer une idée sur le sens du texte, et non une liste de procédés ou de faits biographiques.",
-          "topic": "le-commentaire-5"
+          "topic": "le-commentaire-5",
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "le-commentaire-6",
@@ -6112,7 +6114,8 @@
             "Regrouper les descriptions de la nature et du soldat"
           ],
           "explanation": "Suis l’ordre du texte en choisissant les mots et procédés qui permettent de comprendre son sens.",
-          "topic": "l-explication-lineaire-2"
+          "topic": "l-explication-lineaire-2",
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "l-explication-lineaire-3",
@@ -6476,7 +6479,8 @@
             "Décrire le passage du Pont-Neuf sans expliquer ton impression de lecture"
           ],
           "explanation": "Un passage précis et une réaction personnelle expliquée rendent la justification convaincante.",
-          "topic": "la-presentation-de-l-uvre-2"
+          "topic": "la-presentation-de-l-uvre-2",
+          "requiresModule": "therese-raquin"
         },
         {
           "id": "la-presentation-de-l-uvre-3",
@@ -7014,7 +7018,8 @@
             "Faire de la Marquise une autorité scientifique incontestable"
           ],
           "explanation": "Les questions de la Marquise et les comparaisons du philosophe rendent les explications plus faciles à comprendre.",
-          "topic": "les-lumieres-3"
+          "topic": "les-lumieres-3",
+          "requiresModule": "entretiens-sur-la-pluralite-des-mondes"
         },
         {
           "id": "les-lumieres-4",
@@ -7079,7 +7084,8 @@
             "Une œuvre romantique par son cadre nocturne et ses conversations"
           ],
           "explanation": "Les Entretiens paraissent avant le XVIIIe siècle, mais Fontenelle annonce les Lumières par son souci de rendre les sciences accessibles.",
-          "topic": "les-lumieres-8"
+          "topic": "les-lumieres-8",
+          "requiresModule": "entretiens-sur-la-pluralite-des-mondes"
         }
       ],
       "memorySheet": [
@@ -7421,7 +7427,8 @@
             "Ils constituent des détails sans lien avec les ambitions des personnages"
           ],
           "explanation": "Zola montre comment les intérêts financiers influencent les relations et les mariages.",
-          "topic": "le-realisme-7"
+          "topic": "le-realisme-7",
+          "requiresModule": "pot-bouille"
         },
         {
           "id": "le-realisme-8",
@@ -7567,7 +7574,8 @@
             "url": "https://fr.wikisource.org/wiki/Cahiers_de_la_Quinzaine_-_IV-5/Texte_entier",
             "verified": true
           },
-          "topic": "le-naturalisme-4"
+          "topic": "le-naturalisme-4",
+          "requiresModule": "therese-raquin"
         },
         {
           "id": "le-naturalisme-5",
@@ -7591,7 +7599,8 @@
             "Il présente des résultats médicaux sans construire de fiction"
           ],
           "explanation": "Un roman est une fiction. Il ne permet pas de vérifier une hypothèse comme le ferait une expérience en laboratoire.",
-          "topic": "le-naturalisme-6"
+          "topic": "le-naturalisme-6",
+          "requiresModule": "therese-raquin"
         },
         {
           "id": "le-naturalisme-7",
@@ -7615,7 +7624,8 @@
             "Le roman marque l’abandon définitif du projet naturaliste"
           ],
           "explanation": "Zola met déjà en pratique certaines idées naturalistes avant de les présenter dans Le Roman expérimental.",
-          "topic": "le-naturalisme-8"
+          "topic": "le-naturalisme-8",
+          "requiresModule": "therese-raquin"
         }
       ],
       "memorySheet": [
@@ -9238,7 +9248,8 @@
             "Les six entretiens présentent tous les savoirs scientifiques de l’époque."
           ],
           "explanation": "L’exemple doit illustrer un argument précis et être expliqué.",
-          "topic": "l-essai-2"
+          "topic": "l-essai-2",
+          "requiresModule": "entretiens-sur-la-pluralite-des-mondes"
         },
         {
           "id": "l-essai-3",
@@ -11930,7 +11941,8 @@
             "Il appartient au Parnasse du seul fait qu’il écrit des sonnets"
           ],
           "explanation": "Rimbaud maîtrise les formes poétiques héritées, mais peut les détourner pour exprimer sa liberté.",
-          "topic": "le-parnasse-8"
+          "topic": "le-parnasse-8",
+          "requiresModule": "les-cahiers-de-douai"
         }
       ],
       "memorySheet": [
