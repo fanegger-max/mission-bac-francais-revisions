@@ -362,6 +362,53 @@
           "Dernier vers",
           "La douceur angevine résume son attachement à sa terre natale, sans chute inattendue."
         ]
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce qu’un sonnet ?",
+          "Forme fixe",
+          "Un poème de forme fixe de quatorze vers."
+        ],
+        [
+          "Quel poète italien a popularisé le sonnet ?",
+          "Laure",
+          "Pétrarque, dans son Canzoniere."
+        ],
+        [
+          "Comment se compose un sonnet traditionnel ?",
+          "4 + 4 + …",
+          "Deux quatrains et deux tercets."
+        ],
+        [
+          "Quels mètres rencontre-t-on dans un sonnet ?",
+          "12, 10, 8",
+          "Alexandrins, décasyllabes, octosyllabes notamment."
+        ],
+        [
+          "Comment se compose le sonnet shakespearien ?",
+          "4 + 4 + 4 + …",
+          "Trois quatrains et un distique."
+        ],
+        [
+          "Quel est le schéma traditionnel des rimes des quatrains ?",
+          "Embrassées",
+          "ABBA ABBA."
+        ],
+        [
+          "Comment distinguer sonnet français et italien ?",
+          "Dernières rimes",
+          "Français : CCD EDE (croisées).\nItalien : CCD EED (embrassées)."
+        ],
+        [
+          "Qu’est-ce que la volta ?",
+          "Changement",
+          "Un changement de sens ou de thème, souvent entre quatrains et tercets."
+        ],
+        [
+          "Qu’est-ce que la pointe ?",
+          "Fin",
+          "Une formule finale marquante qui peut surprendre ou éclairer autrement le poème."
+        ]
       ]
     },
     {
@@ -1007,6 +1054,83 @@
           "Rejet",
           "« D’argent » est placé au début du troisième vers et complète « haillons » à la fin du deuxième."
         ]
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce que la versification ?",
+          "Organisation",
+          "Les règles et procédés qui organisent les vers, strophes, rythmes et sonorités."
+        ],
+        [
+          "Comment nomme-t-on les vers de 6, 7, 8, 10 et 12 syllabes ?",
+          "Nombre de syllabes",
+          "Hexasyllabe, heptasyllabe, octosyllabe, décasyllabe, alexandrin."
+        ],
+        [
+          "Comment nomme-t-on les strophes de 2 à 10 vers ?",
+          "Nombre de vers",
+          "Distique, tercet, quatrain, quintil, sizain, septain, huitain, neuvain, dizain."
+        ],
+        [
+          "Quand le e muet compte-t-il ?",
+          "Consonne",
+          "À l’intérieur du vers, devant une consonne ou un h aspiré.\nEx. rose blanche : le e de rose compte."
+        ],
+        [
+          "Quand le e muet ne compte-t-il pas ?",
+          "Voyelle, fin",
+          "Devant une voyelle, un h muet ou en fin de vers.\nEx. rose ouverte : le e de rose ne compte pas."
+        ],
+        [
+          "Quelle différence entre diérèse et synérèse ?",
+          "Deux ou une ?",
+          "Diérèse : li-on (2 syllabes).\nSynérèse : lion (1 syllabe)."
+        ],
+        [
+          "Qu’est-ce qu’une rime ?",
+          "Fin du vers",
+          "Retour d’un même son ou groupe de sons à la fin de deux vers."
+        ],
+        [
+          "Quels sont les trois principaux schémas de rimes ?",
+          "A et B",
+          "Plates : AABB ; croisées : ABAB ; embrassées : ABBA."
+        ],
+        [
+          "Comment distinguer rimes féminines et masculines ?",
+          "E muet",
+          "Féminines : se terminent par un e muet (sombre/ombre).\nMasculines : les autres (jour/amour)."
+        ],
+        [
+          "Comment déterminer la richesse d’une rime ?",
+          "Sons communs",
+          "Pauvre : 1 son (fou/cou).\nSuffisante : 2 (farouche/bouche).\nRiche : au moins 3 (coquillage/feuillage)."
+        ],
+        [
+          "Qu’est-ce que la césure et que sont les hémistiches ?",
+          "6 + 6",
+          "La césure est la coupe métrique principale ; les hémistiches sont les deux parties qu’elle sépare.\n« Le buffet est ouvert // et verse dans son ombre » (Rimbaud)."
+        ],
+        [
+          "Qu’est-ce qu’un enjambement ?",
+          "Phrase prolongée",
+          "La construction syntaxique se poursuit largement dans le vers suivant."
+        ],
+        [
+          "Qu’est-ce qu’un rejet ?",
+          "Début du vers suivant",
+          "Un élément bref lié au vers précédent est placé au début du suivant.\n« d’une gousse / D’ail » (Rimbaud)."
+        ],
+        [
+          "Qu’est-ce qu’un contre-rejet ?",
+          "Fin du vers",
+          "Un élément bref placé en fin de vers annonce une construction développée au vers suivant."
+        ],
+        [
+          "Quelle différence entre allitération et assonance ?",
+          "Consonne / voyelle",
+          "Allitération : répétition d’un son consonantique (serpents qui sifflent : [s]).\nAssonance : répétition d’un son vocalique (il crie, il rit : [i])."
+        ]
       ]
     },
     {
@@ -1326,6 +1450,38 @@
         [
           "Antithèses",
           "« vis / meurs » et « brûle / noie » expriment les contradictions de l’amour."
+        ]
+      ],
+      "memorySheet": [
+        [
+          "Quel est l’effet recherché par le lyrisme ?",
+          "Sentiments",
+          "Exprimer des sentiments personnels et les faire partager."
+        ],
+        [
+          "Quels indices d’énonciation signalent le lyrisme ?",
+          "Je, tu",
+          "Première personne, possessifs, apostrophes."
+        ],
+        [
+          "Quels champs lexicaux repérer ?",
+          "Émotions",
+          "Amour, joie, souffrance, sentiments."
+        ],
+        [
+          "Quels procédés renforcent le lyrisme ?",
+          "Images, musique",
+          "Métaphores, comparaisons, antithèses, répétitions, exclamations et musicalité."
+        ],
+        [
+          "Le lyrisme exprime-t-il uniquement la tristesse ?",
+          "Heureux ou douloureux",
+          "Non : il peut exprimer la joie comme la souffrance.\nEx. Ô joie ! / Ô douleur !"
+        ],
+        [
+          "Comment justifier une tonalité lyrique ?",
+          "Indices + effet",
+          "Citer plusieurs indices, nommer les procédés et montrer comment ils expriment les sentiments."
         ]
       ]
     },
@@ -8363,6 +8519,43 @@
           "Hyperbole",
           "Il assimile le vol de son argent à un meurtre : son obsession devient ridicule."
         ]
+      ],
+      "memorySheet": [
+        [
+          "Quel est l’effet recherché par le comique ?",
+          "Rire",
+          "Faire rire ou sourire, parfois pour critiquer."
+        ],
+        [
+          "Quels sont les quatre types de comique ?",
+          "Mots, corps…",
+          "Mots, gestes, situation, caractère."
+        ],
+        [
+          "Qu’est-ce que le comique de mots ?",
+          "Langage",
+          "Jeux de mots, répétitions, déformations du langage."
+        ],
+        [
+          "Qu’est-ce que le comique de gestes ?",
+          "Corps",
+          "Mimiques et gestes exagérés.\nEx. Un personnage trébuche sans cesse."
+        ],
+        [
+          "Qu’est-ce que le comique de situation ?",
+          "Malentendu",
+          "Une situation inattendue ou un quiproquo.\nEx. Deux personnages se trompent d’interlocuteur."
+        ],
+        [
+          "Qu’est-ce que le comique de caractère ?",
+          "Défaut",
+          "L’exagération d’un défaut ou d’une obsession.\nEx. Un avare refuse toute dépense."
+        ],
+        [
+          "Comment justifier le comique ?",
+          "Procédé + effet",
+          "Citer les indices, nommer le type de comique et expliquer ce qui provoque le rire."
+        ]
       ]
     },
     {
@@ -8562,6 +8755,38 @@
           "Fatalité",
           "La référence à Vénus souligne la puissance divine à laquelle elle ne peut échapper."
         ]
+      ],
+      "memorySheet": [
+        [
+          "Quel est l’effet recherché par le tragique ?",
+          "Terreur, pitié",
+          "Susciter terreur et pitié devant une situation sans issue."
+        ],
+        [
+          "Qu’est-ce qui caractérise la situation tragique ?",
+          "Fatalité, choix",
+          "Une fatalité, une nécessité ou un conflit insoluble menace la liberté du personnage."
+        ],
+        [
+          "Quels champs lexicaux repérer ?",
+          "Destin",
+          "Mort, souffrance, malheur, fatalité, culpabilité."
+        ],
+        [
+          "Quels procédés expriment l’impuissance ?",
+          "Impossible",
+          "Négations, verbes de nécessité, expressions de l’impossibilité.\nEx. Je ne puis échapper à mon destin."
+        ],
+        [
+          "Quels procédés expriment le conflit et la souffrance ?",
+          "Oppositions, intensité",
+          "Antithèses, dilemmes, exclamations, interrogations, hyperboles et gradations."
+        ],
+        [
+          "Quelle différence entre tragique et pathétique ?",
+          "Sans issue / compassion",
+          "Le tragique insiste sur la fatalité ou le conflit insoluble ; le pathétique cherche à susciter la compassion."
+        ]
       ]
     },
     {
@@ -8755,6 +8980,38 @@
         [
           "Incertitude",
           "La folie constitue une explication rationnelle possible aux événements étranges."
+        ]
+      ],
+      "memorySheet": [
+        [
+          "Quel est l’effet recherché par le fantastique ?",
+          "Peur, doute",
+          "Créer l’inquiétude et le doute entre explication rationnelle et surnaturelle."
+        ],
+        [
+          "Comment se construit une situation fantastique ?",
+          "Cadre puis rupture",
+          "Un événement apparemment inexplicable perturbe un cadre réaliste."
+        ],
+        [
+          "Quels champs lexicaux repérer ?",
+          "Perceptions",
+          "Peur, étrangeté, perceptions, incertitude."
+        ],
+        [
+          "Quels procédés expriment le doute ?",
+          "Modalisation",
+          "Sembler, croire, peut-être, conditionnel, interrogations.\nEx. Ai-je rêvé ? Il me semblait voir une ombre."
+        ],
+        [
+          "Pourquoi un point de vue limité favorise-t-il le fantastique ?",
+          "Informations",
+          "Le lecteur partage les perceptions et les incertitudes du personnage."
+        ],
+        [
+          "Un événement surnaturel suffit-il à créer le fantastique ?",
+          "Hésitation",
+          "Non : l’incertitude entre explication rationnelle et surnaturelle est essentielle."
         ]
       ]
     },
@@ -8955,6 +9212,33 @@
         [
           "Impératifs et répétition",
           "« suspends » et « suspendez » expriment le désir de retenir le bonheur qui disparaît."
+        ]
+      ],
+      "memorySheet": [
+        [
+          "Quel est l’effet recherché par l’élégiaque ?",
+          "Plainte",
+          "Exprimer une plainte et faire partager la tristesse ou la nostalgie."
+        ],
+        [
+          "Quels thèmes caractérisent l’élégiaque ?",
+          "Perte, temps",
+          "Deuil, absence, souvenir, fuite du temps, regret."
+        ],
+        [
+          "Quels indices d’énonciation repérer ?",
+          "Je, apostrophe",
+          "Première personne, apostrophes à l’être absent ou au temps.\nEx. Ô temps passé !"
+        ],
+        [
+          "Quels procédés renforcent la plainte ?",
+          "Rythme, opposition",
+          "Personnifications, répétitions, interrogations, exclamations, opposition passé/présent."
+        ],
+        [
+          "Quelle différence entre lyrique et élégiaque ?",
+          "Toute émotion ?",
+          "Le lyrisme exprime des sentiments variés ; l’élégiaque est un lyrisme de la plainte et de la perte."
         ]
       ]
     },
@@ -9157,6 +9441,33 @@
           "Lexique et négation",
           "« doux êtres », « fièvre », « maigrit » et « pas un seul ne rit » soulignent leur vulnérabilité."
         ]
+      ],
+      "memorySheet": [
+        [
+          "Quel est l’effet recherché par le pathétique ?",
+          "Compassion",
+          "Émouvoir et susciter la compassion devant la souffrance."
+        ],
+        [
+          "Quels personnages favorisent le pathétique ?",
+          "Vulnérabilité",
+          "Des victimes vulnérables dont on décrit la détresse physique ou morale."
+        ],
+        [
+          "Quels champs lexicaux repérer ?",
+          "Détresse",
+          "Douleur, misère, larmes, solitude, faiblesse."
+        ],
+        [
+          "Quels procédés renforcent le pathétique ?",
+          "Intensité, appel",
+          "Hyperboles, accumulations, exclamations, interrogations, supplications, contrastes.\nEx. Pitié ! Ne m’abandonnez pas !"
+        ],
+        [
+          "Quelle différence entre pathétique et tragique ?",
+          "Souffrance / fatalité",
+          "Le pathétique suscite la compassion ; le tragique insiste sur une situation sans issue."
+        ]
       ]
     },
     {
@@ -9351,6 +9662,33 @@
         [
           "Énonciation collective",
           "« nous » met en valeur l’action commune."
+        ]
+      ],
+      "memorySheet": [
+        [
+          "Quel est l’effet recherché par l’épique ?",
+          "Admiration",
+          "Susciter l’admiration devant des actions ou personnages extraordinaires."
+        ],
+        [
+          "Quels champs lexicaux repérer ?",
+          "Exploits",
+          "Combat, courage, grandeur, victoire."
+        ],
+        [
+          "Quels procédés amplifient les actions ?",
+          "Grandeur",
+          "Hyperboles, accumulations, gradations, comparaisons et métaphores grandioses.\nEx. Il affronta mille ennemis."
+        ],
+        [
+          "Quels procédés donnent du dynamisme ?",
+          "Action, rythme",
+          "Verbes d’action, pluriels, nombres importants, parallélismes et rythme dynamique."
+        ],
+        [
+          "Comment justifier la tonalité épique ?",
+          "Amplification + effet",
+          "Citer les procédés qui grandissent l’action ou le héros et expliquer l’effet d’admiration."
         ]
       ]
     },
@@ -9559,6 +9897,33 @@
           "Hyperbole",
           "« étranglent » accentue leur inconfort et contribue à la caricature."
         ]
+      ],
+      "memorySheet": [
+        [
+          "Quel est l’effet recherché par la satire ?",
+          "Rire pour…",
+          "Dénoncer une personne, un comportement ou une institution en les ridiculisant."
+        ],
+        [
+          "Quel vocabulaire caractérise la satire ?",
+          "Jugement négatif",
+          "Lexique péjoratif et termes dévalorisants."
+        ],
+        [
+          "Quels procédés construisent une caricature ?",
+          "Déformation",
+          "Hyperboles, accumulations, portraits déformés et comparaisons dégradantes."
+        ],
+        [
+          "Comment l’ironie sert-elle la satire ?",
+          "Décalage",
+          "Elle crée un décalage entre le sens apparent et la critique réelle.\nEx. Quel génie ! (à propos d’une sottise)."
+        ],
+        [
+          "Quelle différence entre satirique et polémique ?",
+          "Ridiculiser / attaquer",
+          "La satire ridiculise pour dénoncer ; le polémique attaque vivement une position ou un adversaire."
+        ]
       ]
     },
     {
@@ -9758,6 +10123,33 @@
         [
           "Lexique péjoratif et amplification",
           "« faiblesse d’esprit » et « une des plus grandes iniquités du siècle » renforcent la dénonciation."
+        ]
+      ],
+      "memorySheet": [
+        [
+          "Quel est l’effet recherché par le polémique ?",
+          "Attaque",
+          "Attaquer vivement une position ou un adversaire et convaincre le lecteur."
+        ],
+        [
+          "Quel vocabulaire repérer ?",
+          "Jugement",
+          "Termes péjoratifs, accusations, vocabulaire du jugement."
+        ],
+        [
+          "Quels indices d’énonciation repérer ?",
+          "Je, vous",
+          "Première personne, apostrophes, désignation de l’adversaire."
+        ],
+        [
+          "Quels procédés argumentatifs et figures repérer ?",
+          "Réfuter, insister",
+          "Réfutations, antithèses, interrogations rhétoriques, exclamations, anaphores, gradations.\nEx. Comment osez-vous défendre cette injustice ?"
+        ],
+        [
+          "Quelle différence entre polémique et satirique ?",
+          "Attaque / ridicule",
+          "Le polémique attaque vivement ; la satire dénonce en ridiculisant."
         ]
       ]
     },
