@@ -1777,12 +1777,20 @@
           "title": "Reformuler les notions de mémoire",
           "recall": [
             {
-              "prompt": "Qu’est-ce qu’un type de phrase ? Quels sont les trois types de phrases ?",
-              "answer": "Le type de phrase correspond à l’intention du locuteur. Il existe trois types : déclaratif (donner une information), interrogatif (poser une question) et injonctif (donner un ordre, un conseil ou exprimer un souhait). Une phrase appartient à un seul type."
+              "prompt": "Qu’est-ce qu’un type de phrase ?",
+              "answer": "Il correspond à l’intention du locuteur. Une phrase appartient à un seul type."
             },
             {
-              "prompt": "Qu’est-ce qu’une forme de phrase ? Quelles formes peuvent s’ajouter au type ?",
-              "answer": "Les formes permettent de faire varier le message. On les repère grâce à la syntaxe ou à la ponctuation. On distingue notamment affirmative/négative, active/passive, neutre/exclamative, neutre/emphatique et personnelle/impersonnelle. Plusieurs formes peuvent se combiner."
+              "prompt": "Quels sont les trois types de phrases ?",
+              "answer": "Déclaratif, interrogatif et injonctif."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une forme de phrase ?",
+              "answer": "Une caractéristique syntaxique ou liée à la ponctuation qui peut s’ajouter au type. Plusieurs formes peuvent se combiner."
+            },
+            {
+              "prompt": "Quelles formes de phrases peut-on distinguer ?",
+              "answer": "Affirmative/négative, active/passive, neutre/exclamative, neutre/emphatique, personnelle/impersonnelle."
             }
           ]
         }
@@ -1969,16 +1977,44 @@
           "title": "Reformuler les notions de mémoire",
           "recall": [
             {
-              "prompt": "Qu’est-ce qu’une proposition ? Distingue phrase simple et complexe.",
-              "answer": "Proposition : Unité syntaxique généralement organisée autour d’un verbe. Repérer les verbes conjugués sans séparer auxiliaire et participe passé.\nPhrase simple / complexe : Une seule proposition / plusieurs propositions. Le vent souffle, les branches tremblent : deux propositions."
+              "prompt": "Qu’est-ce qu’une proposition ?",
+              "answer": "Une unité syntaxique généralement organisée autour d’un verbe."
             },
             {
-              "prompt": "Quels sont les trois modes de liaison ? Donne un exemple pour chacun.",
-              "answer": "Juxtaposition : Virgule, point-virgule ou deux-points entre indépendantes.\nCoordination : Conjonction de coordination ou adverbe de liaison : La nuit tombe et les rues se vident.\nSubordination : Dépendance syntaxique : Les rues se vident parce que la nuit tombe."
+              "prompt": "Qu’est-ce qu’une phrase simple ?",
+              "answer": "Une phrase constituée d’une seule proposition."
             },
             {
-              "prompt": "Quels sont les trois grands types de subordonnées et leurs fonctions fréquentes ?",
-              "answer": "Relative : Pronom relatif ; épithète ou apposition de l’antécédent.\nComplétive : Conjonctive ou interrogative indirecte ; COD ou sujet notamment.\nCirconstancielle : Conjonction ou locution ; généralement complément circonstanciel.\nMéthode : Délimiter les propositions, identifier le lien, la nature et la fonction ; tester suppression et déplacement selon la construction."
+              "prompt": "Qu’est-ce qu’une phrase complexe ?",
+              "answer": "Une phrase constituée de plusieurs propositions."
+            },
+            {
+              "prompt": "Comment repérer les propositions ?",
+              "answer": "Repérer les verbes conjugués sans séparer auxiliaire et participe passé, puis délimiter les propositions."
+            },
+            {
+              "prompt": "Qu’est-ce que la juxtaposition ?",
+              "answer": "Liaison par un signe de ponctuation : Le vent souffle, les branches tremblent."
+            },
+            {
+              "prompt": "Qu’est-ce que la coordination ?",
+              "answer": "Liaison par une conjonction de coordination ou un adverbe de liaison : La nuit tombe et les rues se vident."
+            },
+            {
+              "prompt": "Qu’est-ce que la subordination ?",
+              "answer": "Une relation de dépendance syntaxique : Je pars parce que la nuit tombe."
+            },
+            {
+              "prompt": "Comment reconnaître une subordonnée relative ?",
+              "answer": "Elle est introduite par un pronom relatif."
+            },
+            {
+              "prompt": "Comment reconnaître une subordonnée complétive ?",
+              "answer": "Elle complète notamment un verbe : Je sais qu’il dort."
+            },
+            {
+              "prompt": "Comment reconnaître une subordonnée circonstancielle ?",
+              "answer": "Elle exprime une circonstance ou un rapport logique : Je pars parce que la nuit tombe."
             }
           ]
         }
@@ -2379,16 +2415,72 @@
           "title": "Reformuler les notions de mémoire",
           "recall": [
             {
-              "prompt": "Quelles valeurs une circonstancielle peut-elle exprimer ?",
-              "answer": "Cause et but : Parce que : raison ; pour que : objectif.\nTemps : Quand, avant que, après que : relation chronologique.\nOpposition et concession : Alors que : contraste ; bien que : fait contraire à la conséquence attendue.\nCondition, comparaison, conséquence : Si : hypothèse ; comme : ressemblance ; si bien que : résultat. Le contexte permet de trancher."
+              "prompt": "Qu’est-ce qu’une subordonnée circonstancielle ?",
+              "answer": "Une proposition subordonnée exprimant une circonstance ou un rapport logique."
             },
             {
-              "prompt": "Quels sont les trois groupes de circonstancielles ? Quels tests permettent de les distinguer ?",
-              "answer": "Véritables circonstancielles : Cause, but, temps, opposition, concession, condition : déplacement, suppression, remplacement par un CC. Nous sommes rentrés parce que la nuit tombait → À cause de la tombée de la nuit, nous sommes rentrés.\nComparaison et conséquence non corrélative : Supprimables, peu ou pas déplaçables, non remplaçables par un CC.\nSystèmes interdépendants : Si… que : ni déplacement, ni remplacement, ni suppression sans modification du sens ou de la construction."
+              "prompt": "Que signifie la valeur de cause ?",
+              "answer": "Elle exprime raison ; exemple de subordonnant : parce que."
             },
             {
-              "prompt": "Comment justifier l’emploi de l’indicatif ou du subjonctif ?",
-              "answer": "Indicatif : Situation : Nous sortirons quand la pluie cessera.\nSubjonctif : Perspective : Nous rentrerons avant que la nuit tombe ; Bien qu’il pleuve, nous sortirons.\nMéthode : Délimiter, identifier la valeur, effectuer les trois tests et justifier le mode."
+              "prompt": "Que signifie la valeur de but ?",
+              "answer": "Elle exprime objectif ; exemple de subordonnant : pour que."
+            },
+            {
+              "prompt": "Que signifie la valeur de temps ?",
+              "answer": "Elle exprime relation chronologique ; exemple de subordonnant : quand."
+            },
+            {
+              "prompt": "Que signifie la valeur de opposition ?",
+              "answer": "Elle exprime contraste ; exemple de subordonnant : alors que."
+            },
+            {
+              "prompt": "Que signifie la valeur de concession ?",
+              "answer": "Elle exprime fait contraire à la conséquence attendue ; exemple de subordonnant : bien que."
+            },
+            {
+              "prompt": "Que signifie la valeur de condition ?",
+              "answer": "Elle exprime hypothèse ; exemple de subordonnant : si."
+            },
+            {
+              "prompt": "Que signifie la valeur de comparaison ?",
+              "answer": "Elle exprime ressemblance ; exemple de subordonnant : comme."
+            },
+            {
+              "prompt": "Que signifie la valeur de conséquence ?",
+              "answer": "Elle exprime résultat ; exemple de subordonnant : si bien que."
+            },
+            {
+              "prompt": "Quels tests caractérisent les véritables circonstancielles ?",
+              "answer": "Suppression, déplacement et remplacement par un complément circonstanciel sont généralement possibles."
+            },
+            {
+              "prompt": "Comment effectuer le test de suppression ?",
+              "answer": "Nous sommes rentrés parce que la nuit tombait → Nous sommes rentrés."
+            },
+            {
+              "prompt": "Comment effectuer le test de déplacement ?",
+              "answer": "Nous sommes rentrés parce que la nuit tombait → Parce que la nuit tombait, nous sommes rentrés."
+            },
+            {
+              "prompt": "Comment effectuer le test de remplacement ?",
+              "answer": "Nous sommes rentrés parce que la nuit tombait → Nous sommes rentrés à cause de la tombée de la nuit."
+            },
+            {
+              "prompt": "Quels tests caractérisent les comparatives et consécutives non corrélatives ?",
+              "answer": "Généralement supprimables, peu ou pas déplaçables et non remplaçables par un complément circonstanciel de même valeur."
+            },
+            {
+              "prompt": "Pourquoi les systèmes corrélatifs sont-ils interdépendants ?",
+              "answer": "Un élément de la principale est en corrélation avec le subordonnant : Il crie si fort que je l’entends. Les tests ne conservent pas la construction."
+            },
+            {
+              "prompt": "Comment justifier l’indicatif ?",
+              "answer": "Tenir compte du subordonnant et du rapport exprimé : Nous sortirons quand la pluie cessera."
+            },
+            {
+              "prompt": "Comment justifier le subjonctif ?",
+              "answer": "Tenir compte du subordonnant et du rapport exprimé : Nous rentrerons avant que la nuit tombe ; Bien qu’il pleuve, nous sortirons."
             }
           ]
         }
@@ -2984,16 +3076,56 @@
           "title": "Reformuler les notions de mémoire",
           "recall": [
             {
-              "prompt": "Distingue interrogation totale et partielle, directe et indirecte.",
-              "answer": "Totale / partielle : Oui/non pour la totale ; information précise pour la partielle : Quand rentreras-tu ?\nDirecte : Proposition indépendante, point d’interrogation ; inversion, est-ce que ou mot interrogatif.\nIndirecte : Subordonnée introduite par si ou un mot interrogatif, généralement COD d’un verbe de question ou d’ignorance."
+              "prompt": "Qu’est-ce qu’une interrogation totale ?",
+              "answer": "Elle porte sur l’ensemble de la proposition et appelle une réponse par oui ou non : Viendras-tu ?"
             },
             {
-              "prompt": "Quels sont les niveaux de langue et les buts de l’interrogation ?",
-              "answer": "Niveaux : Soutenu : Partiras-tu ? Courant : Est-ce que tu partiras ? Familier : Tu partiras ?\nButs : Demander, souhaiter/inviter, ordonner ou affirmer (question oratoire)."
+              "prompt": "Qu’est-ce qu’une interrogation partielle ?",
+              "answer": "Elle porte sur un élément précis : Quand rentreras-tu ?"
             },
             {
-              "prompt": "Comment passer de l’interrogation directe à l’indirecte et inversement ?",
-              "answer": "Directe vers indirecte : Le musée est-il ouvert ? → Je me demande si le musée est ouvert. Supprimer inversion et point d’interrogation si principale déclarative.\nIndirecte vers directe : Je me demande où tu habites → Où habites-tu ? Choisir le registre, rétablir ponctuation et inversion si nécessaire.\nOrthographe : Traits d’union et t euphonique : arrivera-t-elle, mais vient-il."
+              "prompt": "Comment reconnaître une interrogation directe ?",
+              "answer": "Elle pose directement une question, généralement avec un point d’interrogation : Où vas-tu ?"
+            },
+            {
+              "prompt": "Comment reconnaître une interrogation indirecte ?",
+              "answer": "Elle est intégrée à une autre proposition : Je me demande où tu vas. Elle est introduite par si ou un mot interrogatif."
+            },
+            {
+              "prompt": "Quelle est la fonction habituelle de la subordonnée interrogative indirecte ?",
+              "answer": "COD du verbe de la principale : Je me demande où tu vas."
+            },
+            {
+              "prompt": "Comment formuler une interrogation en registre soutenu ?",
+              "answer": "Avec inversion du sujet : Partiras-tu ?"
+            },
+            {
+              "prompt": "Comment formuler une interrogation en registre courant ?",
+              "answer": "Avec est-ce que : Est-ce que tu partiras ?"
+            },
+            {
+              "prompt": "Comment formuler une interrogation en registre familier ?",
+              "answer": "En conservant l’ordre sujet-verbe : Tu partiras ?"
+            },
+            {
+              "prompt": "Quels sont les buts possibles de l’interrogation ?",
+              "answer": "Demander une information, inviter, exprimer un ordre ou affirmer indirectement."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une interrogation oratoire ?",
+              "answer": "Une question qui n’attend pas réellement de réponse et permet notamment d’affirmer une idée."
+            },
+            {
+              "prompt": "Comment transformer une interrogation directe en interrogation indirecte ?",
+              "answer": "Le musée est-il ouvert ? → Je me demande si le musée est ouvert. Supprimer l’inversion et le point d’interrogation lorsque la principale est déclarative."
+            },
+            {
+              "prompt": "Comment transformer une interrogation indirecte en interrogation directe ?",
+              "answer": "Je me demande où tu habites → Où habites-tu ? Rétablir la ponctuation et choisir une construction interrogative."
+            },
+            {
+              "prompt": "Comment écrire correctement une inversion du sujet pronominal ?",
+              "answer": "Employer les traits d’union et, si nécessaire, le t euphonique : arrivera-t-elle, mais vient-il."
             }
           ]
         }
@@ -3168,16 +3300,60 @@
           "title": "Reformuler les notions de mémoire",
           "recall": [
             {
-              "prompt": "Définis sujet, COD, COI et complément d’agent. Comment les reconnaître ?",
-              "answer": "Sujet : Commande l’accord ; encadrement c’est… qui : Ce sont les oiseaux qui traversent le ciel.\nCOD : Complète directement le verbe ; pronominalisation le/la/les ; devient sujet au passif si possible.\nCOI : Complète le verbe par une préposition, parfois non visible ; lui, leur, y, en : Elle leur répond.\nComplément d’agent : Introduit généralement par par ou de ; devient sujet à l’actif : Une artiste illustre le roman."
+              "prompt": "Qu’est-ce que le sujet ?",
+              "answer": "Il commande l’accord du verbe."
             },
             {
-              "prompt": "Distingue attribut du sujet et attribut du COD. Comment les reconnaître ?",
-              "answer": "Attribut du sujet : Caractérise le sujet par un verbe attributif : La mer semble agitée.\nAttribut du COD : Caractérise le COD et subsiste après pronominalisation : Je trouve ce roman passionnant → Je le trouve passionnant.\nÉpithète ou attribut : Je lis un roman passionnant → Je le lis : épithète ; Je le trouve passionnant : attribut du COD."
+              "prompt": "Comment identifier le sujet ?",
+              "answer": "Encadrement : Paul lit → C’est Paul qui lit ; vérifier l’accord."
             },
             {
-              "prompt": "Quelle différence entre nature et fonction ? Comment justifier une fonction ?",
-              "answer": "Nature et fonction : Nature : ce qu’est le groupe ; fonction : rôle dans la phrase.\nJustification : Identifier l’élément auquel le groupe se rapporte et vérifier par pronominalisation, encadrement ou transformation passive."
+              "prompt": "Qu’est-ce qu’un COD ?",
+              "answer": "Un complément directement lié au verbe."
+            },
+            {
+              "prompt": "Comment identifier un COD ?",
+              "answer": "Elle lit ce roman → Elle le lit ; si possible, transformation passive."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un COI ?",
+              "answer": "Un complément indirect du verbe, généralement introduit par une préposition."
+            },
+            {
+              "prompt": "Comment identifier un COI ?",
+              "answer": "Elle parle à ses amis → Elle leur parle."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un complément d’agent ?",
+              "answer": "Il désigne l’agent dans une construction passive."
+            },
+            {
+              "prompt": "Comment identifier le complément d’agent ?",
+              "answer": "Le roman est écrit par Zola → Zola écrit le roman."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un attribut du sujet ?",
+              "answer": "Il caractérise le sujet par l’intermédiaire d’un verbe attributif."
+            },
+            {
+              "prompt": "Comment identifier un attribut du sujet ?",
+              "answer": "Elles sont heureuses → Elles le sont, lorsque la pronominalisation est possible."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un attribut du COD ?",
+              "answer": "Il caractérise le COD par l’intermédiaire du verbe."
+            },
+            {
+              "prompt": "Comment identifier un attribut du COD ?",
+              "answer": "Je trouve ce livre intéressant → Je le trouve intéressant : l’adjectif subsiste."
+            },
+            {
+              "prompt": "Qu’est-ce que la nature grammaticale ?",
+              "answer": "Ce qu’est un mot ou groupe de mots."
+            },
+            {
+              "prompt": "Qu’est-ce que la fonction grammaticale ?",
+              "answer": "Le rôle d’un mot ou groupe dans la phrase."
             }
           ]
         }
