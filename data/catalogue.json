@@ -3063,42 +3063,42 @@
         [
           "Quels sont les trois types de phrases ?",
           "Informer, questionner, agir",
-          "Déclaratif, interrogatif, injonctif."
+          "Déclaratif, interrogatif, injonctif.\nEx. Tu viens. / Viens-tu ? / Viens !"
         ],
         [
           "Une phrase peut-elle avoir plusieurs types ?",
           "Un seul ?",
-          "Non. Elle a un seul type mais peut combiner plusieurs formes."
+          "Non. Elle a un seul type mais peut combiner plusieurs formes.\nEx. Ne viens-tu pas ? (interrogatif et négatif)."
         ],
         [
           "Comment reconnaître le type injonctif ?",
           "Ordre, conseil",
-          "Il exprime une injonction : impératif, subjonctif ou infinitif. Ex. Ferme la porte."
+          "Il exprime une injonction : impératif, subjonctif ou infinitif.\nEx. Ferme la porte."
         ],
         [
           "Comment reconnaître une phrase négative ?",
           "Marques",
-          "Elle comporte des marques de négation : Elle ne vient pas."
+          "Elle comporte des marques de négation.\nEx. Elle ne vient pas."
         ],
         [
           "Comment passer de l’actif au passif ?",
           "COD → sujet",
-          "Le COD devient sujet ; être + participe passé. Les élèves décorent la salle → La salle est décorée par les élèves."
+          "Le COD devient sujet ; être + participe passé.\nEx. Paul lit le livre → Le livre est lu par Paul."
         ],
         [
           "Comment reconnaître la forme exclamative ?",
           "Ponctuation, intensité",
-          "Point d’exclamation et éventuellement un mot exclamatif : Quel beau paysage !"
+          "Point d’exclamation et éventuellement un mot exclamatif.\nEx. Quel beau paysage !"
         ],
         [
           "Comment reconnaître la forme emphatique ?",
           "Mise en relief",
-          "C’est… qui/que ou détachement avec reprise pronominale : C’est Lina qui a choisi ce livre."
+          "C’est… qui/que ou détachement avec reprise pronominale.\nEx. C’est Paul qui vient. / Paul, il vient."
         ],
         [
           "Comment reconnaître la forme impersonnelle ?",
           "Il désigne qui ?",
-          "Le sujet il ne désigne aucun être ni objet : Il reste trois places."
+          "Le sujet il ne désigne aucun être ni objet.\nEx. Il pleut."
         ],
         [
           "Analyse : Ce n’est pas Léa qui a ouvert la porte ?",
@@ -3334,47 +3334,47 @@
         [
           "Qu’est-ce qu’une proposition ?",
           "Verbe",
-          "Une unité syntaxique généralement organisée autour d’un verbe."
+          "Une unité syntaxique généralement organisée autour d’un verbe.\nEx. Le chat dort."
         ],
         [
           "Comment distinguer phrase simple et complexe ?",
           "Nombre de propositions",
-          "Une seule proposition : phrase simple ; plusieurs : phrase complexe."
+          "Une seule proposition : phrase simple ; plusieurs : phrase complexe.\nEx. Il dort. / Il dort et je lis."
         ],
         [
           "Faut-il séparer auxiliaire et participe passé ?",
           "Temps composé",
-          "Non : elle a chanté forme un seul verbe conjugué."
+          "Non : l’auxiliaire et le participe passé forment un seul verbe conjugué.\nEx. Elle a chanté."
         ],
         [
           "Comment reconnaître la juxtaposition ?",
           "Ponctuation",
-          "Deux indépendantes séparées par une virgule, un point-virgule ou deux-points : Il arrive, je pars."
+          "Deux indépendantes séparées par une virgule, un point-virgule ou deux-points.\nEx. Il arrive, je pars."
         ],
         [
           "Comment reconnaître la coordination ?",
           "Mot de liaison",
-          "Deux propositions reliées par un coordonnant : Il arrive et je pars."
+          "Deux propositions reliées par un coordonnant.\nEx. Il arrive et je pars."
         ],
         [
           "Qu’est-ce que la subordination ?",
           "Dépendance",
-          "Une proposition dépend syntaxiquement d’une autre : Je pars parce qu’il arrive."
+          "Une proposition dépend syntaxiquement d’une autre.\nEx. Je pars parce qu’il arrive."
         ],
         [
           "Comment reconnaître une relative ?",
           "Pronom",
-          "Elle est introduite par un pronom relatif et complète généralement un antécédent."
+          "Elle est introduite par un pronom relatif et complète généralement un antécédent.\nEx. Le chat qui dort ronronne."
         ],
         [
           "Quelles formes peut prendre une complétive ?",
           "Que / question",
-          "Conjonctive ou interrogative indirecte ; elle peut notamment être COD ou sujet."
+          "Conjonctive ou interrogative indirecte ; elle peut notamment être COD ou sujet.\nEx. Je sais qu’il vient. / Je demande s’il vient. (COD)"
         ],
         [
           "Comment reconnaître une circonstancielle ?",
           "Rapport logique",
-          "Elle exprime une circonstance et est généralement introduite par une conjonction ou locution conjonctive."
+          "Elle exprime une circonstance et est généralement introduite par une conjonction ou locution conjonctive.\nEx. Je pars quand il arrive."
         ],
         [
           "Quelles étapes suivre pour analyser une phrase complexe ?",
@@ -3611,12 +3611,12 @@
         [
           "Qu’est-ce qu’une proposition subordonnée relative ?",
           "Pronom",
-          "Une proposition subordonnée introduite par un pronom relatif qui possède une fonction dans la relative."
+          "Une proposition subordonnée introduite par un pronom relatif qui possède une fonction dans la relative.\nEx. Le chat qui dort ronronne (qui : sujet de dort)."
         ],
         [
           "Qu’est-ce qu’un antécédent ?",
           "Mot repris",
-          "Le mot ou groupe repris par le pronom relatif."
+          "Le mot ou groupe repris par le pronom relatif.\nEx. Le chat qui dort : chat est l’antécédent de qui."
         ],
         [
           "Quels sont les principaux pronoms relatifs ?",
@@ -3626,27 +3626,27 @@
         [
           "Quelles fonctions peut avoir une relative adjective ?",
           "Avec ou sans virgules",
-          "Épithète (déterminative) ou apposition (explicative)."
+          "Épithète (déterminative) ou apposition (explicative).\nEx. Les chats qui dorment… / Mon chat, qui dort, …"
         ],
         [
           "Quelle différence entre relative déterminative et explicative ?",
           "Sélection / ajout",
-          "Les élèves qui ont terminé peuvent sortir : sélection. Mon frère, qui habite à Lyon, viendra : information détachée."
+          "Déterminative : sélection ; explicative : information détachée.\nEx. Les élèves qui travaillent réussissent. / Paul, qui travaille, réussit."
         ],
         [
           "Comment déterminer la fonction du pronom relatif ?",
           "Reconstituer",
-          "Remplacer le pronom par son antécédent : Le film que nous regardons → Nous regardons le film ; que est COD."
+          "Remplacer le pronom par son antécédent.\nEx. Le film que je regarde → Je regarde le film ; que est COD."
         ],
         [
           "Quelles fonctions peut avoir un pronom relatif ?",
           "Dans la relative",
-          "Sujet, COD, COI, complément du nom ou complément circonstanciel."
+          "Sujet, COD, COI, complément du nom ou complément circonstanciel.\nEx. Le chat qui dort (sujet) ; le livre que je lis (COD) ; l’ami à qui je parle (COI) ; l’arbre dont les feuilles tombent (complément du nom) ; la ville où je vis (lieu)."
         ],
         [
           "Qu’est-ce qu’une relative substantive ?",
           "Sans antécédent",
-          "Une relative sans antécédent exprimé pouvant avoir les fonctions d’un GN : Qui persévère réussira (sujet)."
+          "Une relative sans antécédent exprimé pouvant avoir les fonctions d’un GN.\nEx. Qui dort dîne (sujet)."
         ],
         [
           "Dans Le chat qui dort ronronne, quelle est la fonction de qui ?",
@@ -3656,7 +3656,7 @@
         [
           "Comment justifier l’emploi de l’indicatif ou du subjonctif dans une relative ?",
           "Réalité ou possibilité ?",
-          "L’indicatif présente généralement un fait comme réel ou avéré : « Je connais un livre qui répond à cette question. » Le subjonctif peut exprimer un fait envisagé, souhaité ou dont la réalisation est incertaine : « Je cherche un livre qui puisse répondre à cette question. »"
+          "L’indicatif présente généralement un fait comme réel ou avéré. Le subjonctif peut exprimer un fait envisagé, souhaité ou incertain.\nIndicatif : Je connais quelqu’un qui sait nager.\nSubjonctif : Je cherche quelqu’un qui sache nager."
         ]
       ]
     },
@@ -3972,22 +3972,22 @@
         [
           "Qu’est-ce qu’une subordonnée conjonctive circonstancielle ?",
           "Subordonnant, rapport",
-          "Une proposition dépendante introduite par une conjonction ou locution conjonctive, exprimant une circonstance."
+          "Une proposition dépendante introduite par une conjonction ou locution conjonctive, exprimant une circonstance.\nEx. Je reste parce qu’il pleut."
         ],
         [
           "Quelles sont les huit valeurs possibles ?",
           "Chronologie, logique",
-          "Temps, cause, conséquence, but, opposition, concession, condition, comparaison."
+          "Temps (quand), cause (parce que), conséquence (si bien que), but (pour que), opposition (alors que), concession (bien que), condition (si), comparaison (comme)."
         ],
         [
           "Comment distinguer cause et but ?",
           "Raison / objectif",
-          "Parce que : raison ; pour que : objectif."
+          "Cause : raison ; but : objectif.\nEx. Je crie parce que j’ai peur. / Je crie pour qu’il m’entende."
         ],
         [
           "Comment distinguer opposition et concession ?",
           "Contraste / attente",
-          "L’opposition marque un contraste ; la concession présente un fait qui n’empêche pas la conséquence contraire à celle attendue."
+          "L’opposition marque un contraste ; la concession présente un fait qui aurait pu empêcher un autre fait, mais ne l’empêche pas.\nOpposition : Il rit alors que je pleure.\nConcession : Je sors bien qu’il pleuve."
         ],
         [
           "Quels sont les trois tests à effectuer ?",
@@ -4002,12 +4002,12 @@
         [
           "Comment tester parce que la nuit tombait dans Nous sommes rentrés parce que la nuit tombait ?",
           "S, D, R",
-          "Nous sommes rentrés. / Parce que la nuit tombait, nous sommes rentrés. / Nous sommes rentrés à cause de la tombée de la nuit."
+          "Suppression : Nous sommes rentrés.\nDéplacement : Parce que la nuit tombait, nous sommes rentrés.\nRemplacement : Nous sommes rentrés à cause de la tombée de la nuit."
         ],
         [
           "Quels tests réussissent généralement comparaison et conséquence non corrélative ?",
           "Suppression ?",
-          "Généralement supprimables, peu ou pas déplaçables, non remplaçables par un complément de même valeur."
+          "Généralement supprimables, peu ou pas déplaçables, non remplaçables par un complément de même valeur.\nEx. Il pleut, si bien que je reste. → Il pleut. (suppression possible)"
         ],
         [
           "Pourquoi Il crie si fort que je l’entends forme-t-il un système interdépendant ?",
@@ -4017,7 +4017,7 @@
         [
           "Quel mode emploie-t-on après pour que, bien que et avant que ?",
           "Objectif, concession, anticipation",
-          "Le subjonctif : pour que tu comprennes, bien qu’il pleuve, avant que la nuit tombe."
+          "Le subjonctif.\nBut : Je crie pour qu’il m’entende.\nConcession : Je sors bien qu’il pleuve.\nTemps : Pars avant qu’il vienne."
         ],
         [
           "Comment mener une analyse complète ?",
@@ -4410,22 +4410,22 @@
         [
           "Qu’est-ce que la négation ?",
           "Forme de phrase",
-          "Une forme de phrase qui s’ajoute aux trois types et inverse la valeur affirmative de tout ou partie de la phrase."
+          "Une forme de phrase qui s’ajoute aux trois types et inverse la valeur affirmative de tout ou partie de la phrase.\nEx. Il vient → Il ne vient pas."
         ],
         [
           "Qu’est-ce qu’une négation totale ?",
           "TOUT",
-          "Elle porte sur l’ensemble de la proposition. Le train n’arrive pas."
+          "Elle porte sur l’ensemble de la proposition.\nEx. Le train n’arrive pas."
         ],
         [
           "Qu’est-ce qu’une négation partielle ?",
           "PARTIE",
-          "Elle porte sur un élément de la proposition. Il ne travaille pas le dimanche, mais le samedi."
+          "Elle porte sur un élément de la proposition.\nEx. Il ne travaille pas le dimanche, mais le samedi."
         ],
         [
           "Comment reconnaître la restriction ?",
           "Seulement",
-          "Ne… que équivaut à seulement : Elle ne lit que des romans."
+          "Ne… que équivaut à seulement.\nEx. Elle ne lit que des romans."
         ],
         [
           "Comment exprimer une négation lexicale ?",
@@ -4435,27 +4435,27 @@
         [
           "Qu’est-ce que le ne explétif ?",
           "Suppression",
-          "Un ne sans valeur négative : Je crains qu’il ne pleuve → Je crains qu’il pleuve."
+          "Un ne sans valeur négative.\nEx. Je crains qu’il ne pleuve → Je crains qu’il pleuve."
         ],
         [
           "Comment placer ne… pas à un temps composé ?",
           "Auxiliaire",
-          "Elle n’a pas chanté : les marques encadrent l’auxiliaire."
+          "Les marques encadrent l’auxiliaire.\nEx. Elle n’a pas chanté."
         ],
         [
           "Comment placer ne… pas devant un infinitif ?",
           "Avant",
-          "Ne pas toucher."
+          "Les deux marques précèdent l’infinitif.\nEx. Ne pas toucher."
         ],
         [
           "Ne… pas exprime-t-il toujours une négation totale ?",
           "Avec compléments ?",
-          "Non : il peut exprimer une négation totale ou partielle. Négation totale : « Je ne travaille pas. » Négation partielle : « Je ne travaille pas le dimanche. » (mais les autres jours)."
+          "Non : il peut exprimer une négation totale ou partielle.\nNégation totale : « Je ne travaille pas. »\nNégation partielle : « Je ne travaille pas le dimanche. » (mais les autres jours)."
         ],
         [
           "Quel mot permet de coordonner des éléments niés ?",
           "2 lettres",
-          "Ni : Elle n’achète ni pommes ni poires."
+          "Ni.\nEx. Elle n’achète ni pommes ni poires."
         ]
       ]
     },
@@ -4699,32 +4699,32 @@
         [
           "Qu’est-ce qu’une interrogation ?",
           "Intention",
-          "Un type de phrase permettant de poser une question ; elle peut aussi avoir une autre visée."
+          "Un type de phrase permettant de poser une question ; elle peut aussi avoir une autre visée.\nEx. Viens-tu ?"
         ],
         [
           "Comment distinguer interrogation totale et partielle ?",
           "Oui/non ?",
-          "Totale : réponse oui/non. Partielle : porte sur un élément précis (Où vas-tu ?)."
+          "Totale : réponse oui/non. Partielle : porte sur un élément précis.\nTotale : Viens-tu ?\nPartielle : Où vas-tu ?"
         ],
         [
           "Comment reconnaître une interrogation directe ?",
           "Autonome",
-          "Question autonome, généralement terminée par un point d’interrogation."
+          "Question autonome, généralement terminée par un point d’interrogation.\nEx. Où vas-tu ?"
         ],
         [
           "Comment reconnaître une interrogation indirecte ?",
           "Dans une autre proposition",
-          "Subordonnée introduite par si ou un mot interrogatif, généralement COD d’un verbe de question ou d’ignorance."
+          "Subordonnée introduite par si ou un mot interrogatif, généralement COD d’un verbe de question ou d’ignorance.\nEx. Je demande où tu vas."
         ],
         [
           "Quel mot introduit une interrogation indirecte totale ?",
           "Deux lettres",
-          "Si : Je me demande si tu viens."
+          "Si.\nEx. Je me demande si tu viens."
         ],
         [
           "Quels sont les trois registres de l’interrogation directe ?",
           "Inversion / est-ce que / ordre habituel",
-          "Soutenu : Partiras-tu ? Courant : Est-ce que tu partiras ? Familier : Tu partiras ?"
+          "Soutenu : Partiras-tu ?\nCourant : Est-ce que tu partiras ?\nFamilier : Tu partiras ?"
         ],
         [
           "Comment transformer Le musée est-il ouvert ? en interrogation indirecte ?",
@@ -4734,7 +4734,7 @@
         [
           "Quelles autres visées peut avoir une interrogation ?",
           "Pas seulement informer",
-          "Invitation, ordre, souhait ou affirmation (question oratoire)."
+          "Invitation, ordre, souhait ou affirmation (question oratoire).\nEx. Peux-tu fermer la porte ? (ordre) / Qui ne le sait pas ? (affirmation)."
         ],
         [
           "Quand ajoute-t-on un t euphonique ?",
@@ -5010,42 +5010,42 @@
         [
           "Quelle différence entre nature et fonction ?",
           "Identité / rôle",
-          "La nature indique ce qu’est un mot ou groupe ; la fonction indique son rôle dans la phrase."
+          "La nature indique ce qu’est un mot ou groupe ; la fonction indique son rôle dans la phrase.\nEx. Paul dort : Paul est un nom propre (nature), sujet de dort (fonction)."
         ],
         [
           "Comment identifier le sujet ?",
           "Accord, encadrement",
-          "Il commande l’accord du verbe ; Paul lit → C’est Paul qui lit."
+          "Il commande l’accord du verbe ; on peut souvent l’encadrer par c’est… qui.\nEx. Paul lit → C’est Paul qui lit."
         ],
         [
           "Comment identifier le COD ?",
           "Le/la/les, passif",
-          "Il complète directement le verbe : Elle lit ce roman → Elle le lit ; Ce roman est lu par elle."
+          "Il complète directement le verbe.\nEx. Paul lit le livre → Paul le lit → Le livre est lu par Paul."
         ],
         [
           "Comment identifier le COI ?",
           "Préposition, pronoms",
-          "Il complète indirectement le verbe : Elle parle à ses amis → Elle leur parle."
+          "Il complète indirectement le verbe.\nEx. Elle parle à ses amis → Elle leur parle."
         ],
         [
           "Comment identifier l’attribut du sujet ?",
           "Verbe attributif",
-          "Il caractérise le sujet par un verbe attributif : Elles sont heureuses → Elles le sont."
+          "Il caractérise le sujet par un verbe attributif.\nEx. Elles sont heureuses → Elles le sont."
         ],
         [
           "Comment identifier l’attribut du COD ?",
           "Pronominaliser le COD",
-          "Il caractérise le COD et subsiste : Je trouve ce livre intéressant → Je le trouve intéressant."
+          "Il caractérise le COD et subsiste après sa pronominalisation.\nEx. Je trouve ce livre intéressant → Je le trouve intéressant."
         ],
         [
           "Comment distinguer épithète et attribut du COD ?",
           "Disparaît ou subsiste ?",
-          "Je lis un livre intéressant → Je le lis (épithète). Je trouve ce livre intéressant → Je le trouve intéressant (attribut du COD)."
+          "Épithète : Je lis un livre intéressant → Je le lis.\nAttribut du COD : Je trouve ce livre intéressant → Je le trouve intéressant."
         ],
         [
           "Comment identifier le complément d’agent ?",
           "Passif → actif",
-          "Il devient sujet à l’actif : Le roman est écrit par Zola → Zola écrit le roman."
+          "Il devient sujet à l’actif.\nEx. Le roman est écrit par Zola → Zola écrit le roman."
         ],
         [
           "Comment justifier une fonction ?",
@@ -7880,17 +7880,17 @@
         [
           "Que faire après la définition ?",
           "Repérer, nommer",
-          "Relever précisément les éléments concernés et les nommer."
+          "Relever précisément les éléments concernés et les nommer.\nEx. Il ne vient pas : ne… pas, marques de négation."
         ],
         [
           "Que faut-il analyser ensuite ?",
           "Selon la question",
-          "La fonction, la portée ou les caractéristiques grammaticales pertinentes."
+          "La fonction, la portée ou les caractéristiques grammaticales pertinentes.\nEx. Il ne vient pas : négation totale."
         ],
         [
           "Comment justifier une analyse grammaticale ?",
           "Manipulations",
-          "Effectuer des manipulations adaptées et expliquer ce qu’elles démontrent."
+          "Effectuer des manipulations adaptées et expliquer ce qu’elles démontrent.\nEx. Je lis le livre → Je le lis : le livre est COD."
         ],
         [
           "Comment justifier la fonction de que dans le livre que je lis ?",
