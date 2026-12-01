@@ -64,7 +64,17 @@ function renderSummary(){output.hidden=true;copy.hidden=true;teacherStatus.textC
 function shuffle(items){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function eligibleQuestions(m){return m.questions.filter(q=>!q.requiresModule||selected.has(q.requiresModule));}
 function priority(q){const h=history.get(q.id);return !h?1:!h.lastCorrect?0:2;}
-function chooseQuestions(m){const pool=eligibleQuestions(m),rank=qs=>shuffle(qs).sort((a,b)=>priority(a)-priority(b));const contextual=rank(pool.filter(q=>q.requiresModule)),general=rank(pool.filter(q=>!q.requiresModule));if(!contextual.length)return general.slice(0,5);const picked=[...general.slice(0,3),...contextual.slice(0,2)];return shuffle([...picked,...rank(pool.filter(q=>!picked.includes(q))).slice(0,5-picked.length)]);}
+function chooseQuestions(m){
+ const pool=eligibleQuestions(m),rank=qs=>shuffle(qs).sort((a,b)=>priority(a)-priority(b));
+ const contextual=rank(pool.filter(q=>q.requiresModule)),general=rank(pool.filter(q=>!q.requiresModule));
+ const picked=[],topics=new Set();
+ const take=(qs,limit,distinct)=>{let n=0;for(const q of qs){if(picked.length>=5||n>=limit)break;const topic=q.topic||q.id;if(picked.includes(q)||(distinct&&topics.has(topic)))continue;picked.push(q);topics.add(topic);n++;}};
+ take(general,contextual.length?3:5,true);
+ if(contextual.length)take(contextual,2,true);
+ take(rank(pool),5,true);
+ take(rank(pool),5,false);
+ return shuffle(picked);
+}
 function renderAssessment(m,article){
 const existing=assessments.get(m.id);if(existing&&existing.items.some(q=>!eligibleQuestions(m).some(x=>x.id===q.id))){assessments.delete(m.id);save();}
 const panel=el("section","",article);panel.className="assessment";el("h4","Vérifier mes connaissances",panel);
