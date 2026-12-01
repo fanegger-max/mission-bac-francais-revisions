@@ -460,6 +460,22 @@
             {
               "prompt": "Qu’est-ce qu’une assonance ?",
               "answer": "La répétition d’un son vocalique."
+            },
+            {
+              "prompt": "Comment reconnaître une rime féminine ?",
+              "answer": "Elle se termine par un e muet, éventuellement suivi de s ou nt."
+            },
+            {
+              "prompt": "Comment reconnaître une rime masculine ?",
+              "answer": "Elle ne se termine pas par un e muet."
+            },
+            {
+              "prompt": "Quelle règle classique concerne le genre des rimes ?",
+              "answer": "L’alternance des rimes masculines et féminines."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une synérèse ?",
+              "answer": "La prononciation en une seule syllabe de deux sons vocaliques."
             }
           ]
         }
@@ -471,214 +487,334 @@
       ],
       "questions": [
         {
-          "id": "la-versification-1",
-          "prompt": "Dans le premier vers du Dormeur du val, « C’est un trou de verdure où chante une rivière » (Rimbaud), quel type de vers reconnaît-on ?",
-          "answer": "Alexandrin",
+          "id": "la-versification-v2-1",
+          "prompt": "« Le ciel est, par-dessus le toit, » (Verlaine, Sagesse). Quel est le mètre de ce vers ?",
+          "answer": "Octosyllabe",
           "distractors": [
-            "Décasyllabe",
-            "Octosyllabe",
-            "Heptasyllabe"
+            "Alexandrin",
+            "Hexasyllabe",
+            "Décasyllabe"
           ],
-          "explanation": "C’est(1) un(2) trou(3) de(4) ver(5) dur(e)(6) où(7) chant(e)(8) u(9) ne(10) ri(11) vière(12). Les e muets de verdure et chante ne comptent pas devant une voyelle. Celui de une compte devant la consonne r. Référence : Arthur Rimbaud, « Le Dormeur du val », v. 1, Poésies complètes, Vanier, 1895, p. 84.",
-          "source": {
-            "reference": "Arthur Rimbaud, « Le Dormeur du val », v. 1, Poésies complètes, Vanier, 1895, p. 84.",
-            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Dormeur_du_val",
-            "verified": true
-          }
+          "explanation": "Le / ciel / est / par / des / sus / le / toit : 8 syllabes."
         },
         {
-          "id": "la-versification-2",
-          "prompt": "Dans le fragment « Je fais souvent ce rêve étrange » (Verlaine, Mon rêve familier), combien de syllabes compte-t-on si l’on respecte la suite du vers, où étrange est suivi de et ?",
-          "answer": "8",
+          "id": "la-versification-v2-2",
+          "prompt": "« Les sanglots longs / Des violons / De l’automne » (Verlaine, Chanson d’automne). Dans « Des violons », quelle prononciation permet d’obtenir quatre syllabes ?",
+          "answer": "Des / vi / o / lons",
           "distractors": [
-            "7",
-            "9",
-            "10"
+            "Des / vio / lons",
+            "Des / vi / olons",
+            "Des / violons"
           ],
-          "explanation": "Je(1) fais(2) sou(3) vent(4) ce(5) rêv(e)(6) é(7) trang(e)(8). Les e muets de rêve et de étrange s’élident devant une voyelle. Le vers entier est un alexandrin. Référence : Paul Verlaine, Poèmes saturniens, « Mon rêve familier », v. 1, Lemerre, 1866, p. 23–24.",
-          "source": {
-            "reference": "Paul Verlaine, Poèmes saturniens, « Mon rêve familier », v. 1, Lemerre, 1866, p. 23–24.",
-            "url": "https://fr.wikisource.org/wiki/Po%C3%A8mes_saturniens_%281866%29/Mon_r%C3%AAve_familier",
-            "verified": true
-          }
+          "explanation": "La diérèse vi-o permet de compter quatre syllabes."
         },
         {
-          "id": "la-versification-3",
-          "prompt": "Un sonnet comprend quatre strophes de 4, 4, 3 et 3 vers. Comment nommer les deux dernières ?",
-          "answer": "Deux tercets",
+          "id": "la-versification-v2-3",
+          "prompt": "« Il pleure dans mon cœur / Comme il pleut sur la ville ; / Quelle est cette langueur / Qui pénètre mon cœur ? » (Verlaine, Romances sans paroles). Comment nommer cette strophe ?",
+          "answer": "Quatrain",
           "distractors": [
-            "Deux distiques",
-            "Deux quatrains",
-            "Deux sizains"
+            "Quintil",
+            "Tercet",
+            "Sizain"
           ],
-          "explanation": "Chaque strophe de trois vers est un tercet ; un sizain serait une seule strophe de six vers."
+          "explanation": "Elle comporte quatre vers."
         },
         {
-          "id": "la-versification-4",
-          "prompt": "Dans « une rose blanche », à l’intérieur d’un vers classique, pourquoi le e de rose compte-t-il ?",
+          "id": "la-versification-v2-4",
+          "prompt": "Dans « une rose blanche », à l’intérieur d’un vers, pourquoi le e de rose compte-t-il ?",
           "answer": "Il précède la consonne b",
           "distractors": [
             "Il précède une voyelle",
             "Il est situé à la fin du vers",
             "Il appartient à une diérèse"
           ],
-          "explanation": "Le e caduc de rose compte devant consonne à l’intérieur du vers : ro-se blanche."
+          "explanation": "Le e muet compte devant une consonne à l’intérieur du vers."
         },
         {
-          "id": "la-versification-5",
-          "prompt": "Dans le premier vers du Dormeur du val (Rimbaud), comment compter le e final de rivière ?",
-          "answer": "Il ne compte pas, car il est en fin de vers",
+          "id": "la-versification-v2-5",
+          "prompt": "Dans « Demain, dès l’aube, à l’heure où blanchit la campagne » (Hugo), combien de syllabes compte le mot campagne en fin de vers ?",
+          "answer": "Deux",
           "distractors": [
-            "Il compte, car il suit une consonne",
-            "Il compte, car la rime est féminine",
-            "Il compte, car le vers est un alexandrin"
+            "Une",
+            "Trois",
+            "Quatre"
           ],
-          "explanation": "Le e muet en fin de vers ne compte pas, même dans une rime féminine. Rivière compte ici deux syllabes. Référence : Arthur Rimbaud, « Le Dormeur du val », v. 1, Poésies complètes, Vanier, 1895, p. 84.",
-          "source": {
-            "reference": "Arthur Rimbaud, « Le Dormeur du val », v. 1, Poésies complètes, Vanier, 1895, p. 84.",
-            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Dormeur_du_val",
-            "verified": true
-          }
+          "explanation": "Cam / pagn(e) : le e final ne compte pas."
         },
         {
-          "id": "la-versification-6",
-          "prompt": "Dans « verdure où », faut-il compter le e muet de verdure ?",
-          "answer": "Non, car le mot suivant commence par une voyelle",
+          "id": "la-versification-v2-6",
+          "prompt": "Dans le groupe « une humble demeure », à l’intérieur d’un vers, compte-t-on le e final de une ?",
+          "answer": "Non, devant un h muet",
           "distractors": [
-            "Oui, car il est précédé de la consonne r",
-            "Oui, car il se trouve à l’intérieur du vers",
-            "Non, car il est toujours muet après la consonne r"
+            "Oui, devant un h aspiré",
+            "Oui, devant une consonne",
+            "Non, parce que une est en fin de vers"
           ],
-          "explanation": "À l’intérieur du vers, le e muet ne compte pas devant une voyelle ou un h muet. Référence : Arthur Rimbaud, « Le Dormeur du val », v. 1, Poésies complètes, Vanier, 1895, p. 84.",
-          "source": {
-            "reference": "Arthur Rimbaud, « Le Dormeur du val », v. 1, Poésies complètes, Vanier, 1895, p. 84.",
-            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Dormeur_du_val",
-            "verified": true
-          }
+          "explanation": "Le h de humble est muet : le e de une ne compte pas."
         },
         {
-          "id": "la-versification-7",
-          "prompt": "Dans le premier quatrain du Dormeur du val, les vers se terminent par rivière / haillons / fière / rayons. Comment les rimes sont-elles disposées ?",
-          "answer": "Croisées (ABAB)",
+          "id": "la-versification-v2-7",
+          "prompt": "« Mon enfant, ma sœur, / Songe à la douceur / D’aller là-bas vivre ensemble ! / Aimer à loisir, / Aimer et mourir / Au pays qui te ressemble ! » (Baudelaire, L’Invitation au voyage). Quel est le schéma des six rimes ?",
+          "answer": "AABCCB",
           "distractors": [
-            "Embrassées (ABBA)",
-            "Plates (AABB)",
-            "Monorime (AAAA)"
+            "ABABCC",
+            "AABBCC",
+            "ABCCBA"
           ],
-          "explanation": "Rivière rime avec fière, haillons avec rayons : les deux sons alternent. Référence : Arthur Rimbaud, « Le Dormeur du val », v. 1–4, Poésies complètes, Vanier, 1895, p. 84.",
-          "source": {
-            "reference": "Arthur Rimbaud, « Le Dormeur du val », v. 1–4, Poésies complètes, Vanier, 1895, p. 84.",
-            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Dormeur_du_val",
-            "verified": true
-          }
+          "explanation": "Sœur/douceur, ensemble/ressemble, loisir/mourir."
         },
         {
-          "id": "la-versification-8",
-          "prompt": "Dans un quatrain, les vers se terminent par amour / peine / chaîne / jour. Comment les rimes sont-elles disposées ?",
-          "answer": "Embrassées (ABBA)",
+          "id": "la-versification-v2-8",
+          "prompt": "« Le ciel est, par-dessus le toit, / Si bleu, si calme ! / Un arbre, par-dessus le toit, / Berce sa palme. » (Verlaine, Sagesse). Quelle disposition des rimes reconnaît-on ?",
+          "answer": "Croisées",
           "distractors": [
-            "Croisées (ABAB)",
-            "Plates (AABB)",
-            "Monorime (AAAA)"
+            "Plates",
+            "Embrassées",
+            "Toutes identiques"
           ],
-          "explanation": "Amour et jour entourent peine et chaîne. Il s’agit d’un exemple construit."
+          "explanation": "Toit / calme / toit / palme : ABAB."
         },
         {
-          "id": "la-versification-9",
-          "prompt": "Fou / cou : combien de sons communs entend-on à la fin de ces mots ?",
-          "answer": "Un son commun : rime pauvre",
+          "id": "la-versification-v2-9",
+          "prompt": "Les mots « chat » et « bras » forment une rime. Quelle est sa richesse ?",
+          "answer": "Pauvre",
           "distractors": [
-            "Deux : rime suffisante",
-            "Trois : rime riche",
-            "Quatre : rime riche"
+            "Suffisante",
+            "Riche",
+            "Aucune rime"
           ],
-          "explanation": "Les deux mots partagent uniquement le son [u] en finale. Les consonnes initiales diffèrent."
+          "explanation": "Ils ont un seul son final commun : [a]."
         },
         {
-          "id": "la-versification-10",
-          "prompt": "Farouche / bouche : quelle richesse de rime ?",
-          "answer": "Suffisante : deux sons communs",
+          "id": "la-versification-v2-10",
+          "prompt": "Les mots « soir » et « espoir » forment une rime. Quelle est sa richesse ?",
+          "answer": "Riche",
           "distractors": [
-            "Pauvre : un son commun",
-            "Riche : trois sons communs",
-            "Riche : quatre sons communs"
+            "Pauvre",
+            "Suffisante",
+            "Aucune rime"
           ],
-          "explanation": "Les mots se terminent par les deux mêmes sons : [u] et [ʃ] (ch). On compte les sons, pas les lettres."
+          "explanation": "Ils partagent trois sons finaux : [w], [a], [ʁ]."
         },
         {
-          "id": "la-versification-11",
-          "prompt": "Dans « Le buffet est ouvert, et verse dans son ombre », comment appelle-t-on la coupe principale après « ouvert » ?",
-          "answer": "La césure après six syllabes",
+          "id": "la-versification-v2-11",
+          "prompt": "« Je le vis, je rougis, je pâlis à sa vue » (Racine, Phèdre). Où placer la césure classique ?",
+          "answer": "Après rougis",
           "distractors": [
-            "Un rejet au début du vers suivant",
-            "Une rime intérieure",
-            "Un enjambement entre deux vers"
+            "Après vis",
+            "Après pâlis",
+            "Après sa"
           ],
-          "explanation": "La césure sépare les deux hémistiches de six syllabes : « Le buffet est ouvert » et « et verse dans son ombre ». Elle se situe à l’intérieur de l’alexandrin. Référence : Arthur Rimbaud, « Le Buffet », v. 3–4, Poésies complètes, Vanier, 1895, p. 90.",
-          "source": {
-            "reference": "Arthur Rimbaud, « Le Buffet », v. 3–4, Poésies complètes, Vanier, 1895, p. 90.",
-            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Buffet",
-            "verified": true
-          }
+          "explanation": "Je / le / vis / je / rou / gis // je / pâ / lis / à / sa / vue : 6 + 6."
         },
         {
-          "id": "la-versification-12",
-          "prompt": "« parfumé d’une gousse / D’ail » (Rimbaud, Au Cabaret-Vert) : quel procédé met en valeur D’ail ?",
-          "answer": "Un rejet qui met en valeur le complément D’ail",
+          "id": "la-versification-v2-12",
+          "prompt": "« Petit-Poucet rêveur, j’égrenais dans ma course / Des rimes. Mon auberge était à la Grande-Ourse. » (Rimbaud, Ma Bohème). Quel procédé met en valeur « Des rimes » ?",
+          "answer": "Un rejet",
           "distractors": [
-            "Un contre-rejet du groupe d’une gousse",
-            "Un enjambement sans mise en valeur particulière",
-            "Une césure entre les deux groupes de mots"
+            "Un contre-rejet",
+            "Une césure",
+            "Une diérèse"
           ],
-          "explanation": "Le complément D’ail dépend du nom gousse, placé à la fin du vers précédent. Ce bref groupe rejeté au début du vers suivant attire l’attention sur un détail concret du repas. Référence : Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, Poésies complètes, Vanier, 1895, p. 85.",
-          "source": {
-            "reference": "Arthur Rimbaud, « Au Cabaret-Vert, cinq heures du soir », v. 12–13, Poésies complètes, Vanier, 1895, p. 85.",
-            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Au_Cabaret-Vert%2C_cinq_heures_du_soir",
-            "verified": true
-          }
+          "explanation": "Le bref COD Des rimes est placé au début du vers suivant."
         },
         {
-          "id": "la-versification-13",
-          "prompt": "Dans Le Dormeur du val, le verbe « Dort » est placé au début du vers 7, après le groupe sujet des vers 5 et 6. Quel procédé précis reconnaît-on ?",
-          "answer": "Rejet du verbe Dort",
+          "id": "la-versification-v2-13",
+          "prompt": "« Et dès lors, je me suis baigné dans le Poème / De la Mer, infusé d’astres, et lactescent » (Rimbaud, Le Bateau ivre). Quel procédé relie les deux vers ?",
+          "answer": "Un enjambement",
           "distractors": [
-            "Contre-rejet du verbe Dort",
-            "Césure avant Dort",
-            "Diérèse sur Dort"
+            "Une diérèse",
+            "Une césure",
+            "Une assonance"
           ],
-          "explanation": "Le bref verbe Dort est reporté au début du vers suivant, ce qui met en relief l’apparence de sommeil. Référence : Arthur Rimbaud, « Le Dormeur du val », v. 5–7, Poésies complètes, Vanier, 1895, p. 84.",
-          "source": {
-            "reference": "Arthur Rimbaud, « Le Dormeur du val », v. 5–7, Poésies complètes, Vanier, 1895, p. 84.",
-            "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Dormeur_du_val",
-            "verified": true
-          }
+          "explanation": "Le groupe nominal et la construction syntaxique se poursuivent au vers suivant."
         },
         {
-          "id": "la-versification-14",
-          "prompt": "« Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine) : quel effet sonore est particulièrement perceptible ?",
-          "answer": "Une allitération en [s] évoquant le sifflement",
+          "id": "la-versification-v2-14",
+          "prompt": "« Les sanglots longs / Des violons » (Verlaine, Chanson d’automne). Quel son vocalique nasal est répété dans les deux vers ?",
+          "answer": "[ɔ̃] (on)",
           "distractors": [
-            "Une assonance en [i] évoquant principalement le sifflement",
-            "Une allitération en [t] évoquant principalement le sifflement",
-            "Une assonance en [s] évoquant le sifflement"
+            "[ɑ̃] (an)",
+            "[ɛ̃] (in)",
+            "[u] (ou)"
           ],
-          "explanation": "La répétition du son [s] constitue une allitération. Elle évoque le sifflement des serpents et renforce l’horreur de la vision d’Oreste. Référence : Jean Racine, Andromaque, acte V, scène 5, v. 1638, édition Mesnard, 1865.",
-          "source": {
-            "reference": "Jean Racine, Andromaque, acte V, scène 5, v. 1638, édition Mesnard, 1865.",
-            "url": "https://fr.wikisource.org/wiki/Andromaque/%C3%89dition_Mesnard%2C_1865/Acte_V",
-            "verified": true
-          }
+          "explanation": "Le son on revient dans longs et violons."
         },
         {
-          "id": "la-versification-15",
-          "prompt": "Prononcer li-on en deux syllabes au lieu de lion en une : quel procédé ?",
-          "answer": "Diérèse",
+          "id": "la-versification-v2-15",
+          "prompt": "Dans un vers, le mot « passion » est prononcé en deux syllabes : pas-sion. Quel procédé reconnaît-on ?",
+          "answer": "Une synérèse",
           "distractors": [
-            "Synérèse",
-            "Élision",
-            "Césure"
+            "Une diérèse",
+            "Un rejet",
+            "Une césure"
           ],
-          "explanation": "La diérèse consiste à prononcer en deux syllabes deux sons vocaliques habituellement réunis en une seule. La synérèse consiste à les prononcer en une seule syllabe."
+          "explanation": "Les sons vocaliques de sion sont réunis en une syllabe."
+        },
+        {
+          "id": "la-versification-v2-16",
+          "prompt": "« Je fais souvent ce rêve étrange et pénétrant » (Verlaine, Mon rêve familier). Quel est le mètre ?",
+          "answer": "Alexandrin",
+          "distractors": [
+            "Décasyllabe",
+            "Octosyllabe",
+            "Heptasyllabe"
+          ],
+          "explanation": "Je / fais / sou / vent / ce / rêv(e) / é / trang(e) / et / pé / né / trant : 12 syllabes."
+        },
+        {
+          "id": "la-versification-v2-17",
+          "prompt": "« Dans l’interminable / Ennui de la plaine / La neige incertaine / Luit comme du sable. » (Verlaine, Romances sans paroles). Quelle disposition des rimes ?",
+          "answer": "Embrassées",
+          "distractors": [
+            "Croisées",
+            "Plates",
+            "Monorime"
+          ],
+          "explanation": "Interminable / plaine / incertaine / sable : ABBA."
+        },
+        {
+          "id": "la-versification-v2-18",
+          "prompt": "« Mignonne, allons voir si la rose / Qui ce matin avait déclose / Sa robe de pourpre au Soleil, / A point perdu cette vesprée / Les plis de sa robe pourprée, / Et son teint au vôtre pareil. » (Ronsard). Comment nommer cette strophe ?",
+          "answer": "Sizain",
+          "distractors": [
+            "Quintil",
+            "Septain",
+            "Huitain"
+          ],
+          "explanation": "Elle contient six vers."
+        },
+        {
+          "id": "la-versification-v2-19",
+          "prompt": "Les rimes « voyage / âge » sont-elles masculines ou féminines ?",
+          "answer": "Féminines",
+          "distractors": [
+            "Masculines",
+            "Une de chaque genre",
+            "Impossible à déterminer"
+          ],
+          "explanation": "Les deux mots se terminent par un e muet."
+        },
+        {
+          "id": "la-versification-v2-20",
+          "prompt": "Les rimes « latin / Palatin » sont-elles masculines ou féminines ?",
+          "answer": "Masculines",
+          "distractors": [
+            "Féminines",
+            "Une de chaque genre",
+            "Impossible à déterminer"
+          ],
+          "explanation": "Elles ne se terminent pas par un e muet."
+        },
+        {
+          "id": "la-versification-v2-21",
+          "prompt": "Une strophe se termine par rose / jour / chose / amour. Quelle règle classique est respectée ?",
+          "answer": "L’alternance des rimes féminines et masculines",
+          "distractors": [
+            "L’emploi exclusif de rimes masculines",
+            "L’emploi exclusif de rimes féminines",
+            "L’absence de rimes féminines"
+          ],
+          "explanation": "Rose et chose sont féminines ; jour et amour sont masculines."
+        },
+        {
+          "id": "la-versification-v2-22",
+          "prompt": "« Un schako surgit, comme un soleil noir… — Au centre, / Boquillon rouge et bleu, très naïf, sur son ventre » (Rimbaud). Quel procédé met en valeur « Au centre » ?",
+          "answer": "Un contre-rejet",
+          "distractors": [
+            "Un rejet",
+            "Une diérèse",
+            "Une césure"
+          ],
+          "explanation": "Le bref groupe Au centre est placé en fin de vers et annonce la construction du vers suivant."
+        },
+        {
+          "id": "la-versification-v2-23",
+          "prompt": "Dans « une haute montagne », à l’intérieur d’un vers, le e de une compte-t-il ?",
+          "answer": "Oui, devant un h aspiré",
+          "distractors": [
+            "Non, devant un h muet",
+            "Non, devant une voyelle",
+            "Non, car il termine le vers"
+          ],
+          "explanation": "Le h de haute est aspiré : il empêche l’élision."
+        },
+        {
+          "id": "la-versification-v2-24",
+          "prompt": "« Les roses étaient toutes rouges, / Et les lierres étaient tout noirs. » (Verlaine, Spleen). Quel son consonantique revient dans roses, rouges, lierres et noirs ?",
+          "answer": "[ʁ] (r)",
+          "distractors": [
+            "[s] (s)",
+            "[l] (l)",
+            "[t] (t)"
+          ],
+          "explanation": "La répétition du son r est une allitération."
+        },
+        {
+          "id": "la-versification-v2-25",
+          "prompt": "« Demain, dès l’aube, à l’heure où blanchit la campagne » (Hugo). Quel est le second hémistiche ?",
+          "answer": "où blanchit la campagne",
+          "distractors": [
+            "à l’heure où blanchit la campagne",
+            "blanchit la campagne",
+            "Demain, dès l’aube, à l’heure"
+          ],
+          "explanation": "La césure est après heure : six syllabes de chaque côté."
+        },
+        {
+          "id": "la-versification-v2-26",
+          "prompt": "« La lune blanche / Luit dans les bois » (Verlaine, La Bonne Chanson). Quel est le mètre du premier vers ?",
+          "answer": "Quatre syllabes",
+          "distractors": [
+            "Cinq syllabes",
+            "Six syllabes",
+            "Trois syllabes"
+          ],
+          "explanation": "La / lu / ne / blanch(e) : quatre syllabes."
+        },
+        {
+          "id": "la-versification-v2-27",
+          "prompt": "Les fins de vers « flamme / âme / jour / amour » correspondent à quelle disposition ?",
+          "answer": "Plates ou suivies",
+          "distractors": [
+            "Croisées",
+            "Embrassées",
+            "Monorime"
+          ],
+          "explanation": "Flamme rime avec âme, jour avec amour : AABB."
+        },
+        {
+          "id": "la-versification-v2-28",
+          "prompt": "Les mots « belle / rebelle » partagent quels sons finaux ?",
+          "answer": "[bɛl] : rime riche",
+          "distractors": [
+            "[ɛl] : rime suffisante",
+            "[l] : rime pauvre",
+            "[ɛ] : rime pauvre"
+          ],
+          "explanation": "Les trois sons b, è et l sont communs."
+        },
+        {
+          "id": "la-versification-v2-29",
+          "prompt": "Une strophe de neuf vers est un…",
+          "answer": "Neuvain",
+          "distractors": [
+            "Dizain",
+            "Huitain",
+            "Septain"
+          ],
+          "explanation": "Le neuvain comporte neuf vers."
+        },
+        {
+          "id": "la-versification-v2-30",
+          "prompt": "« Le ciel est, par-dessus le toit, / Si bleu, si calme ! » (Verlaine). Quel contraste métrique observe-t-on ?",
+          "answer": "Un octosyllabe suivi d’un vers de quatre syllabes",
+          "distractors": [
+            "Deux alexandrins",
+            "Deux octosyllabes",
+            "Un décasyllabe suivi d’un hexasyllabe"
+          ],
+          "explanation": "Le / ciel / est / par / des / sus / le / toit ; Si / bleu / si / calm(e)."
         }
       ],
       "example": "Rimbaud, « d’une gousse / D’ail » (Au Cabaret-Vert) : le bref complément placé au début du vers suivant constitue un rejet."
