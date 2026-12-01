@@ -2030,14 +2030,14 @@
         },
         {
           "id": "la-phrase-complexe-5",
-          "prompt": "« Je sais qu’il dort. » Nature et fonction de qu’il dort ?",
-          "answer": "Subordonnée conjonctive complétive, COD de sais",
+          "prompt": "« Je sais qu’il dort. » Quelle est la nature de la proposition « qu’il dort » ?",
+          "answer": "Proposition subordonnée conjonctive complétive",
           "distractors": [
-            "Subordonnée relative, complément de l’antécédent",
-            "Subordonnée circonstancielle de cause",
-            "Proposition indépendante coordonnée"
+            "Proposition subordonnée relative",
+            "Proposition subordonnée circonstancielle",
+            "Proposition indépendante"
           ],
-          "explanation": "Que est une conjonction sans fonction dans la subordonnée. La pronominalisation « Je le sais » confirme la fonction COD de la complétive."
+          "explanation": "« Qu’il dort » est introduite par la conjonction de subordination « que » et complète le verbe « sais »."
         },
         {
           "id": "la-phrase-complexe-6",
@@ -2052,25 +2052,25 @@
         },
         {
           "id": "la-phrase-complexe-7",
-          "prompt": "« Il faut que tu partes. » Quelle est la nature de que tu partes ?",
-          "answer": "Subordonnée conjonctive complétive",
+          "prompt": "« Il faut que tu partes. » Quelle est la nature de la proposition « que tu partes » ?",
+          "answer": "Proposition subordonnée conjonctive complétive",
           "distractors": [
-            "Subordonnée relative explicative",
-            "Subordonnée circonstancielle de but",
-            "Subordonnée circonstancielle de conséquence"
+            "Proposition subordonnée relative",
+            "Proposition subordonnée circonstancielle",
+            "Proposition indépendante"
           ],
-          "explanation": "Que tu partes est une proposition subordonnée conjonctive complétive introduite par la conjonction que. Elle complète la construction impersonnelle il faut."
+          "explanation": "« Que tu partes » est une proposition subordonnée conjonctive complétive, introduite par la conjonction de subordination « que ». Elle complète la construction impersonnelle « il faut »."
         },
         {
           "id": "la-phrase-complexe-8",
-          "prompt": "« Il travaille mais il se fatigue. » Quel rôle joue mais ?",
-          "answer": "Conjonction de coordination exprimant une opposition",
+          "prompt": "« Il travaille mais il se fatigue. » Comment les deux propositions sont-elles liées ?",
+          "answer": "Par coordination",
           "distractors": [
-            "Conjonction de subordination exprimant une concession",
-            "Adverbe introduisant une relative",
-            "Pronom reliant deux propositions"
+            "Par juxtaposition",
+            "Par subordination",
+            "Elles ne forment qu’une seule proposition"
           ],
-          "explanation": "Mais relie deux propositions indépendantes et exprime une opposition. Aucune des deux propositions ne dépend grammaticalement de l’autre."
+          "explanation": "La conjonction de coordination « mais » relie deux propositions indépendantes."
         }
       ],
       "reportSections": [
