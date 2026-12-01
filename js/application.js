@@ -100,13 +100,24 @@ show();
 }
 
 
+function renderMemorySheet(m,part){
+const controls=el("div","",part);controls.className="no-print memory-controls";
+const table=el("table","",part);table.className="memory-sheet";
+const head=el("thead","",table),hr=el("tr","",head);for(const label of ["Question","Indice","Réponse"]){const th=el("th",label,hr);th.scope="col";}
+const body=el("tbody","",table),toggles=[];
+for(const [question,hint,answer] of m.memorySheet){const tr=el("tr","",body);el("td",question,tr);for(const [label,value] of [["Indice",hint],["Réponse",answer]]){const td=el("td","",tr);td.className=label==="Réponse"?"memory-answer":"memory-hint";const b=el("button","Afficher",td);b.className="no-print";b.setAttribute("aria-label","Afficher "+label.toLowerCase()+" : "+question);const span=el("div",value,td);span.className="memory-value concealed";const toggle=show=>{span.classList.toggle("concealed",!show);b.textContent=show?"Masquer":"Afficher";b.setAttribute("aria-expanded",String(show));};toggle(false);b.onclick=()=>toggle(span.classList.contains("concealed"));toggles.push({label,toggle});}}
+for(const [label,mode] of [["Tout masquer",0],["Afficher les indices",1],["Tout afficher",2]]){const b=el("button",label,controls);b.onclick=()=>toggles.forEach(t=>t.toggle(mode===2||(mode===1&&t.label==="Indice")));}
+for(const [label,mode] of [["Imprimer cette fiche",false],["Imprimer sans réponses",true]]){const b=el("button",label,controls);b.onclick=()=>{const report=part.closest("#revision-report");report.classList.toggle("memory-practice",mode);report.classList.add("memory-single");part.classList.add("memory-print-target");try{window.print()}finally{report.classList.remove("memory-single","memory-practice");part.classList.remove("memory-print-target")}};}
+}
 function renderReport(){
 document.getElementById("revision-report")?.remove();
 const report=el("section","",document.body);report.id="revision-report";
-el("p","MISSION BAC FRANÇAIS",report);el("h1","Ma fiche de révision personnalisée",report);if(planTitle)el("p",planTitle,report);el("p","Bilan du "+new Date().toLocaleDateString("fr-FR"),report);
-const actions=el("div","",report);actions.className="no-print";const print=el("button","Imprimer / Enregistrer en PDF",actions);print.onclick=()=>window.print();const close=el("button","Fermer le bilan",actions);close.onclick=()=>{report.remove();document.getElementById("report-button")?.focus()};
+el("p","MISSION BAC FRANÇAIS",report);el("h1","Mes fiches de mémorisation personnalisées",report);if(planTitle)el("p",planTitle,report);el("p","Bilan du "+new Date().toLocaleDateString("fr-FR"),report);
+const actions=el("div","",report);actions.className="no-print";const print=el("button","Imprimer / Enregistrer en PDF",actions);print.onclick=()=>window.print();const practice=el("button","Imprimer sans réponses",actions);practice.onclick=()=>{report.classList.add("memory-practice");try{window.print()}finally{report.classList.remove("memory-practice")}};const close=el("button","Fermer le bilan",actions);close.onclick=()=>{report.remove();document.getElementById("report-button")?.focus()};
+el("p","Cache les colonnes Indice et Réponse. Réponds de mémoire, découvre l’indice si nécessaire, puis vérifie la réponse. Sur papier, utilise une feuille pour masquer les colonnes.",report);
 for(const m of modules.filter(m=>selected.has(m.id))){
 const part=el("article","",report);part.className="report-part";el("h2",m.title,part);
+if(m.memorySheet?.length){renderMemorySheet(m,part);continue;}
 el("h3","À retenir",part);el("p",m.summary||"Fiche de connaissances en préparation.",part);
 for(const section of m.reportSections||[]){el("h3",section.title,part);const ul=el("ul","",part);for(const [heading,body] of section.items){const li=el("li","",ul);el("strong",heading+" : ",li);li.append(document.createTextNode(body));}}
 if(m.example){el("h3","Exemple d’application",part);el("p",m.example,part);for(const stanza of m.examplePoem||[]){const p=el("p",stanza,part);p.style.whiteSpace="pre-line";}if(m.exampleAnalysis?.length){el("h4","Analyse technique",part);const ul=el("ul","",part);for(const [heading,body] of m.exampleAnalysis){const li=el("li","",ul);el("strong",heading+" : ",li);li.append(document.createTextNode(body));}}}
@@ -162,7 +173,7 @@ if(m.status==="preview")el("p","Ressources en préparation : les activités ci-d
 for(const t of tasks.filter(t=>t.module===m.id)){const label=el("label","",article);label.className="choice";const c=el("input","",label);c.type="checkbox";const key=m.id+"|"+t.id;c.checked=completed.has(key);el("span",t.title,label);c.onchange=()=>{if(c.checked)completed.add(key);else completed.delete(key);update();save()};if(t.recall){const recall=el("section","",article);recall.className="assessment";el("p","Réponds avec tes propres mots, sans consulter le cours. Compare ensuite tes réponses avec la correction.",recall);for(const q of t.recall){const label=el("label",q.prompt,recall);const field=el("textarea","",label);field.rows=4;field.style.width="100%";field.placeholder="Écris ta réponse ici…";const details=el("details","",recall);el("summary","Afficher la correction",details);el("p",q.answer,details);}el("p","Tes réponses rédigées ne sont pas sauvegardées. Coche l’activité après avoir comparé tes réponses.",recall);}if(t.url){const url=new URL(t.url,location.href);if(url.protocol==="https:"||url.protocol==="http:"){const a=el("a","Accéder à la ressource",article);a.href=url.href;a.target="_blank";a.rel="noopener noreferrer"}}}
 if(Array.isArray(m.questions)&&m.questions.length>=5)renderAssessment(m,article);else el("p","Évaluation des connaissances : à venir.",article);
 }
-const reportButton=el("button","Créer ma fiche de révision imprimable",p);reportButton.id="report-button";reportButton.onclick=renderReport;
+const reportButton=el("button","Créer mes fiches de mémorisation imprimables",p);reportButton.id="report-button";reportButton.onclick=renderReport;
 renderDashboard(chosen,p);update();el("p","La progression indique les activités cochées, pas la maîtrise des connaissances. Elle est sauvegardée automatiquement dans ce navigateur lorsque le stockage local est disponible.",p);const back=el("button","Modifier ma sélection",p);back.onclick=()=>search.focus();p.scrollIntoView({block:"start"});
 }
 
