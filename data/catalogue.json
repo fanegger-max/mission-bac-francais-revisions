@@ -2214,6 +2214,48 @@
           "explanation": "La réplique transmet une information aux spectateurs : un secret existe. Elle peut créer du suspense sans que le public connaisse encore son contenu.",
           "topic": "la-double-enonciation-theme-1"
         }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce que la double énonciation au théâtre ?",
+          "Deux situations",
+          "Les personnages communiquent entre eux ; le dramaturge communique avec le public par leurs paroles."
+        ],
+        [
+          "Qui communique dans la première situation d’énonciation ?",
+          "Dans la fiction",
+          "Les personnages entre eux."
+        ],
+        [
+          "Qui communique dans la seconde situation d’énonciation ?",
+          "Hors de la fiction",
+          "Le dramaturge avec le public, par les paroles des personnages."
+        ],
+        [
+          "Qu’est-ce qu’un aparté ?",
+          "Public, secret",
+          "Une parole que le public entend mais que les autres personnages visés sont censés ne pas entendre.\nEx. (À part.) Il ignore tout !"
+        ],
+        [
+          "Qu’est-ce qu’un monologue délibératif ?",
+          "Seul, choix",
+          "Un personnage expose à voix haute son hésitation entre plusieurs possibilités.\nEx. Partir ou rester ?"
+        ],
+        [
+          "Pourquoi les personnages rappellent-ils parfois des faits qu’ils connaissent déjà ?",
+          "Exposition",
+          "Pour informer le public des événements antérieurs à l’action."
+        ],
+        [
+          "Qu’est-ce qu’un quiproquo ?",
+          "Malentendu",
+          "Un malentendu sur une personne, un objet ou le sens des paroles ; le public peut en comprendre les deux sens."
+        ],
+        [
+          "Quel effet produit une information connue du public mais ignorée d’un personnage ?",
+          "Décalage",
+          "Elle peut créer du suspense, du comique ou une tension dramatique."
+        ]
       ]
     },
     {
@@ -2369,6 +2411,48 @@
           "explanation": "Les auteurs du drame romantique revendiquent une plus grande liberté dans la construction de leurs pièces.",
           "topic": "les-regles-du-theatre-classique-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quelles sont les trois unités du théâtre classique ?",
+          "Action, espace, durée",
+          "Unité d’action, de lieu et de temps."
+        ],
+        [
+          "En quoi consiste l’unité d’action ?",
+          "Intrigue",
+          "Une intrigue principale ; les intrigues secondaires doivent y contribuer."
+        ],
+        [
+          "En quoi consiste l’unité de lieu ?",
+          "Où ?",
+          "L’action se déroule dans un même lieu."
+        ],
+        [
+          "En quoi consiste l’unité de temps ?",
+          "Combien d’heures ?",
+          "L’action est généralement limitée à vingt-quatre heures."
+        ],
+        [
+          "Qu’est-ce que la vraisemblance ?",
+          "Crédibilité",
+          "L’action doit paraître crédible au public."
+        ],
+        [
+          "Qu’est-ce que la bienséance externe ?",
+          "Ne pas choquer",
+          "Éviter de montrer ce qui heurte les conventions du public, notamment les violences sanglantes.\nEx. Dans Phèdre, la mort d’Hippolyte est racontée."
+        ],
+        [
+          "Pourquoi respecter les unités ?",
+          "Illusion théâtrale",
+          "Pour renforcer la cohérence et la vraisemblance de l’action."
+        ],
+        [
+          "Quel mouvement remet en cause les unités classiques ?",
+          "XIXe siècle",
+          "Le romantisme revendique une plus grande liberté de création."
+        ]
       ]
     },
     {
@@ -2520,6 +2604,53 @@
           "explanation": "Le récit peut adopter successivement le point de vue de plusieurs personnages sans changer de narrateur. Cet exemple illustre la notion ; il ne constitue pas une citation du roman.",
           "topic": "le-narrateur-et-la-focalisation-theme-0"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quelle différence entre auteur et narrateur ?",
+          "Personne réelle / voix",
+          "L’auteur écrit l’œuvre ; le narrateur est la voix qui raconte l’histoire."
+        ],
+        [
+          "Comment savoir si le narrateur participe à l’histoire ?",
+          "Actions, je",
+          "Il raconte des événements auxquels il participe.\nEx. Je traversai la rue."
+        ],
+        [
+          "Qu’est-ce que la focalisation ?",
+          "Informations",
+          "La manière dont les informations du récit sont limitées ou non à un point de vue."
+        ],
+        [
+          "Qu’est-ce que la focalisation interne ?",
+          "Perceptions d’un personnage",
+          "Le récit se limite à ce que perçoit, sait ou pense un personnage.\nEx. Léa crut entendre un bruit."
+        ],
+        [
+          "Qu’est-ce que la focalisation externe ?",
+          "Observable",
+          "Le récit ne donne accès qu’aux manifestations observables.\nEx. Il entra, posa son sac et sortit."
+        ],
+        [
+          "Qu’est-ce que la focalisation zéro ?",
+          "Savoir plus large",
+          "Le narrateur peut en savoir davantage que les personnages.\nEx. Paul ignorait ce que Léa préparait."
+        ],
+        [
+          "Un récit à la troisième personne peut-il être en focalisation interne ?",
+          "Il pense…",
+          "Oui : il peut se limiter aux pensées et perceptions d’un personnage."
+        ],
+        [
+          "Qu’est-ce qu’une focalisation interne variable ?",
+          "Plusieurs personnages",
+          "Le point de vue interne change de personnage au cours du récit."
+        ],
+        [
+          "Quel effet la focalisation interne peut-elle produire dans un récit fantastique ?",
+          "Doute partagé",
+          "Le lecteur partage les perceptions limitées et les incertitudes du personnage."
+        ]
       ]
     },
     {
@@ -2675,6 +2806,53 @@
           "explanation": "Le retour sur l’enfance est une analepse. Le résumé de dix années en quelques mots est un sommaire.",
           "topic": "les-rythmes-du-recit-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quels sont les quatre principaux rythmes du récit ?",
+          "Durée",
+          "Scène, sommaire, ellipse, pause."
+        ],
+        [
+          "Qu’est-ce qu’une scène ?",
+          "Temps proches",
+          "La durée de la narration se rapproche de celle des événements.\nEx. Un dialogue rapporté réplique par réplique."
+        ],
+        [
+          "Qu’est-ce qu’un sommaire ?",
+          "Accélération",
+          "Une longue période est résumée en peu de mots.\nEx. Pendant trois ans, il travailla."
+        ],
+        [
+          "Qu’est-ce qu’une ellipse ?",
+          "Temps passé sous silence",
+          "Une durée de l’histoire n’est pas racontée.\nEx. Dix ans plus tard, il revint."
+        ],
+        [
+          "Qu’est-ce qu’une pause ?",
+          "Action suspendue",
+          "La narration se poursuit alors que l’action n’avance plus.\nEx. Une description détaillée de la pièce."
+        ],
+        [
+          "Qu’est-ce qu’une analepse ?",
+          "Retour",
+          "Un retour sur un événement antérieur.\nEx. Il se souvint de son enfance."
+        ],
+        [
+          "Qu’est-ce qu’une prolepse ?",
+          "Anticipation",
+          "L’annonce d’un événement futur.\nEx. Il ignorait qu’il reviendrait un jour."
+        ],
+        [
+          "Quelle différence entre rythme et ordre du récit ?",
+          "Durée / chronologie",
+          "Le rythme concerne la vitesse de narration ; l’ordre concerne la succession des événements racontés."
+        ],
+        [
+          "Pourquoi privilégier une scène à un sommaire ?",
+          "Moment important",
+          "Pour développer un événement, les réactions des personnages ou la tension."
+        ]
       ]
     },
     {
@@ -2834,6 +3012,48 @@
           "explanation": "Un auteur peut faire appel à la fois à la raison et aux émotions du lecteur pour défendre une même idée.",
           "topic": "l-argumentation-directe-theme-0"
         }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce que l’argumentation directe ?",
+          "Position explicite",
+          "L’auteur expose directement une position et la défend."
+        ],
+        [
+          "Quels genres utilisent souvent l’argumentation directe ?",
+          "Essai…",
+          "Essai, discours, pamphlet, lettre ouverte."
+        ],
+        [
+          "Qu’est-ce qu’une thèse ?",
+          "Idée défendue",
+          "La position que l’on cherche à faire accepter.\nEx. Il faut protéger les forêts."
+        ],
+        [
+          "Qu’est-ce qu’un argument ?",
+          "Pourquoi ?",
+          "Une raison qui justifie la thèse.\nEx. Les forêts abritent de nombreuses espèces."
+        ],
+        [
+          "À quoi sert un exemple ?",
+          "Cas concret",
+          "À illustrer ou étayer un argument.\nEx. La forêt amazonienne abrite le jaguar."
+        ],
+        [
+          "Quelle différence entre convaincre et persuader ?",
+          "Raison / émotions",
+          "Convaincre fait appel à la raison ; persuader sollicite notamment les émotions. Les deux peuvent se compléter."
+        ],
+        [
+          "Qu’est-ce qu’une concession argumentative ?",
+          "Certes… mais",
+          "Reconnaître un élément de la position adverse avant de défendre sa thèse.\nEx. Certes, c’est coûteux, mais c’est nécessaire."
+        ],
+        [
+          "Comment reconnaître une stratégie argumentative ?",
+          "Procédés + effet",
+          "Relever les arguments, exemples et procédés, puis expliquer comment ils cherchent à obtenir l’adhésion."
+        ]
       ]
     },
     {
@@ -3006,6 +3226,48 @@
           "explanation": "Dans l’argumentation directe, l’auteur expose ses idées. Dans l’argumentation indirecte, il passe principalement par un récit ou une situation fictive pour faire réfléchir le lecteur. Les deux peuvent faire appel à la raison et aux émotions.",
           "topic": "l-argumentation-indirecte-theme-2"
         }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce que l’argumentation indirecte ?",
+          "Fiction",
+          "Faire réfléchir ou défendre une idée par une fiction, des personnages ou une situation exemplaire."
+        ],
+        [
+          "Qu’est-ce qu’un apologue ?",
+          "Récit + enseignement",
+          "Un récit à visée morale ou argumentative.\nEx. Le Loup et l’Agneau."
+        ],
+        [
+          "Quels genres relèvent souvent de l’argumentation indirecte ?",
+          "Fable…",
+          "Fable, conte philosophique, apologue."
+        ],
+        [
+          "Pourquoi utiliser des animaux personnifiés dans une fable ?",
+          "Comportements humains",
+          "Pour représenter et critiquer des comportements humains."
+        ],
+        [
+          "La morale d’une fable est-elle toujours implicite ?",
+          "Explicite ?",
+          "Non : elle peut être formulée directement ou laissée à déduire du récit."
+        ],
+        [
+          "Peut-on attribuer automatiquement les idées d’un personnage à l’auteur ?",
+          "Distance critique",
+          "Non : le récit peut les contredire.\nEx. Les malheurs de Candide remettent en cause l’optimisme de Pangloss."
+        ],
+        [
+          "Pourquoi recourir à la fiction pour argumenter ?",
+          "Plaire et instruire",
+          "Pour divertir, rendre une idée concrète et inviter le lecteur à réfléchir."
+        ],
+        [
+          "Une morale explicite rend-elle une fable entièrement directe ?",
+          "Récit fictif",
+          "Non : le récit met indirectement en scène l’idée défendue."
+        ]
       ]
     },
     {
@@ -10298,6 +10560,53 @@
           "explanation": "La pensée du personnage se mêle à la voix du narrateur sans guillemets ni verbe introducteur. Exemple construit.",
           "topic": "les-paroles-rapportees-theme-1"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quels sont les quatre modes de paroles rapportées ?",
+          "Direct, indirect…",
+          "Discours direct, indirect, indirect libre, narrativisé."
+        ],
+        [
+          "Comment reconnaître le discours direct ?",
+          "Paroles telles quelles",
+          "Les paroles conservent leurs marques d’énonciation, souvent avec guillemets ou tirets.\nEx. Il dit : « Je pars. »"
+        ],
+        [
+          "Comment reconnaître le discours indirect ?",
+          "Intégration",
+          "Les paroles sont intégrées à la phrase rapportante, souvent par une subordonnée.\nEx. Il dit qu’il part."
+        ],
+        [
+          "Comment reconnaître le discours indirect libre ?",
+          "Deux voix",
+          "Les paroles ou pensées du personnage se mêlent à la narration sans subordination explicite.\nEx. Il hésita. Pourquoi partir si tôt ?"
+        ],
+        [
+          "Qu’est-ce que le discours narrativisé ?",
+          "Résumé",
+          "Le narrateur résume l’acte de parole sans restituer précisément les mots.\nEx. Elle raconta son voyage."
+        ],
+        [
+          "Que modifier en passant du direct à l’indirect ?",
+          "Pronoms, temps, repères",
+          "Adapter les pronoms, les temps et les repères spatio-temporels selon le contexte.\nEx. Il dit : « Je pars. » → Il dit qu’il part."
+        ],
+        [
+          "Comment rapporter des paroles au discours indirect dans un récit au passé ?",
+          "Concordance",
+          "Adapter les temps et les repères.\nEx. Il déclara : « Je reviendrai demain. » → Il déclara qu’il reviendrait le lendemain."
+        ],
+        [
+          "Quel effet produit le discours direct ?",
+          "Présence",
+          "Il donne l’impression d’entendre les personnages et rend l’échange vivant."
+        ],
+        [
+          "Quel effet produit le discours indirect libre ?",
+          "Proximité",
+          "Il rapproche le lecteur des pensées du personnage tout en conservant la narration."
+        ]
       ]
     },
     {
@@ -10493,6 +10802,53 @@
           "explanation": "Le portrait moral présente les traits de caractère.",
           "topic": "les-personnages-du-recit-theme-2"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quels sont les trois principaux types de portrait ?",
+          "Corps, esprit, société",
+          "Physique, moral, social."
+        ],
+        [
+          "Qu’est-ce qu’un portrait physique ?",
+          "Apparence",
+          "Description du corps, du visage, des vêtements.\nEx. Il était grand et maigre."
+        ],
+        [
+          "Qu’est-ce qu’un portrait moral ?",
+          "Caractère",
+          "Description des qualités, défauts et traits de caractère.\nEx. Il était jaloux."
+        ],
+        [
+          "Qu’est-ce qu’un portrait social ?",
+          "Milieu",
+          "Présentation de la profession, du niveau de vie, du milieu social.\nEx. Il était ouvrier."
+        ],
+        [
+          "Quelle différence entre caractérisation directe et indirecte ?",
+          "Dire / montrer",
+          "Directe : le trait est nommé (Il est généreux).\nIndirecte : il se déduit des actes ou paroles (Il partage son repas)."
+        ],
+        [
+          "Que révèlent les paroles d’un personnage ?",
+          "Milieu, intentions",
+          "Son caractère, son milieu social, ses intentions ou ses relations."
+        ],
+        [
+          "Comment étudier l’évolution d’un personnage ?",
+          "Avant / après",
+          "Comparer ses actes, ses paroles et ses portraits à différents moments du récit."
+        ],
+        [
+          "Pourquoi confronter les paroles et les actes d’un personnage ?",
+          "Contradiction",
+          "Pour révéler un écart entre l’image qu’il donne de lui-même et son comportement."
+        ],
+        [
+          "Comment construire une analyse de personnage ?",
+          "Indices précis",
+          "Relier ses actes, paroles, portraits, relations et évolution à son rôle dans le récit."
+        ]
       ]
     },
     {
