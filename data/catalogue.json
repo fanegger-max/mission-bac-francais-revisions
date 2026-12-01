@@ -140,39 +140,6 @@
           "explanation": "La pointe est une fin marquante qui peut surprendre le lecteur ou lui faire comprendre autrement le poème."
         },
         {
-          "id": "le-sonnet-8",
-          "prompt": "Quel poète italien a durablement popularisé le sonnet amoureux par son Canzoniere ?",
-          "answer": "Pétrarque",
-          "distractors": [
-            "Dante",
-            "Boccace",
-            "L’Arioste"
-          ],
-          "explanation": "Pétrarque contribue à diffuser un modèle de poésie amoureuse repris et transformé à la Renaissance."
-        },
-        {
-          "id": "le-sonnet-9",
-          "prompt": "Dans quel contexte Marot et Du Bellay diffusent-ils le sonnet en France ?",
-          "answer": "La Renaissance et les échanges avec l’Italie",
-          "distractors": [
-            "Le Moyen Âge et la tradition des troubadours",
-            "Le classicisme et l’imitation des auteurs antiques",
-            "Le romantisme et le renouvellement des formes poétiques"
-          ],
-          "explanation": "Au XVIe siècle, les poètes français adaptent notamment les modèles italiens."
-        },
-        {
-          "id": "le-sonnet-10",
-          "prompt": "Quel recueil de Du Bellay s’inspire particulièrement de la poésie amoureuse de Pétrarque ?",
-          "answer": "L’Olive",
-          "distractors": [
-            "Les Regrets",
-            "Les Antiquités de Rome",
-            "Les Tragiques"
-          ],
-          "explanation": "L’Olive reprend et adapte la tradition du sonnet amoureux. Les Regrets et Les Antiquités de Rome explorent d’autres enjeux."
-        },
-        {
           "id": "le-sonnet-11",
           "prompt": "Un poème de quatorze octosyllabes organisé en deux quatrains et deux tercets peut-il être un sonnet ?",
           "answer": "Oui, les sonnets peuvent être composés en octosyllabes",
@@ -197,7 +164,8 @@
             "reference": "Arthur Rimbaud, « Le Dormeur du val », v. 14, Poésies complètes, Vanier, 1895, p. 84.",
             "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Dormeur_du_val",
             "verified": true
-          }
+          },
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "le-sonnet-13",
@@ -213,7 +181,8 @@
             "reference": "Arthur Rimbaud, « Ma Bohème », v. 8–9, Poésies complètes, Vanier, 1895, p. 91.",
             "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Ma_Boh%C3%AAme",
             "verified": true
-          }
+          },
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "le-sonnet-14",
@@ -235,7 +204,41 @@
             "Déduire de la variation un abandon de la tradition poétique",
             "Étudier la variation séparément du sujet traité dans le poème"
           ],
-          "explanation": "Rimbaud peut modifier une règle du sonnet pour créer un effet particulier. Il faut expliquer cet effet en s’appuyant sur le texte."
+          "explanation": "Rimbaud peut modifier une règle du sonnet pour créer un effet particulier. Il faut expliquer cet effet en s’appuyant sur le texte.",
+          "requiresModule": "les-cahiers-de-douai"
+        },
+        {
+          "id": "le-sonnet-16",
+          "prompt": "Comment appelle-t-on une strophe de quatre vers ?",
+          "answer": "Un quatrain",
+          "distractors": [
+            "Un tercet",
+            "Un distique",
+            "Un sizain"
+          ],
+          "explanation": "Un quatrain contient quatre vers."
+        },
+        {
+          "id": "le-sonnet-17",
+          "prompt": "Comment appelle-t-on une strophe de trois vers ?",
+          "answer": "Un tercet",
+          "distractors": [
+            "Un quatrain",
+            "Un distique",
+            "Un huitain"
+          ],
+          "explanation": "Un tercet contient trois vers."
+        },
+        {
+          "id": "le-sonnet-18",
+          "prompt": "Dans un sonnet traditionnel, à quel endroit se situe souvent la volta ?",
+          "answer": "Au passage des quatrains aux tercets",
+          "distractors": [
+            "Au milieu du premier quatrain",
+            "Entre les deux premiers vers",
+            "Uniquement au dernier vers"
+          ],
+          "explanation": "La volta marque souvent un changement de perspective au début des tercets."
         }
       ],
       "example": "Rimbaud, Le Dormeur du val : le dernier vers révèle la mort du soldat et invite à relire le poème."
