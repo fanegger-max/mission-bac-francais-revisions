@@ -5605,6 +5605,58 @@
           "explanation": "Une analyse associe une citation précise, un procédé et une explication de son effet.",
           "topic": "le-commentaire-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quel est le but du commentaire ?",
+          "Lecture organisée",
+          "Proposer une interprétation organisée du texte, justifiée par des analyses précises."
+        ],
+        [
+          "Par quoi commencer au brouillon ?",
+          "Observer avant de classer",
+          "Lire le texte, repérer les procédés et interpréter leurs effets, puis regrouper les observations."
+        ],
+        [
+          "Comment construire une problématique ?",
+          "Enjeu du texte",
+          "Formuler une question qui met en évidence un enjeu essentiel du texte et guide les analyses."
+        ],
+        [
+          "Comment construire le plan ?",
+          "Regrouper",
+          "Organiser les analyses en axes complémentaires qui répondent à la problématique."
+        ],
+        [
+          "Que doit contenir l’introduction ?",
+          "Présenter, questionner, annoncer",
+          "Présenter et situer le texte, formuler la problématique, annoncer le plan."
+        ],
+        [
+          "Comment construire un paragraphe d’analyse ?",
+          "Idée, citation, procédé, effet",
+          "Énoncer une idée, citer précisément le texte, identifier le procédé et interpréter son effet."
+        ],
+        [
+          "Comment éviter la paraphrase ?",
+          "Comment et pourquoi ?",
+          "Ne pas seulement raconter ce que dit le texte : expliquer comment l’écriture construit le sens."
+        ],
+        [
+          "Pourquoi ne suffit-il pas de relever des procédés ?",
+          "Interprétation",
+          "Il faut expliquer leur effet.\nEx. « chante une rivière » : la personnification anime le paysage (Rimbaud)."
+        ],
+        [
+          "À quoi sert une transition ?",
+          "Bilan + lien",
+          "Faire le bilan de l’axe et justifier le passage au suivant."
+        ],
+        [
+          "Que doit faire la conclusion ?",
+          "Réponse",
+          "Faire le bilan des analyses et répondre clairement à la problématique."
+        ]
       ]
     },
     {
@@ -5927,6 +5979,83 @@
           "explanation": "Deux ou trois parties cohérentes peuvent convenir selon le sujet ; la progression du raisonnement prime sur un nombre imposé.",
           "topic": "la-dissertation-methode-15"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quel est le but de la dissertation ?",
+          "Question littéraire",
+          "Répondre précisément à une question littéraire par un raisonnement organisé, appuyé sur l’œuvre et le parcours."
+        ],
+        [
+          "Que faire en premier au brouillon ?",
+          "Mots clés",
+          "Analyser les mots clés, leurs relations et les enjeux du sujet."
+        ],
+        [
+          "Quels mots peuvent inviter à nuancer une réponse ?",
+          "Limitation",
+          "Uniquement, nécessairement, avant tout, toujours…"
+        ],
+        [
+          "Comment reformuler le sujet ?",
+          "Même sens",
+          "Exprimer la même question avec ses propres mots sans en modifier le sens."
+        ],
+        [
+          "À quoi sert la problématique ?",
+          "Question centrale",
+          "Formuler la question à laquelle le raisonnement doit répondre."
+        ],
+        [
+          "Comment mobiliser ses connaissances au brouillon ?",
+          "Sélection",
+          "Chercher des arguments et des exemples précis dans l’œuvre, en fonction du sujet."
+        ],
+        [
+          "Un plan doit-il toujours comporter trois parties ?",
+          "Raisonnement",
+          "Non : le nombre de parties dépend du raisonnement nécessaire pour répondre au sujet."
+        ],
+        [
+          "Quel type de plan appelle généralement un sujet en « En quoi » ?",
+          "Expliquer",
+          "Un plan qui développe plusieurs aspects complémentaires de la réponse."
+        ],
+        [
+          "Comment vérifier la pertinence du plan ?",
+          "Réponse au sujet",
+          "Chaque partie doit apporter une réponse identifiable à la question posée."
+        ],
+        [
+          "Que doit contenir l’introduction ?",
+          "Sujet, question, plan",
+          "Présenter le sujet, dégager ses enjeux, formuler la problématique et annoncer le plan."
+        ],
+        [
+          "Comment construire un paragraphe argumenté ?",
+          "Idée, exemple, analyse",
+          "Énoncer un argument, le développer, donner un exemple littéraire précis et expliquer son lien avec le sujet."
+        ],
+        [
+          "Quel rôle joue le parcours associé ?",
+          "Éclairer",
+          "Il éclaire la réflexion sans remplacer l’analyse de l’œuvre au programme."
+        ],
+        [
+          "Comment éviter le hors-sujet ?",
+          "Retour aux mots clés",
+          "Vérifier que chaque argument et chaque exemple répondent précisément au sujet."
+        ],
+        [
+          "À quoi sert une transition ?",
+          "Bilan + suite",
+          "Faire le bilan de la partie et justifier le passage à la suivante."
+        ],
+        [
+          "Que doit faire la conclusion ?",
+          "Bilan, réponse",
+          "Faire le bilan du raisonnement et répondre clairement au sujet."
+        ]
       ]
     },
     {
@@ -6062,6 +6191,58 @@
           "explanation": "Écris entièrement ton projet de lecture. Indique les limites des mouvements sur le texte avec les numéros de lignes et note les analyses essentielles.",
           "topic": "l-explication-lineaire-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quel est le principe de l’explication linéaire ?",
+          "Ordre du texte",
+          "Analyser le texte dans l’ordre de sa progression, en reliant les observations au projet de lecture."
+        ],
+        [
+          "Comment repérer les mouvements ?",
+          "Changements",
+          "Repérer les changements de sujet, de ton, de situation ou de progression du texte."
+        ],
+        [
+          "Qu’est-ce qu’un projet de lecture ?",
+          "Question directrice",
+          "Une question qui met en évidence l’enjeu du passage et guide son analyse."
+        ],
+        [
+          "Que doit contenir l’introduction ?",
+          "Texte, projet, mouvements",
+          "Présenter et situer le texte, formuler le projet de lecture et annoncer les mouvements."
+        ],
+        [
+          "Que noter en priorité pendant la préparation ?",
+          "Projet, limites, analyses",
+          "Rédiger le projet de lecture, délimiter les mouvements dans le texte et noter les analyses essentielles."
+        ],
+        [
+          "Comment sélectionner les observations ?",
+          "Utilité",
+          "Choisir les indices qui éclairent le projet de lecture dans chaque mouvement."
+        ],
+        [
+          "Comment analyser une citation ?",
+          "Procédé + effet",
+          "Citer, identifier le procédé et interpréter son effet.\nEx. « j’irai loin, bien loin » : la répétition traduit le désir d’évasion (Rimbaud)."
+        ],
+        [
+          "Comment terminer chaque mouvement ?",
+          "Bilan",
+          "Faire une phrase de bilan avant de passer au mouvement suivant."
+        ],
+        [
+          "Que doit contenir la conclusion ?",
+          "Bilan, ouverture",
+          "Répondre au projet de lecture par un bilan et proposer une ouverture pertinente si possible."
+        ],
+        [
+          "Que faire si la conclusion n’a pas été préparée ?",
+          "Projet de lecture",
+          "Conclure malgré tout : reprendre le projet de lecture et improviser une réponse avec ses propres mots."
+        ]
       ]
     },
     {
@@ -6197,6 +6378,48 @@
           "explanation": "L’écoute de sa propre lecture permet de repérer des difficultés concrètes et de les corriger.",
           "topic": "la-lecture-a-voix-haute-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Comment préparer la lecture ?",
+          "Comprendre, répéter",
+          "Comprendre le sens, repérer les groupes de mots, les pauses et les difficultés de prononciation."
+        ],
+        [
+          "Comment respecter les groupes de sens ?",
+          "Syntaxe",
+          "Ne pas séparer les mots étroitement liés : déterminant et nom, préposition et complément."
+        ],
+        [
+          "Une virgule impose-t-elle une longue pause ?",
+          "Sens",
+          "Non : adapter la pause au sens et à la construction de la phrase."
+        ],
+        [
+          "Comment lire un enjambement ?",
+          "Vers + syntaxe",
+          "Faire entendre le rythme du vers sans rompre la construction syntaxique.\nEx. « d’une gousse / D’ail » (Rimbaud)."
+        ],
+        [
+          "Comment adapter le débit et l’intonation ?",
+          "Tonalité",
+          "Tenir compte du sens, des émotions et des changements de tonalité, sans surjouer."
+        ],
+        [
+          "Que vérifier concernant les liaisons ?",
+          "Prononciation",
+          "Faire les liaisons nécessaires et éviter les liaisons interdites."
+        ],
+        [
+          "Que faire si je trébuche sur un mot ?",
+          "Poursuivre",
+          "Corriger rapidement le mot et poursuivre sans interrompre longuement la lecture."
+        ],
+        [
+          "Comment s’entraîner efficacement ?",
+          "S’écouter",
+          "S’enregistrer puis vérifier la prononciation, le débit, les pauses et l’intonation."
+        ]
       ]
     },
     {
@@ -6327,6 +6550,48 @@
           "explanation": "L’entretien est un échange : réponds à la question posée et explique ton avis à partir de passages précis.",
           "topic": "la-presentation-de-l-uvre-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quel est le but de la présentation de l’œuvre ?",
+          "Choix personnel",
+          "Présenter brièvement l’œuvre et expliquer les raisons personnelles de son choix."
+        ],
+        [
+          "Pourquoi limiter le résumé ?",
+          "Lecture personnelle",
+          "Pour consacrer davantage de temps à justifier son choix et ses réactions de lecteur."
+        ],
+        [
+          "Comment justifier une raison de son choix ?",
+          "Passage précis",
+          "Évoquer un passage précis et expliquer son effet ou son intérêt."
+        ],
+        [
+          "Peut-on dire ce que l’on a moins aimé ?",
+          "Avis argumenté",
+          "Oui, si l’on justifie son avis par des éléments précis de l’œuvre."
+        ],
+        [
+          "Comment préparer l’entretien ?",
+          "Personnages, thèmes, écriture",
+          "Réfléchir aux personnages, aux thèmes, aux passages marquants, à l’écriture et à ses réactions personnelles."
+        ],
+        [
+          "Que faire face à une question inattendue ?",
+          "Réfléchir",
+          "Prendre un instant pour réfléchir, répondre à la question et justifier sa réponse."
+        ],
+        [
+          "Que faire si je ne connais plus une citation exacte ?",
+          "Ne pas inventer",
+          "Évoquer précisément le passage sans prétendre le citer mot à mot."
+        ],
+        [
+          "Comment développer une réponse sur un personnage ?",
+          "Avis + passage",
+          "Répondre précisément et justifier son avis par un passage ou une action du personnage."
+        ]
       ]
     },
     {
@@ -8448,6 +8713,48 @@
           "explanation": "La conclusion formule la réponse construite par l’ensemble du raisonnement.",
           "topic": "l-essai-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quel est le but de l’essai ?",
+          "Question, réflexion",
+          "Répondre à une question liée à l’œuvre et au parcours par une réflexion argumentée et organisée."
+        ],
+        [
+          "Que faire avant de chercher des exemples ?",
+          "Mots clés",
+          "Analyser les termes du sujet et déterminer la question à laquelle répondre."
+        ],
+        [
+          "Quelles références peut-on mobiliser ?",
+          "Œuvre, texte, culture",
+          "L’œuvre, le parcours, le texte de contraction et des références pertinentes de culture personnelle."
+        ],
+        [
+          "Comment construire un plan ?",
+          "Réponses complémentaires",
+          "Organiser les arguments en parties qui répondent au sujet et permettent de nuancer la réflexion."
+        ],
+        [
+          "Comment développer un argument ?",
+          "Expliquer, illustrer",
+          "Expliquer l’idée, donner un exemple précis et montrer en quoi il justifie l’argument."
+        ],
+        [
+          "Comment nuancer une affirmation ?",
+          "Limites",
+          "Examiner les conditions ou les limites de l’idée.\nEx. Le plaisir favorise l’attention mais ne garantit pas la compréhension."
+        ],
+        [
+          "Pourquoi éviter une accumulation d’exemples ?",
+          "Lien argumentatif",
+          "Chaque exemple doit illustrer un argument et contribuer à répondre au sujet."
+        ],
+        [
+          "Que doit faire la conclusion ?",
+          "Bilan, réponse",
+          "Faire le bilan du raisonnement et répondre clairement à la question."
+        ]
       ]
     },
     {
@@ -8576,6 +8883,53 @@
           "explanation": "Vérifie que tu as respecté le texte et indique le nombre de mots demandé par la consigne.",
           "topic": "la-contraction-de-texte-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quel est le but de la contraction ?",
+          "Fidélité, brièveté",
+          "Reformuler un texte en plus court, en respectant sa thèse, son raisonnement et son énonciation."
+        ],
+        [
+          "Que repérer avant de rédiger ?",
+          "Thèse, étapes",
+          "La thèse, les arguments, les articulations logiques et les étapes du raisonnement."
+        ],
+        [
+          "Faut-il conserver l’ordre des idées ?",
+          "Progression",
+          "Oui, ainsi que les proportions et les liens logiques du texte."
+        ],
+        [
+          "Peut-on donner son avis personnel ?",
+          "Fidélité",
+          "Non : il faut restituer le point de vue de l’auteur, même si on ne le partage pas."
+        ],
+        [
+          "Comment respecter l’énonciation ?",
+          "Pronoms",
+          "Conserver les personnes et le point de vue du texte.\nEx. Si l’auteur emploie nous, conserver ce nous."
+        ],
+        [
+          "Comment reformuler sans déformer ?",
+          "Même idée",
+          "Employer ses propres mots en conservant le sens.\nEx. La multiplication des informations ne garantit pas leur compréhension → L’abondance d’informations n’assure pas leur compréhension."
+        ],
+        [
+          "Que faire des exemples ?",
+          "Fonction",
+          "Résumer ou supprimer les exemples secondaires en conservant l’idée qu’ils illustrent ; garder ceux indispensables au raisonnement."
+        ],
+        [
+          "Comment calculer la longueur autorisée ?",
+          "± 10 %",
+          "Respecter la consigne et sa tolérance.\nEx. 200 mots ± 10 % : de 180 à 220 mots."
+        ],
+        [
+          "Que vérifier avant de rendre la copie ?",
+          "Fidélité, longueur",
+          "Vérifier les idées, leur ordre, l’énonciation, la reformulation et le nombre de mots ; indiquer le décompte demandé."
+        ]
       ]
     },
     {
