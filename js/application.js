@@ -117,7 +117,18 @@ el("p","Bilan fondé sur les dernières réponses à chaque question, et non sur
 const stats=chosen.map(m=>{const pool=eligibleQuestions(m);const seen=pool.filter(q=>history.has(q.id));const right=seen.filter(q=>history.get(q.id).lastCorrect).length;return {m,seen:seen.length,right,errors:seen.length-right,total:pool.length}});
 const tested=stats.filter(x=>x.seen>0).length;
 el("p",tested+" / "+stats.length+" notions évaluées",panel);
-for(const x of [...stats].sort((a,b)=>b.errors-a.errors||a.seen-b.seen)){
+const ranked=[...stats].sort((a,b)=>Number(b.errors>0)-Number(a.errors>0)||b.errors-a.errors||Number(a.seen>0)-Number(b.seen>0)||(a.right/(a.total||1))-(b.right/(b.total||1)));
+const pending=ranked.filter(x=>x.errors||x.seen<x.total);
+const priorityBox=el("section","",panel);
+el("h4","Par quoi commencer ?",priorityBox);
+if(!pending.length)el("p","Toutes les questions disponibles ont été réussies au dernier essai. Tu peux refaire un mini-test pour entretenir tes connaissances.",priorityBox);
+else for(const x of pending.slice(0,3)){
+const reason=x.errors?"Relis le cours, puis refais un mini-test pour corriger tes erreurs.":!x.seen?"Découvre le cours, puis fais un premier mini-test.":"Poursuis les mini-tests pour découvrir les questions restantes.";
+el("p",x.m.title+" — "+reason,priorityBox);
+const button=el("button","Travailler : "+x.m.title,priorityBox);
+button.onclick=()=>{const target=document.getElementById("revision-"+x.m.id);target?.scrollIntoView({block:"start"});target?.querySelector(".assessment button")?.focus()};
+}
+for(const x of ranked){
 const item=el("article","",panel);item.className="knowledge-item";el("h4",x.m.title,item);
 const status=!x.seen?"À découvrir":x.errors?"À retravailler":x.seen<x.total?"À consolider":"Toutes les questions réussies au dernier essai";
 el("p",status+" — "+x.right+" / "+x.seen+" réponses justes parmi les questions vues ; "+x.seen+" / "+x.total+" questions découvertes.",item);
