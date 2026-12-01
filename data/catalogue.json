@@ -1336,7 +1336,7 @@
       "group": "Procédés littéraires",
       "status": "ready",
       "objective": "Identifier, citer et interpréter les figures de style dans un texte.",
-      "summary": "Construction : antithèse, parallélisme, chiasme, anaphore, répétition, énumération, gradation. Mots : hyperbole, oxymore. Images : comparaison (avec outil), métaphore (sans outil), personnification, allégorie. Atténuation : litote et euphémisme. Toujours citer le procédé et expliquer son effet dans le contexte.",
+      "summary": "Une figure de style est un procédé d’écriture qui permet de produire un effet particulier sur le lecteur, en jouant sur les mots, leur sens ou leur construction.",
       "tasks": [
         {
           "id": "construction",
@@ -1677,7 +1677,120 @@
           "topic": "les-figures-de-style-theme-0"
         }
       ],
-      "example": "Fontenelle, « Cela me confond, me trouble, m’épouvante » : la gradation ascendante traduit une angoisse croissante."
+      "example": "Fontenelle, « Cela me confond, me trouble, m’épouvante ».",
+      "reportSections": [
+        {
+          "title": "Les figures de construction",
+          "items": [
+            [
+              "L’antithèse",
+              "Opposition de deux idées ou termes dans une même phrase. Exemple : « Je vis, je meurs » (Louise Labé) : souligne un conflit intérieur."
+            ],
+            [
+              "Le parallélisme",
+              "Reprise d’une même construction syntaxique (AB / AB). Exemple : « Il aime la nuit, elle préfère le jour » : souligne le contraste."
+            ],
+            [
+              "Le chiasme",
+              "Construction croisée (AB / BA). Exemple : « Il faut manger pour vivre, et non pas vivre pour manger » (Molière) : met en relief une opposition."
+            ],
+            [
+              "L’anaphore",
+              "Répétition d’un mot ou groupe de mots au début de plusieurs phrases, propositions ou vers. Exemple : « Toujours attendre, toujours espérer » : insiste sur la durée."
+            ],
+            [
+              "La répétition",
+              "Reprise d’un même mot ou groupe de mots. Exemple : « loin, bien loin » : renforce l’idée de distance."
+            ],
+            [
+              "L’énumération",
+              "Succession de plusieurs éléments. Exemple : « Des livres, des cahiers, des feuilles encombrent la table » : crée une impression d’accumulation."
+            ],
+            [
+              "La gradation",
+              "Succession de termes d’intensité croissante ou décroissante. Exemple : « Cela me confond, me trouble, m’épouvante » (Fontenelle) : traduit une inquiétude croissante."
+            ]
+          ]
+        },
+        {
+          "title": "Les figures de mots",
+          "items": [
+            [
+              "L’hyperbole",
+              "Exagération. Exemple : « Je meurs de faim » : amplifie la sensation de faim."
+            ],
+            [
+              "L’oxymore",
+              "Association de deux mots de sens opposés dans un même groupe. Exemple : « cette obscure clarté » (Corneille) : crée une image paradoxale."
+            ]
+          ]
+        },
+        {
+          "title": "Les figures d’image",
+          "items": [
+            [
+              "La comparaison",
+              "Rapprochement de deux éléments à l’aide d’un outil de comparaison (comme, tel, semblable à…). Exemple : « Il est fort comme un lion » : souligne sa force."
+            ],
+            [
+              "La métaphore",
+              "Rapprochement de deux éléments sans outil de comparaison. Exemple : « Cet homme est un lion » : suggère sa force ou son courage."
+            ],
+            [
+              "La personnification",
+              "Attribution de caractéristiques humaines à un animal, un objet ou une idée. Exemple : « Le vent murmure » : anime le paysage."
+            ],
+            [
+              "L’allégorie",
+              "Représentation concrète d’une idée abstraite. Exemple : la Justice représentée par une femme tenant une balance : rend visible l’idée d’équité."
+            ]
+          ]
+        },
+        {
+          "title": "Les figures d’atténuation",
+          "items": [
+            [
+              "La litote",
+              "Dire moins pour suggérer davantage. Exemple : « Va, je ne te hais point » (Corneille) : Chimène laisse entendre son amour."
+            ],
+            [
+              "L’euphémisme",
+              "Atténuation d’une réalité jugée pénible ou choquante. Exemple : « Il nous a quittés » pour annoncer un décès : adoucit l’expression de la mort."
+            ]
+          ]
+        },
+        {
+          "title": "Méthode pour analyser une figure de style",
+          "items": [
+            [
+              "1. Relever",
+              "Citer précisément les mots du texte."
+            ],
+            [
+              "2. Identifier",
+              "Nommer la figure et justifier son identification."
+            ],
+            [
+              "3. Interpréter",
+              "Expliquer son effet dans le contexte, sans se contenter de réciter sa définition."
+            ]
+          ]
+        }
+      ],
+      "exampleAnalysis": [
+        [
+          "Relevé",
+          "« confond », « trouble », « épouvante »."
+        ],
+        [
+          "Identification",
+          "Une gradation ascendante : les verbes expriment une émotion de plus en plus intense."
+        ],
+        [
+          "Interprétation",
+          "Cette progression traduit une angoisse croissante."
+        ]
+      ]
     },
     {
       "id": "la-double-enonciation",
