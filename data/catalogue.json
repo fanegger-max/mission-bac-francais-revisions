@@ -2219,7 +2219,7 @@
         [
           "Qu’est-ce que la double énonciation au théâtre ?",
           "Deux situations",
-          "Les personnages communiquent entre eux ; le dramaturge communique avec le public par leurs paroles."
+          "Dans la fiction, les personnages communiquent entre eux ; hors de la fiction, le dramaturge s’adresse au public par les paroles des personnages et leur mise en scène."
         ],
         [
           "Qui communique dans la première situation d’énonciation ?",
@@ -2353,7 +2353,7 @@
         },
         {
           "id": "les-regles-du-theatre-classique-4",
-          "prompt": "Dans Phèdre, Théramène raconte la mort d’Hippolyte au lieu de la montrer sur scène. Quelle règle explique ce choix ?",
+          "prompt": "Dans Phèdre, Théramène raconte la mort violente d’Hippolyte au lieu de la montrer sur scène. Quelle règle explique ce choix ?",
           "answer": "La règle de la bienséance externe",
           "distractors": [
             "L’unité de temps uniquement",
@@ -2522,14 +2522,14 @@
         },
         {
           "id": "le-narrateur-et-la-focalisation-2",
-          "prompt": "« Paul ignorait le projet de Léa ; elle redoutait sa réaction. » Quel indice peut suggérer une focalisation zéro ?",
-          "answer": "L’accès aux pensées de deux personnages",
+          "prompt": "« Paul ignorait le projet de Léa ; elle redoutait sa réaction. » Le narrateur révèle simultanément ce que chacun sait ou ressent. Quel indice peut suggérer une focalisation zéro ?",
+          "answer": "Le narrateur fournit des informations qui dépassent le savoir de chacun des personnages",
           "distractors": [
             "La présence de verbes conjugués à la troisième personne",
             "La description des gestes visibles des personnages",
             "L’accès aux seules perceptions de Paul"
           ],
-          "explanation": "Le narrateur en sait plus que Paul. Il faut lire le reste du passage pour savoir s’il s’agit d’une focalisation zéro ou de plusieurs points de vue internes successifs.",
+          "explanation": "Le narrateur révèle ce que Paul ignore et ce que Léa ressent. Ce savoir plus large peut suggérer une focalisation zéro ; un changement de point de vue interne reste possible selon le contexte.",
           "topic": "le-narrateur-et-la-focalisation-2"
         },
         {
@@ -2816,7 +2816,7 @@
         [
           "Qu’est-ce qu’une scène ?",
           "Temps proches",
-          "La durée de la narration se rapproche de celle des événements.\nEx. Un dialogue rapporté réplique par réplique."
+          "Le temps consacré à raconter les événements correspond approximativement à leur durée dans l’histoire.\nEx. Un dialogue rapporté réplique par réplique."
         ],
         [
           "Qu’est-ce qu’un sommaire ?",
@@ -3186,7 +3186,7 @@
         },
         {
           "id": "l-argumentation-indirecte-6",
-          "prompt": "Pangloss défend l’optimisme dans Candide. Peut-on attribuer directement sa thèse à Voltaire ?",
+          "prompt": "Dans Candide, Pangloss défend l’optimisme, mais les catastrophes vécues par les personnages contredisent ses leçons. Peut-on attribuer directement sa thèse à Voltaire ?",
           "answer": "Non, les événements du récit remettent ses idées en question",
           "distractors": [
             "Oui, ses fonctions de philosophe garantissent qu’il représente Voltaire",
@@ -11514,7 +11514,7 @@
         },
         {
           "id": "les-paroles-rapportees-8",
-          "prompt": "Elle se retourna. Il osait encore lui mentir ! Quel indice permet de reconnaître le discours indirect libre ?",
+          "prompt": "« Elle se retourna. Il osait encore lui mentir ! » Si l’exclamation traduit la pensée du personnage, quel indice permet de reconnaître le discours indirect libre ?",
           "answer": "L’exclamation exprime la réaction du personnage aux temps du récit",
           "distractors": [
             "Elle rapporte des paroles entre guillemets",
@@ -11549,7 +11549,7 @@
         [
           "Qu’est-ce que le discours narrativisé ?",
           "Résumé",
-          "Le narrateur résume l’acte de parole sans restituer précisément les mots.\nEx. Elle raconta son voyage."
+          "Le narrateur mentionne ou résume un acte de parole sans restituer précisément les propos.\nEx. Elle raconta son voyage."
         ],
         [
           "Que modifier en passant du direct à l’indirect ?",
