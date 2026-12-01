@@ -1765,7 +1765,7 @@
         {
           "id": "cours",
           "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/la-grammaire-au-lycee/#types-et-formes-de-phrase"
+          "url": "https://missionbacfrancais.fr/2024/08/23/types-et-formes-de-phrase/"
         },
         {
           "id": "exercices",
@@ -1774,8 +1774,17 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler la règle de mémoire, puis vérifier sa réponse dans le cours",
-          "url": "https://missionbacfrancais.fr/la-grammaire-au-lycee/#types-et-formes-de-phrase"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce qu’un type de phrase ? Quels sont les trois types de phrases ?",
+              "answer": "Le type de phrase correspond à l’intention du locuteur. Il existe trois types : déclaratif (donner une information), interrogatif (poser une question) et injonctif (donner un ordre, un conseil ou exprimer un souhait). Une phrase appartient à un seul type."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une forme de phrase ? Quelles formes peuvent s’ajouter au type ?",
+              "answer": "Les formes permettent de faire varier le message. On les repère grâce à la syntaxe ou à la ponctuation. On distingue notamment affirmative/négative, active/passive, neutre/exclamative, neutre/emphatique et personnelle/impersonnelle. Plusieurs formes peuvent se combiner."
+            }
+          ]
         }
       ],
       "questions": [
