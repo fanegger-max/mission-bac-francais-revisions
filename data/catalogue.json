@@ -8,7 +8,7 @@
       "group": "Poésie",
       "status": "ready",
       "objective": "Reconnaître la structure du sonnet, ses rimes, sa volta et sa pointe ; expliquer leurs effets.",
-      "summary": "Forme fixe de 14 vers : deux quatrains et deux tercets. Traditionnellement ABBA ABBA puis CCD EED ou CCD EDE. La volta est le moment où il y a un changement de sens ou de thème dans le poème. Elle est généralement placée entre les deux quatrains et les deux tercets. La pointe peut produire un effet final.",
+      "summary": "Le sonnet est un poème de forme fixe composé de quatorze vers.",
       "tasks": [
         {
           "id": "cours",
@@ -241,7 +241,56 @@
           "explanation": "La volta est le moment où il y a un changement de sens ou de thème dans le poème. Elle est généralement placée entre les deux quatrains et les deux tercets."
         }
       ],
-      "example": "Rimbaud, Le Dormeur du val : le dernier vers révèle la mort du soldat et invite à relire le poème."
+      "example": "Un sonnet dont les quatrains décrivent un paysage et dont les tercets expriment les sentiments du poète présente une volta au début du premier tercet. Si le dernier vers révèle un élément inattendu qui change le sens du poème, il constitue une pointe.",
+      "reportSections": [
+        {
+          "title": "Structure et longueur des vers",
+          "items": [
+            [
+              "Les quatrains",
+              "Deux strophes de quatre vers (vers 1 à 8)."
+            ],
+            [
+              "Les tercets",
+              "Deux strophes de trois vers (vers 9 à 14)."
+            ],
+            [
+              "Les mètres",
+              "Souvent des alexandrins (12 syllabes) ou des décasyllabes (10 syllabes), mais d’autres mètres sont possibles, notamment l’octosyllabe (8 syllabes)."
+            ]
+          ]
+        },
+        {
+          "title": "Disposition des rimes",
+          "items": [
+            [
+              "Les quatrains",
+              "ABBA ABBA : les mêmes rimes embrassées dans les deux quatrains."
+            ],
+            [
+              "Le sonnet français",
+              "CCD EDE : après les deux rimes CC, les quatre dernières rimes sont croisées (DEDE)."
+            ],
+            [
+              "Le sonnet italien",
+              "CCD EED : après les deux rimes CC, les quatre dernières rimes sont embrassées (DEED)."
+            ]
+          ]
+        },
+        {
+          "title": "Construction du sens",
+          "items": [
+            [
+              "La volta",
+              "La volta est le moment où il y a un changement de sens ou de thème dans le poème. Elle est généralement placée entre les deux quatrains et les deux tercets."
+            ],
+            [
+              "La pointe",
+              "Une formule marquante à la fin du sonnet, qui peut surprendre le lecteur ou lui faire comprendre autrement le poème."
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "la-versification",
