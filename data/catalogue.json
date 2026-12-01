@@ -4206,12 +4206,12 @@
         ],
         [
           "Qu’est-ce qu’une négation totale ?",
-          "Portée",
+          "TOUT",
           "Elle porte sur l’ensemble de la proposition. Le train n’arrive pas."
         ],
         [
           "Qu’est-ce qu’une négation partielle ?",
-          "Portée",
+          "PARTIE",
           "Elle porte sur un élément de la proposition. Il ne travaille pas le dimanche, mais le samedi."
         ],
         [
