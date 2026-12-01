@@ -99,7 +99,7 @@ for(const m of modules.filter(m=>selected.has(m.id))){
 const part=el("article","",report);part.className="report-part";el("h2",m.title,part);
 el("h3","À retenir",part);el("p",m.summary||"Fiche de connaissances en préparation.",part);
 for(const section of m.reportSections||[]){el("h3",section.title,part);const ul=el("ul","",part);for(const [heading,body] of section.items){const li=el("li","",ul);el("strong",heading+" : ",li);li.append(document.createTextNode(body));}}
-if(m.example){el("h3","Exemple d’application",part);el("p",m.example,part)}
+if(m.example){el("h3","Exemple d’application",part);el("p",m.example,part);for(const stanza of m.examplePoem||[]){const p=el("p",stanza,part);p.style.whiteSpace="pre-line";}if(m.exampleAnalysis?.length){el("h4","Analyse technique",part);const ul=el("ul","",part);for(const [heading,body] of m.exampleAnalysis){const li=el("li","",ul);el("strong",heading+" : ",li);li.append(document.createTextNode(body));}}}
 el("h3","Mon travail",part);const tasks=m.tasks||[{id:"cours",title:"Relire le cours"},{id:"exercices",title:"Faire les exercices"},{id:"synthese",title:"Reformuler les points essentiels"}];const count=tasks.filter(t=>completed.has(m.id+"|"+t.id)).length;el("p",count+" / "+tasks.length+" activités déclarées réalisées",part);
 const list=el("ul","",part);for(const t of tasks)el("li",(completed.has(m.id+"|"+t.id)?"Réalisée — ":"À faire — ")+t.title,list);
 el("h3","Mon évaluation",part);const state=assessments.get(m.id);
