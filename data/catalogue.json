@@ -2162,16 +2162,44 @@
           "title": "Reformuler les notions de mémoire",
           "recall": [
             {
-              "prompt": "Définis la relative avec antécédent et distingue ses deux fonctions.",
-              "answer": "Relative avec antécédent : Expansion du nom introduite par un pronom relatif ; épithète ou apposition.\nÉpithète : Les élèves qui ont terminé peuvent sortir : précise les élèves concernés.\nApposition : Mon frère, qui habite à Lyon, viendra demain : information détachée."
+              "prompt": "Qu’est-ce qu’une proposition subordonnée relative ?",
+              "answer": "Une proposition subordonnée introduite par un pronom relatif qui exerce une fonction dans la subordonnée."
             },
             {
-              "prompt": "Quels sont les pronoms relatifs et comment trouver leur fonction ?",
-              "answer": "Formes : Qui, que, quoi, dont, où ; lequel et ses variantes.\nFonctions : Sujet, COD, COI, complément du nom ou complément circonstanciel.\nManipulation : Remplacer le pronom par son antécédent : Le film que nous regardons → Nous regardons le film : que est COD."
+              "prompt": "Qu’est-ce qu’un antécédent ?",
+              "answer": "Le mot ou groupe de mots repris par le pronom relatif."
             },
             {
-              "prompt": "Qu’est-ce qu’une relative substantive ? Donne des exemples.",
-              "answer": "Sans antécédent exprimé : Peuvent occuper les fonctions d’un GN : Qui persévère réussira (sujet) ; Invite qui tu souhaites (COD).\nAutres fonctions : COI, attribut du sujet ou complément circonstanciel de lieu selon la construction."
+              "prompt": "Quelles sont les deux fonctions de la relative adjective ?",
+              "answer": "Épithète ou apposition de l’antécédent."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une relative déterminative ?",
+              "answer": "Elle restreint les êtres ou objets désignés : Les élèves qui ont terminé peuvent sortir."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une relative explicative ?",
+              "answer": "Elle apporte une information supplémentaire : Mon frère, qui habite à Lyon, viendra demain."
+            },
+            {
+              "prompt": "Quels sont les pronoms relatifs ?",
+              "answer": "Qui, que, quoi, dont, où, lequel et ses variantes."
+            },
+            {
+              "prompt": "Quelles fonctions un pronom relatif peut-il exercer ?",
+              "answer": "Sujet, COD, COI, complément du nom ou complément circonstanciel, notamment."
+            },
+            {
+              "prompt": "Comment identifier la fonction du pronom relatif ?",
+              "answer": "Reconstituer la proposition en remplaçant le pronom par son antécédent : Le film que nous regardons → Nous regardons le film. Que est COD."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une relative substantive ?",
+              "answer": "Une relative sans antécédent exprimé qui peut occuper les fonctions d’un groupe nominal."
+            },
+            {
+              "prompt": "Quelles fonctions une relative substantive peut-elle exercer ?",
+              "answer": "Sujet, COD, COI, attribut du sujet ou complément circonstanciel de lieu selon la construction. Exemples : Qui persévère réussira (sujet) ; Invite qui tu souhaites (COD)."
             }
           ]
         }
@@ -2548,16 +2576,40 @@
           "title": "Reformuler les notions de mémoire",
           "recall": [
             {
-              "prompt": "Quelles sont les marques de la négation grammaticale et où se placent-elles ?",
-              "answer": "Négation grammaticale : Porte sur la proposition ou un constituant ; relever la nature et la place des marques.\nMarques : Non autonome ; ne seul soutenu ; pas seul familier ; ne associé à un adverbe, pronom ou déterminant.\nPlace : Ne pas toucher ; elle ne chante pas ; elle n’a pas chanté. La place dépend aussi de la nature du mot négatif."
+              "prompt": "Qu’est-ce que la négation grammaticale ?",
+              "answer": "Elle permet de nier une proposition ou un constituant de la phrase au moyen de marques grammaticales."
             },
             {
-              "prompt": "Distingue négation totale, partielle et restriction avec des exemples.",
-              "answer": "Totale : Ensemble de la proposition : Le train n’arrive pas.\nPartielle : Un élément : Il ne voyage jamais ; Il ne travaille pas le dimanche, mais le samedi.\nRestriction : Ne… que équivaut à seulement : Elle ne lit que des romans."
+              "prompt": "Quelles marques permettent d’exprimer la négation grammaticale ?",
+              "answer": "Non autonome, ne seul en langue soutenue, pas seul en langue familière, ne associé à un adverbe, un pronom ou un déterminant négatif."
             },
             {
-              "prompt": "Comment reconnaître la négation lexicale, la coordination négative et le ne explétif ?",
-              "answer": "Lexicale : Antonymes (accepter/refuser), préfixes (honnête/malhonnête), non-respect.\nCoordination : Ni relie des éléments : Elle n’achète ni pommes ni poires.\nNe explétif : Sans valeur négative, supprimable sans changement de sens : Je crains qu’il ne pleuve → Je crains qu’il pleuve."
+              "prompt": "Où se placent les marques de négation ?",
+              "answer": "Cela dépend de la construction et de la nature du mot négatif : Elle ne chante pas ; Elle n’a pas chanté ; Ne pas toucher."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une négation totale ?",
+              "answer": "Elle porte sur l’ensemble de la proposition : Le train n’arrive pas."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une négation partielle ?",
+              "answer": "Elle porte sur un élément de la proposition : Il ne voyage jamais."
+            },
+            {
+              "prompt": "Comment reconnaître une négation restrictive ?",
+              "answer": "Ne… que équivaut à seulement : Elle ne lit que des romans."
+            },
+            {
+              "prompt": "Qu’est-ce que la négation lexicale ?",
+              "answer": "Elle repose sur le lexique : antonymes (accepter/refuser), préfixes (honnête/malhonnête), non-respect."
+            },
+            {
+              "prompt": "Comment exprimer une coordination négative ?",
+              "answer": "Avec ni : Elle n’achète ni pommes ni poires."
+            },
+            {
+              "prompt": "Qu’est-ce que le ne explétif ?",
+              "answer": "Un ne sans valeur négative, supprimable sans changement de sens : Je crains qu’il ne pleuve → Je crains qu’il pleuve."
             }
           ]
         }
