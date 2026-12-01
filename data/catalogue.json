@@ -2553,7 +2553,7 @@
         "Première technologique"
       ],
       "objective": "Identifier la négation syntaxique ou lexicale, sa portée et ses marques.",
-      "summary": "La négation syntaxique peut être totale ou partielle selon sa portée (ne… pas peut exprimer les deux ; ne… jamais, ne… rien, ne… personne expriment généralement une négation partielle), ou restrictive (ne… que, équivalent de seulement). La négation lexicale repose notamment sur un préfixe ou un antonyme. Le ne explétif n’exprime pas une négation.",
+      "summary": "La négation est une forme de phrase qui peut s’ajouter à chacun des trois types de phrases (déclaratif, injonctif ou interrogatif) et qui inverse la valeur affirmative de tout ou partie de la phrase. La négation syntaxique peut être totale ou partielle selon sa portée (ne… pas peut exprimer les deux ; ne… jamais, ne… rien, ne… personne expriment généralement une négation partielle), ou restrictive (ne… que, équivalent de seulement). La négation lexicale repose notamment sur un préfixe ou un antonyme. Le ne explétif n’exprime pas une négation.",
       "example": "« Je ne lis que des romans » : restriction ; Je lis seulement des romans.",
       "tasks": [
         {
