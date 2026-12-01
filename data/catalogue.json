@@ -3117,7 +3117,7 @@
             },
             {
               "prompt": "Comment transformer une interrogation directe en interrogation indirecte ?",
-              "answer": "Le musée est-il ouvert ? → Je me demande si le musée est ouvert. Supprimer l’inversion et le point d’interrogation lorsque la principale est déclarative."
+              "answer": "Le musée est-il ouvert ? → Je me demande si le musée est ouvert. Dans cet exemple, on supprime l’inversion du sujet et le point d’interrogation, et on introduit la subordonnée par « si »."
             },
             {
               "prompt": "Comment transformer une interrogation indirecte en interrogation directe ?",
@@ -3256,7 +3256,7 @@
           "items": [
             [
               "Directe vers indirecte",
-              "Le musée est-il ouvert ? → Je me demande si le musée est ouvert. Supprimer inversion et point d’interrogation si principale déclarative."
+              "Le musée est-il ouvert ? → Je me demande si le musée est ouvert. Dans cet exemple, on supprime l’inversion du sujet et le point d’interrogation, et on introduit la subordonnée par « si »."
             ],
             [
               "Indirecte vers directe",
