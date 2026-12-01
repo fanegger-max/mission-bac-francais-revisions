@@ -1061,7 +1061,8 @@
             "reference": "Arthur Rimbaud, « Sensation », v. 7, Poésies complètes, Vanier, 1895, p. 53.",
             "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Sensation",
             "verified": true
-          }
+          },
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "le-lyrisme-4",
@@ -1153,7 +1154,8 @@
             "reference": "Arthur Rimbaud, « Sensation », v. 7, Poésies complètes, Vanier, 1895, p. 53.",
             "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Sensation",
             "verified": true
-          }
+          },
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "le-lyrisme-11",
@@ -1191,7 +1193,8 @@
             "reference": "Arthur Rimbaud, « Sensation », v. 5, Poésies complètes, Vanier, 1895, p. 53.",
             "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Sensation",
             "verified": true
-          }
+          },
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "le-lyrisme-14",
@@ -1385,7 +1388,8 @@
             "reference": "Arthur Rimbaud, « Ma Bohème », v. 7, Poésies complètes, Vanier, 1895, p. 91.",
             "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Ma_Boh%C3%AAme",
             "verified": true
-          }
+          },
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "les-figures-de-style-5",
@@ -1546,7 +1550,8 @@
             "reference": "Arthur Rimbaud, « Le Dormeur du val », v. 1, Poésies complètes, Vanier, 1895, p. 84.",
             "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Dormeur_du_val",
             "verified": true
-          }
+          },
+          "requiresModule": "les-cahiers-de-douai"
         }
       ],
       "example": "Fontenelle, « Cela me confond, me trouble, m’épouvante » : la gradation ascendante traduit une angoisse croissante."
@@ -1858,7 +1863,7 @@
         },
         {
           "id": "les-regles-du-theatre-classique-8",
-          "prompt": "Dans Hernani, Hugo ne respecte pas toutes les unités classiques. Pourquoi ce choix est-il caractéristique du romantisme ?",
+          "prompt": "Une pièce romantique multiplie les lieux et étend l’action sur plusieurs mois. Quelle attitude adopte-t-elle envers les unités classiques ?",
           "answer": "Hugo revendique une plus grande liberté de création",
           "distractors": [
             "Hugo cherche à appliquer plus strictement les règles antiques",
@@ -1979,7 +1984,7 @@
         },
         {
           "id": "le-narrateur-et-la-focalisation-6",
-          "prompt": "Dans Le Horla, le lecteur ne connaît que ce que le narrateur perçoit. Quel effet cela produit-il ?",
+          "prompt": "Un récit inquiétant ne donne accès qu’aux perceptions incertaines du narrateur. Quel effet cela produit-il ?",
           "answer": "Le lecteur doute de la réalité des phénomènes",
           "distractors": [
             "Le lecteur connaît leurs causes",
@@ -1990,7 +1995,7 @@
         },
         {
           "id": "le-narrateur-et-la-focalisation-7",
-          "prompt": "Dans un roman de Zola, qui est le narrateur ?",
+          "prompt": "Dans un roman, qui est le narrateur ?",
           "answer": "La voix qui raconte l’histoire",
           "distractors": [
             "L’auteur du roman",
@@ -2255,7 +2260,7 @@
         },
         {
           "id": "l-argumentation-directe-4",
-          "prompt": "Pourquoi J’accuse…! relève-t-il principalement de l’argumentation directe ?",
+          "prompt": "Un écrivain publie une lettre ouverte dans laquelle il formule explicitement ses accusations. Pourquoi relève-t-elle de l’argumentation directe ?",
           "answer": "Zola expose directement ses accusations et sa position",
           "distractors": [
             "Zola fait défendre sa position par un personnage fictif",
@@ -2365,7 +2370,7 @@
       "questions": [
         {
           "id": "l-argumentation-indirecte-1",
-          "prompt": "Dans Le Loup et l’Agneau, le loup multiplie les accusations malgré les réponses de l’agneau. Que dénonce La Fontaine ?",
+          "prompt": "Dans une fable, un loup accuse injustement un agneau malgré ses réponses, puis le dévore. Que dénonce ce récit ?",
           "answer": "Le plus fort invente des prétextes pour justifier une injustice",
           "distractors": [
             "Le plus faible peut toujours triompher grâce à ses arguments",
@@ -2458,7 +2463,8 @@
             "Éviter de présenter des arguments scientifiques précis",
             "Faire passer l’intrigue amoureuse avant les connaissances"
           ],
-          "explanation": "Le dialogue rend les explications scientifiques plus accessibles. Le philosophe peut aussi y présenter directement des arguments."
+          "explanation": "Le dialogue rend les explications scientifiques plus accessibles. Le philosophe peut aussi y présenter directement des arguments.",
+          "requiresModule": "entretiens-sur-la-pluralite-des-mondes"
         },
         {
           "id": "l-argumentation-indirecte-8",
@@ -7228,7 +7234,7 @@
         },
         {
           "id": "la-tonalite-comique-6",
-          "prompt": "Dans Tartuffe, que cherche Molière à dénoncer en faisant rire le spectateur ?",
+          "prompt": "Une comédie ridiculise un personnage qui feint la dévotion pour tromper son entourage. Que dénonce ce comique ?",
           "answer": "L’hypocrisie de ceux qui feignent la dévotion",
           "distractors": [
             "La crédulité de ceux qui refusent toute religion",
@@ -7262,7 +7268,8 @@
             "Les scènes graves servent uniquement à préparer les plaisanteries",
             "Les scènes comiques disparaissent dès le début du conflit"
           ],
-          "explanation": "Musset mêle des scènes comiques à un conflit amoureux qui se termine tragiquement."
+          "explanation": "Musset mêle des scènes comiques à un conflit amoureux qui se termine tragiquement.",
+          "requiresModule": "on-ne-badine-pas-avec-l-amour"
         }
       ]
     },
@@ -7335,7 +7342,7 @@
         },
         {
           "id": "la-tonalite-tragique-3",
-          "prompt": "Dans Phèdre, « Je le vis, je rougis, je pâlis à sa vue » : que révèlent ces réactions dans le contexte de la pièce ?",
+          "prompt": "Un personnage éprouve un amour interdit auquel il ne parvient pas à résister. Que révèle cette situation tragique ?",
           "answer": "Une passion incontrôlable qui s’oppose à son devoir",
           "distractors": [
             "Une passion qu’elle parvient à maîtriser par la raison",
@@ -7497,7 +7504,7 @@
         },
         {
           "id": "la-tonalite-fantastique-5",
-          "prompt": "Dans Le Horla de 1887, pourquoi le journal intime renforce-t-il le fantastique ?",
+          "prompt": "Pourquoi un journal intime racontant des événements inexplicables peut-il renforcer le fantastique ?",
           "answer": "Le lecteur partage les perceptions limitées du narrateur",
           "distractors": [
             "Le lecteur dispose de témoignages indépendants",
@@ -7519,7 +7526,7 @@
         },
         {
           "id": "la-tonalite-fantastique-7",
-          "prompt": "Dans Le Horla, quelle manière de raconter les événements entretient le doute ?",
+          "prompt": "Quelle manière de raconter des événements inexplicables entretient le doute fantastique ?",
           "answer": "Un récit limité aux perceptions du narrateur",
           "distractors": [
             "Un récit qui confirme ses hypothèses",
@@ -7615,7 +7622,7 @@
         },
         {
           "id": "la-tonalite-elegiaque-3",
-          "prompt": "Dans Heureux qui, comme Ulysse, quel sentiment donne au sonnet une tonalité élégiaque ?",
+          "prompt": "Un poète exilé regrette son village natal. Quel sentiment donne au poème une tonalité élégiaque ?",
           "answer": "La nostalgie du pays natal",
           "distractors": [
             "L’admiration pour Rome",
@@ -7647,7 +7654,7 @@
         },
         {
           "id": "la-tonalite-elegiaque-5",
-          "prompt": "Dans Demain, dès l’aube, « Je ne puis demeurer loin de toi plus longtemps » : que comprend-on à la fin du poème ?",
+          "prompt": "Un poème évoque un voyage vers un être aimé et révèle à la fin que le poète se rend sur sa tombe. Quel sentiment domine ?",
           "answer": "Il se rend sur la tombe d’un être aimé",
           "distractors": [
             "Il retrouve un être aimé",
@@ -7793,7 +7800,8 @@
             "reference": "Arthur Rimbaud, « Le Dormeur du val », v. 11 et 14, Poésies complètes, Vanier, 1895, p. 84.",
             "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/Le_Dormeur_du_val",
             "verified": true
-          }
+          },
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "la-tonalite-pathetique-5",
@@ -7937,7 +7945,7 @@
         },
         {
           "id": "la-tonalite-epique-5",
-          "prompt": "Dans La Chanson de Roland, pourquoi le combat de Roland ne concerne-t-il pas seulement son propre destin ?",
+          "prompt": "Dans un récit épique, un héros combat pour défendre tout son peuple. Quelle dimension prend son combat ?",
           "answer": "Il défend sa communauté et les valeurs qu’elle partage",
           "distractors": [
             "Il cherche avant tout à obtenir une récompense personnelle",
@@ -8073,7 +8081,8 @@
             "reference": "Arthur Rimbaud, « À la Musique », v. 3, Poésies complètes, Vanier, 1895, p. 66–68.",
             "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/%C3%80_la_musique",
             "verified": true
-          }
+          },
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "la-tonalite-satirique-5",
@@ -8105,7 +8114,8 @@
             "reference": "Arthur Rimbaud, « À la Musique », v. 3–4, Poésies complètes, Vanier, 1895, p. 66–68.",
             "url": "https://fr.wikisource.org/wiki/Po%C3%A9sies_%28Rimbaud%29/%C3%A9d._Vanier%2C_1895/%C3%80_la_musique",
             "verified": true
-          }
+          },
+          "requiresModule": "les-cahiers-de-douai"
         },
         {
           "id": "la-tonalite-satirique-7",
@@ -8481,7 +8491,8 @@
             "Présenter les événements du point de vue du héros",
             "Expliquer uniquement les liens de parenté entre les habitants"
           ],
-          "explanation": "Le logement, l’argent et les projets des personnages permettent de comprendre leur place dans la société."
+          "explanation": "Le logement, l’argent et les projets des personnages permettent de comprendre leur place dans la société.",
+          "requiresModule": "pot-bouille"
         },
         {
           "id": "les-personnages-du-recit-2",
@@ -8514,7 +8525,8 @@
             "Le narrateur participe forcément aux actions de Thérèse",
             "Zola intervient auprès de Thérèse"
           ],
-          "explanation": "Un récit peut suivre un personnage sans que celui-ci raconte lui-même son histoire."
+          "explanation": "Un récit peut suivre un personnage sans que celui-ci raconte lui-même son histoire.",
+          "requiresModule": "therese-raquin"
         },
         {
           "id": "les-personnages-du-recit-5",
@@ -8536,7 +8548,8 @@
             "Elle pardonne le crime et met fin à leur culpabilité",
             "Elle raconte le crime en devenant la narratrice du roman"
           ],
-          "explanation": "Même si Mme Raquin n’est pas au centre de la relation amoureuse, elle joue un rôle essentiel dans le conflit qui suit le meurtre."
+          "explanation": "Même si Mme Raquin n’est pas au centre de la relation amoureuse, elle joue un rôle essentiel dans le conflit qui suit le meurtre.",
+          "requiresModule": "therese-raquin"
         },
         {
           "id": "les-personnages-du-recit-7",
@@ -8558,7 +8571,8 @@
             "Expliquer ses opinions comme si elles étaient celles de Zola",
             "Résumer ses déplacements sans étudier ses motivations"
           ],
-          "explanation": "Il faut étudier le portrait du personnage, ses actions, son évolution, ses relations avec les autres et son rôle dans le roman."
+          "explanation": "Il faut étudier le portrait du personnage, ses actions, son évolution, ses relations avec les autres et son rôle dans le roman.",
+          "requiresModule": "pot-bouille"
         }
       ]
     },
