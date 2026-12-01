@@ -3,7 +3,7 @@
 const app=document.getElementById("app");
 const el=(tag,text,parent)=>{const n=document.createElement(tag);if(text)n.textContent=text;if(parent)parent.append(n);return n};
 try{
-const r=await fetch("./data/catalogue.json");if(!r.ok)throw Error("Catalogue indisponible");
+const r=await fetch("./data/catalogue.json",{cache:"no-cache"});if(!r.ok)throw Error("Catalogue indisponible");
 const data=await r.json();if(data.schemaVersion!==1||!Array.isArray(data.modules))throw Error("Catalogue incompatible");
 const modules=data.modules, selected=new Set();let category="Toutes", query="", level="Tous les niveaux"; const completed=new Set(); const assessments=new Map(); const history=new Map();
 const storageKey="mission-bac-francais-revisions-v1";
