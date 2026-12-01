@@ -108,14 +108,14 @@
         },
         {
           "id": "le-sonnet-5",
-          "prompt": "Dans la convention du cours, quel schéma des tercets caractérise le sonnet dit italien ?",
-          "answer": "CCD EED",
+          "prompt": "Quel poète italien a popularisé le sonnet ?",
+          "answer": "Pétrarque",
           "distractors": [
-            "CCD EDE",
-            "CDC DCD",
-            "CDE CDE"
+            "Dante",
+            "Boccace",
+            "Machiavel"
           ],
-          "explanation": "Après CC, les quatre dernières rimes DEED sont embrassées."
+          "explanation": "Pétrarque a popularisé le sonnet, notamment dans son Canzoniere, dans lequel il chante son amour pour Laure."
         },
         {
           "id": "le-sonnet-6",
@@ -254,6 +254,15 @@
       ],
       "example": "Un sonnet dont les quatrains décrivent un paysage et dont les tercets expriment les sentiments du poète présente une volta au début du premier tercet. Si le dernier vers révèle un élément inattendu qui change le sens du poème, il constitue une pointe.",
       "reportSections": [
+        {
+          "title": "Origine littéraire",
+          "items": [
+            [
+              "Pétrarque",
+              "Poète italien qui a popularisé le sonnet dans son Canzoniere, consacré notamment à son amour pour Laure."
+            ]
+          ]
+        },
         {
           "title": "Structure et longueur des vers",
           "items": [
