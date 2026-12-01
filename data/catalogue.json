@@ -6727,6 +6727,53 @@
           "explanation": "L’humanisme se développe à la Renaissance et les Lumières au XVIIIe siècle. Ils partagent le goût de la réflexion personnelle.",
           "topic": "l-humanisme-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quand se développe l’humanisme ?",
+          "Renaissance",
+          "À la Renaissance, notamment au XVIe siècle."
+        ],
+        [
+          "Quel idéal défendent les humanistes ?",
+          "Homme, jugement",
+          "La dignité humaine, l’éducation et l’exercice du jugement critique."
+        ],
+        [
+          "Pourquoi étudient-ils les textes antiques ?",
+          "Redécouverte",
+          "Pour enrichir les connaissances et former le jugement par l’étude critique des textes anciens."
+        ],
+        [
+          "Quel rôle joue l’imprimerie ?",
+          "Diffusion",
+          "Elle facilite la circulation des textes et des idées."
+        ],
+        [
+          "Quels auteurs représentent l’humanisme ?",
+          "Trois auteurs",
+          "Rabelais, Érasme et Montaigne."
+        ],
+        [
+          "Quel idéal éducatif Rabelais présente-t-il dans Gargantua ?",
+          "Corps et esprit",
+          "Une formation intellectuelle, physique et morale, illustrée par l’éducation de Ponocrates."
+        ],
+        [
+          "Quel idéal Montaigne développe-t-il dans les Essais ?",
+          "Que sais-je ?",
+          "Examiner ses opinions et les limites de son savoir."
+        ],
+        [
+          "Quel rôle le rire joue-t-il chez Rabelais ?",
+          "Plaire et réfléchir",
+          "Il permet de critiquer les abus tout en invitant le lecteur à réfléchir."
+        ],
+        [
+          "Quel point commun unit humanisme et Lumières ?",
+          "Esprit critique",
+          "Ils encouragent l’exercice du jugement critique, à des époques différentes."
+        ]
       ]
     },
     {
@@ -6857,6 +6904,48 @@
           "explanation": "La Fontaine reprend notamment des fables d’Ésope et de Phèdre pour divertir le lecteur et le faire réfléchir.",
           "topic": "le-classicisme-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quand se développe le classicisme français ?",
+          "Louis XIV",
+          "Au XVIIe siècle, particulièrement sous Louis XIV."
+        ],
+        [
+          "Quel idéal esthétique recherchent les classiques ?",
+          "Ordre, mesure",
+          "La clarté, la mesure, l’ordre et la maîtrise de la composition."
+        ],
+        [
+          "Quel rapport entretiennent-ils avec l’Antiquité ?",
+          "Modèles",
+          "Ils s’inspirent des modèles antiques et les adaptent.\nEx. Phèdre de Racine."
+        ],
+        [
+          "Quelles règles caractérisent le théâtre classique ?",
+          "Trois unités + deux règles",
+          "Unités d’action, de lieu et de temps ; vraisemblance et bienséances."
+        ],
+        [
+          "Pourquoi étudier les passions humaines ?",
+          "Conflits",
+          "Pour éclairer les comportements et les conflits entre désir, devoir et interdits.\nEx. Phèdre."
+        ],
+        [
+          "Quels auteurs représentent le classicisme ?",
+          "Quatre auteurs",
+          "Molière, Racine, La Fontaine et Boileau."
+        ],
+        [
+          "Comment Molière associe-t-il divertissement et critique ?",
+          "Ridicule",
+          "Il rend les défauts humains ridicules.\nEx. L’avarice d’Harpagon dans L’Avare."
+        ],
+        [
+          "Pourquoi les Fables relèvent-elles du classicisme ?",
+          "Anciens, morale",
+          "La Fontaine adapte des modèles anciens pour étudier les comportements humains."
+        ]
       ]
     },
     {
@@ -6992,6 +7081,48 @@
           "explanation": "Les Entretiens paraissent avant le XVIIIe siècle, mais Fontenelle annonce les Lumières par son souci de rendre les sciences accessibles.",
           "topic": "les-lumieres-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quand se développent les Lumières ?",
+          "Siècle",
+          "Au XVIIIe siècle."
+        ],
+        [
+          "Quelles valeurs défendent les philosophes des Lumières ?",
+          "Raison, savoir",
+          "La raison, l’esprit critique, la diffusion des connaissances et la lutte contre les préjugés et l’intolérance."
+        ],
+        [
+          "Quel est le projet de l’Encyclopédie ?",
+          "Diderot, d’Alembert",
+          "Diffuser les connaissances et encourager l’esprit critique."
+        ],
+        [
+          "Quels auteurs représentent les Lumières ?",
+          "Quatre auteurs",
+          "Voltaire, Diderot, Montesquieu et Rousseau."
+        ],
+        [
+          "Pourquoi utiliser le conte philosophique ?",
+          "Fiction, réflexion",
+          "Mettre en scène des idées pour faire réfléchir.\nEx. Candide confronte l’optimisme de Pangloss aux malheurs vécus."
+        ],
+        [
+          "Pourquoi Montesquieu utilise-t-il un regard étranger dans les Lettres persanes ?",
+          "Distance critique",
+          "Pour inviter le lecteur à remettre en question les habitudes françaises."
+        ],
+        [
+          "Comment situer Fontenelle par rapport aux Lumières ?",
+          "1686",
+          "Ses Entretiens sur la pluralité des mondes annoncent les Lumières par la diffusion accessible du savoir."
+        ],
+        [
+          "Les philosophes des Lumières partagent-ils toutes leurs idées ?",
+          "Diversité",
+          "Non : ils partagent certains objectifs mais peuvent être en désaccord."
+        ]
       ]
     },
     {
@@ -7143,6 +7274,26 @@
           "Quels auteurs illustrent le romantisme ?",
           "4 auteurs",
           "Hugo, Lamartine, Musset, Chateaubriand."
+        ],
+        [
+          "Quels genres le romantisme renouvelle-t-il ?",
+          "Pas seulement la poésie",
+          "La poésie, le théâtre et le roman."
+        ],
+        [
+          "Quel principe du drame romantique rompt avec les genres classiques ?",
+          "Deux registres",
+          "Le mélange du sublime et du grotesque.\nEx. Hernani de Victor Hugo."
+        ],
+        [
+          "Quelle place la nature occupe-t-elle dans la poésie romantique ?",
+          "Sentiments, temps",
+          "Elle peut refléter les sentiments et rappeler le temps qui passe.\nEx. Le Lac de Lamartine."
+        ],
+        [
+          "Un poème nostalgique est-il nécessairement romantique ?",
+          "Contexte",
+          "Non : il faut aussi considérer l’époque et les caractéristiques de l’œuvre."
         ]
       ]
     },
@@ -7284,6 +7435,48 @@
           "explanation": "Les deux mouvements cherchent à représenter le réel. Le naturalisme insiste davantage sur les facteurs qui influencent les comportements, comme le milieu et l’hérédité.",
           "topic": "le-realisme-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quand se développe le réalisme ?",
+          "Siècle",
+          "Au XIXe siècle."
+        ],
+        [
+          "Quel est l’objectif du réalisme ?",
+          "Société, crédibilité",
+          "Représenter de manière crédible la société, les milieux sociaux et les comportements, sans idéalisation systématique."
+        ],
+        [
+          "Quels auteurs associe-t-on au réalisme ?",
+          "Trois auteurs",
+          "Balzac, Flaubert et Maupassant."
+        ],
+        [
+          "Quel est le projet de La Comédie humaine ?",
+          "Balzac",
+          "Représenter la société à travers différents milieux et personnages."
+        ],
+        [
+          "À quoi servent les descriptions détaillées ?",
+          "Milieu social",
+          "Elles rendent le monde crédible et révèlent le milieu et les ambitions des personnages.\nEx. Un intérieur bourgeois."
+        ],
+        [
+          "Quel contraste caractérise Madame Bovary ?",
+          "Rêves / quotidien",
+          "Le contraste entre les rêves d’Emma et sa vie quotidienne."
+        ],
+        [
+          "Le roman réaliste copie-t-il exactement le réel ?",
+          "Construction",
+          "Non : le romancier sélectionne et organise les détails."
+        ],
+        [
+          "Quelle différence entre réalisme et naturalisme ?",
+          "Déterminismes",
+          "Le naturalisme prolonge le réalisme en insistant sur les déterminismes et en s’inspirant des sciences."
+        ]
       ]
     },
     {
@@ -7424,6 +7617,53 @@
           "explanation": "Zola met déjà en pratique certaines idées naturalistes avant de les présenter dans Le Roman expérimental.",
           "topic": "le-naturalisme-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quand se développe le naturalisme ?",
+          "XIXe siècle",
+          "Dans la seconde moitié du XIXe siècle."
+        ],
+        [
+          "Quel écrivain théorise le naturalisme ?",
+          "Roman expérimental",
+          "Émile Zola, notamment dans Le Roman expérimental."
+        ],
+        [
+          "Quel est le projet du roman naturaliste ?",
+          "Sciences, observation",
+          "S’inspirer des sciences contemporaines pour étudier les comportements humains."
+        ],
+        [
+          "Quels facteurs intéressent particulièrement Zola ?",
+          "Trois facteurs",
+          "Le milieu, l’hérédité et le tempérament."
+        ],
+        [
+          "Quel est le projet des Rougon-Macquart ?",
+          "Famille, époque",
+          "Étudier une famille et ses milieux sous le Second Empire."
+        ],
+        [
+          "Pourquoi Zola se documente-t-il ?",
+          "Crédibilité",
+          "Pour rendre crédibles les lieux, les conditions de vie et les relations sociales."
+        ],
+        [
+          "Comment Thérèse Raquin annonce-t-il le naturalisme ?",
+          "Tempéraments",
+          "Le roman étudie notamment les réactions physiques des amants après le crime."
+        ],
+        [
+          "Le roman naturaliste est-il une véritable expérience scientifique ?",
+          "Fiction",
+          "Non : le romancier invente les situations et leurs conséquences."
+        ],
+        [
+          "Quelle différence entre naturalisme et réalisme ?",
+          "Sciences, déterminismes",
+          "Le naturalisme prolonge le réalisme en étudiant plus particulièrement les déterminismes, avec une inspiration scientifique."
+        ]
       ]
     },
     {
@@ -11333,6 +11573,48 @@
           "explanation": "Rimbaud maîtrise les formes poétiques héritées, mais peut les détourner pour exprimer sa liberté.",
           "topic": "le-parnasse-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quand se développe le Parnasse ?",
+          "1866",
+          "Au XIXe siècle, notamment avec les recueils du Parnasse contemporain à partir de 1866."
+        ],
+        [
+          "Quel idéal poétique défend le Parnasse ?",
+          "Forme, beauté",
+          "La recherche de la beauté et la maîtrise de la forme poétique."
+        ],
+        [
+          "Que signifie l’art pour l’art ?",
+          "Utilité ?",
+          "L’art peut rechercher la beauté sans devoir être utile."
+        ],
+        [
+          "Quel rapport le Parnasse entretient-il avec le lyrisme romantique ?",
+          "Distance",
+          "Il prend ses distances avec l’expression immédiate des sentiments personnels."
+        ],
+        [
+          "Pourquoi comparer le poète à un sculpteur ?",
+          "Travail",
+          "Pour souligner la précision et la maîtrise du travail formel."
+        ],
+        [
+          "Quels auteurs représentent le Parnasse ?",
+          "Deux poètes",
+          "Leconte de Lisle et José-Maria de Heredia."
+        ],
+        [
+          "Quelle œuvre de Heredia illustre le Parnasse ?",
+          "Sonnets",
+          "Les Trophées : des sonnets travaillés évoquant notamment des scènes historiques ou mythologiques."
+        ],
+        [
+          "Comment Rimbaud renouvelle-t-il les formes traditionnelles ?",
+          "Héritage, rupture",
+          "Il reprend notamment le sonnet régulier tout en détournant ses sujets."
+        ]
       ]
     },
     {
@@ -11473,6 +11755,48 @@
           "explanation": "Observe les mots, les images et les sonorités du poème pour justifier le sens que tu proposes.",
           "topic": "le-symbolisme-theme-1"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quand se développe le symbolisme ?",
+          "XIXe siècle",
+          "À la fin du XIXe siècle."
+        ],
+        [
+          "Quel est le principe de la poésie symboliste ?",
+          "Suggérer",
+          "Suggérer des idées et des sensations plutôt que les nommer directement."
+        ],
+        [
+          "Quels procédés privilégie le symbolisme ?",
+          "Images, sons",
+          "Les images, les correspondances entre sensations et la musicalité."
+        ],
+        [
+          "Quels poètes associe-t-on au symbolisme ?",
+          "Deux auteurs",
+          "Mallarmé et Verlaine."
+        ],
+        [
+          "Comment situer Baudelaire par rapport au symbolisme ?",
+          "Précurseur",
+          "Il annonce cette esthétique par les correspondances entre sensations.\n« Les parfums, les couleurs et les sons se répondent » (Correspondances)."
+        ],
+        [
+          "Quel idéal Verlaine exprime-t-il dans Art poétique ?",
+          "Musique",
+          "La musicalité et la nuance.\n« De la musique avant toute chose »."
+        ],
+        [
+          "Une image symbolique a-t-elle toujours un seul sens ?",
+          "Contexte",
+          "Non : ses sens possibles dépendent du contexte et des autres images du poème."
+        ],
+        [
+          "Comment analyser une image symbolique ?",
+          "Réseau d’indices",
+          "Relier ses sens possibles aux autres images et aux sonorités."
+        ]
       ]
     },
     {
@@ -11603,6 +11927,48 @@
           "explanation": "On peut rapprocher ces œuvres, mais Sarraute s’intéresse particulièrement aux tropismes, de petites réactions intérieures difficiles à exprimer.",
           "topic": "le-theatre-de-l-absurde-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quand se développe le théâtre de l’absurde ?",
+          "XXe siècle",
+          "Au milieu du XXe siècle."
+        ],
+        [
+          "Quelles questions soulève-t-il ?",
+          "Existence, langage",
+          "Le sens de l’existence et les limites de la communication."
+        ],
+        [
+          "Quels dramaturges associe-t-on à ce théâtre ?",
+          "Deux auteurs",
+          "Samuel Beckett et Eugène Ionesco."
+        ],
+        [
+          "Quelles œuvres en sont représentatives ?",
+          "Attente, conversation",
+          "En attendant Godot de Beckett et La Cantatrice chauve d’Ionesco."
+        ],
+        [
+          "Comment l’action dramatique est-elle renouvelée ?",
+          "Attente, répétition",
+          "L’action peut avancer très peu et les situations se répéter.\nEx. L’attente dans En attendant Godot."
+        ],
+        [
+          "Comment le langage est-il remis en question ?",
+          "Dialogue",
+          "Les répétitions, phrases toutes faites et échanges déconcertants révèlent les difficultés à communiquer."
+        ],
+        [
+          "Quel rôle le comique peut-il jouer ?",
+          "Rire et angoisse",
+          "Faire rire tout en exprimant l’angoisse ou l’absence de sens."
+        ],
+        [
+          "Pourquoi ne pas assimiler automatiquement Sarraute au théâtre de l’absurde ?",
+          "Sous-entendus",
+          "Pour un oui pour un non explore surtout les sous-entendus et les tensions dans les paroles."
+        ]
       ]
     }
   ]
