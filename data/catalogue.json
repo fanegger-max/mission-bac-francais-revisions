@@ -3103,7 +3103,7 @@
       ],
       "objective": "Distinguer COD, COI, attribut du sujet et attribut du COD.",
       "summary": "Le COD complète directement le verbe ; le COI est généralement introduit par une préposition. L’attribut du sujet caractérise le sujet par un verbe attributif ; l’attribut du COD caractérise le COD. La pronominalisation et les relations de sens aident à les distinguer.",
-      "example": "« Je trouve ce livre intéressant » : ce livre est COD de trouve ; intéressant est attribut du COD.",
+      "example": "« Je trouve ce livre intéressant. » → « Je le trouve intéressant. » Le groupe nominal « ce livre » est COD de « trouve » : il est remplacé par le pronom COD « le ». L’adjectif « intéressant » est attribut du COD : il reste présent après la pronominalisation et caractérise le livre.",
       "tasks": [
         {
           "id": "cours",
@@ -3268,11 +3268,35 @@
           "items": [
             [
               "Nature et fonction",
-              "Nature : ce qu’est le groupe ; fonction : rôle dans la phrase."
+              "La nature indique ce qu’est un mot ou un groupe de mots ; la fonction indique son rôle dans la phrase."
             ],
             [
-              "Justification",
-              "Identifier l’élément auquel le groupe se rapporte et vérifier par pronominalisation, encadrement ou transformation passive."
+              "Sujet : encadrement et accord",
+              "Paul lit → C’est Paul qui lit. Paul et Lina lisent : le sujet commande l’accord du verbe."
+            ],
+            [
+              "COD : pronominalisation et transformation passive",
+              "Elle lit ce roman → Elle le lit → Ce roman est lu par elle. Le groupe est remplacé par le pronom COD le et devient sujet au passif lorsque la transformation est possible."
+            ],
+            [
+              "COI : pronominalisation",
+              "Elle parle à ses amis → Elle leur parle. Le pronom leur reprend le complément indirect du verbe parler."
+            ],
+            [
+              "Attribut du sujet : pronominalisation",
+              "Elles sont heureuses → Elles le sont. Le pronom le, invariable, reprend l’attribut qui caractérise le sujet par l’intermédiaire du verbe attributif."
+            ],
+            [
+              "Attribut du COD : pronominalisation du COD",
+              "Je trouve ce livre intéressant → Je le trouve intéressant. L’adjectif subsiste et caractérise le COD. À l’inverse, Je lis un livre intéressant → Je le lis : l’épithète disparaît avec le groupe nominal remplacé."
+            ],
+            [
+              "Complément d’agent : transformation active",
+              "Le roman est écrit par Zola → Zola écrit le roman. Le complément d’agent devient sujet de la phrase active."
+            ],
+            [
+              "Justifier son analyse",
+              "Identifier le mot auquel se rapporte le groupe, effectuer une manipulation adaptée et expliquer ce qu’elle démontre. Croiser les indices : une manipulation isolée ne suffit pas toujours."
             ]
           ]
         }
