@@ -2451,14 +2451,14 @@
         },
         {
           "id": "la-subordonnee-circonstancielle-6",
-          "prompt": "« Il crie si fort que je l’entends. » Pourquoi la subordonnée est-elle difficile à déplacer ?",
-          "answer": "Elle dépend de si fort et exprime une conséquence",
+          "prompt": "« Il crie si fort que je l’entends. » Pourquoi ne peut-on pas déplacer la proposition subordonnée « que je l’entends » ?",
+          "answer": "Parce que « que » est en corrélation avec l’adverbe « si », situé dans la proposition principale.",
           "distractors": [
-            "Elle dépend du verbe crie et exprime une cause",
-            "Elle complète le nom sous-entendu par fort",
-            "Elle dépend de si et exprime une condition"
+            "Parce que toutes les propositions subordonnées circonstancielles sont non déplaçables.",
+            "Parce que « si » introduit une proposition subordonnée de condition.",
+            "Parce que la subordonnée complète directement le verbe « crie »."
           ],
-          "explanation": "La construction si… que relie l’intensité du cri à sa conséquence. On ne peut pas déplacer « que je l’entends » seule. Le test du déplacement ne fonctionne donc pas pour toutes les circonstancielles."
+          "explanation": "Cette subordonnée de conséquence appartient à un système corrélatif : l’adverbe « si » figure dans la principale et la conjonction « que » introduit la subordonnée. Les deux propositions sont interdépendantes. Le déplacement de la subordonnée seule donne une phrase grammaticalement incorrecte : « Que je l’entends, il crie si fort. »"
         },
         {
           "id": "la-subordonnee-circonstancielle-7",
