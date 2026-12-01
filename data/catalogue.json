@@ -75,14 +75,14 @@
         },
         {
           "id": "le-sonnet-2",
-          "prompt": "Quelle organisation distingue le sonnet français traditionnel du sonnet shakespearien ?",
+          "prompt": "Comment sont répartis les quatorze vers du sonnet français traditionnel ?",
           "answer": "Deux quatrains puis deux tercets",
           "distractors": [
             "Trois quatrains puis un distique",
             "Deux sizains puis un distique",
             "Un huitain puis trois distiques"
           ],
-          "explanation": "Les deux formes comptent quatorze vers, mais les vers ne sont pas répartis de la même façon dans les strophes."
+          "explanation": "Le sonnet français traditionnel comporte deux quatrains (4 vers chacun) puis deux tercets (3 vers chacun)."
         },
         {
           "id": "le-sonnet-3",
@@ -239,6 +239,17 @@
             "Uniquement au dernier vers"
           ],
           "explanation": "La volta est le moment où il y a un changement de sens ou de thème dans le poème. Elle est généralement placée entre les deux quatrains et les deux tercets."
+        },
+        {
+          "id": "le-sonnet-19",
+          "prompt": "Comment sont répartis les quatorze vers du sonnet shakespearien ?",
+          "answer": "Trois quatrains puis un distique",
+          "distractors": [
+            "Deux quatrains puis deux tercets",
+            "Un huitain puis trois distiques",
+            "Deux sizains puis un distique"
+          ],
+          "explanation": "Le sonnet shakespearien comporte trois quatrains de quatre vers et un distique de deux vers."
         }
       ],
       "example": "Un sonnet dont les quatrains décrivent un paysage et dont les tercets expriment les sentiments du poète présente une volta au début du premier tercet. Si le dernier vers révèle un élément inattendu qui change le sens du poème, il constitue une pointe.",
@@ -257,6 +268,10 @@
             [
               "Les mètres",
               "Souvent des alexandrins (12 syllabes) ou des décasyllabes (10 syllabes), mais d’autres mètres sont possibles, notamment l’octosyllabe (8 syllabes)."
+            ],
+            [
+              "Le sonnet shakespearien",
+              "Trois quatrains puis un distique (deux vers), soit quatorze vers."
             ]
           ]
         },
