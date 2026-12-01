@@ -1864,11 +1864,11 @@
         {
           "id": "les-regles-du-theatre-classique-8",
           "prompt": "Une pièce romantique multiplie les lieux et étend l’action sur plusieurs mois. Quelle attitude adopte-t-elle envers les unités classiques ?",
-          "answer": "Hugo revendique une plus grande liberté de création",
+          "answer": "Les auteurs revendiquent une plus grande liberté de création",
           "distractors": [
-            "Hugo cherche à appliquer plus strictement les règles antiques",
-            "Hugo souhaite remplacer le drame par la tragédie classique",
-            "Hugo considère que toute intrigue doit rester comique"
+            "Les auteurs respectent strictement les trois unités",
+            "Les auteurs renforcent l’unité de lieu",
+            "Les auteurs limitent l’action à une journée"
           ],
           "explanation": "Les auteurs du drame romantique revendiquent une plus grande liberté dans la construction de leurs pièces."
         }
@@ -2261,13 +2261,13 @@
         {
           "id": "l-argumentation-directe-4",
           "prompt": "Un écrivain publie une lettre ouverte dans laquelle il formule explicitement ses accusations. Pourquoi relève-t-elle de l’argumentation directe ?",
-          "answer": "Zola expose directement ses accusations et sa position",
+          "answer": "L’auteur expose directement ses accusations et sa position",
           "distractors": [
-            "Zola fait défendre sa position par un personnage fictif",
-            "Zola laisse le lecteur déduire sa position d’une intrigue",
-            "Zola présente les faits sans exprimer de jugement"
+            "L’auteur transmet sa thèse uniquement par une fiction",
+            "L’auteur laisse le lecteur deviner toutes ses accusations",
+            "L’auteur raconte une aventure sans exprimer de position"
           ],
-          "explanation": "Dans sa lettre ouverte, Zola exprime clairement sa position et désigne les personnes qu’il accuse."
+          "explanation": "La lettre ouverte formule explicitement la position défendue."
         },
         {
           "id": "l-argumentation-directe-5",
@@ -7655,18 +7655,13 @@
         {
           "id": "la-tonalite-elegiaque-5",
           "prompt": "Un poème évoque un voyage vers un être aimé et révèle à la fin que le poète se rend sur sa tombe. Quel sentiment domine ?",
-          "answer": "Il se rend sur la tombe d’un être aimé",
+          "answer": "Le deuil",
           "distractors": [
-            "Il retrouve un être aimé",
-            "Il quitte définitivement un lieu de son enfance",
-            "Il voyage pour oublier un amour perdu"
+            "La joie des retrouvailles",
+            "La colère contre un adversaire",
+            "La peur de l’inconnu"
           ],
-          "explanation": "La tombe mentionnée au vers 11 révèle que le voyageur s’adresse à une personne morte ; le déplacement exprime son deuil. Référence : Victor Hugo, Les Contemplations, livre IV, XIV, v. 4 et 11–12, Nelson, 1911, p. 253.",
-          "source": {
-            "url": "https://fr.wikisource.org/wiki/Les_Contemplations/%C2%AB_Demain%2C_d%C3%A8s_l%E2%80%99aube%2C_%C3%A0_l%E2%80%99heure_o%C3%B9_blanchit_la_campagne_%C2%BB",
-            "reference": "Victor Hugo, Les Contemplations, livre IV, XIV, v. 4 et 11–12, Nelson, 1911, p. 253.",
-            "verified": true
-          }
+          "explanation": "La révélation finale montre que le voyage exprime le deuil."
         },
         {
           "id": "la-tonalite-elegiaque-6",
@@ -8573,6 +8568,39 @@
           ],
           "explanation": "Il faut étudier le portrait du personnage, ses actions, son évolution, ses relations avec les autres et son rôle dans le roman.",
           "requiresModule": "pot-bouille"
+        },
+        {
+          "id": "les-personnages-du-recit-9",
+          "prompt": "Un portrait décrit les vêtements et le visage d’un personnage. Quel type de portrait domine ?",
+          "answer": "Physique",
+          "distractors": [
+            "Moral",
+            "Social",
+            "Psychologique"
+          ],
+          "explanation": "Le portrait physique décrit l’apparence."
+        },
+        {
+          "id": "les-personnages-du-recit-10",
+          "prompt": "Un portrait précise la profession et les revenus d’un personnage. Quel type de portrait domine ?",
+          "answer": "Social",
+          "distractors": [
+            "Physique",
+            "Moral",
+            "Psychologique"
+          ],
+          "explanation": "Ces informations situent le personnage dans la société."
+        },
+        {
+          "id": "les-personnages-du-recit-11",
+          "prompt": "Le narrateur présente un personnage comme jaloux et méfiant. Quel type de portrait domine ?",
+          "answer": "Moral",
+          "distractors": [
+            "Physique",
+            "Social",
+            "Vestimentaire"
+          ],
+          "explanation": "Le portrait moral présente les traits de caractère."
         }
       ]
     },
