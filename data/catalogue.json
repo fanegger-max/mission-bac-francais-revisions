@@ -2553,7 +2553,7 @@
         "Première technologique"
       ],
       "objective": "Identifier la négation syntaxique ou lexicale, sa portée et ses marques.",
-      "summary": "La négation syntaxique peut être totale (ne… pas), partielle (ne… jamais, ne… rien, ne… personne selon la portée), ou restrictive (ne… que, équivalent de seulement). La négation lexicale repose notamment sur un préfixe ou un antonyme. Le ne explétif n’exprime pas une négation.",
+      "summary": "La négation syntaxique peut être totale ou partielle selon sa portée (ne… pas peut exprimer les deux ; ne… jamais, ne… rien, ne… personne expriment généralement une négation partielle), ou restrictive (ne… que, équivalent de seulement). La négation lexicale repose notamment sur un préfixe ou un antonyme. Le ne explétif n’exprime pas une négation.",
       "example": "« Je ne lis que des romans » : restriction ; Je lis seulement des romans.",
       "tasks": [
         {
@@ -2702,6 +2702,149 @@
             "Les deux limitent la boisson à l’eau"
           ],
           "explanation": "Ne… que équivaut à seulement : l’eau est la seule boisson admise. Ne… pas nie au contraire le fait de boire de l’eau."
+        },
+        {
+          "id": "la-negation-9",
+          "prompt": "« Elle ne chante pas. » Quelle est la nature grammaticale de « ne » et « pas » ?",
+          "answer": "Deux adverbes de négation",
+          "distractors": [
+            "Deux pronoms indéfinis",
+            "Un adverbe et un déterminant",
+            "Deux conjonctions"
+          ],
+          "explanation": "Ne et pas sont ici deux adverbes de négation qui encadrent le verbe conjugué."
+        },
+        {
+          "id": "la-negation-10",
+          "prompt": "« Il ne travaille pas le dimanche, mais le samedi. » Quelle est la portée de la négation ?",
+          "answer": "Partielle : elle porte sur le moment du travail",
+          "distractors": [
+            "Totale : il ne travaille jamais",
+            "Restrictive : il travaille seulement le dimanche",
+            "Lexicale : elle porte sur le mot travail"
+          ],
+          "explanation": "La rectification « mais le samedi » montre que le travail est affirmé et que seul le moment est nié."
+        },
+        {
+          "id": "la-negation-11",
+          "prompt": "Quelle phrase illustre une négation totale ?",
+          "answer": "Elle ne dort pas.",
+          "distractors": [
+            "Elle ne dort jamais.",
+            "Elle ne dort que deux heures.",
+            "Elle ne dort pas ici, mais chez elle."
+          ],
+          "explanation": "Dans « Elle ne dort pas », le fait de dormir est nié dans son ensemble. Les autres phrases portent sur le temps, la durée ou le lieu."
+        },
+        {
+          "id": "la-negation-12",
+          "prompt": "Quelle est la place de « ne… pas » dans « Elle n’a pas compris » ?",
+          "answer": "Les deux adverbes encadrent l’auxiliaire conjugué.",
+          "distractors": [
+            "Ils encadrent le participe passé.",
+            "Ils précèdent tous deux l’auxiliaire.",
+            "Ils suivent tous deux le participe passé."
+          ],
+          "explanation": "À un temps composé, ne et pas encadrent généralement l’auxiliaire : elle n’a pas compris."
+        },
+        {
+          "id": "la-negation-13",
+          "prompt": "Quelle est la transformation négative de « Toucher les objets » ?",
+          "answer": "Ne pas toucher les objets.",
+          "distractors": [
+            "Ne toucher pas les objets.",
+            "Toucher ne pas les objets.",
+            "Ne toucher les objets pas."
+          ],
+          "explanation": "Avec un infinitif simple, ne et pas se placent devant l’infinitif."
+        },
+        {
+          "id": "la-negation-14",
+          "prompt": "« Aucun élève ne répond. » Quelle est la nature de « aucun » ?",
+          "answer": "Déterminant indéfini négatif",
+          "distractors": [
+            "Pronom indéfini négatif",
+            "Adverbe de négation",
+            "Conjonction de coordination"
+          ],
+          "explanation": "Aucun détermine le nom élève. Il participe à une négation portant sur les personnes qui répondent."
+        },
+        {
+          "id": "la-negation-15",
+          "prompt": "« Elle ne dit rien. » Quelle est la fonction de « rien » ?",
+          "answer": "COD du verbe dit",
+          "distractors": [
+            "Sujet du verbe dit",
+            "COI du verbe dit",
+            "Complément circonstanciel de manière"
+          ],
+          "explanation": "Rien est un pronom indéfini négatif. On peut le remplacer par quelque chose : elle dit quelque chose."
+        },
+        {
+          "id": "la-negation-16",
+          "prompt": "« Je ne joue plus. » Que signifie « plus » ?",
+          "answer": "L’activité a cessé.",
+          "distractors": [
+            "L’activité n’a jamais eu lieu.",
+            "L’activité est seulement limitée à un lieu.",
+            "L’activité est plus intense."
+          ],
+          "explanation": "Plus est un adverbe négatif indiquant la cessation d’une activité ou d’un état."
+        },
+        {
+          "id": "la-negation-17",
+          "prompt": "« Je n’ose lui répondre. » Quelle particularité présente la négation ?",
+          "answer": "Ne est employé seul avec une valeur négative.",
+          "distractors": [
+            "Ne est explétif.",
+            "La négation est restrictive.",
+            "La négation est lexicale."
+          ],
+          "explanation": "Dans un registre soutenu, ne peut suffire avec certains verbes, dont oser : je n’ose pas lui répondre."
+        },
+        {
+          "id": "la-negation-18",
+          "prompt": "« J’ai pas compris. » Quelle particularité présente cette phrase ?",
+          "answer": "Ne est omis dans un registre familier.",
+          "distractors": [
+            "Pas est un pronom négatif.",
+            "La négation est lexicale.",
+            "La phrase est affirmative."
+          ],
+          "explanation": "La forme familière omet ne. En langue écrite soignée : je n’ai pas compris."
+        },
+        {
+          "id": "la-negation-19",
+          "prompt": "Quel mot exprime une négation lexicale sans préfixe négatif ?",
+          "answer": "Refuser, par opposition à accepter",
+          "distractors": [
+            "Impossible",
+            "Malhonnête",
+            "Inutile"
+          ],
+          "explanation": "Refuser et accepter sont des antonymes. Les trois autres exemples comportent un préfixe."
+        },
+        {
+          "id": "la-negation-20",
+          "prompt": "« Il n’a pas acheté un roman, mais une pièce de théâtre. » Comment justifier la portée de la négation ?",
+          "answer": "L’achat est affirmé ; seul l’objet acheté est nié.",
+          "distractors": [
+            "L’achat est entièrement nié.",
+            "Ne… pas équivaut à seulement.",
+            "La négation porte sur le moment de l’achat."
+          ],
+          "explanation": "La rectification introduite par mais permet d’identifier la portée partielle sur le COD."
+        },
+        {
+          "id": "la-negation-21",
+          "prompt": "« Tu viens ? — Non. » Quel rôle joue « non » ?",
+          "answer": "Il constitue une réponse négative autonome.",
+          "distractors": [
+            "Il introduit une relative.",
+            "Il est un déterminant négatif.",
+            "Il exprime une restriction."
+          ],
+          "explanation": "Non peut constituer à lui seul une réponse négative."
         }
       ],
       "reportSections": [
