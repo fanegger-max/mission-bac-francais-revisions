@@ -2179,14 +2179,14 @@
       "questions": [
         {
           "id": "la-subordonnee-relative-1",
-          "prompt": "« Le livre de mon frère que je lis est passionnant. » Si je lis le livre, quel est l’antécédent de que ?",
+          "prompt": "« Le livre de mon frère que je lis est passionnant. » Quel est l’antécédent du pronom relatif « que » ?",
           "answer": "livre",
           "distractors": [
             "frère",
             "mon frère",
-            "je"
+            "passionnant"
           ],
-          "explanation": "La reconstruction « Je lis le livre » identifie le nom repris par que, malgré la proximité du nom frère."
+          "explanation": "L’antécédent est « livre ». Pour le vérifier, on remplace le pronom relatif par son antécédent : « Je lis le livre. » Le pronom relatif « que » est COD du verbe « lis »."
         },
         {
           "id": "la-subordonnee-relative-2",
@@ -2256,14 +2256,14 @@
         },
         {
           "id": "la-subordonnee-relative-8",
-          "prompt": "« Les élèves qui travaillent réussissent. » Que nous apprend la relative sans virgules ?",
-          "answer": "Déterminative : seuls les élèves qui travaillent sont concernés",
+          "prompt": "« Les élèves qui travaillent réussissent. » La proposition subordonnée relative « qui travaillent » est-elle déterminative ou explicative ? Justifie ta réponse.",
+          "answer": "Elle est déterminative : seuls les élèves qui travaillent sont concernés.",
           "distractors": [
-            "Explicative : tous les élèves sont présentés comme travailleurs",
-            "Déterminative : tous les élèves sont présentés comme travailleurs",
-            "Explicative : seuls les élèves qui travaillent sont concernés"
+            "Elle est explicative : tous les élèves sont présentés comme travailleurs.",
+            "Elle est explicative : seuls les élèves qui travaillent sont concernés.",
+            "Elle est déterminative : tous les élèves sont présentés comme travailleurs."
           ],
-          "explanation": "La relative déterminative précise de quels élèves on parle : ceux qui travaillent. Avec des virgules, la relative explicative apporte une information supplémentaire sur tous les élèves concernés."
+          "explanation": "La relative est déterminative : elle restreint l’ensemble des élèves à ceux qui travaillent. Si on la supprime (« Les élèves réussissent »), la restriction disparaît. Dans « Les élèves, qui travaillent, réussissent », la relative est explicative : elle apporte une information supplémentaire sur l’ensemble des élèves désignés."
         }
       ],
       "reportSections": [
