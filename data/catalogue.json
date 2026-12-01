@@ -7822,30 +7822,25 @@
         },
         {
           "id": "la-tonalite-elegiaque-3",
-          "prompt": "Un poète exilé regrette son village natal. Quel sentiment donne au poème une tonalité élégiaque ?",
-          "answer": "La nostalgie du pays natal",
+          "prompt": "« Ô temps ! suspends ton vol » (Lamartine). Quelle figure de style consiste ici à s’adresser directement au temps ?",
+          "answer": "Une apostrophe",
           "distractors": [
-            "L’admiration pour Rome",
-            "La joie de découvrir des paysages nouveaux",
-            "Le désir de gloire d’Ulysse"
+            "Une antithèse",
+            "Une litote",
+            "Une comparaison"
           ],
-          "explanation": "L’interrogation des vers 5 à 8 exprime le désir de retrouver son village. Dans les tercets, les comparaisons entre Rome et le pays natal soulignent la nostalgie du foyer. Référence : Joachim Du Bellay, Les Regrets, sonnet XXXI, v. 5–14.",
-          "source": {
-            "reference": "Joachim Du Bellay, Les Regrets, sonnet XXXI, v. 5–14.",
-            "url": "https://fr.wikisource.org/wiki/Heureux_qui_comme_Ulysse",
-            "verified": true
-          }
+          "explanation": "Le poète interpelle directement le temps. Cette apostrophe traduit son désir de retenir le bonheur passé."
         },
         {
           "id": "la-tonalite-elegiaque-4",
-          "prompt": "Dans Le Lac, quel rôle joue l’apostrophe « Ô lac ! » ?",
-          "answer": "Faire du lac le témoin d’un bonheur passé",
+          "prompt": "« Ô lac ! » (Lamartine, Le Lac). Quel indice d’énonciation montre que le poète interpelle le paysage ?",
+          "answer": "L’interjection Ô et l’adresse directe au lac",
           "distractors": [
-            "Accuser le lac de la séparation",
-            "Découvrir un paysage nouveau",
-            "Célébrer la beauté du lac indépendamment des souvenirs"
+            "Un pronom personnel de troisième personne",
+            "Un déterminant possessif",
+            "Un verbe au passé simple"
           ],
-          "explanation": "En s’adressant au lac, le poète fait revivre le souvenir des moments heureux passés auprès de lui. Référence : Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 5 (Œuvres complètes, tome I, 1860, p. 157–159).",
+          "explanation": "L’interjection Ô introduit une adresse directe au lac, devenu le confident du poète.",
           "source": {
             "reference": "Alphonse de Lamartine, Méditations poétiques, « Le Lac », v. 5 (Œuvres complètes, tome I, 1860, p. 157–159).",
             "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_po%C3%A9tiques/%C3%89dition_de_1860/Le_Lac",
@@ -7865,14 +7860,14 @@
         },
         {
           "id": "la-tonalite-elegiaque-6",
-          "prompt": "Un exilé regrette son pays sans évoquer la mort d’un proche. Peut-on parler de tonalité élégiaque ?",
-          "answer": "Oui, le regret d’un lieu aimé peut être élégiaque",
+          "prompt": "Dans une plainte poétique, quelle figure consiste à répéter les mêmes mots au début de plusieurs vers ?",
+          "answer": "Une anaphore",
           "distractors": [
-            "Non, seul le deuil est élégiaque",
-            "Oui, mais uniquement si le retour au pays est impossible",
-            "Non, ce regret relève uniquement du pathétique"
+            "Une métaphore",
+            "Une antithèse",
+            "Une comparaison"
           ],
-          "explanation": "La tonalité élégiaque peut exprimer le regret d’un lieu, d’une personne ou d’une époque passée."
+          "explanation": "L’anaphore peut insister sur le regret et donner un rythme à la plainte."
         },
         {
           "id": "la-tonalite-elegiaque-7",
@@ -7887,14 +7882,14 @@
         },
         {
           "id": "la-tonalite-elegiaque-8",
-          "prompt": "Quelle tonalité reconnaît-on surtout dans un poème qui exprime le regret de la jeunesse passée ?",
-          "answer": "Élégiaque",
+          "prompt": "Quelle différence distingue principalement la tonalité élégiaque de la tonalité pathétique ?",
+          "answer": "L’élégiaque exprime une plainte liée à la perte ; le pathétique cherche à susciter la compassion",
           "distractors": [
-            "Pathétique",
-            "Tragique",
-            "Polémique"
+            "L’élégiaque suscite la peur ; le pathétique provoque le rire",
+            "L’élégiaque célèbre un exploit ; le pathétique dénonce un adversaire",
+            "L’élégiaque repose sur le doute ; le pathétique exprime la nostalgie"
           ],
-          "explanation": "La nostalgie et la fuite du temps caractérisent l’élégiaque."
+          "explanation": "Les deux tonalités peuvent coexister, mais la plainte et le regret caractérisent particulièrement l’élégiaque."
         }
       ],
       "reportSections": [
