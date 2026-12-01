@@ -27,8 +27,33 @@
         },
         {
           "id": "synthese",
-          "title": "Restituer de mémoire la structure et les schémas de rimes",
-          "url": "https://missionbacfrancais.fr/la-versification/#sonnet"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce qu’un sonnet ?",
+              "answer": "Un poème de forme fixe composé de quatorze vers."
+            },
+            {
+              "prompt": "Comment sont répartis les vers ?",
+              "answer": "Deux quatrains et deux tercets."
+            },
+            {
+              "prompt": "Quel est le schéma traditionnel des rimes des quatrains ?",
+              "answer": "ABBA ABBA : rimes embrassées."
+            },
+            {
+              "prompt": "Quels sont les deux schémas traditionnels des tercets ?",
+              "answer": "CCD EED ou CCD EDE."
+            },
+            {
+              "prompt": "Qu’est-ce que la volta ?",
+              "answer": "Un changement de perspective dans le poème."
+            },
+            {
+              "prompt": "Qu’est-ce que la pointe ?",
+              "answer": "Un effet marquant produit à la fin du sonnet."
+            }
+          ]
         }
       ],
       "levels": [
@@ -246,8 +271,89 @@
         },
         {
           "id": "synthese",
-          "title": "Restituer les règles essentielles sans le cours",
-          "url": "https://missionbacfrancais.fr/la-versification/#v0"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce qu’un vers ?",
+              "answer": "Une unité rythmique du poème."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une strophe ?",
+              "answer": "Un groupe de vers."
+            },
+            {
+              "prompt": "Combien de syllabes compte un octosyllabe ?",
+              "answer": "Huit."
+            },
+            {
+              "prompt": "Combien de syllabes compte un décasyllabe ?",
+              "answer": "Dix."
+            },
+            {
+              "prompt": "Combien de syllabes compte un alexandrin ?",
+              "answer": "Douze."
+            },
+            {
+              "prompt": "Quand compte-t-on le e muet ?",
+              "answer": "À l’intérieur du vers, devant une consonne ou un h aspiré."
+            },
+            {
+              "prompt": "Quand ne compte-t-on pas le e muet ?",
+              "answer": "Devant une voyelle, un h muet ou en fin de vers."
+            },
+            {
+              "prompt": "Quel est le schéma des rimes plates ?",
+              "answer": "AABB."
+            },
+            {
+              "prompt": "Quel est le schéma des rimes croisées ?",
+              "answer": "ABAB."
+            },
+            {
+              "prompt": "Quel est le schéma des rimes embrassées ?",
+              "answer": "ABBA."
+            },
+            {
+              "prompt": "Comment reconnaître une rime pauvre ?",
+              "answer": "Un seul son commun."
+            },
+            {
+              "prompt": "Comment reconnaître une rime suffisante ?",
+              "answer": "Deux sons communs."
+            },
+            {
+              "prompt": "Comment reconnaître une rime riche ?",
+              "answer": "Au moins trois sons communs."
+            },
+            {
+              "prompt": "Qu’est-ce que la césure classique de l’alexandrin ?",
+              "answer": "Une coupe séparant deux hémistiches de six syllabes."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un enjambement ?",
+              "answer": "Une unité syntaxique se poursuit au-delà de la fin du vers."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un rejet ?",
+              "answer": "Un élément bref lié au vers précédent est placé au début du vers suivant."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un contre-rejet ?",
+              "answer": "Un élément bref placé en fin de vers est lié syntaxiquement au vers suivant."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une diérèse ?",
+              "answer": "La prononciation en deux syllabes de deux sons vocaliques pouvant former une seule syllabe."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une allitération ?",
+              "answer": "La répétition d’un son consonantique."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une assonance ?",
+              "answer": "La répétition d’un son vocalique."
+            }
+          ]
         }
       ],
       "levels": [
@@ -495,8 +601,29 @@
         },
         {
           "id": "synthese",
-          "title": "Restituer la définition et cinq indices",
-          "url": "https://missionbacfrancais.fr/la-tonalite-lyrique/#cours"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce que la tonalité lyrique ?",
+              "answer": "Elle exprime des sentiments personnels."
+            },
+            {
+              "prompt": "Quels sentiments peut-elle exprimer ?",
+              "answer": "Des sentiments heureux ou douloureux."
+            },
+            {
+              "prompt": "Quels indices d’énonciation peut-on relever ?",
+              "answer": "La première personne et les marques de subjectivité."
+            },
+            {
+              "prompt": "Quel lexique peut signaler le lyrisme ?",
+              "answer": "Le lexique des sentiments."
+            },
+            {
+              "prompt": "Quel rôle joue la musicalité ?",
+              "answer": "Le rythme et les sonorités renforcent l’expression des émotions."
+            }
+          ]
         }
       ],
       "levels": [
@@ -734,8 +861,77 @@
         },
         {
           "id": "synthese",
-          "title": "Expliquer les effets des figures d’image, puis vérifier avec les exercices corrigés",
-          "url": "https://missionbacfrancais.fr/les-figures-de-style/#exercices-images"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce qu’une figure de style ?",
+              "answer": "Un procédé d’expression qui produit un effet particulier."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : antithèse ?",
+              "answer": "Opposition de deux idées ou termes."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : parallélisme ?",
+              "answer": "Répétition d’une construction syntaxique."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : chiasme ?",
+              "answer": "Construction croisée de type ABBA."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : anaphore ?",
+              "answer": "Répétition en début d’unités successives."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : répétition ?",
+              "answer": "Reprise d’un même mot ou groupe."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : énumération ?",
+              "answer": "Succession de plusieurs éléments."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : gradation ?",
+              "answer": "Succession ordonnée selon une intensité croissante ou décroissante."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : hyperbole ?",
+              "answer": "Exagération."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : oxymore ?",
+              "answer": "Association de termes contradictoires dans un même groupe."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : comparaison ?",
+              "answer": "Rapprochement à l’aide d’un outil comparatif."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : métaphore ?",
+              "answer": "Rapprochement sans outil comparatif."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : personnification ?",
+              "answer": "Attribution de caractéristiques humaines à un élément non humain."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : allégorie ?",
+              "answer": "Représentation concrète d’une idée abstraite."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : litote ?",
+              "answer": "Dire moins pour suggérer davantage."
+            },
+            {
+              "prompt": "Comment définir la figure suivante : euphémisme ?",
+              "answer": "Atténuer une réalité jugée pénible ou choquante."
+            },
+            {
+              "prompt": "Comment analyser une figure dans un texte ?",
+              "answer": "Citer le passage, nommer la figure et expliquer son effet dans le contexte."
+            }
+          ]
         }
       ],
       "levels": [
@@ -994,8 +1190,29 @@
         },
         {
           "id": "synthese",
-          "title": "Rédiger une définition et la justifier à partir de la scène, puis comparer avec le bilan corrigé",
-          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/#exercice-double-enonciation"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce que la double énonciation théâtrale ?",
+              "answer": "La parole s’adresse aux personnages dans la fiction et au public."
+            },
+            {
+              "prompt": "Quelle est la première situation d’énonciation ?",
+              "answer": "Les personnages communiquent entre eux."
+            },
+            {
+              "prompt": "Quelle est la seconde situation d’énonciation ?",
+              "answer": "La représentation transmet des informations au public."
+            },
+            {
+              "prompt": "Comment un aparté exploite-t-il la double énonciation ?",
+              "answer": "Le public entend une parole que les autres personnages sont censés ne pas entendre."
+            },
+            {
+              "prompt": "Quel rôle peut jouer un monologue ?",
+              "answer": "Il révèle au public les pensées du personnage."
+            }
+          ]
         }
       ],
       "questions": [
@@ -1144,8 +1361,33 @@
         },
         {
           "id": "synthese",
-          "title": "Rédiger une synthèse argumentée à partir des situations et comparer avec les corrections",
-          "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/#exercice-regles-classiques"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce que la règle des trois unités ?",
+              "answer": "Elle impose une unité d’action, de lieu et de temps."
+            },
+            {
+              "prompt": "Qu’est-ce que l’unité d’action ?",
+              "answer": "Une action principale."
+            },
+            {
+              "prompt": "Qu’est-ce que l’unité de lieu ?",
+              "answer": "Un lieu unique."
+            },
+            {
+              "prompt": "Qu’est-ce que l’unité de temps ?",
+              "answer": "Une action limitée approximativement à une journée."
+            },
+            {
+              "prompt": "Qu’est-ce que la vraisemblance ?",
+              "answer": "La recherche de crédibilité de l’action."
+            },
+            {
+              "prompt": "Qu’est-ce que la règle des bienséances ?",
+              "answer": "Le respect des conventions morales et esthétiques du public."
+            }
+          ]
         }
       ],
       "questions": [
@@ -1266,8 +1508,29 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler la définition et justifier une analyse à partir du texte",
-          "url": "https://missionbacfrancais.fr/le-narrateur-et-les-points-de-vue/#cours"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce qu’un narrateur ?",
+              "answer": "L’instance qui raconte l’histoire, distincte de l’auteur."
+            },
+            {
+              "prompt": "Le narrateur participe-t-il nécessairement à l’histoire ?",
+              "answer": "Non, il peut être personnage ou extérieur à l’histoire."
+            },
+            {
+              "prompt": "Qu’est-ce que la focalisation interne ?",
+              "answer": "L’information est limitée à la perception d’un personnage."
+            },
+            {
+              "prompt": "Qu’est-ce que la focalisation externe ?",
+              "answer": "Le récit se limite aux manifestations observables."
+            },
+            {
+              "prompt": "Qu’est-ce que la focalisation zéro ?",
+              "answer": "Le narrateur dispose d’un savoir plus large que celui des personnages."
+            }
+          ]
         }
       ],
       "questions": [
@@ -1388,8 +1651,33 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler la définition et justifier une analyse à partir du texte",
-          "url": "https://missionbacfrancais.fr/le-temps-et-le-rythme-du-recit/#cours"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce qu’une scène ?",
+              "answer": "La durée de narration se rapproche de la durée racontée."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un sommaire ?",
+              "answer": "Une période est racontée de manière condensée."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une ellipse ?",
+              "answer": "Une durée de l’histoire est passée sous silence."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une pause ?",
+              "answer": "La progression de l’action est suspendue."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une analepse ?",
+              "answer": "Un retour en arrière."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une prolepse ?",
+              "answer": "Une anticipation."
+            }
+          ]
         }
       ],
       "questions": [
@@ -1510,8 +1798,37 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler la thèse de Rousseau et comparer avec la correction de la question 2",
-          "url": "https://missionbacfrancais.fr/entrainement-la-litterature-d-idees/#application-rousseau"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce que l’argumentation directe ?",
+              "answer": "Une position est exposée explicitement."
+            },
+            {
+              "prompt": "Quels genres peuvent relever de l’argumentation directe ?",
+              "answer": "L’essai, le discours, le pamphlet."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une thèse ?",
+              "answer": "L’idée défendue."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un argument ?",
+              "answer": "Une raison qui justifie la thèse."
+            },
+            {
+              "prompt": "À quoi sert un exemple ?",
+              "answer": "À illustrer un argument."
+            },
+            {
+              "prompt": "Que signifie convaincre ?",
+              "answer": "Faire adhérer par le raisonnement."
+            },
+            {
+              "prompt": "Que signifie persuader ?",
+              "answer": "Faire adhérer en sollicitant notamment les émotions."
+            }
+          ]
         }
       ],
       "questions": [
@@ -1632,8 +1949,29 @@
         },
         {
           "id": "synthese",
-          "title": "Transformer le récit en argumentation directe et comparer les démarches (question 3)",
-          "url": "https://missionbacfrancais.fr/entrainement-la-litterature-d-idees/#application-indirecte"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce que l’argumentation indirecte ?",
+              "answer": "Une réflexion est transmise par une fiction ou une situation exemplaire."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un apologue ?",
+              "answer": "Un récit à visée argumentative ou didactique."
+            },
+            {
+              "prompt": "Quels genres relèvent de l’argumentation indirecte ?",
+              "answer": "La fable et le conte philosophique, notamment."
+            },
+            {
+              "prompt": "La thèse est-elle toujours implicite ?",
+              "answer": "Non, elle peut être formulée explicitement, par exemple dans une morale."
+            },
+            {
+              "prompt": "Quel intérêt présente le recours à la fiction ?",
+              "answer": "Divertir tout en instruisant et en faisant réfléchir."
+            }
+          ]
         }
       ],
       "questions": [
@@ -6422,8 +6760,21 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple",
-          "url": "https://missionbacfrancais.fr/la-tonalite-comique/#cours"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Comment définir la tonalité comique ?",
+              "answer": "Faire rire ou sourire."
+            },
+            {
+              "prompt": "Quels indices permettent de reconnaître cette tonalité ?",
+              "answer": "Les mots, gestes, situations, caractères et répétitions."
+            },
+            {
+              "prompt": "Quel effet cette tonalité peut-elle produire ?",
+              "answer": "Critiquer certains comportements."
+            }
+          ]
         }
       ],
       "questions": [
@@ -6554,8 +6905,21 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple",
-          "url": "https://missionbacfrancais.fr/la-tonalite-tragique/#cours"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Comment définir la tonalité tragique ?",
+              "answer": "Faire sentir une fatalité ou un conflit insoluble."
+            },
+            {
+              "prompt": "Quels indices permettent de reconnaître cette tonalité ?",
+              "answer": "Le lexique de la fatalité, de la nécessité et de l’impuissance."
+            },
+            {
+              "prompt": "Quel effet cette tonalité peut-elle produire ?",
+              "answer": "Susciter terreur et pitié."
+            }
+          ]
         }
       ],
       "questions": [
@@ -6681,8 +7045,21 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple",
-          "url": "https://missionbacfrancais.fr/la-tonalite-fantastique/#cours"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Comment définir la tonalité fantastique ?",
+              "answer": "Introduire un événement inquiétant et inexplicable dans un univers familier."
+            },
+            {
+              "prompt": "Quels indices permettent de reconnaître cette tonalité ?",
+              "answer": "L’hésitation entre explication rationnelle et surnaturelle."
+            },
+            {
+              "prompt": "Quel effet cette tonalité peut-elle produire ?",
+              "answer": "Susciter inquiétude et doute."
+            }
+          ]
         }
       ],
       "questions": [
@@ -6803,8 +7180,21 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple",
-          "url": "https://missionbacfrancais.fr/la-tonalite-elegiaque/#cours"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Comment définir la tonalité élégiaque ?",
+              "answer": "Exprimer une plainte lyrique."
+            },
+            {
+              "prompt": "Quels indices permettent de reconnaître cette tonalité ?",
+              "answer": "Le lexique de la perte, du deuil, de l’absence ou du temps qui passe."
+            },
+            {
+              "prompt": "Quel effet cette tonalité peut-elle produire ?",
+              "answer": "Exprimer la douleur et émouvoir."
+            }
+          ]
         }
       ],
       "questions": [
@@ -6945,8 +7335,21 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple",
-          "url": "https://missionbacfrancais.fr/la-tonalite-pathetique/#cours"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Comment définir la tonalité pathétique ?",
+              "answer": "Émouvoir devant une souffrance."
+            },
+            {
+              "prompt": "Quels indices permettent de reconnaître cette tonalité ?",
+              "answer": "Le lexique de la souffrance et de la vulnérabilité."
+            },
+            {
+              "prompt": "Quel effet cette tonalité peut-elle produire ?",
+              "answer": "Susciter la compassion."
+            }
+          ]
         }
       ],
       "questions": [
@@ -7077,8 +7480,21 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple",
-          "url": "https://missionbacfrancais.fr/la-tonalite-epique/#cours"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Comment définir la tonalité épique ?",
+              "answer": "Amplifier des actions ou des figures héroïques."
+            },
+            {
+              "prompt": "Quels indices permettent de reconnaître cette tonalité ?",
+              "answer": "Hyperboles, accumulations, comparaisons et rythmes puissants."
+            },
+            {
+              "prompt": "Quel effet cette tonalité peut-elle produire ?",
+              "answer": "Susciter l’admiration."
+            }
+          ]
         }
       ],
       "questions": [
@@ -7204,8 +7620,21 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple",
-          "url": "https://missionbacfrancais.fr/la-tonalite-satirique/#cours"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Comment définir la tonalité satirique ?",
+              "answer": "Dénoncer en ridiculisant."
+            },
+            {
+              "prompt": "Quels indices permettent de reconnaître cette tonalité ?",
+              "answer": "Ironie, caricature et exagération."
+            },
+            {
+              "prompt": "Quel effet cette tonalité peut-elle produire ?",
+              "answer": "Faire réfléchir en critiquant des défauts."
+            }
+          ]
         }
       ],
       "questions": [
@@ -7341,8 +7770,21 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple",
-          "url": "https://missionbacfrancais.fr/la-tonalite-polemique/#cours"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Comment définir la tonalité polémique ?",
+              "answer": "Attaquer vivement une idée ou une position."
+            },
+            {
+              "prompt": "Quels indices permettent de reconnaître cette tonalité ?",
+              "answer": "Lexique dépréciatif, réfutations, apostrophes et interrogations rhétoriques."
+            },
+            {
+              "prompt": "Quel effet cette tonalité peut-elle produire ?",
+              "answer": "Contester une position et faire adhérer à une autre."
+            }
+          ]
         }
       ],
       "questions": [
@@ -7473,8 +7915,25 @@
         },
         {
           "id": "synthese",
-          "title": "Comparer les quatre formes de discours et justifier leurs différences",
-          "url": "https://missionbacfrancais.fr/les-paroles-rapportees/#exemples"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce que le discours direct ?",
+              "answer": "Les paroles sont rapportées avec leur énonciation : Il dit : « Je pars. »"
+            },
+            {
+              "prompt": "Qu’est-ce que le discours indirect ?",
+              "answer": "Les paroles sont intégrées à la phrase rapportante : Il dit qu’il part."
+            },
+            {
+              "prompt": "Qu’est-ce que le discours indirect libre ?",
+              "answer": "La voix du personnage se mêle à la narration sans subordination explicite."
+            },
+            {
+              "prompt": "Qu’est-ce que le discours narrativisé ?",
+              "answer": "Les paroles sont résumées comme un événement : Il annonça son départ."
+            }
+          ]
         }
       ],
       "questions": [
@@ -7595,8 +8054,33 @@
         },
         {
           "id": "synthese",
-          "title": "Reformuler les points essentiels et les illustrer par un exemple",
-          "url": "https://missionbacfrancais.fr/les-personnages-du-recit/#cours"
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce qu’un personnage de récit ?",
+              "answer": "Un être représenté dans l’histoire."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un portrait physique ?",
+              "answer": "La description de l’apparence."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un portrait moral ?",
+              "answer": "La présentation du caractère."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un portrait social ?",
+              "answer": "La présentation du milieu ou de la position sociale."
+            },
+            {
+              "prompt": "Comment les actions révèlent-elles un personnage ?",
+              "answer": "Elles renseignent sur son caractère et ses motivations."
+            },
+            {
+              "prompt": "Comment un personnage peut-il évoluer ?",
+              "answer": "Ses attitudes, ses relations ou ses convictions peuvent changer au fil du récit."
+            }
+          ]
         }
       ],
       "questions": [
