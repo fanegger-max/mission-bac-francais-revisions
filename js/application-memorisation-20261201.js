@@ -80,17 +80,14 @@ function shuffle(items){const a=[...items];for(let i=a.length-1;i>0;i--){const j
 function eligibleQuestions(m){return m.questions.filter(q=>!q.requiresModule||selected.has(q.requiresModule));}
 function priority(q){const h=history.get(q.id);return !h?1:!h.lastCorrect?0:2;}
 function chooseQuestions(m){
- const pool=eligibleQuestions(m),rank=qs=>shuffle(qs).sort((a,b)=>priority(a)-priority(b));
- const contextual=rank(pool.filter(q=>q.requiresModule)),general=rank(pool.filter(q=>!q.requiresModule));
+ const pool=eligibleQuestions(m),previous=new Set(assessments.get(m.id)?.items.map(q=>q.id)||[]);
+ const rank=qs=>shuffle(qs).sort((a,b)=>priority(a)-priority(b)||Number(previous.has(a.id))-Number(previous.has(b.id)));
  const picked=[],topics=new Set();
- const take=(qs,limit,distinct)=>{let n=0;for(const q of qs){if(picked.length>=5||n>=limit)break;const topic=q.topic||q.id;if(picked.includes(q)||(distinct&&topics.has(topic)))continue;picked.push(q);topics.add(topic);n++;}};
- take(general,contextual.length?3:5,true);
- if(contextual.length)take(contextual,2,true);
- take(rank(pool),5,true);
- take(rank(pool),5,false);
+ const take=(qs,distinct)=>{for(const q of qs){if(picked.length>=5)break;const topic=q.topic||q.id;if(picked.includes(q)||(distinct&&topics.has(topic)))continue;picked.push(q);topics.add(topic);}};
+ for(const p of [0,1,2]){const group=rank(pool.filter(q=>priority(q)===p));take(group,true);take(group,false);}
  return shuffle(picked);
 }
-function testStatus(m){const a=assessments.get(m.id);if(!a||a.index<a.items.length)return null;const score=a.answers.filter(x=>x.correct).length;const ratio=score/a.items.length;return {score,total:a.items.length,kind:ratio>=.8?"good":ratio>=.6?"medium":"low",label:ratio>=.8?"Notion maîtrisée lors du test":ratio>=.6?"Notion à consolider":"Notion à retravailler",advice:ratio>=.8?"Entretiens tes acquis avec ta fiche de mémorisation.":ratio>=.6?"Revois les points sur lesquels tu t’es trompé, puis refais un mini-test.":"Tu as terminé le test, mais la notion n’est pas encore maîtrisée. Reprends le cours, fais les exercices et refais un mini-test."}}
+function testStatus(m){const a=assessments.get(m.id);if(!a||a.index<a.items.length)return null;const score=a.answers.filter(x=>x.correct).length;const ratio=score/a.items.length;return {score,total:a.items.length,kind:ratio>=.8?"good":ratio>=.6?"medium":"low",label:ratio>=.8?"Mini-test réussi : acquis solides":ratio>=.6?"Notion à consolider":"Notion à retravailler",advice:ratio>=.8?"Entretiens tes acquis avec ta fiche de mémorisation et poursuis les mini-tests pour vérifier les questions restantes.":ratio>=.6?"Revois les points sur lesquels tu t’es trompé, puis refais un mini-test.":"Tu as terminé le test, mais la notion n’est pas encore maîtrisée. Reprends le cours, fais les exercices et refais un mini-test."}}
 function renderTestStatus(m,parent){const st=testStatus(m);if(!st)return;const box=el("div","",parent);box.className="test-status "+st.kind;el("strong",st.label+" — "+st.score+"/"+st.total,box);el("p",st.advice,box);}
 function renderAssessment(m,article){
 const existing=assessments.get(m.id);if(existing&&existing.items.some(q=>!eligibleQuestions(m).some(x=>x.id===q.id))){assessments.delete(m.id);save();}
