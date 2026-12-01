@@ -355,7 +355,7 @@
       "group": "Poésie",
       "status": "ready",
       "objective": "Compter les syllabes, identifier les strophes, analyser les rimes, le rythme et les sonorités.",
-      "summary": "Vers : unité rythmique ; strophe : groupe de vers. Octosyllabe 8, décasyllabe 10, alexandrin 12. E muet compté devant consonne ou h aspiré à l’intérieur du vers, non compté devant voyelle, h muet ou en fin de vers. Rimes AABB plates, ABAB croisées, ABBA embrassées ; richesse : 1, 2, 3 sons ou plus. Césure classique 6/6 ; enjambement, rejet, contre-rejet ; diérèse, allitération et assonance.",
+      "summary": "La versification est l’ensemble des règles et des procédés qui organisent les vers, les strophes, le rythme et les sonorités d’un poème.",
       "tasks": [
         {
           "id": "cours",
@@ -817,7 +817,151 @@
           "explanation": "Le / ciel / est / par / des / sus / le / toit ; Si / bleu / si / calm(e)."
         }
       ],
-      "example": "Rimbaud, « d’une gousse / D’ail » (Au Cabaret-Vert) : le bref complément placé au début du vers suivant constitue un rejet."
+      "example": "Arthur Rimbaud, « Le Dormeur du val », premier quatrain.",
+      "reportSections": [
+        {
+          "title": "Le vers et la strophe",
+          "items": [
+            [
+              "Le vers",
+              "Unité rythmique du poème, correspondant généralement à une ligne. Son nom dépend du nombre de syllabes : hexasyllabe (6), heptasyllabe (7), octosyllabe (8), décasyllabe (10), alexandrin (12)."
+            ],
+            [
+              "La strophe",
+              "Ensemble de vers séparé des autres strophes par un blanc : distique (2), tercet (3), quatrain (4), quintil (5), sizain (6), septain (7), huitain (8), neuvain (9), dizain (10)."
+            ]
+          ]
+        },
+        {
+          "title": "Compter les syllabes",
+          "items": [
+            [
+              "Le e muet compte",
+              "À l’intérieur du vers, devant une consonne ou un h aspiré : « une rose blanche » (le e de rose compte devant b)."
+            ],
+            [
+              "Le e muet ne compte pas",
+              "Devant une voyelle, un h muet ou à la fin du vers : « verdure où » (le e de verdure ne compte pas)."
+            ],
+            [
+              "La diérèse",
+              "Deux sons vocaliques sont prononcés en deux syllabes : li-on."
+            ],
+            [
+              "La synérèse",
+              "Ces sons sont prononcés en une seule syllabe : lion."
+            ]
+          ]
+        },
+        {
+          "title": "Les rimes",
+          "items": [
+            [
+              "Définition",
+              "Retour d’un même son à la fin de deux vers."
+            ],
+            [
+              "Rimes plates ou suivies",
+              "AABB : flamme / âme / jour / amour."
+            ],
+            [
+              "Rimes croisées",
+              "ABAB : rivière / haillons / fière / rayons."
+            ],
+            [
+              "Rimes embrassées",
+              "ABBA : amour / peine / chaîne / jour."
+            ],
+            [
+              "Rimes féminines",
+              "Se terminent par un e muet, éventuellement suivi de s ou nt : sombre / ombre."
+            ],
+            [
+              "Rimes masculines",
+              "Toutes les autres rimes : jour / amour. La versification classique impose l’alternance des rimes féminines et masculines."
+            ],
+            [
+              "Rimes pauvres",
+              "Un seul son commun : fou / cou [u]."
+            ],
+            [
+              "Rimes suffisantes",
+              "Deux sons communs : farouche / bouche [uʃ]."
+            ],
+            [
+              "Rimes riches",
+              "Au moins trois sons communs : coquillage / feuillage [jaʒ]."
+            ]
+          ]
+        },
+        {
+          "title": "Le rythme du vers",
+          "items": [
+            [
+              "La césure",
+              "Coupe métrique principale à l’intérieur du vers. Dans l’alexandrin classique, elle se situe après la sixième syllabe."
+            ],
+            [
+              "Les hémistiches",
+              "Les deux parties du vers séparées par la césure. Exemple : « Le buffet est ouvert // et verse dans son ombre » (Rimbaud, Le Buffet) : 6 + 6 syllabes."
+            ],
+            [
+              "L’enjambement",
+              "La phrase se poursuit largement dans le vers suivant. Exemple : « Tisonnant, tisonnant son cœur amoureux sous / Sa chaste robe noire, heureux, la main gantée » (Rimbaud, Le Châtiment de Tartufe)."
+            ],
+            [
+              "Le rejet",
+              "Un élément bref lié au vers précédent est placé au début du vers suivant : « d’une gousse / D’ail » (Rimbaud, Au Cabaret-Vert)."
+            ],
+            [
+              "Le contre-rejet",
+              "Un élément bref placé à la fin du vers annonce une construction développée au vers suivant : « Un schako surgit, comme un soleil noir… — Au centre, / Boquillon rouge et bleu, très naïf, sur son ventre » (Rimbaud, L’Éclatante Victoire de Sarrebrück)."
+            ]
+          ]
+        },
+        {
+          "title": "Les sonorités",
+          "items": [
+            [
+              "L’allitération",
+              "Répétition d’un son consonantique : « Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine, Andromaque) : [s]."
+            ],
+            [
+              "L’assonance",
+              "Répétition d’un son vocalique : « Tout m’afflige et me nuit et conspire à me nuire » (Racine, Phèdre) : [i]."
+            ]
+          ]
+        }
+      ],
+      "examplePoem": [
+        "C’est un trou de verdure où chante une rivière\nAccrochant follement aux herbes des haillons\nD’argent ; où le soleil, de la montagne fière,\nLuit : c’est un petit val qui mousse de rayons."
+      ],
+      "exampleAnalysis": [
+        [
+          "Strophe",
+          "Un quatrain : quatre vers."
+        ],
+        [
+          "Mètre",
+          "Des alexandrins : douze syllabes par vers."
+        ],
+        [
+          "Décompte du premier vers",
+          "C’est / un / trou / de / ver / dur(e) // où / chant(e) / u / ne / ri / vièr(e)."
+        ],
+        [
+          "Disposition des rimes",
+          "ABAB : rivière / fière et haillons / rayons."
+        ],
+        [
+          "Genre des rimes",
+          "Alternance féminine (rivière, fière) et masculine (haillons, rayons)."
+        ],
+        [
+          "Rejet",
+          "« D’argent » est placé au début du troisième vers et complète « haillons » à la fin du deuxième."
+        ]
+      ]
     },
     {
       "id": "le-lyrisme",
