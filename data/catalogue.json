@@ -1219,7 +1219,54 @@
           "explanation": "L’exclamation renforce l’expression d’un sentiment. Les mots et la situation permettent de déterminer s’il s’agit de joie, de colère, de tristesse ou d’une autre émotion."
         }
       ],
-      "example": "Louise Labé, sonnet VIII, v. 1 : « Je vis, je meurs ; je me brûle et me noie » : les antithèses expriment les contradictions du sentiment amoureux."
+      "example": "Louise Labé, sonnet VIII : « Je vis, je meurs ; je me brûle et me noie ».",
+      "reportSections": [
+        {
+          "title": "Effet recherché",
+          "items": [
+            [
+              "Sur le lecteur ou le spectateur",
+              "Exprimer des sentiments personnels et les faire partager."
+            ]
+          ]
+        },
+        {
+          "title": "Indices et procédés d’écriture à repérer",
+          "items": [
+            [
+              "Énonciation",
+              "Première personne, pronoms et déterminants possessifs, apostrophes."
+            ],
+            [
+              "Lexique",
+              "Champs lexicaux des sentiments, de l’amour, de la joie ou de la souffrance."
+            ],
+            [
+              "Figures et rythme",
+              "Métaphores, comparaisons, antithèses, répétitions, exclamations et musicalité."
+            ]
+          ]
+        },
+        {
+          "title": "Méthode d’analyse",
+          "items": [
+            [
+              "Justifier la tonalité",
+              "Relever plusieurs indices précis, nommer les procédés et expliquer leur effet dans le texte. Un procédé isolé ne suffit pas toujours."
+            ]
+          ]
+        }
+      ],
+      "exampleAnalysis": [
+        [
+          "Énonciation",
+          "La répétition de « je » souligne l’expression personnelle."
+        ],
+        [
+          "Antithèses",
+          "« vis / meurs » et « brûle / noie » expriment les contradictions de l’amour."
+        ]
+      ]
     },
     {
       "id": "les-figures-de-style",
@@ -7140,7 +7187,7 @@
       ],
       "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
       "summary": "Le comique cherche à faire rire ou sourire par les mots, gestes, situations, caractères ou répétitions. Il peut aussi critiquer les comportements.",
-      "example": "Dans L’Avare, l’obsession d’Harpagon pour son argent devient ridicule.",
+      "example": "Molière, L’Avare, IV, 7 : « Au voleur ! au voleur ! à l’assassin ! au meurtrier ! »",
       "tasks": [
         {
           "id": "cours",
@@ -7271,6 +7318,57 @@
           "explanation": "Musset mêle des scènes comiques à un conflit amoureux qui se termine tragiquement.",
           "requiresModule": "on-ne-badine-pas-avec-l-amour"
         }
+      ],
+      "reportSections": [
+        {
+          "title": "Effet recherché",
+          "items": [
+            [
+              "Sur le lecteur ou le spectateur",
+              "Faire rire ou sourire, parfois pour critiquer."
+            ]
+          ]
+        },
+        {
+          "title": "Indices et procédés d’écriture à repérer",
+          "items": [
+            [
+              "Comique de mots",
+              "Jeux de mots, répétitions, déformations du langage."
+            ],
+            [
+              "Comique de gestes",
+              "Mimiques, gestes exagérés, mouvements indiqués par les didascalies."
+            ],
+            [
+              "Comique de situation",
+              "Quiproquos, malentendus, renversements inattendus."
+            ],
+            [
+              "Comique de caractère",
+              "Défauts et obsessions exagérés."
+            ]
+          ]
+        },
+        {
+          "title": "Méthode d’analyse",
+          "items": [
+            [
+              "Justifier la tonalité",
+              "Relever plusieurs indices précis, nommer les procédés et expliquer leur effet dans le texte. Un procédé isolé ne suffit pas toujours."
+            ]
+          ]
+        }
+      ],
+      "exampleAnalysis": [
+        [
+          "Répétition et exclamations",
+          "La panique d’Harpagon est amplifiée."
+        ],
+        [
+          "Hyperbole",
+          "Il assimile le vol de son argent à un meurtre : son obsession devient ridicule."
+        ]
       ]
     },
     {
@@ -7286,7 +7384,7 @@
       ],
       "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
       "summary": "Le tragique fait sentir la puissance d’une fatalité, d’un conflit insoluble ou d’une nécessité qui menace la liberté du personnage. Il peut susciter terreur et pitié.",
-      "example": "Dans Phèdre, passion, devoir et culpabilité enferment l’héroïne dans un conflit destructeur.",
+      "example": "Racine, Phèdre, I, 3 : « C’est Vénus tout entière à sa proie attachée. »",
       "tasks": [
         {
           "id": "cours",
@@ -7411,6 +7509,57 @@
           ],
           "explanation": "La situation sans issue relève du tragique. La souffrance qui suscite la compassion relève du pathétique."
         }
+      ],
+      "reportSections": [
+        {
+          "title": "Effet recherché",
+          "items": [
+            [
+              "Sur le lecteur ou le spectateur",
+              "Susciter la terreur et la pitié devant une situation sans issue."
+            ]
+          ]
+        },
+        {
+          "title": "Indices et procédés d’écriture à repérer",
+          "items": [
+            [
+              "Champs lexicaux",
+              "Fatalité, mort, souffrance, malheur, destin, culpabilité."
+            ],
+            [
+              "Conflit insoluble",
+              "Opposition entre passion et devoir, volonté et destin ; antithèses et dilemmes."
+            ],
+            [
+              "Expression de l’impuissance",
+              "Négations, verbes de nécessité, expressions de l’impossibilité."
+            ],
+            [
+              "Expression de la souffrance",
+              "Exclamations, interrogations, apostrophes, hyperboles et gradations."
+            ]
+          ]
+        },
+        {
+          "title": "Méthode d’analyse",
+          "items": [
+            [
+              "Justifier la tonalité",
+              "Relever plusieurs indices précis, nommer les procédés et expliquer leur effet dans le texte. Un procédé isolé ne suffit pas toujours."
+            ]
+          ]
+        }
+      ],
+      "exampleAnalysis": [
+        [
+          "Métaphore",
+          "Le mot « proie » présente Phèdre comme une victime."
+        ],
+        [
+          "Fatalité",
+          "La référence à Vénus souligne la puissance divine à laquelle elle ne peut échapper."
+        ]
       ]
     },
     {
@@ -7426,7 +7575,7 @@
       ],
       "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
       "summary": "Le fantastique introduit un événement inquiétant et apparemment inexplicable dans un univers familier. L’incertitude entre explication rationnelle et surnaturelle est un indice majeur.",
-      "example": "Dans Le Horla de Maupassant, le narrateur hésite sur la nature de la présence qui le tourmente.",
+      "example": "Maupassant, Le Horla (1887) : « Ai-je perdu la raison ? »",
       "tasks": [
         {
           "id": "cours",
@@ -7546,6 +7695,57 @@
           ],
           "explanation": "La question propose une explication sans la confirmer. Exemple construit."
         }
+      ],
+      "reportSections": [
+        {
+          "title": "Effet recherché",
+          "items": [
+            [
+              "Sur le lecteur ou le spectateur",
+              "Créer l’inquiétude et le doute entre une explication rationnelle et surnaturelle."
+            ]
+          ]
+        },
+        {
+          "title": "Indices et procédés d’écriture à repérer",
+          "items": [
+            [
+              "Cadre et rupture",
+              "Cadre réaliste perturbé par un événement inexplicable."
+            ],
+            [
+              "Lexique",
+              "Peur, étrangeté, perceptions et incertitude."
+            ],
+            [
+              "Modalisation",
+              "Verbes sembler, croire, adverbes peut-être, conditionnel, interrogations."
+            ],
+            [
+              "Énonciation",
+              "Point de vue limité, souvent récit à la première personne ; exclamations et phrases interrompues."
+            ]
+          ]
+        },
+        {
+          "title": "Méthode d’analyse",
+          "items": [
+            [
+              "Justifier la tonalité",
+              "Relever plusieurs indices précis, nommer les procédés et expliquer leur effet dans le texte. Un procédé isolé ne suffit pas toujours."
+            ]
+          ]
+        }
+      ],
+      "exampleAnalysis": [
+        [
+          "Interrogation",
+          "Le narrateur doute de sa propre perception."
+        ],
+        [
+          "Incertitude",
+          "La folie constitue une explication rationnelle possible aux événements étranges."
+        ]
       ]
     },
     {
@@ -7561,7 +7761,7 @@
       ],
       "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
       "summary": "L’élégiaque exprime une plainte lyrique liée notamment à la perte, au deuil, à l’absence ou à la fuite du temps.",
-      "example": "Dans Le Lac, Lamartine médite sur le bonheur passé et le temps qui l’emporte.",
+      "example": "Lamartine, Le Lac : « Ô temps ! suspends ton vol, et vous, heures propices ! / Suspendez votre cours »",
       "tasks": [
         {
           "id": "cours",
@@ -7696,6 +7896,53 @@
           ],
           "explanation": "La nostalgie et la fuite du temps caractérisent l’élégiaque."
         }
+      ],
+      "reportSections": [
+        {
+          "title": "Effet recherché",
+          "items": [
+            [
+              "Sur le lecteur ou le spectateur",
+              "Exprimer une plainte et faire partager la tristesse ou la nostalgie."
+            ]
+          ]
+        },
+        {
+          "title": "Indices et procédés d’écriture à repérer",
+          "items": [
+            [
+              "Lexique",
+              "Deuil, absence, souvenir, fuite du temps, regret."
+            ],
+            [
+              "Énonciation",
+              "Première personne, apostrophes à l’être absent ou au temps."
+            ],
+            [
+              "Figures et rythme",
+              "Personnifications, répétitions, interrogations, exclamations, oppositions passé / présent."
+            ]
+          ]
+        },
+        {
+          "title": "Méthode d’analyse",
+          "items": [
+            [
+              "Justifier la tonalité",
+              "Relever plusieurs indices précis, nommer les procédés et expliquer leur effet dans le texte. Un procédé isolé ne suffit pas toujours."
+            ]
+          ]
+        }
+      ],
+      "exampleAnalysis": [
+        [
+          "Apostrophe et personnification",
+          "Le poète s’adresse au temps comme à un être capable de l’écouter."
+        ],
+        [
+          "Impératifs et répétition",
+          "« suspends » et « suspendez » expriment le désir de retenir le bonheur qui disparaît."
+        ]
       ]
     },
     {
@@ -7711,7 +7958,7 @@
       ],
       "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
       "summary": "Le pathétique cherche à émouvoir et à susciter la compassion devant la souffrance ou la vulnérabilité.",
-      "example": "Dans Les Misérables, la détresse de Fantine invite le lecteur à éprouver de la compassion.",
+      "example": "Victor Hugo, Les Contemplations, « Melancholia » : « Où vont tous ces enfants dont pas un seul ne rit ? / Ces doux êtres pensifs que la fièvre maigrit ? »",
       "tasks": [
         {
           "id": "cours",
@@ -7842,6 +8089,53 @@
           ],
           "explanation": "On reconnaît une tonalité grâce aux procédés du texte et à l’effet recherché, même si tous les lecteurs ne réagissent pas de la même façon."
         }
+      ],
+      "reportSections": [
+        {
+          "title": "Effet recherché",
+          "items": [
+            [
+              "Sur le lecteur ou le spectateur",
+              "Émouvoir et susciter la compassion devant la souffrance."
+            ]
+          ]
+        },
+        {
+          "title": "Indices et procédés d’écriture à repérer",
+          "items": [
+            [
+              "Lexique",
+              "Douleur, misère, larmes, solitude, faiblesse."
+            ],
+            [
+              "Personnages",
+              "Victimes vulnérables, descriptions de leur détresse physique ou morale."
+            ],
+            [
+              "Procédés",
+              "Hyperboles, accumulations, exclamations, interrogations, supplications et contrastes."
+            ]
+          ]
+        },
+        {
+          "title": "Méthode d’analyse",
+          "items": [
+            [
+              "Justifier la tonalité",
+              "Relever plusieurs indices précis, nommer les procédés et expliquer leur effet dans le texte. Un procédé isolé ne suffit pas toujours."
+            ]
+          ]
+        }
+      ],
+      "exampleAnalysis": [
+        [
+          "Interrogations",
+          "Elles attirent l’attention sur le sort des enfants."
+        ],
+        [
+          "Lexique et négation",
+          "« doux êtres », « fièvre », « maigrit » et « pas un seul ne rit » soulignent leur vulnérabilité."
+        ]
       ]
     },
     {
@@ -7857,7 +8151,7 @@
       ],
       "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
       "summary": "L’épique amplifie des actions et des figures héroïques, souvent collectives, par des hyperboles, accumulations, comparaisons et rythmes puissants.",
-      "example": "Dans La Chanson de Roland, les combats prennent une dimension héroïque.",
+      "example": "Corneille, Le Cid, IV, 3 : « Nous partîmes cinq cents ; mais par un prompt renfort / Nous nous vîmes trois mille en arrivant au port »",
       "tasks": [
         {
           "id": "cours",
@@ -7982,6 +8276,53 @@
           ],
           "explanation": "L’héroï-comique consiste à traiter un sujet banal dans un style noble et épique, pour faire rire."
         }
+      ],
+      "reportSections": [
+        {
+          "title": "Effet recherché",
+          "items": [
+            [
+              "Sur le lecteur ou le spectateur",
+              "Susciter l’admiration devant des actions ou des personnages extraordinaires."
+            ]
+          ]
+        },
+        {
+          "title": "Indices et procédés d’écriture à repérer",
+          "items": [
+            [
+              "Lexique",
+              "Combat, courage, exploits, grandeur, victoire."
+            ],
+            [
+              "Amplification",
+              "Hyperboles, accumulations, gradations, comparaisons et métaphores grandioses."
+            ],
+            [
+              "Rythme et action",
+              "Verbes d’action, pluriels, nombres importants, parallélismes et rythme dynamique."
+            ]
+          ]
+        },
+        {
+          "title": "Méthode d’analyse",
+          "items": [
+            [
+              "Justifier la tonalité",
+              "Relever plusieurs indices précis, nommer les procédés et expliquer leur effet dans le texte. Un procédé isolé ne suffit pas toujours."
+            ]
+          ]
+        }
+      ],
+      "exampleAnalysis": [
+        [
+          "Amplification numérique",
+          "Le passage de cinq cents à trois mille amplifie la puissance du groupe."
+        ],
+        [
+          "Énonciation collective",
+          "« nous » met en valeur l’action commune."
+        ]
       ]
     },
     {
@@ -7997,7 +8338,7 @@
       ],
       "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
       "summary": "La satire dénonce des défauts, comportements ou institutions en les ridiculisant, notamment par l’ironie, la caricature et l’exagération.",
-      "example": "Dans À la musique, Rimbaud caricature la bourgeoisie provinciale.",
+      "example": "Rimbaud, À la musique : « Les bourgeois poussifs qu’étranglent les chaleurs »",
       "tasks": [
         {
           "id": "cours",
@@ -8134,6 +8475,53 @@
           ],
           "explanation": "La tonalité polémique attaque vivement des idées ou des comportements. La satire utilise le ridicule pour les critiquer."
         }
+      ],
+      "reportSections": [
+        {
+          "title": "Effet recherché",
+          "items": [
+            [
+              "Sur le lecteur ou le spectateur",
+              "Dénoncer en ridiculisant une personne, un comportement ou une institution."
+            ]
+          ]
+        },
+        {
+          "title": "Indices et procédés d’écriture à repérer",
+          "items": [
+            [
+              "Lexique",
+              "Vocabulaire péjoratif, termes dévalorisants."
+            ],
+            [
+              "Caricature",
+              "Hyperboles, accumulations, portraits déformés, comparaisons dégradantes."
+            ],
+            [
+              "Ironie",
+              "Antiphrases, décalage entre éloge apparent et critique réelle."
+            ]
+          ]
+        },
+        {
+          "title": "Méthode d’analyse",
+          "items": [
+            [
+              "Justifier la tonalité",
+              "Relever plusieurs indices précis, nommer les procédés et expliquer leur effet dans le texte. Un procédé isolé ne suffit pas toujours."
+            ]
+          ]
+        }
+      ],
+      "exampleAnalysis": [
+        [
+          "Lexique péjoratif",
+          "« poussifs » dévalorise les bourgeois."
+        ],
+        [
+          "Hyperbole",
+          "« étranglent » accentue leur inconfort et contribue à la caricature."
+        ]
       ]
     },
     {
@@ -8149,7 +8537,7 @@
       ],
       "objective": "Définir la notion, reconnaître ses caractéristiques et justifier son analyse par des indices précis.",
       "summary": "Le polémique attaque vivement une idée, une position ou un adversaire. Il mobilise notamment le lexique dépréciatif, les réfutations, les apostrophes et les interrogations rhétoriques.",
-      "example": "Dans J’accuse…!, Zola dénonce publiquement les injustices de l’affaire Dreyfus.",
+      "example": "Émile Zola, J’accuse…! (1898) : « J’accuse le général Mercier de s’être rendu complice, tout au moins par faiblesse d’esprit, d’une des plus grandes iniquités du siècle. »",
       "tasks": [
         {
           "id": "cours",
@@ -8279,6 +8667,53 @@
           ],
           "explanation": "Un texte argumentatif peut expliquer ou démontrer une idée sans adopter une tonalité polémique."
         }
+      ],
+      "reportSections": [
+        {
+          "title": "Effet recherché",
+          "items": [
+            [
+              "Sur le lecteur ou le spectateur",
+              "Attaquer vivement une position ou un adversaire et convaincre le lecteur."
+            ]
+          ]
+        },
+        {
+          "title": "Indices et procédés d’écriture à repérer",
+          "items": [
+            [
+              "Lexique",
+              "Termes péjoratifs, accusations, vocabulaire du jugement."
+            ],
+            [
+              "Énonciation",
+              "Première personne, apostrophes, désignation de l’adversaire."
+            ],
+            [
+              "Argumentation et figures",
+              "Réfutations, antithèses, interrogations rhétoriques, exclamations, anaphores et gradations."
+            ]
+          ]
+        },
+        {
+          "title": "Méthode d’analyse",
+          "items": [
+            [
+              "Justifier la tonalité",
+              "Relever plusieurs indices précis, nommer les procédés et expliquer leur effet dans le texte. Un procédé isolé ne suffit pas toujours."
+            ]
+          ]
+        }
+      ],
+      "exampleAnalysis": [
+        [
+          "Accusation directe",
+          "« J’accuse » désigne explicitement un adversaire."
+        ],
+        [
+          "Lexique péjoratif et amplification",
+          "« faiblesse d’esprit » et « une des plus grandes iniquités du siècle » renforcent la dénonciation."
+        ]
       ]
     },
     {
