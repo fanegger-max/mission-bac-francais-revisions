@@ -3058,6 +3058,53 @@
             ]
           ]
         }
+      ],
+      "memorySheet": [
+        [
+          "Quels sont les trois types de phrases ?",
+          "Informer, questionner, agir",
+          "Déclaratif, interrogatif, injonctif."
+        ],
+        [
+          "Une phrase peut-elle avoir plusieurs types ?",
+          "Un seul ?",
+          "Non. Elle a un seul type mais peut combiner plusieurs formes."
+        ],
+        [
+          "Comment reconnaître le type injonctif ?",
+          "Ordre, conseil",
+          "Il exprime une injonction : impératif, subjonctif ou infinitif. Ex. Ferme la porte."
+        ],
+        [
+          "Comment reconnaître une phrase négative ?",
+          "Marques",
+          "Elle comporte des marques de négation : Elle ne vient pas."
+        ],
+        [
+          "Comment passer de l’actif au passif ?",
+          "COD → sujet",
+          "Le COD devient sujet ; être + participe passé. Les élèves décorent la salle → La salle est décorée par les élèves."
+        ],
+        [
+          "Comment reconnaître la forme exclamative ?",
+          "Ponctuation, intensité",
+          "Point d’exclamation et éventuellement un mot exclamatif : Quel beau paysage !"
+        ],
+        [
+          "Comment reconnaître la forme emphatique ?",
+          "Mise en relief",
+          "C’est… qui/que ou détachement avec reprise pronominale : C’est Lina qui a choisi ce livre."
+        ],
+        [
+          "Comment reconnaître la forme impersonnelle ?",
+          "Il désigne qui ?",
+          "Le sujet il ne désigne aucun être ni objet : Il reste trois places."
+        ],
+        [
+          "Analyse : Ce n’est pas Léa qui a ouvert la porte ?",
+          "Type + deux formes",
+          "Interrogatif, négatif (ne… pas), emphatique (c’est… qui)."
+        ]
       ]
     },
     {
@@ -3282,6 +3329,58 @@
             ]
           ]
         }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce qu’une proposition ?",
+          "Verbe",
+          "Une unité syntaxique généralement organisée autour d’un verbe."
+        ],
+        [
+          "Comment distinguer phrase simple et complexe ?",
+          "Nombre de propositions",
+          "Une seule proposition : phrase simple ; plusieurs : phrase complexe."
+        ],
+        [
+          "Faut-il séparer auxiliaire et participe passé ?",
+          "Temps composé",
+          "Non : elle a chanté forme un seul verbe conjugué."
+        ],
+        [
+          "Comment reconnaître la juxtaposition ?",
+          "Ponctuation",
+          "Deux indépendantes séparées par une virgule, un point-virgule ou deux-points : Il arrive, je pars."
+        ],
+        [
+          "Comment reconnaître la coordination ?",
+          "Mot de liaison",
+          "Deux propositions reliées par un coordonnant : Il arrive et je pars."
+        ],
+        [
+          "Qu’est-ce que la subordination ?",
+          "Dépendance",
+          "Une proposition dépend syntaxiquement d’une autre : Je pars parce qu’il arrive."
+        ],
+        [
+          "Comment reconnaître une relative ?",
+          "Pronom",
+          "Elle est introduite par un pronom relatif et complète généralement un antécédent."
+        ],
+        [
+          "Quelles formes peut prendre une complétive ?",
+          "Que / question",
+          "Conjonctive ou interrogative indirecte ; elle peut notamment être COD ou sujet."
+        ],
+        [
+          "Comment reconnaître une circonstancielle ?",
+          "Rapport logique",
+          "Elle exprime une circonstance et est généralement introduite par une conjonction ou locution conjonctive."
+        ],
+        [
+          "Quelles étapes suivre pour analyser une phrase complexe ?",
+          "Délimiter, relier, nommer",
+          "Délimiter les propositions, identifier leur liaison, leur nature et leur fonction ; justifier par des tests adaptés."
+        ]
       ]
     },
     {
@@ -3507,6 +3606,53 @@
             ]
           ]
         }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce qu’une proposition subordonnée relative ?",
+          "Pronom",
+          "Une proposition subordonnée introduite par un pronom relatif qui possède une fonction dans la relative."
+        ],
+        [
+          "Qu’est-ce qu’un antécédent ?",
+          "Mot repris",
+          "Le mot ou groupe repris par le pronom relatif."
+        ],
+        [
+          "Quels sont les principaux pronoms relatifs ?",
+          "Simples et composés",
+          "Qui, que, quoi, dont, où, lequel et ses variantes."
+        ],
+        [
+          "Quelles fonctions peut avoir une relative adjective ?",
+          "Avec ou sans virgules",
+          "Épithète (déterminative) ou apposition (explicative)."
+        ],
+        [
+          "Quelle différence entre relative déterminative et explicative ?",
+          "Sélection / ajout",
+          "Les élèves qui ont terminé peuvent sortir : sélection. Mon frère, qui habite à Lyon, viendra : information détachée."
+        ],
+        [
+          "Comment déterminer la fonction du pronom relatif ?",
+          "Reconstituer",
+          "Remplacer le pronom par son antécédent : Le film que nous regardons → Nous regardons le film ; que est COD."
+        ],
+        [
+          "Quelles fonctions peut avoir un pronom relatif ?",
+          "Dans la relative",
+          "Sujet, COD, COI, complément du nom ou complément circonstanciel."
+        ],
+        [
+          "Qu’est-ce qu’une relative substantive ?",
+          "Sans antécédent",
+          "Une relative sans antécédent exprimé pouvant avoir les fonctions d’un GN : Qui persévère réussira (sujet)."
+        ],
+        [
+          "Dans Le chat qui dort ronronne, quelle est la fonction de qui ?",
+          "Le chat dort",
+          "Sujet de dort ; la relative qui dort complète chat."
+        ]
       ]
     },
     {
@@ -3816,6 +3962,63 @@
             ]
           ]
         }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce qu’une subordonnée conjonctive circonstancielle ?",
+          "Subordonnant, rapport",
+          "Une proposition dépendante introduite par une conjonction ou locution conjonctive, exprimant une circonstance."
+        ],
+        [
+          "Quelles sont les huit valeurs possibles ?",
+          "Chronologie, logique",
+          "Temps, cause, conséquence, but, opposition, concession, condition, comparaison."
+        ],
+        [
+          "Comment distinguer cause et but ?",
+          "Raison / objectif",
+          "Parce que : raison ; pour que : objectif."
+        ],
+        [
+          "Comment distinguer opposition et concession ?",
+          "Contraste / attente",
+          "L’opposition marque un contraste ; la concession présente un fait qui n’empêche pas la conséquence contraire à celle attendue."
+        ],
+        [
+          "Quels sont les trois tests à effectuer ?",
+          "S, D, R",
+          "Suppression, déplacement, remplacement par un complément circonstanciel de même valeur."
+        ],
+        [
+          "Quelles circonstancielles réussissent généralement les trois tests ?",
+          "Six valeurs",
+          "Cause, but, temps, opposition, concession, condition."
+        ],
+        [
+          "Comment tester parce que la nuit tombait dans Nous sommes rentrés parce que la nuit tombait ?",
+          "S, D, R",
+          "Nous sommes rentrés. / Parce que la nuit tombait, nous sommes rentrés. / Nous sommes rentrés à cause de la tombée de la nuit."
+        ],
+        [
+          "Quels tests réussissent généralement comparaison et conséquence non corrélative ?",
+          "Suppression ?",
+          "Généralement supprimables, peu ou pas déplaçables, non remplaçables par un complément de même valeur."
+        ],
+        [
+          "Pourquoi Il crie si fort que je l’entends forme-t-il un système interdépendant ?",
+          "Si… que",
+          "Les deux éléments sont corrélés ; supprimer, déplacer ou remplacer la subordonnée fait perdre la construction ou le rapport initial."
+        ],
+        [
+          "Quel mode emploie-t-on après pour que, bien que et avant que ?",
+          "Objectif, concession, anticipation",
+          "Le subjonctif : pour que tu comprennes, bien qu’il pleuve, avant que la nuit tombe."
+        ],
+        [
+          "Comment mener une analyse complète ?",
+          "Nature, valeur, tests, mode",
+          "Délimiter la proposition, nommer sa nature et sa valeur, effectuer les trois tests et justifier le mode."
+        ]
       ]
     },
     {
@@ -4486,6 +4689,53 @@
             ]
           ]
         }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce qu’une interrogation ?",
+          "Intention",
+          "Un type de phrase permettant de poser une question ; elle peut aussi avoir une autre visée."
+        ],
+        [
+          "Comment distinguer interrogation totale et partielle ?",
+          "Oui/non ?",
+          "Totale : réponse oui/non. Partielle : porte sur un élément précis (Où vas-tu ?)."
+        ],
+        [
+          "Comment reconnaître une interrogation directe ?",
+          "Autonome",
+          "Question autonome, généralement terminée par un point d’interrogation."
+        ],
+        [
+          "Comment reconnaître une interrogation indirecte ?",
+          "Dans une autre proposition",
+          "Subordonnée introduite par si ou un mot interrogatif, généralement COD d’un verbe de question ou d’ignorance."
+        ],
+        [
+          "Quel mot introduit une interrogation indirecte totale ?",
+          "Deux lettres",
+          "Si : Je me demande si tu viens."
+        ],
+        [
+          "Quels sont les trois registres de l’interrogation directe ?",
+          "Inversion / est-ce que / ordre habituel",
+          "Soutenu : Partiras-tu ? Courant : Est-ce que tu partiras ? Familier : Tu partiras ?"
+        ],
+        [
+          "Comment transformer Le musée est-il ouvert ? en interrogation indirecte ?",
+          "Si, ordre des mots",
+          "Je me demande si le musée est ouvert. Suppression de l’inversion et du point d’interrogation."
+        ],
+        [
+          "Quelles autres visées peut avoir une interrogation ?",
+          "Pas seulement informer",
+          "Invitation, ordre, souhait ou affirmation (question oratoire)."
+        ],
+        [
+          "Quand ajoute-t-on un t euphonique ?",
+          "Deux voyelles",
+          "Arrivera-t-elle ? Mais vient-il ? Le t est ajouté lorsque nécessaire entre le verbe et il/elle/on."
+        ]
       ]
     },
     {
@@ -4750,6 +5000,53 @@
             ]
           ]
         }
+      ],
+      "memorySheet": [
+        [
+          "Quelle différence entre nature et fonction ?",
+          "Identité / rôle",
+          "La nature indique ce qu’est un mot ou groupe ; la fonction indique son rôle dans la phrase."
+        ],
+        [
+          "Comment identifier le sujet ?",
+          "Accord, encadrement",
+          "Il commande l’accord du verbe ; Paul lit → C’est Paul qui lit."
+        ],
+        [
+          "Comment identifier le COD ?",
+          "Le/la/les, passif",
+          "Il complète directement le verbe : Elle lit ce roman → Elle le lit ; Ce roman est lu par elle."
+        ],
+        [
+          "Comment identifier le COI ?",
+          "Préposition, pronoms",
+          "Il complète indirectement le verbe : Elle parle à ses amis → Elle leur parle."
+        ],
+        [
+          "Comment identifier l’attribut du sujet ?",
+          "Verbe attributif",
+          "Il caractérise le sujet par un verbe attributif : Elles sont heureuses → Elles le sont."
+        ],
+        [
+          "Comment identifier l’attribut du COD ?",
+          "Pronominaliser le COD",
+          "Il caractérise le COD et subsiste : Je trouve ce livre intéressant → Je le trouve intéressant."
+        ],
+        [
+          "Comment distinguer épithète et attribut du COD ?",
+          "Disparaît ou subsiste ?",
+          "Je lis un livre intéressant → Je le lis (épithète). Je trouve ce livre intéressant → Je le trouve intéressant (attribut du COD)."
+        ],
+        [
+          "Comment identifier le complément d’agent ?",
+          "Passif → actif",
+          "Il devient sujet à l’actif : Le roman est écrit par Zola → Zola écrit le roman."
+        ],
+        [
+          "Comment justifier une fonction ?",
+          "Manipuler et expliquer",
+          "Identifier le mot auquel se rapporte le groupe, effectuer une manipulation adaptée et expliquer ce qu’elle démontre."
+        ]
       ]
     },
     {
@@ -7568,6 +7865,38 @@
           "explanation": "À la forme affirmative, personne devient quelqu’un. La négation porte sur le COD du verbe vois. Ses marques sont ne et personne.",
           "topic": "la-question-de-grammaire-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Par quoi commencer la réponse ?",
+          "Définition",
+          "Définir la notion demandée."
+        ],
+        [
+          "Que faire après la définition ?",
+          "Repérer, nommer",
+          "Relever précisément les éléments concernés et les nommer."
+        ],
+        [
+          "Que faut-il analyser ensuite ?",
+          "Selon la question",
+          "La fonction, la portée ou les caractéristiques grammaticales pertinentes."
+        ],
+        [
+          "Comment justifier une analyse grammaticale ?",
+          "Manipulations",
+          "Effectuer des manipulations adaptées et expliquer ce qu’elles démontrent."
+        ],
+        [
+          "Comment justifier la fonction de que dans le livre que je lis ?",
+          "Antécédent",
+          "Je lis le livre : le livre est COD de lis, donc que est COD de lis."
+        ],
+        [
+          "Comment justifier la restriction dans Je ne lis que des romans ?",
+          "Seulement",
+          "Je lis seulement des romans : ne… que équivaut à seulement."
+        ]
       ]
     },
     {
