@@ -1790,6 +1790,93 @@
           "Interprétation",
           "Cette progression traduit une angoisse croissante."
         ]
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce qu’une figure de style ?",
+          "Procédé d’écriture",
+          "Une figure de style est un procédé d’écriture qui permet de produire un effet particulier sur le lecteur, en jouant sur les mots, leur sens ou leur construction."
+        ],
+        [
+          "Qu’est-ce que l’antithèse ?",
+          "construction",
+          "Opposition de deux idées ou termes dans une même phrase. Exemple : « Je vis, je meurs » (Louise Labé) : souligne un conflit intérieur."
+        ],
+        [
+          "Qu’est-ce que le parallélisme ?",
+          "construction",
+          "Reprise d’une même construction syntaxique (AB / AB). Exemple : « Il admirait les montagnes, il contemplait les étoiles. » Le parallélisme crée un rythme régulier et souligne la correspondance entre les deux actions."
+        ],
+        [
+          "Qu’est-ce que le chiasme ?",
+          "construction",
+          "Construction croisée (AB / BA). Exemple : « Il faut manger pour vivre, et non pas vivre pour manger » (Molière) : met en relief une opposition."
+        ],
+        [
+          "Qu’est-ce que l’anaphore ?",
+          "construction",
+          "Répétition d’un mot ou groupe de mots au début de plusieurs phrases, propositions ou vers. Exemple : « Toujours attendre, toujours espérer » : insiste sur la durée."
+        ],
+        [
+          "Qu’est-ce que la répétition ?",
+          "construction",
+          "Reprise d’un même mot ou groupe de mots. Exemple : « loin, bien loin » : renforce l’idée de distance."
+        ],
+        [
+          "Qu’est-ce que l’énumération ?",
+          "construction",
+          "Succession de plusieurs éléments. Exemple : « Des livres, des cahiers, des feuilles encombrent la table » : crée une impression d’accumulation."
+        ],
+        [
+          "Qu’est-ce que la gradation ?",
+          "construction",
+          "Succession de termes d’intensité croissante ou décroissante. Exemple : « Cela me confond, me trouble, m’épouvante » (Fontenelle) : traduit une inquiétude croissante."
+        ],
+        [
+          "Qu’est-ce que l’hyperbole ?",
+          "mots",
+          "Exagération. Exemple : « Je meurs de faim » : amplifie la sensation de faim."
+        ],
+        [
+          "Qu’est-ce que l’oxymore ?",
+          "mots",
+          "Association de deux mots de sens opposés dans un même groupe. Exemple : « cette obscure clarté » (Corneille) : crée une image paradoxale."
+        ],
+        [
+          "Qu’est-ce que la comparaison ?",
+          "image",
+          "Rapprochement de deux éléments à l’aide d’un outil de comparaison (comme, tel, semblable à…). Exemple : « Il est fort comme un lion » : souligne sa force."
+        ],
+        [
+          "Qu’est-ce que la métaphore ?",
+          "image",
+          "Rapprochement de deux éléments sans outil de comparaison. Exemple : « Cet homme est un lion » : suggère sa force ou son courage."
+        ],
+        [
+          "Qu’est-ce que la personnification ?",
+          "image",
+          "Attribution de caractéristiques humaines à un animal, un objet ou une idée. Exemple : « Le vent murmure » : anime le paysage."
+        ],
+        [
+          "Qu’est-ce que l’allégorie ?",
+          "image",
+          "Représentation concrète d’une idée abstraite. Exemple : la Justice représentée par une femme tenant une balance : rend visible l’idée d’équité."
+        ],
+        [
+          "Qu’est-ce que la litote ?",
+          "atténuation",
+          "Dire moins pour suggérer davantage. Exemple : « Va, je ne te hais point » (Corneille) : Chimène laisse entendre son amour."
+        ],
+        [
+          "Qu’est-ce que l’euphémisme ?",
+          "atténuation",
+          "Atténuation d’une réalité jugée pénible ou choquante. Exemple : « Il nous a quittés » pour annoncer un décès : adoucit l’expression de la mort."
+        ],
+        [
+          "Quelles étapes suivre pour analyser une figure ?",
+          "3 étapes",
+          "Relever précisément, identifier et justifier, interpréter l’effet dans le contexte."
+        ]
       ]
     },
     {
@@ -4110,6 +4197,58 @@
             ]
           ]
         }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce que la négation ?",
+          "Forme de phrase",
+          "Une forme de phrase qui s’ajoute aux trois types et inverse la valeur affirmative de tout ou partie de la phrase."
+        ],
+        [
+          "Qu’est-ce qu’une négation totale ?",
+          "Portée",
+          "Elle porte sur l’ensemble de la proposition. Le train n’arrive pas."
+        ],
+        [
+          "Qu’est-ce qu’une négation partielle ?",
+          "Portée",
+          "Elle porte sur un élément de la proposition. Il ne travaille pas le dimanche, mais le samedi."
+        ],
+        [
+          "Comment reconnaître la restriction ?",
+          "Seulement",
+          "Ne… que équivaut à seulement : Elle ne lit que des romans."
+        ],
+        [
+          "Comment exprimer une négation lexicale ?",
+          "2 procédés",
+          "Un préfixe (malhonnête) ou un antonyme (refuser / accepter)."
+        ],
+        [
+          "Qu’est-ce que le ne explétif ?",
+          "Suppression",
+          "Un ne sans valeur négative : Je crains qu’il ne pleuve → Je crains qu’il pleuve."
+        ],
+        [
+          "Comment placer ne… pas à un temps composé ?",
+          "Auxiliaire",
+          "Elle n’a pas chanté : les marques encadrent l’auxiliaire."
+        ],
+        [
+          "Comment placer ne… pas devant un infinitif ?",
+          "Avant",
+          "Ne pas toucher."
+        ],
+        [
+          "Ne… pas exprime-t-il toujours une négation totale ?",
+          "Portée",
+          "Non : il peut exprimer une négation totale ou partielle."
+        ],
+        [
+          "Quel mot permet de coordonner des éléments niés ?",
+          "2 lettres",
+          "Ni : Elle n’achète ni pommes ni poires."
+        ]
       ]
     },
     {
@@ -5998,6 +6137,28 @@
           "explanation": "La tonalité élégiaque existe à différentes époques. Elle ne suffit pas à rattacher un poème au romantisme.",
           "topic": "le-romantisme-8"
         }
+      ],
+      "memorySheet": [
+        [
+          "Quels sont les thèmes du romantisme ?",
+          "5 thèmes",
+          "Le moi\nLa nature\nL’amour malheureux\nL’exotisme\nLe rêve et le fantastique"
+        ],
+        [
+          "Quand se développe le romantisme en France ?",
+          "Siècle",
+          "Première moitié du XIXe siècle."
+        ],
+        [
+          "Quelle liberté revendiquent les romantiques ?",
+          "Création",
+          "La liberté créatrice, notamment face aux règles classiques."
+        ],
+        [
+          "Quels auteurs illustrent le romantisme ?",
+          "4 auteurs",
+          "Hugo, Lamartine, Musset, Chateaubriand."
+        ]
       ]
     },
     {
