@@ -252,7 +252,7 @@
           "explanation": "Le sonnet shakespearien comporte trois quatrains de quatre vers et un distique de deux vers."
         }
       ],
-      "example": "Un sonnet dont les quatrains décrivent un paysage et dont les tercets expriment les sentiments du poète présente une volta au début du premier tercet. Si le dernier vers révèle un élément inattendu qui change le sens du poème, il constitue une pointe.",
+      "example": "Heureux qui, comme Ulysse — Joachim du Bellay, Les Regrets, XXXI (1558)",
       "reportSections": [
         {
           "title": "Origine littéraire",
@@ -314,6 +314,38 @@
             ]
           ]
         }
+      ],
+      "examplePoem": [
+        "Heureux qui, comme Ulysse, a fait un beau voyage,\nOu comme cestuy-là qui conquit la toison,\nEt puis est retourné, plein d’usage et raison,\nVivre entre ses parents le reste de son âge !",
+        "Quand reverrai-je, hélas, de mon petit village\nFumer la cheminée, et en quelle saison\nReverrai-je le clos de ma pauvre maison,\nQui m’est une province, et beaucoup davantage ?",
+        "Plus me plaît le séjour qu’ont bâti mes aïeux,\nQue des palais Romains le front audacieux,\nPlus que le marbre dur me plaît l’ardoise fine :",
+        "Plus mon Loir gaulois, que le Tibre latin,\nPlus mon petit Liré, que le mont Palatin,\nEt plus que l’air marin la douceur angevine."
+      ],
+      "exampleAnalysis": [
+        [
+          "Structure",
+          "14 vers : deux quatrains et deux tercets."
+        ],
+        [
+          "Mètre",
+          "Alexandrins (12 syllabes)."
+        ],
+        [
+          "Rimes des quatrains",
+          "ABBA ABBA : voyage / âge / village / davantage ; toison / raison / saison / maison."
+        ],
+        [
+          "Rimes des tercets",
+          "CCD EED : aïeux / audacieux ; fine / angevine ; latin / Palatin. Sonnet de type italien selon la convention du cours."
+        ],
+        [
+          "Volta",
+          "Au vers 9, le poète passe de l’expression de sa nostalgie à la comparaison entre Rome et sa région natale."
+        ],
+        [
+          "Dernier vers",
+          "La douceur angevine résume son attachement à sa terre natale, sans chute inattendue."
+        ]
       ]
     },
     {
