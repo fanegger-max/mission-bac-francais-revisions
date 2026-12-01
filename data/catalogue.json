@@ -160,7 +160,7 @@
         },
         {
           "id": "le-sonnet-12",
-          "prompt": "Dans Le Dormeur du val, quel effet produit « Il a deux trous rouges au côté droit » ?",
+          "prompt": "Dans Le Dormeur du val, un soldat semble dormir dans la nature. Le dernier vers révèle : « Il a deux trous rouges au côté droit ». Quel effet produit cette fin ?",
           "answer": "La chute révèle la mort derrière les signes du sommeil",
           "distractors": [
             "La chute explique le sommeil par une blessure légère",
@@ -208,14 +208,14 @@
         },
         {
           "id": "le-sonnet-15",
-          "prompt": "Comment interpréter un écart au modèle traditionnel dans un sonnet de Rimbaud ?",
+          "prompt": "Dans un sonnet, un poète modifie le schéma traditionnel des rimes. Comment analyser cet écart ?",
           "answer": "Relier la variation de la forme traditionnelle au sens du poème",
           "distractors": [
             "Mesurer l’écart au modèle pour juger la maîtrise technique du poète",
             "Déduire de la variation un abandon de la tradition poétique",
             "Étudier la variation séparément du sujet traité dans le poème"
           ],
-          "explanation": "Rimbaud peut modifier une règle du sonnet pour créer un effet particulier. Il faut expliquer cet effet en s’appuyant sur le texte.",
+          "explanation": "Une variation de la forme peut produire un effet particulier. Il faut expliquer cet effet en s’appuyant sur le texte.",
           "requiresModule": "les-cahiers-de-douai",
           "topic": "le-sonnet-15"
         },
@@ -1104,7 +1104,7 @@
         [
           "Comment déterminer la richesse d’une rime ?",
           "Sons communs",
-          "Pauvre : 1 son (fou/cou).\nSuffisante : 2 (farouche/bouche).\nRiche : au moins 3 (coquillage/feuillage)."
+          "Pauvre : 1 son (fou/cou : [u]).\nSuffisante : 2 (jour/amour : [uʁ]).\nRiche : au moins 3 (belle/rebelle : [bɛl])."
         ],
         [
           "Qu’est-ce que la césure et que sont les hémistiches ?",
@@ -1799,7 +1799,7 @@
         },
         {
           "id": "les-figures-de-style-14",
-          "prompt": "« Dans la même prison le même mouvement » (Hugo, Melancholia) : quel effet de la reprise de même ?",
+          "prompt": "Hugo décrit le travail répétitif des enfants : « Dans la même prison le même mouvement ». Quel effet produit la reprise de même ?",
           "answer": "Elle souligne la monotonie du travail et l’enfermement des enfants",
           "distractors": [
             "Elle souligne la régularité rassurante des tâches accomplies",
@@ -1971,7 +1971,7 @@
         [
           "Qu’est-ce que l’anaphore ?",
           "construction",
-          "Répétition d’un mot ou groupe de mots au début de plusieurs phrases, propositions ou vers. Exemple : « Toujours attendre, toujours espérer » : insiste sur la durée."
+          "Répétition d’un mot ou groupe de mots au début de plusieurs phrases, propositions ou vers. Exemple : « Toujours attendre, toujours espérer » : insiste sur la persistance de l’attente et de l’espoir."
         ],
         [
           "Qu’est-ce que la répétition ?",
@@ -2031,7 +2031,7 @@
         [
           "Quelles étapes suivre pour analyser une figure ?",
           "3 étapes",
-          "Relever précisément, identifier et justifier, interpréter l’effet dans le contexte."
+          "Relever précisément, identifier et justifier la figure, interpréter son effet dans le contexte. Une même figure peut produire des effets différents selon le texte."
         ]
       ]
     },
@@ -9666,7 +9666,7 @@
         },
         {
           "id": "la-tonalite-comique-7",
-          "prompt": "Dans Les Fourberies de Scapin, quel effet produit la répétition de « Que diable allait-il faire dans cette galère ? » ?",
+          "prompt": "Dans Les Fourberies de Scapin, Géronte doit payer pour libérer son fils, prétendument retenu sur une galère. Quel effet produit sa répétition de « Que diable allait-il faire dans cette galère ? » ?",
           "answer": "Elle souligne l’obsession de Géronte pour son argent",
           "distractors": [
             "Elle souligne son inquiétude croissante pour son fils",
@@ -10556,7 +10556,7 @@
         },
         {
           "id": "la-tonalite-pathetique-4",
-          "prompt": "Dans Le Dormeur du val, « Nature, berce-le chaudement : il a froid. » Comment comprend-on ces mots après avoir lu le dernier vers ?",
+          "prompt": "Dans Le Dormeur du val, « Nature, berce-le chaudement : il a froid. » Le dernier vers révèle que le soldat est mort. Quel effet produit alors cet appel à la nature ?",
           "answer": "La demande de protection devient douloureuse face à la mort",
           "distractors": [
             "La demande de protection annonce une guérison prochaine",
@@ -10894,7 +10894,7 @@
         [
           "Quel est l’effet recherché par l’épique ?",
           "Admiration",
-          "Susciter l’admiration devant des actions ou personnages extraordinaires."
+          "Donner une grandeur exceptionnelle à une action ou à un personnage, susciter l’admiration ou impressionner le lecteur."
         ],
         [
           "Quels champs lexicaux repérer ?",
@@ -10914,7 +10914,7 @@
         [
           "Comment justifier la tonalité épique ?",
           "Amplification + effet",
-          "Citer les procédés qui grandissent l’action ou le héros et expliquer l’effet d’admiration."
+          "Citer les procédés qui grandissent l’action ou le héros et expliquer l’impression de puissance, de grandeur ou d’admiration."
         ]
       ]
     },
@@ -10989,7 +10989,7 @@
         },
         {
           "id": "la-tonalite-satirique-3",
-          "prompt": "Pourquoi le personnage ridicule d’Harpagon permet-il à Molière de faire une satire ?",
+          "prompt": "Dans L’Avare, Harpagon est obsédé par son argent. Pourquoi son ridicule permet-il à Molière de faire une satire ?",
           "answer": "Son ridicule permet de critiquer l’avarice",
           "distractors": [
             "Son ridicule condamne toute richesse",
@@ -11036,7 +11036,7 @@
         },
         {
           "id": "la-tonalite-satirique-6",
-          "prompt": "Pourquoi identifier la cible de la satire dans À la musique ?",
+          "prompt": "Dans À la musique, Rimbaud caricature les bourgeois d’une ville de province. Pourquoi identifier la cible de cette satire ?",
           "answer": "Pour relier les caricatures à la critique sociale",
           "distractors": [
             "Pour limiter la critique à une seule personne réelle",
