@@ -114,7 +114,10 @@ document.getElementById("revision-report")?.remove();
 const report=el("section","",document.body);report.id="revision-report";
 el("p","MISSION BAC FRANÇAIS",report);el("h1","Mes fiches de mémorisation personnalisées",report);if(planTitle)el("p",planTitle,report);el("p","Bilan du "+new Date().toLocaleDateString("fr-FR"),report);
 const actions=el("div","",report);actions.className="no-print";const print=el("button","Imprimer / Enregistrer en PDF",actions);print.onclick=()=>window.print();const practice=el("button","Imprimer sans réponses",actions);practice.onclick=()=>{report.classList.add("memory-practice");try{window.print()}finally{report.classList.remove("memory-practice")}};const close=el("button","Fermer le bilan",actions);close.onclick=()=>{report.remove();document.getElementById("report-button")?.focus()};
-el("p","Cache les colonnes Indice et Réponse. Réponds de mémoire, découvre l’indice si nécessaire, puis vérifie la réponse. Sur papier, utilise une feuille pour masquer les colonnes.",report);
+const memoryIntro=el("div","",report);memoryIntro.style.cssText="display:flex;align-items:center;gap:12px;border:1px solid #aebdcb;border-radius:10px;padding:8px 12px;margin:12px 0;break-inside:avoid";
+const mascot=el("img","",memoryIntro);mascot.src="https://missionbacfrancais.fr/wp-content/uploads/2026/11/mascotte-lire-200.png";mascot.alt="";mascot.width=76;mascot.style.cssText="width:76px;max-width:22%;height:auto;object-fit:contain;flex-shrink:0";mascot.onerror=()=>mascot.remove();
+const memoryAdvice=el("div","",memoryIntro);el("strong","À toi de jouer !",memoryAdvice);
+const memoryTip=el("p","Cache les colonnes Indice et Réponse. Réponds de mémoire, découvre l’indice si nécessaire, puis vérifie la réponse. Sur papier, utilise une feuille pour masquer les colonnes.",memoryAdvice);memoryTip.style.margin="4px 0 0";
 for(const m of modules.filter(m=>selected.has(m.id))){
 const part=el("article","",report);part.className="report-part";el("h2",m.title,part);
 if(m.memorySheet?.length){renderMemorySheet(m,part);continue;}
