@@ -6850,7 +6850,7 @@
         },
         {
           "id": "le-classicisme-4",
-          "prompt": "Quel conflit vécu par Phèdre illustre l’intérêt des classiques pour les passions ?",
+          "prompt": "Dans Phèdre, l’héroïne aime Hippolyte, le fils de son époux, et lutte contre cet amour interdit. Quel conflit illustre l’intérêt des classiques pour les passions ?",
           "answer": "Le conflit entre désir, devoir et interdits",
           "distractors": [
             "Le conflit entre ambitions et pauvreté",
@@ -7189,7 +7189,7 @@
         },
         {
           "id": "le-romantisme-3",
-          "prompt": "Dans Le Lac, pourquoi la nature est-elle importante ?",
+          "prompt": "Dans Le Lac, Lamartine évoque un paysage où il a connu le bonheur avec la femme aimée, désormais absente. Quelle fonction la nature remplit-elle ?",
           "answer": "Elle rappelle le bonheur passé et le temps qui s’écoule",
           "distractors": [
             "Elle constitue un simple décor",
@@ -7262,7 +7262,7 @@
       ],
       "memorySheet": [
         [
-          "Quels sont les thèmes du romantisme ?",
+          "Quels sont cinq thèmes fréquents du romantisme ?",
           "5 thèmes",
           "Le moi\nLa nature\nL’amour malheureux\nL’exotisme\nLe rêve et le fantastique"
         ],
@@ -7288,7 +7288,7 @@
         ],
         [
           "Quel principe du drame romantique rompt avec les genres classiques ?",
-          "Deux registres",
+          "Contraste esthétique",
           "Le mélange du sublime et du grotesque.\nEx. Hernani de Victor Hugo."
         ],
         [
@@ -7378,7 +7378,7 @@
         },
         {
           "id": "le-realisme-4",
-          "prompt": "Dans Madame Bovary, quel aspect du roman est caractéristique du réalisme ?",
+          "prompt": "Dans Madame Bovary, Emma rêve d’une existence romanesque mais mène une vie provinciale ordinaire. Quel aspect du roman est caractéristique du réalisme ?",
           "answer": "Le contraste entre les rêves d’Emma et sa vie quotidienne",
           "distractors": [
             "La réalisation progressive des rêves romantiques d’Emma",
@@ -7447,7 +7447,7 @@
         [
           "Quand se développe le réalisme ?",
           "Siècle",
-          "Au XIXe siècle."
+          "Au XIXe siècle, particulièrement autour du milieu du siècle."
         ],
         [
           "Quel est l’objectif du réalisme ?",
@@ -7662,7 +7662,7 @@
         [
           "Que signifie le déterminisme dans le roman naturaliste ?",
           "Influences",
-          "Les comportements des personnages sont notamment influencés par leur milieu, leur hérédité et leur tempérament."
+          "Les comportements sont étudiés en relation avec des facteurs qui les déterminent, notamment le milieu, l’hérédité et le tempérament."
         ],
         [
           "Le roman naturaliste est-il une véritable expérience scientifique ?",
@@ -12131,7 +12131,7 @@
         [
           "Quand se développe le symbolisme ?",
           "XIXe siècle",
-          "À la fin du XIXe siècle."
+          "À la fin du XIXe siècle, notamment dans les années 1880."
         ],
         [
           "Quel est le principe de la poésie symboliste ?",
@@ -12296,7 +12296,8 @@
             "Sarraute construit une intrigue dont le dénouement explique tous les malentendus"
           ],
           "explanation": "On peut rapprocher ces œuvres, mais Sarraute s’intéresse particulièrement aux tropismes, de petites réactions intérieures difficiles à exprimer.",
-          "topic": "le-theatre-de-l-absurde-8"
+          "topic": "le-theatre-de-l-absurde-8",
+          "requiresModule": "pour-un-oui-pour-un-non"
         }
       ],
       "memorySheet": [
