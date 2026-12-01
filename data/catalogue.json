@@ -64,14 +64,14 @@
       "questions": [
         {
           "id": "le-sonnet-1",
-          "prompt": "Un poème comporte deux quatrains et deux tercets. Combien de vers ?",
-          "answer": "14",
+          "prompt": "Combien de vers comporte un sonnet ?",
+          "answer": "14 vers",
           "distractors": [
-            "12",
-            "16",
-            "10"
+            "12 vers",
+            "16 vers",
+            "18 vers"
           ],
-          "explanation": "4 + 4 + 3 + 3 = 14. Cette organisation en quatre strophes est caractéristique du sonnet traditionnel."
+          "explanation": "Le sonnet est un poème de forme fixe composé de quatorze vers."
         },
         {
           "id": "le-sonnet-2",
