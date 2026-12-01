@@ -8,7 +8,7 @@
       "group": "Poésie",
       "status": "ready",
       "objective": "Reconnaître la structure du sonnet, ses rimes, sa volta et sa pointe ; expliquer leurs effets.",
-      "summary": "Forme fixe de 14 vers : deux quatrains et deux tercets. Traditionnellement ABBA ABBA puis CCD EED ou CCD EDE. La volta marque un changement de perspective ; la pointe peut produire un effet final.",
+      "summary": "Forme fixe de 14 vers : deux quatrains et deux tercets. Traditionnellement ABBA ABBA puis CCD EED ou CCD EDE. La volta est le moment où il y a un changement de sens ou de thème dans le poème. Elle est généralement placée entre les deux quatrains et les deux tercets. La pointe peut produire un effet final.",
       "tasks": [
         {
           "id": "cours",
@@ -47,7 +47,7 @@
             },
             {
               "prompt": "Qu’est-ce que la volta ?",
-              "answer": "Un changement de perspective dans le poème."
+              "answer": "La volta est le moment où il y a un changement de sens ou de thème dans le poème. Elle est généralement placée entre les deux quatrains et les deux tercets."
             },
             {
               "prompt": "Qu’est-ce que la pointe ?",
@@ -126,7 +126,7 @@
             "La chute",
             "La césure"
           ],
-          "explanation": "La volta est un changement dans le sujet ou la réflexion du poème, souvent au passage aux tercets. Elle est différente de la chute finale."
+          "explanation": "La volta est le moment où il y a un changement de sens ou de thème dans le poème. Elle est généralement placée entre les deux quatrains et les deux tercets."
         },
         {
           "id": "le-sonnet-7",
@@ -238,7 +238,7 @@
             "Entre les deux premiers vers",
             "Uniquement au dernier vers"
           ],
-          "explanation": "La volta marque souvent un changement de perspective au début des tercets."
+          "explanation": "La volta est le moment où il y a un changement de sens ou de thème dans le poème. Elle est généralement placée entre les deux quatrains et les deux tercets."
         }
       ],
       "example": "Rimbaud, Le Dormeur du val : le dernier vers révèle la mort du soldat et invite à relire le poème."
