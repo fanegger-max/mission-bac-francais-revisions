@@ -7853,7 +7853,7 @@
         [
           "Comment Sensation exprime-t-il le désir de liberté ?",
           "Nature, sensations",
-          "La marche et le plaisir des sensations permettent d’imaginer une vie libre."
+          "« Et j’irai loin, bien loin, comme un bohémien » : la répétition et la comparaison expriment le désir d’évasion."
         ],
         [
           "Comment Ma Bohème transforme-t-il la pauvreté ?",
@@ -7863,7 +7863,7 @@
         [
           "Comment Le Dormeur du val dénonce-t-il la guerre ?",
           "Chute",
-          "La révélation finale de la mort oblige à relire les indices du sommeil apparent."
+          "La chute « Il a deux trous rouges au côté droit » révèle la mort du soldat et transforme le tableau paisible en dénonciation indirecte de la guerre."
         ],
         [
           "Quelle cible Rimbaud caricature-t-il dans À la musique ?",
@@ -8235,7 +8235,7 @@
         [
           "Comment la parole peut-elle révéler et masquer les sentiments ?",
           "Aveu, manipulation",
-          "Elle permet d’avouer l’amour, mais aussi de cacher ses sentiments et de manipuler autrui."
+          "La parole permet d’avouer l’amour au dénouement (acte III, scène 8), mais aussi de manipuler : Perdican déclare son amour à Rosette pour atteindre Camille."
         ],
         [
           "Que révèle la mort de Rosette ?",
@@ -8365,7 +8365,7 @@
         {
           "id": "pour-un-oui-pour-un-non-7",
           "prompt": "Pourquoi le conflit ne se limite-t-il pas au sens des mots ?",
-          "answer": "Elle révèle les jugements et les différences de valeurs des personnages",
+          "answer": "Il révèle les jugements et les différences de valeurs des personnages",
           "distractors": [
             "Elle révèle uniquement une divergence sur la définition des mots",
             "Elle révèle une erreur de mémoire sans conséquence sur leur relation",
@@ -8399,7 +8399,7 @@
           "H.1 et H.2, deux amis."
         ],
         [
-          "Pourquoi les désigner par des initiales ?",
+          "Pourquoi désigner les personnages par H.1 et H.2 ?",
           "Échanges",
           "Pour mettre l’accent sur leurs échanges plutôt que sur leur identité."
         ],
@@ -8609,7 +8609,7 @@
         [
           "Quel rôle critique jouent les domestiques ?",
           "Secrets",
-          "Leurs conversations dévoilent ce que les bourgeois cherchent à cacher."
+          "Les échanges des domestiques dans la cour intérieure dévoilent les secrets que les bourgeois cherchent à cacher."
         ],
         [
           "Pourquoi rapprocher le roman du naturalisme ?",
@@ -8794,7 +8794,7 @@
         [
           "Quel projet Zola formule-t-il dans la préface de la deuxième édition ?",
           "Tempéraments",
-          "Étudier des tempéraments plutôt que des caractères."
+          "« J’ai voulu étudier des tempéraments et non des caractères » : Zola insiste sur les réactions physiques et les déterminations des personnages."
         ],
         [
           "Quel effet produit la description du passage du Pont-Neuf ?",
@@ -9010,7 +9010,7 @@
         [
           "À quoi sert la comparaison du monde à un spectacle d’opéra ?",
           "Coulisses",
-          "À distinguer les apparences visibles des mécanismes qui les expliquent."
+          "Dans le premier entretien, le monde est comparé à un spectacle d’opéra : le philosophe cherche à comprendre les mécanismes cachés derrière les apparences."
         ],
         [
           "Quel rôle joue l’imagination dans les Entretiens ?",
