@@ -100,7 +100,7 @@ function reveal(a){feedback.className=a.correct?"quiz-feedback correct":"quiz-fe
 validate.onclick=()=>{if(choice===null||state.answers[state.index])return;const a={id:q.id,prompt:q.prompt,choice,correct:choice===q.answer,explanation:q.explanation};state.answers.push(a);const h=history.get(q.id)||{attempts:0,correct:0};history.set(q.id,{attempts:h.attempts+1,correct:h.correct+Number(a.correct),lastCorrect:a.correct});save();const plan=document.getElementById("preview");if(plan)renderDashboard(modules.filter(m=>selected.has(m.id)),plan);reveal(a)};
 if(state.answers[state.index])reveal(state.answers[state.index]);
 }
-function begin(){assessments.set(m.id,{index:0,items:chooseQuestions(m).map(q=>({...q,options:shuffle([q.answer,...q.distractors])})),answers:[]});save();show()}
+function begin(){assessments.set(m.id,{index:0,items:chooseQuestions(m).map(q=>({...q,options:shuffle([q.answer,...q.distractors])})),answers:[]});save();show();const plan=document.getElementById("preview");if(plan)renderDashboard(modules.filter(m=>selected.has(m.id)),plan)}
 show();
 }
 
@@ -140,31 +140,26 @@ el("p","La progression est déclarative ; le bilan détaillé présente le derni
 }
 
 function renderDashboard(chosen,p){
-const old=p.querySelector(".knowledge-dashboard");if(old)old.remove();
-const panel=document.createElement("section");panel.className="knowledge-dashboard";p.insertBefore(panel,p.querySelector(".revision-step")||null);
-el("h3","Mes connaissances et mes priorités",panel);
-el("p","Bilan fondé sur les dernières réponses à chaque question, et non sur les activités cochées.",panel);
-const stats=chosen.map(m=>{const pool=eligibleQuestions(m);const seen=pool.filter(q=>history.has(q.id));const right=seen.filter(q=>history.get(q.id).lastCorrect).length;return {m,seen:seen.length,right,errors:seen.length-right,total:pool.length}});
-const tested=stats.filter(x=>x.seen>0).length;
-el("p",tested+" / "+stats.length+" notions évaluées",panel);
-const ranked=[...stats].sort((a,b)=>Number(b.errors>0)-Number(a.errors>0)||b.errors-a.errors||Number(a.seen>0)-Number(b.seen>0)||(a.right/(a.total||1))-(b.right/(b.total||1)));
-const pending=ranked.filter(x=>x.errors||x.seen<x.total);
-const priorityBox=el("section","",panel);
-el("h4","Par quoi commencer ?",priorityBox);
-if(!pending.length)el("p","Toutes les questions disponibles ont été réussies au dernier essai. Tu peux refaire un mini-test pour entretenir tes connaissances.",priorityBox);
-else for(const x of pending.slice(0,3)){
-const reason=x.errors?"Relis le cours, puis refais un mini-test pour corriger tes erreurs.":!x.seen?"Découvre le cours, puis fais un premier mini-test.":"Poursuis les mini-tests pour découvrir les questions restantes.";
-el("p",x.m.title+" — "+reason,priorityBox);
-const button=el("button","Travailler : "+x.m.title,priorityBox);
-button.onclick=()=>{const target=document.getElementById("revision-"+x.m.id);target?.scrollIntoView({block:"start"});target?.querySelector(".assessment button")?.focus()};
-}
-for(const x of ranked){
-const item=el("article","",panel);item.className="knowledge-item";el("h4",x.m.title,item);renderTestStatus(x.m,item);
-const status=!x.seen?"À découvrir":x.errors?"À retravailler":x.seen<x.total?"À consolider":"Toutes les questions réussies au dernier essai";
-el("p",status+" — "+x.right+" / "+x.seen+" réponses justes parmi les questions vues ; "+x.seen+" / "+x.total+" questions découvertes.",item);
-const bar=el("progress","",item);bar.max=x.total;bar.value=x.right;bar.setAttribute("aria-label",x.m.title+" : questions réussies au dernier essai");
-const go=el("button",x.errors?"Retravailler cette notion":"Continuer cette notion",item);go.onclick=()=>{const target=document.getElementById("revision-"+x.m.id);target?.scrollIntoView({block:"start"});target?.querySelector(".assessment button")?.focus()};
-}
+p.querySelector(".knowledge-dashboard")?.remove();
+const panel=document.createElement("section");panel.className="knowledge-dashboard dashboard-v2";p.insertBefore(panel,p.querySelector(".revision-step")||null);
+const heading=el("div","",panel);heading.className="dashboard-heading";const copy=el("div","",heading);el("h3","Mon tableau de bord",copy);el("p","Chaque révision compte. Voici où tu en es et ce que tu peux faire ensuite.",copy);const mascot=el("img","",heading);mascot.src="https://missionbacfrancais.fr/wp-content/uploads/2026/11/mascotte-lire-200.png";mascot.alt="";mascot.width=90;mascot.height=90;mascot.onerror=()=>mascot.remove();
+const stats=chosen.map(m=>{const pool=eligibleQuestions(m),seen=pool.filter(q=>history.has(q.id)),right=seen.filter(q=>history.get(q.id).lastCorrect).length;const tasks=m.tasks||[{id:"cours"},{id:"exercices"},{id:"synthese"}];const done=tasks.filter(t=>completed.has(m.id+"|"+t.id)).length;const test=testStatus(m);const kind=!seen.length?"new":test?.kind==="low"||right/seen.length<.6?"low":seen.length===pool.length&&right===seen.length?"good":"medium";return {m,seen:seen.length,right,errors:seen.length-right,total:pool.length,done,taskTotal:tasks.length,test,kind}});
+const count=k=>stats.filter(x=>x.kind===k).length;const sum=k=>stats.reduce((n,x)=>n+x[k],0);
+const cards=el("div","",panel);cards.className="dashboard-metrics";
+for(const [kind,icon,label,value] of [["work","✓","Activités réalisées",sum("done")+"/"+sum("taskTotal")],["good","★","Notions maîtrisées",count("good")],["medium","↗","À consolider",count("medium")],["low","↻","À retravailler",count("low")],["new","◇","À découvrir",count("new")]]){const card=el("div","",cards);card.className="dashboard-metric "+kind;el("span",icon,card).className="metric-icon";el("strong",String(value),card);el("small",label,card);}
+el("p","Une notion est considérée comme maîtrisée ici lorsque toutes ses questions disponibles ont été réussies au dernier essai. Un bon mini-test est un premier indicateur.",panel).className="dashboard-note";
+const order={low:0,medium:1,new:2,good:3};const ranked=[...stats].sort((a,b)=>order[a.kind]-order[b.kind]||b.errors-a.errors);
+const goTo=x=>{const target=document.getElementById("revision-"+x.m.id);target?.scrollIntoView({block:"start"});const button=target?.querySelector(".assessment button");button?.focus({preventScroll:true})};
+const priority=el("div","",panel);priority.className="dashboard-priorities";el("h4","🎯 Mes prochaines missions",priority);
+const pending=ranked.filter(x=>x.kind!=="good"||x.done<x.taskTotal);
+if(!pending.length)el("p","Bravo ! Toutes les questions disponibles ont été réussies et tes activités sont terminées. Entretiens tes acquis avec les fiches de mémorisation.",priority);
+for(const x of pending.slice(0,3)){const row=el("div","",priority);row.className="dashboard-priority";const info=el("div","",row);el("strong",x.m.title,info);el("p",x.kind==="low"?"Revois le cours et corrige tes erreurs.":x.kind==="new"?"Découvre le cours et fais ton premier mini-test.":x.errors?"Revois les erreurs, puis refais un mini-test.":x.kind==="medium"?"Poursuis les mini-tests pour consolider tes acquis.":"Termine les activités restantes.",info);const btn=el("button","Travailler",row);btn.onclick=()=>goTo(x);}
+el("h4","Mes progrès par domaine",panel);
+const domains=el("div","",panel);domains.className="dashboard-domains";
+for(const category of new Set(stats.map(x=>x.m.category))){const group=stats.filter(x=>x.m.category===category);const card=el("div","",domains);card.className="dashboard-domain";el("strong",category,card);const n=group.filter(x=>x.kind==="good").length;el("p",n+" / "+group.length+" notions maîtrisées",card);const bar=el("progress","",card);bar.max=group.length;bar.value=n;bar.setAttribute("aria-label",category+" : notions maîtrisées");}
+el("h4","Le détail de mes notions",panel);
+const details=el("div","",panel);details.className="dashboard-details";
+for(const x of ranked){const item=el("article","",details);item.className="knowledge-item "+x.kind;el("h4",x.m.title,item);const status=el("strong",({new:"À découvrir",low:"À retravailler",medium:"À consolider",good:"Toutes les questions réussies"})[x.kind],item);status.className="dashboard-status";el("p",x.done+"/"+x.taskTotal+" activités réalisées · "+x.right+"/"+x.total+" questions réussies au dernier essai",item);const bar=el("progress","",item);bar.max=x.total||1;bar.value=x.right;bar.setAttribute("aria-label",x.m.title+" : questions réussies");el("small",x.seen+"/"+x.total+" questions découvertes",item);renderTestStatus(x.m,item);const go=el("button",x.kind==="low"?"Retravailler cette notion":"Continuer cette notion",item);go.onclick=()=>goTo(x);}
 }
 function renderPlan(){
 if(!selected.size)return;
@@ -178,7 +173,7 @@ function update(){const count=tasks.filter(t=>completed.has(t.module+"|"+t.id)).
 for(const [i,m] of chosen.entries()){
 const article=el("article","",p);article.className="revision-step";article.id="revision-"+m.id;el("h3",(i+1)+". "+m.title,article);el("p",m.objective||"Objectif : revoir les connaissances essentielles de cette notion.",article);
 if(m.status==="preview")el("p","Ressources en préparation : les activités ci-dessous sont une liste de travail provisoire.",article);
-for(const t of tasks.filter(t=>t.module===m.id)){const label=el("label","",article);label.className="choice";const c=el("input","",label);c.type="checkbox";const key=m.id+"|"+t.id;c.checked=completed.has(key);el("span",t.title,label);c.onchange=()=>{if(c.checked)completed.add(key);else completed.delete(key);update();save()};if(t.recall){const recall=el("section","",article);recall.className="assessment";el("p","Réponds avec tes propres mots, sans consulter le cours. Compare ensuite tes réponses avec la correction.",recall);for(const q of t.recall){const label=el("label",q.prompt,recall);const field=el("textarea","",label);field.rows=4;field.style.width="100%";field.placeholder="Écris ta réponse ici…";const details=el("details","",recall);el("summary","Afficher la correction",details);el("p",q.answer,details);}el("p","Tes réponses rédigées ne sont pas sauvegardées. Coche l’activité après avoir comparé tes réponses.",recall);}if(t.url){const url=new URL(t.url,location.href);if(url.protocol==="https:"||url.protocol==="http:"){const a=el("a","Accéder à la ressource",article);a.href=url.href;a.target="_blank";a.rel="noopener noreferrer"}}}
+for(const t of tasks.filter(t=>t.module===m.id)){const label=el("label","",article);label.className="choice";const c=el("input","",label);c.type="checkbox";const key=m.id+"|"+t.id;c.checked=completed.has(key);el("span",t.title,label);c.onchange=()=>{if(c.checked)completed.add(key);else completed.delete(key);update();save();renderDashboard(chosen,p)};if(t.recall){const recall=el("section","",article);recall.className="assessment";el("p","Réponds avec tes propres mots, sans consulter le cours. Compare ensuite tes réponses avec la correction.",recall);for(const q of t.recall){const label=el("label",q.prompt,recall);const field=el("textarea","",label);field.rows=4;field.style.width="100%";field.placeholder="Écris ta réponse ici…";const details=el("details","",recall);el("summary","Afficher la correction",details);el("p",q.answer,details);}el("p","Tes réponses rédigées ne sont pas sauvegardées. Coche l’activité après avoir comparé tes réponses.",recall);}if(t.url){const url=new URL(t.url,location.href);if(url.protocol==="https:"||url.protocol==="http:"){const a=el("a","Accéder à la ressource",article);a.href=url.href;a.target="_blank";a.rel="noopener noreferrer"}}}
 if(Array.isArray(m.questions)&&m.questions.length>=5)renderAssessment(m,article);else el("p","Évaluation des connaissances : à venir.",article);
 }
 const reportButton=el("button","Créer mes fiches de mémorisation imprimables",p);reportButton.id="report-button";reportButton.onclick=renderReport;
