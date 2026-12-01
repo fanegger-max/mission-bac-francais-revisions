@@ -2510,15 +2510,63 @@
           "items": [
             [
               "Véritables circonstancielles",
-              "Cause, but, temps, opposition, concession, condition : déplacement, suppression, remplacement par un CC. Nous sommes rentrés parce que la nuit tombait → À cause de la tombée de la nuit, nous sommes rentrés."
+              "Cause, but, temps, opposition, concession, condition : généralement supprimables, déplaçables et remplaçables par un complément circonstanciel."
+            ],
+            [
+              "Phrase initiale",
+              "Nous sommes rentrés parce que la nuit tombait."
+            ],
+            [
+              "Suppression",
+              "Nous sommes rentrés. La phrase reste grammaticale."
+            ],
+            [
+              "Déplacement",
+              "Parce que la nuit tombait, nous sommes rentrés. Le rapport de cause est conservé."
+            ],
+            [
+              "Remplacement",
+              "Nous sommes rentrés à cause de la tombée de la nuit. Le groupe prépositionnel conserve la valeur de cause."
             ],
             [
               "Comparaison et conséquence non corrélative",
-              "Supprimables, peu ou pas déplaçables, non remplaçables par un CC."
+              "Généralement supprimables, peu ou pas déplaçables, non remplaçables par un complément circonstanciel de même valeur."
+            ],
+            [
+              "Phrase initiale",
+              "Il a beaucoup plu, si bien que la rivière a débordé."
+            ],
+            [
+              "Suppression",
+              "Il a beaucoup plu. La phrase reste grammaticale."
+            ],
+            [
+              "Déplacement",
+              "*Si bien que la rivière a débordé, il a beaucoup plu. Le déplacement ne fonctionne pas."
+            ],
+            [
+              "Remplacement",
+              "Aucun groupe complément circonstanciel ne restitue ici la même conséquence dans la construction initiale."
             ],
             [
               "Systèmes interdépendants",
-              "Si… que : ni déplacement, ni remplacement, ni suppression sans modification du sens ou de la construction."
+              "La corrélation entre un élément de la principale et le subordonnant empêche les manipulations de conserver la construction."
+            ],
+            [
+              "Phrase initiale",
+              "Il crie si fort que je l’entends."
+            ],
+            [
+              "Suppression",
+              "Il crie si fort. La phrase peut être grammaticale, mais la construction corrélative et la conséquence exprimée disparaissent."
+            ],
+            [
+              "Déplacement",
+              "*Que je l’entends, il crie si fort. La phrase est incorrecte : si, dans la principale, est en corrélation avec que."
+            ],
+            [
+              "Remplacement",
+              "Il crie si fort à cause du bruit. Ce groupe exprime une cause, non la conséquence initiale : le remplacement ne conserve ni le rapport logique ni la construction."
             ]
           ]
         },
