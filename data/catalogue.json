@@ -3767,7 +3767,7 @@
         [
           "Comment reconnaître la juxtaposition ?",
           "Ponctuation",
-          "Deux indépendantes séparées par une virgule, un point-virgule ou deux-points.\nEx. Il arrive, je pars."
+          "Deux propositions de même niveau reliées sans mot de liaison, par une virgule, un point-virgule ou deux-points.\nEx. Il arrive, je pars."
         ],
         [
           "Comment reconnaître la coordination ?",
@@ -3881,14 +3881,14 @@
       "questions": [
         {
           "id": "la-subordonnee-relative-1",
-          "prompt": "« Le livre de mon frère que je lis est passionnant. » Quel est l’antécédent du pronom relatif « que » ?",
+          "prompt": "« Le livre de mon frère que je viens d’ouvrir est passionnant. » Quel est l’antécédent du pronom relatif « que » ?",
           "answer": "livre",
           "distractors": [
             "frère",
             "mon frère",
             "passionnant"
           ],
-          "explanation": "L’antécédent est « livre ». Pour le vérifier, on remplace le pronom relatif par son antécédent : « Je lis le livre. » Le pronom relatif « que » est COD du verbe « lis ».",
+          "explanation": "L’antécédent est « livre ». On reconstitue : « Je viens d’ouvrir le livre de mon frère. » Le pronom relatif « que » est COD du verbe « ouvrir ».",
           "topic": "la-subordonnee-relative-1"
         },
         {
@@ -4059,7 +4059,7 @@
         [
           "Quelles fonctions peut avoir un pronom relatif ?",
           "Dans la relative",
-          "Sujet, COD, COI, complément du nom ou complément circonstanciel.\nEx. Le chat qui dort (sujet) ; le livre que je lis (COD) ; l’ami à qui je parle (COI) ; l’arbre dont les feuilles tombent (complément du nom) ; la ville où je vis (lieu)."
+          "Sujet, COD, COI, complément du nom, complément circonstanciel, entre autres.\nEx. Le chat qui dort (sujet) ; le livre que je lis (COD) ; l’ami à qui je parle (COI) ; l’arbre dont les feuilles tombent (complément du nom) ; la ville où je me promène (lieu)."
         ],
         [
           "Qu’est-ce qu’une relative substantive ?",
@@ -4253,7 +4253,7 @@
             "Parce que « si » introduit une proposition subordonnée de condition.",
             "Parce que la subordonnée complète directement le verbe « crie »."
           ],
-          "explanation": "Cette subordonnée de conséquence appartient à un système corrélatif : l’adverbe « si » figure dans la principale et la conjonction « que » introduit la subordonnée. Les deux propositions sont interdépendantes. Le déplacement de la subordonnée seule donne une phrase grammaticalement incorrecte : « Que je l’entends, il crie si fort. »",
+          "explanation": "L’adverbe « si » dans la principale annonce la subordonnée introduite par « que ». Le déplacement de la subordonnée seule donne une phrase incorrecte : « Que je l’entends, il crie si fort. »",
           "topic": "la-subordonnee-circonstancielle-6"
         },
         {
@@ -4277,7 +4277,7 @@
             "Je pars avant cette heure tardive.",
             "Je pars pour éviter une heure tardive."
           ],
-          "explanation": "À cause de introduit un groupe prépositionnel de cause. Malgré exprimerait une concession, avant le temps et en cas de une condition.",
+          "explanation": "À cause de introduit un groupe prépositionnel de cause. Malgré exprimerait une concession, avant une relation temporelle et pour éviter un but.",
           "topic": "la-subordonnee-circonstancielle-8"
         }
       ],
@@ -4868,7 +4868,7 @@
         [
           "Ne… pas exprime-t-il toujours une négation totale ?",
           "Avec compléments ?",
-          "Non : il peut exprimer une négation totale ou partielle.\nNégation totale : « Je ne travaille pas. »\nNégation partielle : « Je ne travaille pas le dimanche. » (mais les autres jours)."
+          "Non : il peut exprimer une négation totale ou partielle.\nTotale : Je ne travaille pas.\nPartielle : Je ne travaille pas le dimanche, mais le samedi."
         ],
         [
           "Quel mot permet de coordonner des éléments niés ?",
@@ -5156,8 +5156,8 @@
         ],
         [
           "Quand ajoute-t-on un t euphonique ?",
-          "Deux voyelles",
-          "Arrivera-t-elle ? Mais vient-il ? Le t est ajouté lorsque nécessaire entre le verbe et il/elle/on."
+          "Inversion avec il, elle, on",
+          "On ajoute -t- si la forme verbale ne se termine pas déjà par t ou d et que l’inversion l’exige.\nEx. Arrivera-t-elle ? / Aime-t-il ? / Vient-il ? / Prend-il ?"
         ]
       ]
     },
