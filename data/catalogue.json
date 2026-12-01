@@ -1759,8 +1759,8 @@
         "Première technologique"
       ],
       "objective": "Identifier les types et les formes et justifier leur identification.",
-      "summary": "Trois types : déclaratif, interrogatif, impératif. Les formes négative, passive, emphatique, impersonnelle et exclamative peuvent se combiner avec un type.",
-      "example": "« Ne ferme pas la porte ! » : type impératif, forme négative.",
+      "summary": "Une phrase appartient à un seul type, qui correspond à l’intention du locuteur. Plusieurs formes peuvent s’ajouter à ce type.",
+      "example": "« Ne ferme pas la porte ! » : type injonctif (verbe à l’impératif, sujet non exprimé), forme négative (ne… pas).",
       "tasks": [
         {
           "id": "cours",
@@ -1791,11 +1791,11 @@
         {
           "id": "les-types-et-formes-de-phrase-1",
           "prompt": "« Ferme la porte. » Quel type et quel indice ?",
-          "answer": "Impératif : verbe à l’impératif sans sujet exprimé",
+          "answer": "Injonctif : verbe à l’impératif sans sujet exprimé",
           "distractors": [
             "Déclaratif : présence d’un point",
             "Interrogatif : sujet non exprimé",
-            "Impératif : présence obligatoire d’un point d’exclamation"
+            "Injonctif : présence obligatoire d’un point d’exclamation"
           ],
           "explanation": "Ferme est à l’impératif présent, deuxième personne du singulier. Le sujet n’est pas exprimé ; le point final ne change pas le type."
         },
@@ -1817,7 +1817,7 @@
           "distractors": [
             "Type déclaratif, forme impersonnelle",
             "Type interrogatif, forme négative",
-            "Type impératif, forme négative"
+            "Type injonctif, forme négative"
           ],
           "explanation": "La phrase énonce une information. Ne… pas encadre le verbe conjugué ; la transformation affirmative donne « Il vient. »"
         },
@@ -1868,13 +1868,74 @@
         {
           "id": "les-types-et-formes-de-phrase-8",
           "prompt": "« Ne partez pas ! » Quel est le type de cette phrase ? Est-elle à la forme affirmative ou négative ?",
-          "answer": "Type impératif, forme négative",
+          "answer": "Type injonctif, forme négative",
           "distractors": [
             "Type déclaratif, forme négative",
             "Type interrogatif, forme négative",
-            "Type impératif, forme passive"
+            "Type injonctif, forme passive"
           ],
-          "explanation": "Partez est à l’impératif sans sujet exprimé. Ne… pas marque la négation ; le point d’exclamation ne transforme pas le type impératif en un autre type."
+          "explanation": "Partez est à l’impératif sans sujet exprimé. Ne… pas marque la négation ; le point d’exclamation ne transforme pas le type injonctif en un autre type."
+        }
+      ],
+      "reportSections": [
+        {
+          "title": "I. Les types de phrases",
+          "items": [
+            [
+              "Déclaratif",
+              "Donner une information ou affirmer. Point ou point d’exclamation. Exemple : Le train arrive à midi."
+            ],
+            [
+              "Interrogatif",
+              "Poser une question. Point d’interrogation ; inversion du sujet, est-ce que ou ordre sujet-verbe. Exemple : Partirez-vous demain ?"
+            ],
+            [
+              "Injonctif",
+              "Donner un ordre, un conseil ou exprimer un souhait. Impératif, subjonctif ou infinitif ; point ou point d’exclamation. Exemples : Ferme la fenêtre. Qu’il réussisse ! Ne pas marcher sur la pelouse."
+            ]
+          ]
+        },
+        {
+          "title": "II. Les formes de phrases",
+          "items": [
+            [
+              "Affirmative / négative",
+              "Repérer les marques de négation (ne… pas, jamais, plus, rien…). Elle voyage souvent → Elle ne voyage jamais."
+            ],
+            [
+              "Active / passive",
+              "Être + participe passé ; le COD de la phrase active devient sujet de la phrase passive. Les élèves décorent la salle → La salle est décorée par les élèves."
+            ],
+            [
+              "Neutre / exclamative",
+              "Point d’exclamation, éventuellement mot exclamatif. Ce paysage est splendide → Quel paysage splendide !"
+            ],
+            [
+              "Neutre / emphatique",
+              "Mise en relief par c’est… qui/que ou détachement avec reprise pronominale. Lina a choisi ce livre → C’est Lina qui a choisi ce livre."
+            ],
+            [
+              "Personnelle / impersonnelle",
+              "Le sujet impersonnel il ne désigne aucun être ni objet. Trois places restent disponibles → Il reste trois places disponibles."
+            ]
+          ]
+        },
+        {
+          "title": "III. Justifier son analyse",
+          "items": [
+            [
+              "Identifier le type",
+              "Déterminer l’intention du locuteur, puis relever les indices syntaxiques et la ponctuation."
+            ],
+            [
+              "Identifier les formes",
+              "Relever les marques précises et, lorsque c’est possible, transformer la phrase pour justifier l’analyse."
+            ],
+            [
+              "Combiner type et formes",
+              "« Ce n’est pas Léa qui a ouvert la porte ? » : interrogatif (point d’interrogation), négatif (ne… pas), emphatique (c’est… qui)."
+            ]
+          ]
         }
       ]
     },
