@@ -773,8 +773,234 @@
       "expectedCount": 14,
       "testSize": 10,
       "readingUrl": "./lecture-guidee-rimbaud-emancipation-physique.html",
-      "memorySheet": [],
-      "questions": []
+      "memorySheet": [
+        [
+          "Quel événement biographique éclaire l’omniprésence du déplacement dans le recueil ?",
+          "1870",
+          "Les deux fugues de Rimbaud à Douai en 1870."
+        ],
+        [
+          "Comment le déplacement est-il exprimé dans Sensation ?",
+          "Verbe de mouvement",
+          "La répétition de « j’irai » et le champ lexical du chemin (« sentiers », « fouler l’herbe menue »)."
+        ],
+        [
+          "Quels procédés soulignent le mouvement dans Ma Bohème ?",
+          "Anaphore",
+          "L’anaphore « je m’en allais / j’allais » et les expressions « dans ma course », « au bord des routes »."
+        ],
+        [
+          "Quels lieux jalonnent l’errance du poète ?",
+          "Trois poèmes",
+          "Le cabaret dans Au Cabaret-Vert, l’auberge dans Ma Bohème et les cafés dans Roman."
+        ],
+        [
+          "Que représentent les lieux de l’errance ?",
+          "Passage, jeunesse",
+          "Des lieux transitoires associés aux fêtes et aux rencontres amoureuses passagères."
+        ],
+        [
+          "Quels plaisirs simples Rimbaud célèbre-t-il dans Au Cabaret-Vert ?",
+          "Nourriture",
+          "La dégustation de tartines de beurre et de jambon tiède."
+        ],
+        [
+          "Que signifie mener une vie de bohème ?",
+          "Conventions",
+          "Adopter un mode de vie anticonformiste, à l’écart des conventions sociales."
+        ],
+        [
+          "Pourquoi la nature occupe-t-elle une place importante dans le vagabondage ?",
+          "Famille, société",
+          "Elle permet de s’éloigner des contraintes familiales et sociales et procure des sensations positives."
+        ],
+        [
+          "Quelle comparaison exprime le bonheur du contact avec la nature dans Sensation ?",
+          "Femme",
+          "« heureux comme avec une femme »"
+        ],
+        [
+          "Quels sens sont associés dans « Mes étoiles au ciel avaient un doux frou-frou » ?",
+          "Synesthésie",
+          "La vue et l’ouïe : les étoiles semblent produire un bruit."
+        ],
+        [
+          "Comment les bonheurs du quotidien renouvellent-ils le langage poétique ?",
+          "Familier, trivial",
+          "Rimbaud introduit des termes triviaux comme « jambon rose » et des interjections familières comme « Oh ! là ! là ! »."
+        ],
+        [
+          "Que révèlent les négations « Je ne parlerai pas, je ne penserai rien » dans Sensation ?",
+          "Raison, sensations",
+          "Le poète refuse de soumettre ses sensations à la raison et se laisse envahir par elles."
+        ],
+        [
+          "Comment l’image du Petit Poucet dans Ma Bohème associe-t-elle errance et écriture ?",
+          "Cailloux",
+          "Le poète égrène ses rimes au fil de sa route, comme le Petit Poucet ses cailloux."
+        ],
+        [
+          "Quel lien unit émancipation physique et émancipation créatrice ?",
+          "Expériences, inspiration",
+          "La liberté de mouvement favorise les expériences et les sensations qui nourrissent l’écriture poétique."
+        ]
+      ],
+      "questions": [
+        {
+          "id": "rimbaud-emancipation-physique-1",
+          "prompt": "Quel événement biographique éclaire l’omniprésence du déplacement dans le recueil ?",
+          "answer": "Les deux fugues de Rimbaud à Douai en 1870.",
+          "distractors": [
+            "Son installation définitive à Paris.",
+            "Son voyage avec Verlaine.",
+            "Son départ pour l’Afrique."
+          ],
+          "explanation": "Les deux fugues de Rimbaud à Douai en 1870."
+        },
+        {
+          "id": "rimbaud-emancipation-physique-2",
+          "prompt": "Comment le déplacement est-il exprimé dans Sensation ?",
+          "answer": "La répétition de « j’irai » et le champ lexical du chemin (« sentiers », « fouler l’herbe menue »).",
+          "distractors": [
+            "La répétition du verbe dormir et le champ lexical du repos.",
+            "Le champ lexical de la ville et des cafés.",
+            "La description immobile d’un paysage."
+          ],
+          "explanation": "La répétition de « j’irai » et le champ lexical du chemin (« sentiers », « fouler l’herbe menue »)."
+        },
+        {
+          "id": "rimbaud-emancipation-physique-3",
+          "prompt": "Quels procédés soulignent le mouvement dans Ma Bohème ?",
+          "answer": "L’anaphore « je m’en allais / j’allais » et les expressions « dans ma course », « au bord des routes ».",
+          "distractors": [
+            "La répétition de « Muse » et le champ lexical de la musique.",
+            "Les références à l’auberge et au sommeil uniquement.",
+            "Les descriptions du ciel et des étoiles uniquement."
+          ],
+          "explanation": "L’anaphore « je m’en allais / j’allais » et les expressions « dans ma course », « au bord des routes »."
+        },
+        {
+          "id": "rimbaud-emancipation-physique-4",
+          "prompt": "Quels lieux jalonnent l’errance du poète ?",
+          "answer": "Le cabaret dans Au Cabaret-Vert, l’auberge dans Ma Bohème et les cafés dans Roman.",
+          "distractors": [
+            "Le jardin dans Roman, l’école dans Ma Bohème et l’église dans Sensation.",
+            "Le cabaret dans Le Mal, l’auberge dans Ophélie et les cafés dans Le Buffet.",
+            "La maison familiale, l’école et le champ de bataille."
+          ],
+          "explanation": "Le cabaret dans Au Cabaret-Vert, l’auberge dans Ma Bohème et les cafés dans Roman."
+        },
+        {
+          "id": "rimbaud-emancipation-physique-5",
+          "prompt": "Que représentent les lieux de l’errance ?",
+          "answer": "Des lieux transitoires associés aux fêtes et aux rencontres amoureuses passagères.",
+          "distractors": [
+            "Des lieux où le poète souhaite s’installer durablement.",
+            "Des lieux de solitude où toute rencontre est impossible.",
+            "Des lieux symbolisant le retour à l’ordre familial."
+          ],
+          "explanation": "Des lieux transitoires associés aux fêtes et aux rencontres amoureuses passagères."
+        },
+        {
+          "id": "rimbaud-emancipation-physique-6",
+          "prompt": "Quels plaisirs simples Rimbaud célèbre-t-il dans Au Cabaret-Vert ?",
+          "answer": "La dégustation de tartines de beurre et de jambon tiède.",
+          "distractors": [
+            "La contemplation d’un tableau ancien.",
+            "La lecture d’un recueil de poésie.",
+            "La participation à une cérémonie religieuse."
+          ],
+          "explanation": "La dégustation de tartines de beurre et de jambon tiède."
+        },
+        {
+          "id": "rimbaud-emancipation-physique-7",
+          "prompt": "Que signifie mener une vie de bohème ?",
+          "answer": "Adopter un mode de vie anticonformiste, à l’écart des conventions sociales.",
+          "distractors": [
+            "Vivre selon des règles strictes et régulières.",
+            "Rechercher la réussite matérielle et sociale.",
+            "Se consacrer uniquement à l’étude des textes anciens."
+          ],
+          "explanation": "Adopter un mode de vie anticonformiste, à l’écart des conventions sociales."
+        },
+        {
+          "id": "rimbaud-emancipation-physique-8",
+          "prompt": "Pourquoi la nature occupe-t-elle une place importante dans le vagabondage ?",
+          "answer": "Elle permet de s’éloigner des contraintes familiales et sociales et procure des sensations positives.",
+          "distractors": [
+            "Elle rappelle au poète les obligations de la vie familiale.",
+            "Elle représente un obstacle à la liberté de mouvement.",
+            "Elle constitue uniquement un décor pour les aventures du poète."
+          ],
+          "explanation": "Elle permet de s’éloigner des contraintes familiales et sociales et procure des sensations positives."
+        },
+        {
+          "id": "rimbaud-emancipation-physique-9",
+          "prompt": "Quelle comparaison exprime le bonheur du contact avec la nature dans Sensation ?",
+          "answer": "« heureux comme avec une femme »",
+          "distractors": [
+            "« Féroce comme Zeus »",
+            "« débraillé comme un étudiant »",
+            "« doux comme un papa »"
+          ],
+          "explanation": "« heureux comme avec une femme »"
+        },
+        {
+          "id": "rimbaud-emancipation-physique-10",
+          "prompt": "Quels sens sont associés dans « Mes étoiles au ciel avaient un doux frou-frou » ?",
+          "answer": "La vue et l’ouïe : les étoiles semblent produire un bruit.",
+          "distractors": [
+            "Le goût et l’odorat.",
+            "Le toucher et le goût.",
+            "L’odorat et l’ouïe."
+          ],
+          "explanation": "La vue et l’ouïe : les étoiles semblent produire un bruit."
+        },
+        {
+          "id": "rimbaud-emancipation-physique-11",
+          "prompt": "Comment les bonheurs du quotidien renouvellent-ils le langage poétique ?",
+          "answer": "Rimbaud introduit des termes triviaux comme « jambon rose » et des interjections familières comme « Oh ! là ! là ! ».",
+          "distractors": [
+            "Il emploie exclusivement un vocabulaire soutenu.",
+            "Il exclut les références aux réalités matérielles.",
+            "Il privilégie les références mythologiques pour décrire ses repas."
+          ],
+          "explanation": "Rimbaud introduit des termes triviaux comme « jambon rose » et des interjections familières comme « Oh ! là ! là ! »."
+        },
+        {
+          "id": "rimbaud-emancipation-physique-12",
+          "prompt": "Que révèlent les négations « Je ne parlerai pas, je ne penserai rien » dans Sensation ?",
+          "answer": "Le poète refuse de soumettre ses sensations à la raison et se laisse envahir par elles.",
+          "distractors": [
+            "Le poète refuse toute expérience sensorielle.",
+            "Le poète renonce à tout contact avec la nature.",
+            "Le poète souhaite se consacrer à une réflexion rationnelle."
+          ],
+          "explanation": "Le poète refuse de soumettre ses sensations à la raison et se laisse envahir par elles."
+        },
+        {
+          "id": "rimbaud-emancipation-physique-13",
+          "prompt": "Comment l’image du Petit Poucet dans Ma Bohème associe-t-elle errance et écriture ?",
+          "answer": "Le poète égrène ses rimes au fil de sa route, comme le Petit Poucet ses cailloux.",
+          "distractors": [
+            "Le poète cherche à retrouver sa maison grâce à ses poèmes.",
+            "Le poète présente l’écriture comme un obstacle à ses déplacements.",
+            "Le poète renonce à écrire pour poursuivre son voyage."
+          ],
+          "explanation": "Le poète égrène ses rimes au fil de sa route, comme le Petit Poucet ses cailloux."
+        },
+        {
+          "id": "rimbaud-emancipation-physique-14",
+          "prompt": "Quel lien unit émancipation physique et émancipation créatrice ?",
+          "answer": "La liberté de mouvement favorise les expériences et les sensations qui nourrissent l’écriture poétique.",
+          "distractors": [
+            "La liberté de mouvement conduit le poète à abandonner l’écriture.",
+            "L’écriture permet au poète de retrouver les conventions familiales.",
+            "Les deux formes d’émancipation sont indépendantes."
+          ],
+          "explanation": "La liberté de mouvement favorise les expériences et les sensations qui nourrissent l’écriture poétique."
+        }
+      ]
     },
     {
       "id": "nature",
@@ -782,8 +1008,250 @@
       "expectedCount": 15,
       "testSize": 10,
       "readingUrl": "./lecture-guidee-rimbaud-nature.html",
-      "memorySheet": [],
-      "questions": []
+      "memorySheet": [
+        [
+          "Pourquoi le cours présente-t-il la nature comme un concept humain ?",
+          "Société",
+          "Elle désigne ce que les hommes considèrent comme extérieur ou opposé à leur société."
+        ],
+        [
+          "Que révèle la manière dont un poète représente la nature ?",
+          "Valeurs",
+          "Sa vision du monde et son système de valeurs."
+        ],
+        [
+          "Qu’est-ce qu’un paysage état d’âme dans la poésie romantique ?",
+          "Projection",
+          "Un paysage sur lequel le poète projette ses sentiments."
+        ],
+        [
+          "Quelles fonctions la nature peut-elle remplir chez les romantiques ?",
+          "Refuge, critique",
+          "Exprimer les sentiments, offrir un refuge et permettre une critique esthétique de la société."
+        ],
+        [
+          "Comment Rimbaud renouvelle-t-il en partie la conception romantique de la nature ?",
+          "Sensations, création",
+          "Il insiste sur les sensations qu’elle lui procure et sur sa puissance créatrice."
+        ],
+        [
+          "Quelles expressions illustrent la vitalité de la nature ?",
+          "Vin",
+          "« vin de vigueur » dans Ma Bohème et « vin de jour » dans Les Réparties de Nina."
+        ],
+        [
+          "Comment Soleil et Chair représente-t-il la puissance créatrice de la nature ?",
+          "Soleil, Terre",
+          "Par une union métaphorique du Soleil et de la Terre qui engendre la vie."
+        ],
+        [
+          "Quelle opposition fondamentale apparaît dans Le Mal ?",
+          "Création, destruction",
+          "La nature donne la vie tandis que les hommes la détruisent par la guerre."
+        ],
+        [
+          "Quelle citation du Mal souligne la puissance créatrice de la nature ?",
+          "Saintement",
+          "« Nature ! ô toi qui fis ces hommes saintement ! »"
+        ],
+        [
+          "À quelles figures féminines la nature est-elle associée ?",
+          "Deux figures",
+          "Une mère protectrice et une Muse inspiratrice."
+        ],
+        [
+          "Quel procédé souligne l’intimité du poète avec la nature ?",
+          "Pronom",
+          "Le tutoiement récurrent de la nature."
+        ],
+        [
+          "Quelle citation du Dormeur du val présente la nature comme une mère protectrice ?",
+          "Berce",
+          "« Nature, berce-le chaudement : il a froid. »"
+        ],
+        [
+          "Que signifie « Muse ! et j’étais ton féal » dans Ma Bohème ?",
+          "Féal",
+          "Le poète se présente comme le fidèle serviteur de la nature, sa Muse."
+        ],
+        [
+          "Quelle citation de Ma Bohème montre que le poète trouve un abri dans la nature ?",
+          "Grande Ourse",
+          "« Mon auberge était à la Grande Ourse »"
+        ],
+        [
+          "Quel rôle la nature joue-t-elle dans l’émancipation créatrice ?",
+          "Refuge, sensations",
+          "Elle offre un refuge et des expériences sensorielles qui donnent au poète un élan de vie et de création."
+        ]
+      ],
+      "questions": [
+        {
+          "id": "rimbaud-nature-1",
+          "prompt": "Pourquoi le cours présente-t-il la nature comme un concept humain ?",
+          "answer": "Elle désigne ce que les hommes considèrent comme extérieur ou opposé à leur société.",
+          "distractors": [
+            "Elle désigne uniquement les paysages inhabités.",
+            "Elle correspond à une réalité identique pour tous les poètes.",
+            "Elle désigne exclusivement les éléments végétaux."
+          ],
+          "explanation": "Elle désigne ce que les hommes considèrent comme extérieur ou opposé à leur société."
+        },
+        {
+          "id": "rimbaud-nature-2",
+          "prompt": "Que révèle la manière dont un poète représente la nature ?",
+          "answer": "Sa vision du monde et son système de valeurs.",
+          "distractors": [
+            "La localisation exacte des paysages décrits.",
+            "Uniquement ses connaissances scientifiques.",
+            "Uniquement ses souvenirs de voyage."
+          ],
+          "explanation": "Sa vision du monde et son système de valeurs."
+        },
+        {
+          "id": "rimbaud-nature-3",
+          "prompt": "Qu’est-ce qu’un paysage état d’âme dans la poésie romantique ?",
+          "answer": "Un paysage sur lequel le poète projette ses sentiments.",
+          "distractors": [
+            "Un paysage décrit sans aucune émotion.",
+            "Un paysage imaginaire dépourvu de tout lien avec le poète.",
+            "Un paysage qui représente uniquement une situation politique."
+          ],
+          "explanation": "Un paysage sur lequel le poète projette ses sentiments."
+        },
+        {
+          "id": "rimbaud-nature-4",
+          "prompt": "Quelles fonctions la nature peut-elle remplir chez les romantiques ?",
+          "answer": "Exprimer les sentiments, offrir un refuge et permettre une critique esthétique de la société.",
+          "distractors": [
+            "Décrire scientifiquement le monde et rejeter les émotions.",
+            "Célébrer la ville et les progrès techniques.",
+            "Remplacer les sentiments par une réflexion historique."
+          ],
+          "explanation": "Exprimer les sentiments, offrir un refuge et permettre une critique esthétique de la société."
+        },
+        {
+          "id": "rimbaud-nature-5",
+          "prompt": "Comment Rimbaud renouvelle-t-il en partie la conception romantique de la nature ?",
+          "answer": "Il insiste sur les sensations qu’elle lui procure et sur sa puissance créatrice.",
+          "distractors": [
+            "Il renonce à faire de la nature une source d’inspiration.",
+            "Il la réduit à un décor qui reflète ses sentiments.",
+            "Il la présente exclusivement comme une menace."
+          ],
+          "explanation": "Il insiste sur les sensations qu’elle lui procure et sur sa puissance créatrice."
+        },
+        {
+          "id": "rimbaud-nature-6",
+          "prompt": "Quelles expressions illustrent la vitalité de la nature ?",
+          "answer": "« vin de vigueur » dans Ma Bohème et « vin de jour » dans Les Réparties de Nina.",
+          "distractors": [
+            "« un tas fumant » et « deux trous rouges ».",
+            "« gros bureaux bouffis » et « breloques à chiffres ».",
+            "« homme pâle » et « chaste robe noire »."
+          ],
+          "explanation": "« vin de vigueur » dans Ma Bohème et « vin de jour » dans Les Réparties de Nina."
+        },
+        {
+          "id": "rimbaud-nature-7",
+          "prompt": "Comment Soleil et Chair représente-t-il la puissance créatrice de la nature ?",
+          "answer": "Par une union métaphorique du Soleil et de la Terre qui engendre la vie.",
+          "distractors": [
+            "Par une opposition entre le Soleil et la Terre qui détruit la vie.",
+            "Par une description scientifique des mouvements des astres.",
+            "Par une évocation de la solitude du poète dans un paysage."
+          ],
+          "explanation": "Par une union métaphorique du Soleil et de la Terre qui engendre la vie."
+        },
+        {
+          "id": "rimbaud-nature-8",
+          "prompt": "Quelle opposition fondamentale apparaît dans Le Mal ?",
+          "answer": "La nature donne la vie tandis que les hommes la détruisent par la guerre.",
+          "distractors": [
+            "La nature détruit les hommes tandis que la guerre les protège.",
+            "La nature et les hommes participent ensemble à la création.",
+            "La nature reste indifférente à la destruction comme les hommes."
+          ],
+          "explanation": "La nature donne la vie tandis que les hommes la détruisent par la guerre."
+        },
+        {
+          "id": "rimbaud-nature-9",
+          "prompt": "Quelle citation du Mal souligne la puissance créatrice de la nature ?",
+          "answer": "« Nature ! ô toi qui fis ces hommes saintement ! »",
+          "distractors": [
+            "« Il a deux trous rouges au côté droit »",
+            "« Mon auberge était à la Grande Ourse »",
+            "« On n’est pas sérieux, quand on a dix-sept ans »"
+          ],
+          "explanation": "« Nature ! ô toi qui fis ces hommes saintement ! »"
+        },
+        {
+          "id": "rimbaud-nature-10",
+          "prompt": "À quelles figures féminines la nature est-elle associée ?",
+          "answer": "Une mère protectrice et une Muse inspiratrice.",
+          "distractors": [
+            "Une souveraine autoritaire et une ennemie.",
+            "Une amante jalouse et une déesse guerrière.",
+            "Une éducatrice sévère et une juge."
+          ],
+          "explanation": "Une mère protectrice et une Muse inspiratrice."
+        },
+        {
+          "id": "rimbaud-nature-11",
+          "prompt": "Quel procédé souligne l’intimité du poète avec la nature ?",
+          "answer": "Le tutoiement récurrent de la nature.",
+          "distractors": [
+            "L’emploi systématique du pronom « vous » pour la nature.",
+            "L’absence de toute adresse à la nature.",
+            "L’emploi exclusif de la troisième personne."
+          ],
+          "explanation": "Le tutoiement récurrent de la nature."
+        },
+        {
+          "id": "rimbaud-nature-12",
+          "prompt": "Quelle citation du Dormeur du val présente la nature comme une mère protectrice ?",
+          "answer": "« Nature, berce-le chaudement : il a froid. »",
+          "distractors": [
+            "« C’est un trou de verdure où chante une rivière »",
+            "« Il a deux trous rouges au côté droit. »",
+            "« Les parfums ne font pas frissonner sa narine »"
+          ],
+          "explanation": "« Nature, berce-le chaudement : il a froid. »"
+        },
+        {
+          "id": "rimbaud-nature-13",
+          "prompt": "Que signifie « Muse ! et j’étais ton féal » dans Ma Bohème ?",
+          "answer": "Le poète se présente comme le fidèle serviteur de la nature, sa Muse.",
+          "distractors": [
+            "Le poète affirme sa volonté de dominer la nature.",
+            "Le poète rejette toute inspiration extérieure.",
+            "Le poète exprime sa méfiance envers la nature."
+          ],
+          "explanation": "Le poète se présente comme le fidèle serviteur de la nature, sa Muse."
+        },
+        {
+          "id": "rimbaud-nature-14",
+          "prompt": "Quelle citation de Ma Bohème montre que le poète trouve un abri dans la nature ?",
+          "answer": "« Mon auberge était à la Grande Ourse »",
+          "distractors": [
+            "« Mon unique culotte avait un large trou »",
+            "« Petit-Poucet rêveur, j’égrenais dans ma course »",
+            "« Oh ! là ! là ! que d’amours splendides j’ai rêvées ! »"
+          ],
+          "explanation": "« Mon auberge était à la Grande Ourse »"
+        },
+        {
+          "id": "rimbaud-nature-15",
+          "prompt": "Quel rôle la nature joue-t-elle dans l’émancipation créatrice ?",
+          "answer": "Elle offre un refuge et des expériences sensorielles qui donnent au poète un élan de vie et de création.",
+          "distractors": [
+            "Elle impose au poète de nouvelles contraintes sociales.",
+            "Elle constitue un décor sans influence sur l’écriture.",
+            "Elle éloigne le poète de toute activité créatrice."
+          ],
+          "explanation": "Elle offre un refuge et des expériences sensorielles qui donnent au poète un élan de vie et de création."
+        }
+      ]
     },
     {
       "id": "lyrisme",
