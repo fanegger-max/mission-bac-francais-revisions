@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "entretiens-sur-la-pluralite-des-mondes",
+  "status": "draft",
+  "sourceUrl": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/",
+  "themes": [
+    {
+      "id": "auteur",
+      "title": "Fontenelle : l’auteur",
+      "expectedCount": 14,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-fontenelle-auteur.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "presentation",
+      "title": "Présentation générale",
+      "expectedCount": 16,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-fontenelle-presentation.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "personnage-feminin",
+      "title": "Le choix du personnage féminin",
+      "expectedCount": 15,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-fontenelle-personnage-feminin.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "dialogue",
+      "title": "Le choix de la forme dialoguée",
+      "expectedCount": 15,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-fontenelle-dialogue.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "construction",
+      "title": "La construction de l’œuvre",
+      "expectedCount": 18,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-fontenelle-construction.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "connaissances",
+      "title": "Les connaissances scientifiques",
+      "expectedCount": 14,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-fontenelle-connaissances.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "demarche",
+      "title": "La démarche scientifique",
+      "expectedCount": 16,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-fontenelle-demarche.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "imagination",
+      "title": "Instruire par l’imagination",
+      "expectedCount": 15,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-fontenelle-imagination.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "plaisir",
+      "title": "La science comme plaisir de l’intellect",
+      "expectedCount": 15,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-fontenelle-plaisir.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "gout-science",
+      "title": "Le goût de la science",
+      "expectedCount": 12,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-fontenelle-gout-science.html",
+      "memorySheet": [],
+      "questions": []
+    }
+  ],
+  "final": {
+    "testSize": 15,
+    "questions": []
+  }
+}
