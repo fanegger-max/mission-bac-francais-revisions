@@ -276,8 +276,218 @@
       "expectedCount": 13,
       "testSize": 10,
       "readingUrl": "./lecture-guidee-rimbaud-politique.html",
-      "memorySheet": [],
-      "questions": []
+      "memorySheet": [
+        [
+          "Quelles sont les cibles de la révolte politique ?",
+          "Pouvoir, guerre, propagande",
+          "Rimbaud dénonce le pouvoir autoritaire de Napoléon III, les atrocités de la guerre, le ridicule des soldats et la propagande impériale. Il remet également en question la monarchie."
+        ],
+        [
+          "Comment Rimbaud souligne-t-il l’indifférence du souverain dans Le Mal ?",
+          "Railler",
+          "Le verbe « railler » souligne l’indifférence et le mépris du souverain face à la mort des soldats."
+        ],
+        [
+          "Comment Rimbaud ridiculise-t-il l’Empereur dans L’Éclatante Victoire de Sarrebrück ?",
+          "Hypocoristiques",
+          "Le vocabulaire enfantin prive Napoléon III de la grandeur attendue d’un chef de guerre et contribue à sa caricature."
+        ],
+        [
+          "Comment Rimbaud détourne-t-il la représentation héroïque de l’Empereur ?",
+          "Contraste, Zeus",
+          "La comparaison épique avec Zeus contraste avec l’hypocoristique « papa ». Ce décalage tourne en dérision la grandeur impériale."
+        ],
+        [
+          "Comment Napoléon III est-il représenté dans Rage de Césars ?",
+          "Pâleur, orgie",
+          "L’expression « homme pâle » souligne son affaiblissement physique, tandis que « soûl de ses vingt ans d’orgie » dénonce l’ambition qui a caractérisé sa vie."
+        ],
+        [
+          "Comment Rimbaud représente-t-il la violence des combats dans Le Mal ?",
+          "Mitraille",
+          "La métaphore associe la mitraille à une image repoussante. L’adjectif « rouges » évoque le sang et accentue la violence des combats."
+        ],
+        [
+          "Comment Rimbaud souligne-t-il la déshumanisation des soldats ?",
+          "Termes collectifs, chiffres",
+          "Les chiffres et les termes collectifs effacent l’individualité des soldats : « croulent les bataillons en masse », « cent milliers d’hommes un tas fumant »."
+        ],
+        [
+          "Comment Rimbaud dénonce-t-il la guerre dans Le Dormeur du val ?",
+          "Chute, euphémisme",
+          "Alors que Le Mal présente notamment la mort collective des soldats, Le Dormeur du val révèle le destin individuel d’un jeune soldat par l’euphémisme final : « Il a deux trous rouges au côté droit »."
+        ],
+        [
+          "Comment les soldats sont-ils représentés dans L’Éclatante Victoire de Sarrebrück ?",
+          "Pantins",
+          "Rimbaud caricature les soldats en les présentant comme des marionnettes vulgaires et stupides, notamment à travers le personnage de Bocquillon."
+        ],
+        [
+          "Pourquoi le titre L’Éclatante Victoire de Sarrebrück est-il ironique ?",
+          "Propagande",
+          "Le décalage entre l’adjectif mélioratif « éclatante » et la réalité de cette victoire permet à Rimbaud de dénoncer la propagande impériale."
+        ],
+        [
+          "Que dénonce Rimbaud dans Morts de quatre-vingt-douze ?",
+          "Patriotisme, journalistes",
+          "Rimbaud dénonce la récupération du sentiment patriotique et de la mémoire des combattants républicains au service de la propagande impériale."
+        ],
+        [
+          "Comment est construit Morts de quatre-vingt-douze ?",
+          "Treize vers, chute",
+          "La chute satirique du sonnet dénonce la récupération de la mémoire des combattants de la liberté par un journaliste bonapartiste."
+        ],
+        [
+          "Comment Le Forgeron conteste-t-il la monarchie ?",
+          "Révolution française",
+          "Dans Le Forgeron, le personnage défie le roi : « Et, tous, nous avons mis ta Bastille en poussière ». Rimbaud met ainsi en scène la contestation de l’autorité monarchique."
+        ]
+      ],
+      "questions": [
+        {
+          "id": "rimbaud-politique-1",
+          "prompt": "Quelles sont les principales cibles de la révolte politique de Rimbaud ?",
+          "answer": "Le pouvoir impérial, la guerre et la propagande.",
+          "distractors": [
+            "La monarchie, les traditions littéraires et l’éducation.",
+            "La République, le patriotisme et les révolutionnaires.",
+            "Les inégalités sociales, la religion et le lyrisme."
+          ],
+          "explanation": "Rimbaud dénonce le pouvoir autoritaire de Napoléon III, les atrocités de la guerre, le ridicule des soldats et la propagande impériale. Il remet également en question la monarchie."
+        },
+        {
+          "id": "rimbaud-politique-2",
+          "prompt": "Dans Le Mal, que révèle l’expression « près du Roi qui les raille » ?",
+          "answer": "Le mépris du souverain pour les soldats qui meurent.",
+          "distractors": [
+            "L’impuissance du souverain face à la défaite.",
+            "La peur du souverain devant ses adversaires.",
+            "La volonté du souverain de rassurer ses soldats."
+          ],
+          "explanation": "Le verbe « railler » souligne l’indifférence et le mépris du souverain face à la mort des soldats."
+        },
+        {
+          "id": "rimbaud-politique-3",
+          "prompt": "Dans L’Éclatante Victoire de Sarrebrück, quel effet produit l’emploi des hypocoristiques « dada » et « papa » ?",
+          "answer": "Il ridiculise l’Empereur en lui associant un vocabulaire enfantin.",
+          "distractors": [
+            "Il souligne la proximité affective entre l’Empereur et ses soldats.",
+            "Il montre la nostalgie de l’enfance éprouvée par le poète.",
+            "Il oppose la tendresse familiale à la violence des combats."
+          ],
+          "explanation": "Le vocabulaire enfantin prive Napoléon III de la grandeur attendue d’un chef de guerre et contribue à sa caricature."
+        },
+        {
+          "id": "rimbaud-politique-4",
+          "prompt": "« Féroce comme Zeus et doux comme un papa. » Comment interpréter ce vers ?",
+          "answer": "Il détourne la représentation héroïque de l’Empereur par un contraste satirique.",
+          "distractors": [
+            "Il célèbre les qualités complémentaires du souverain.",
+            "Il montre que le souverain possède une puissance divine.",
+            "Il oppose les qualités de l’Empereur aux défauts de ses soldats."
+          ],
+          "explanation": "La comparaison épique avec Zeus contraste avec l’hypocoristique « papa ». Ce décalage tourne en dérision la grandeur impériale."
+        },
+        {
+          "id": "rimbaud-politique-5",
+          "prompt": "Quelle image de Napoléon III se dégage de Rage de Césars ?",
+          "answer": "Celle d’un souverain affaibli dont le poète dénonce l’ambition passée.",
+          "distractors": [
+            "Celle d’un souverain courageux abandonné par ses soldats.",
+            "Celle d’un souverain qui regrette sincèrement les atrocités de la guerre.",
+            "Celle d’un souverain victorieux mais incompris par son peuple."
+          ],
+          "explanation": "L’expression « homme pâle » souligne son affaiblissement physique, tandis que « soûl de ses vingt ans d’orgie » dénonce l’ambition qui a caractérisé sa vie."
+        },
+        {
+          "id": "rimbaud-politique-6",
+          "prompt": "« Les crachats rouges de la mitraille » : quelle idée cette métaphore du Mal permet-elle d’illustrer ?",
+          "answer": "La représentation brutale de la violence guerrière.",
+          "distractors": [
+            "Le caractère héroïque des combats.",
+            "L’indifférence des soldats face au danger.",
+            "Le courage des combattants blessés."
+          ],
+          "explanation": "La métaphore associe la mitraille à une image repoussante. L’adjectif « rouges » évoque le sang et accentue la violence des combats."
+        },
+        {
+          "id": "rimbaud-politique-7",
+          "prompt": "Dans Le Mal, quel effet produit l’expression « cent milliers d’hommes un tas fumant » ?",
+          "answer": "Elle déshumanise les soldats en les réduisant à une masse indistincte.",
+          "distractors": [
+            "Elle individualise les victimes pour rendre hommage à chacune.",
+            "Elle souligne la puissance militaire de l’armée française.",
+            "Elle insiste sur la solidarité entre les combattants."
+          ],
+          "explanation": "Les chiffres et les termes collectifs effacent l’individualité des soldats : « croulent les bataillons en masse », « cent milliers d’hommes un tas fumant »."
+        },
+        {
+          "id": "rimbaud-politique-8",
+          "prompt": "Pourquoi la dénonciation de la guerre dans Le Dormeur du val se distingue-t-elle de celle du Mal ?",
+          "answer": "Elle révèle avec pudeur la mort d’un soldat en particulier.",
+          "distractors": [
+            "Elle repose principalement sur la caricature des soldats.",
+            "Elle célèbre le sacrifice individuel du combattant.",
+            "Elle insiste sur la responsabilité directe du souverain."
+          ],
+          "explanation": "Alors que Le Mal présente notamment la mort collective des soldats, Le Dormeur du val révèle le destin individuel d’un jeune soldat par l’euphémisme final : « Il a deux trous rouges au côté droit »."
+        },
+        {
+          "id": "rimbaud-politique-9",
+          "prompt": "Quelle image des soldats Rimbaud donne-t-il dans L’Éclatante Victoire de Sarrebrück ?",
+          "answer": "Des pantins grossiers et ridicules.",
+          "distractors": [
+            "Des héros courageux mais mal commandés.",
+            "Des victimes innocentes dont il décrit la souffrance.",
+            "Des révolutionnaires opposés au pouvoir impérial."
+          ],
+          "explanation": "Rimbaud caricature les soldats en les présentant comme des marionnettes vulgaires et stupides, notamment à travers le personnage de Bocquillon."
+        },
+        {
+          "id": "rimbaud-politique-10",
+          "prompt": "Pourquoi l’adjectif « éclatante » dans le titre L’Éclatante Victoire de Sarrebrück est-il ironique ?",
+          "answer": "Parce que la propagande transforme un succès insignifiant en triomphe.",
+          "distractors": [
+            "Parce que Rimbaud regrette que cette victoire ait été oubliée.",
+            "Parce que la victoire est attribuée à des soldats inexpérimentés.",
+            "Parce que le poète préfère célébrer les victoires révolutionnaires."
+          ],
+          "explanation": "Le décalage entre l’adjectif mélioratif « éclatante » et la réalité de cette victoire permet à Rimbaud de dénoncer la propagande impériale."
+        },
+        {
+          "id": "rimbaud-politique-11",
+          "prompt": "Que reproche Rimbaud aux journalistes bonapartistes dans Morts de quatre-vingt-douze ?",
+          "answer": "D’utiliser le souvenir des combattants de la liberté pour servir le pouvoir impérial.",
+          "distractors": [
+            "De refuser de rendre hommage aux soldats de la République.",
+            "De dénoncer les atrocités commises pendant la Révolution.",
+            "De critiquer ouvertement la politique de Napoléon III."
+          ],
+          "explanation": "Rimbaud dénonce la récupération du sentiment patriotique et de la mémoire des combattants républicains au service de la propagande impériale."
+        },
+        {
+          "id": "rimbaud-politique-12",
+          "prompt": "Comment la structure de Morts de quatre-vingt-douze renforce-t-elle la dénonciation politique ?",
+          "answer": "Les treize premiers vers célèbrent les combattants de la liberté, puis le dernier introduit une rupture satirique.",
+          "distractors": [
+            "Les quatrains célèbrent l’Empire et les tercets dénoncent la République.",
+            "Les quatrains présentent les soldats et les tercets décrivent les combats.",
+            "Les treize premiers vers dénoncent les journalistes, puis le dernier rend hommage à l’Empereur."
+          ],
+          "explanation": "La chute satirique du sonnet dénonce la récupération de la mémoire des combattants de la liberté par un journaliste bonapartiste."
+        },
+        {
+          "id": "rimbaud-politique-13",
+          "prompt": "Tu souhaites montrer en dissertation que Rimbaud conteste le pouvoir monarchique et renverse les rapports de force entre le peuple et le souverain. Quel exemple est le plus pertinent ?",
+          "answer": "Le Forgeron : un homme du peuple défie Louis XVI.",
+          "distractors": [
+            "Le Mal : les mères pleurent la mort de leurs fils.",
+            "Rage de Césars : l’Empereur apparaît comme un « homme pâle ».",
+            "Le Dormeur du val : la chute révèle la mort du soldat."
+          ],
+          "explanation": "Dans Le Forgeron, le personnage défie le roi : « Et, tous, nous avons mis ta Bastille en poussière ». Rimbaud met ainsi en scène la contestation de l’autorité monarchique."
+        }
+      ]
     },
     {
       "id": "religion",
@@ -285,8 +495,122 @@
       "expectedCount": 7,
       "testSize": 7,
       "readingUrl": "./lecture-guidee-rimbaud-religion.html",
-      "memorySheet": [],
-      "questions": []
+      "memorySheet": [
+        [
+          "Quel élément biographique éclaire sa révolte religieuse ?",
+          "Éducation",
+          "L’éducation morale et religieuse stricte reçue de sa mère permet d’éclairer sa révolte contre l’hypocrisie religieuse."
+        ],
+        [
+          "Comment est construit Le Mal ?",
+          "Quatrains, tercets",
+          "L’opposition entre les quatrains et les tercets souligne le contraste entre la souffrance humaine et l’indifférence de Dieu."
+        ],
+        [
+          "Comment Rimbaud souligne-t-il l’indifférence divine ?",
+          "Deux verbes",
+          "Les verbes « rit » et « s’endort » montrent que Dieu reste insensible à la mort des soldats et à la souffrance de leurs proches."
+        ],
+        [
+          "Comment Rimbaud dénonce-t-il l’intérêt de la religion pour l’argent ?",
+          "Gros sou",
+          "Dieu se réveille lorsque les mères lui donnent « un gros sou lié dans leur mouchoir ». Rimbaud dénonce ainsi une religion intéressée par l’argent plutôt que par la souffrance humaine."
+        ],
+        [
+          "De quelle œuvre hérite le personnage de Tartufe ?",
+          "Molière",
+          "Dans Le Châtiment de Tartufe, Rimbaud reprend le personnage du faux dévot créé par Molière."
+        ],
+        [
+          "Comment Rimbaud révèle-t-il l’hypocrisie de Tartufe ?",
+          "Enjambement, contraste",
+          "L’enjambement suggère l’acte sexuel du personnage. L’adjectif « chaste » contraste avec ses agissements et révèle son hypocrisie."
+        ],
+        [
+          "Comment Rimbaud exprime-t-il son dégoût pour Tartufe ?",
+          "Interjection",
+          "Cette interjection familière exprime le dégoût et le mépris du poète à l’égard du faux dévot."
+        ]
+      ],
+      "questions": [
+        {
+          "id": "rimbaud-religion-1",
+          "prompt": "Quel élément biographique permet d’éclairer la révolte religieuse de Rimbaud ?",
+          "answer": "L’éducation religieuse stricte reçue de sa mère.",
+          "distractors": [
+            "Son admiration pour les poètes romantiques.",
+            "Son expérience de la guerre.",
+            "Sa découverte des poètes parnassiens."
+          ],
+          "explanation": "L’éducation morale et religieuse stricte reçue de sa mère permet d’éclairer sa révolte contre l’hypocrisie religieuse."
+        },
+        {
+          "id": "rimbaud-religion-2",
+          "prompt": "Comment la structure du sonnet Le Mal participe-t-elle à la dénonciation de la religion ?",
+          "answer": "Les quatrains montrent les atrocités de la guerre et les tercets l’indifférence divine.",
+          "distractors": [
+            "Les quatrains dénoncent la religion et les tercets célèbrent la nature.",
+            "Les quatrains décrivent les soldats et les tercets rendent hommage à Dieu.",
+            "Les quatrains évoquent les croyances des soldats et les tercets leur perte de la foi."
+          ],
+          "explanation": "L’opposition entre les quatrains et les tercets souligne le contraste entre la souffrance humaine et l’indifférence de Dieu."
+        },
+        {
+          "id": "rimbaud-religion-3",
+          "prompt": "« Il est un Dieu qui rit (…) s’endort ». Que dénonce Rimbaud à travers ces actions ?",
+          "answer": "L’indifférence de Dieu à la souffrance humaine.",
+          "distractors": [
+            "L’impuissance de Dieu face à la guerre.",
+            "La disparition des croyances religieuses.",
+            "La colère de Dieu contre les hommes."
+          ],
+          "explanation": "Les verbes « rit » et « s’endort » montrent que Dieu reste insensible à la mort des soldats et à la souffrance de leurs proches."
+        },
+        {
+          "id": "rimbaud-religion-4",
+          "prompt": "Dans Le Mal, pourquoi Dieu se réveille-t-il à la fin du sonnet ?",
+          "answer": "Pour recevoir l’argent des mères.",
+          "distractors": [
+            "Pour mettre un terme aux combats.",
+            "Pour accueillir les soldats morts.",
+            "Pour consoler les mères endeuillées."
+          ],
+          "explanation": "Dieu se réveille lorsque les mères lui donnent « un gros sou lié dans leur mouchoir ». Rimbaud dénonce ainsi une religion intéressée par l’argent plutôt que par la souffrance humaine."
+        },
+        {
+          "id": "rimbaud-religion-5",
+          "prompt": "Quel personnage littéraire Rimbaud reprend-il pour dénoncer l’hypocrisie religieuse ?",
+          "answer": "Tartuffe, un personnage de Molière.",
+          "distractors": [
+            "Ophélie, un personnage de Shakespeare.",
+            "Le Petit Poucet, un personnage de Perrault.",
+            "Prométhée, un personnage mythologique."
+          ],
+          "explanation": "Dans Le Châtiment de Tartufe, Rimbaud reprend le personnage du faux dévot créé par Molière."
+        },
+        {
+          "id": "rimbaud-religion-6",
+          "prompt": "« Tisonnant, tisonnant son cœur amoureux sous / Sa chaste robe noire ». Comment ces vers dénoncent-ils l’hypocrisie de Tartufe ?",
+          "answer": "Ils opposent le désir charnel du personnage à son apparence religieuse.",
+          "distractors": [
+            "Ils montrent que Tartufe renonce à ses désirs par conviction religieuse.",
+            "Ils opposent la pauvreté du personnage à la richesse de l’Église.",
+            "Ils soulignent la sincérité des sentiments amoureux du personnage."
+          ],
+          "explanation": "L’enjambement suggère l’acte sexuel du personnage. L’adjectif « chaste » contraste avec ses agissements et révèle son hypocrisie."
+        },
+        {
+          "id": "rimbaud-religion-7",
+          "prompt": "Quel sentiment du poète l’interjection « Peuh ! » exprime-t-elle dans Le Châtiment de Tartufe ?",
+          "answer": "Le dégoût.",
+          "distractors": [
+            "La compassion.",
+            "La surprise.",
+            "L’admiration."
+          ],
+          "explanation": "Cette interjection familière exprime le dégoût et le mépris du poète à l’égard du faux dévot."
+        }
+      ]
     },
     {
       "id": "engagement",
@@ -294,8 +618,154 @@
       "expectedCount": 9,
       "testSize": 9,
       "readingUrl": "./lecture-guidee-rimbaud-engagement.html",
-      "memorySheet": [],
-      "questions": []
+      "memorySheet": [
+        [
+          "Dans quel poème Rimbaud tourne-t-il les bourgeois en ridicule ?",
+          "Charleville",
+          "Rimbaud déforme et accentue les défauts des bourgeois de Charleville pour les tourner en ridicule."
+        ],
+        [
+          "Comment Rimbaud souligne-t-il l’étroitesse d’esprit des bourgeois ?",
+          "Adjectifs péjoratifs",
+          "Le vocabulaire péjoratif souligne la bêtise, la jalousie et l’étroitesse d’esprit de l’univers bourgeois."
+        ],
+        [
+          "Comment Rimbaud accentue-t-il la lourdeur des bourgeois ?",
+          "Répétition, allitérations",
+          "Les répétitions, les adjectifs dévalorisants et les sonorités accentuent la lourdeur physique et morale des bourgeois."
+        ],
+        [
+          "Comment Rimbaud dénonce-t-il l’obsession de la richesse des bourgeois ?",
+          "Champ lexical, hypallage",
+          "Les objets et les signes extérieurs de richesse révèlent l’importance excessive accordée aux possessions matérielles. Rimbaud inverse le rapport entre le propriétaire et ses objets : ce ne sont plus les breloques qui pendent au notaire, mais le notaire qui semble dépendre d’elles."
+        ],
+        [
+          "Comment le poète affirme-t-il son opposition aux bourgeois ?",
+          "Vers 25, tenue",
+          "L’entrée en scène du poète et son apparence débraillée marquent son opposition aux bourgeois et son refus de leurs conventions."
+        ],
+        [
+          "Quelle injustice Rimbaud dénonce-t-il dans Les Effarés ?",
+          "Enfants, boulangerie",
+          "Des enfants affamés et transis de froid contemplent le pain sans pouvoir en manger."
+        ],
+        [
+          "Quelle tonalité domine dans Les Effarés ?",
+          "Misère !",
+          "La description des enfants affamés et l’interjection « Misère ! » suscitent la compassion du lecteur. Comme Victor Hugo, Rimbaud met sa poésie au service des plus pauvres."
+        ],
+        [
+          "Quel contraste rend l’injustice sensible dans Les Effarés ?",
+          "Chaleur, froid",
+          "Le contraste entre la nourriture que les enfants contemplent et leur situation misérable rend l’injustice sociale particulièrement sensible."
+        ],
+        [
+          "De quel héritage littéraire relève l’engagement social de Rimbaud ?",
+          "Romantisme",
+          "Comme Victor Hugo, Rimbaud prend parti pour les pauvres et dénonce les inégalités sociales."
+        ]
+      ],
+      "questions": [
+        {
+          "id": "rimbaud-engagement-1",
+          "prompt": "Quelles sont les deux grandes dimensions de l’engagement social de Rimbaud étudiées dans le cours ?",
+          "answer": "La critique de la bourgeoisie et la dénonciation des inégalités sociales.",
+          "distractors": [
+            "La défense des soldats et la critique de la monarchie.",
+            "La dénonciation de la religion et de la guerre.",
+            "La défense des artistes et le rejet de la tradition."
+          ],
+          "explanation": "Rimbaud critique la bourgeoisie dans À la musique et dénonce la misère des enfants dans Les Effarés."
+        },
+        {
+          "id": "rimbaud-engagement-2",
+          "prompt": "Quelle représentation de la bourgeoisie domine dans les six premiers quatrains d’À la musique ?",
+          "answer": "Une caricature satirique.",
+          "distractors": [
+            "Un portrait réaliste et bienveillant.",
+            "Un portrait élogieux et admiratif.",
+            "Une représentation essentiellement pathétique."
+          ],
+          "explanation": "Rimbaud déforme et accentue les défauts des bourgeois de Charleville pour les tourner en ridicule."
+        },
+        {
+          "id": "rimbaud-engagement-3",
+          "prompt": "« Leurs bêtises jalouses », « mesquines » : quels défauts Rimbaud dénonce-t-il ?",
+          "answer": "L’étroitesse d’esprit et la jalousie.",
+          "distractors": [
+            "La lâcheté et le manque de courage.",
+            "L’ignorance et le manque d’éducation.",
+            "La naïveté et le manque d’expérience."
+          ],
+          "explanation": "Le vocabulaire péjoratif souligne la bêtise, la jalousie et l’étroitesse d’esprit de l’univers bourgeois."
+        },
+        {
+          "id": "rimbaud-engagement-4",
+          "prompt": "« Les gros bureaux bouffis traînent leurs grosses dames ». Quels procédés accentuent ici la lourdeur des bourgeois ?",
+          "answer": "La répétition de « gros » et les allitérations en b et d.",
+          "distractors": [
+            "Les hyperboles et les comparaisons épiques.",
+            "Les antithèses et les répétitions de verbes.",
+            "Les euphémismes et les allitérations en s."
+          ],
+          "explanation": "Les répétitions, les adjectifs dévalorisants et les sonorités accentuent la lourdeur physique et morale des bourgeois."
+        },
+        {
+          "id": "rimbaud-engagement-5",
+          "prompt": "Que souligne le champ lexical de la richesse dans À la musique ?",
+          "answer": "L’obsession des bourgeois pour l’argent et les signes de réussite.",
+          "distractors": [
+            "La générosité des bourgeois envers les pauvres.",
+            "Le désir du poète d’accéder à leur mode de vie.",
+            "La prospérité économique de Charleville."
+          ],
+          "explanation": "Les objets et les signes extérieurs de richesse révèlent l’importance excessive accordée aux possessions matérielles."
+        },
+        {
+          "id": "rimbaud-engagement-6",
+          "prompt": "« Le notaire pend à ses breloques à chiffres ». Quel effet produit cette hypallage ?",
+          "answer": "Elle suggère que le notaire est lui-même dépendant de ses possessions.",
+          "distractors": [
+            "Elle montre que le notaire néglige ses objets précieux.",
+            "Elle souligne la simplicité du mode de vie du notaire.",
+            "Elle met en valeur l’élégance et le raffinement du personnage."
+          ],
+          "explanation": "Rimbaud inverse le rapport entre le propriétaire et ses objets : ce ne sont plus les breloques qui pendent au notaire, mais le notaire qui semble dépendre d’elles."
+        },
+        {
+          "id": "rimbaud-engagement-7",
+          "prompt": "« — Moi, je suis débraillé comme un étudiant ». Quelle idée cette citation permet-elle d’illustrer en dissertation ?",
+          "answer": "L’affirmation de sa liberté face aux conventions bourgeoises.",
+          "distractors": [
+            "Le désir de Rimbaud de s’intégrer à la bourgeoisie.",
+            "L’importance de la réussite scolaire pour Rimbaud.",
+            "La dénonciation des conditions de vie des étudiants."
+          ],
+          "explanation": "L’entrée en scène du poète et son apparence débraillée marquent son opposition aux bourgeois et son refus de leurs conventions."
+        },
+        {
+          "id": "rimbaud-engagement-8",
+          "prompt": "Comment Rimbaud rend-il les inégalités sociales sensibles dans Les Effarés ?",
+          "answer": "Il oppose le pain chaud aux enfants affamés et transis de froid.",
+          "distractors": [
+            "Il oppose la richesse du boulanger à celle des bourgeois.",
+            "Il décrit la révolte des enfants contre le boulanger.",
+            "Il oppose les rêves des enfants à leurs souvenirs heureux."
+          ],
+          "explanation": "Le contraste entre la nourriture que les enfants contemplent et leur situation misérable rend l’injustice sociale particulièrement sensible."
+        },
+        {
+          "id": "rimbaud-engagement-9",
+          "prompt": "Dans Les Effarés, quelle tonalité permet à Rimbaud de dénoncer la misère des enfants ?",
+          "answer": "La tonalité pathétique, qui suscite la compassion.",
+          "distractors": [
+            "La tonalité satirique, qui suscite le rire.",
+            "La tonalité épique, qui suscite l’admiration.",
+            "La tonalité fantastique, qui suscite l’inquiétude."
+          ],
+          "explanation": "La description des enfants affamés et l’interjection « Misère ! » suscitent la compassion du lecteur. Comme Victor Hugo, Rimbaud met sa poésie au service des plus pauvres."
+        }
+      ]
     },
     {
       "id": "emancipation-physique",
