@@ -1809,8 +1809,234 @@
       "expectedCount": 14,
       "testSize": 10,
       "readingUrl": "./lecture-guidee-rimbaud-heritage.html",
-      "memorySheet": [],
-      "questions": []
+      "memorySheet": [
+        [
+          "Quel personnage de Molière Rimbaud reprend-il ?",
+          "Faux dévot",
+          "Tartuffe, dans Le Châtiment de Tartufe."
+        ],
+        [
+          "À quelle œuvre renvoie Ophélie ?",
+          "Théâtre anglais",
+          "Hamlet de Shakespeare."
+        ],
+        [
+          "Quel héritage historique apparaît dans Le Forgeron ?",
+          "1789",
+          "La Révolution française."
+        ],
+        [
+          "Quel rapprochement littéraire peut-on faire avec Le Bal des pendus ?",
+          "XVe siècle",
+          "La Ballade des pendus de François Villon."
+        ],
+        [
+          "Quelle conception du rôle du poète Rimbaud partage-t-il avec les romantiques ?",
+          "Société",
+          "Le poète peut dénoncer les injustices sociales."
+        ],
+        [
+          "Quel poème de Hugo peut-on rapprocher des Effarés ?",
+          "Misère",
+          "Melancholia, qui dénonce notamment la misère des enfants."
+        ],
+        [
+          "Quel rôle de la nature Rimbaud partage-t-il avec les romantiques ?",
+          "Refuge",
+          "Elle constitue un refuge et une source d’inspiration."
+        ],
+        [
+          "Que désigne un paysage état d’âme ?",
+          "Projection",
+          "Un paysage qui reflète les sentiments du personnage ou du poète."
+        ],
+        [
+          "Comment Sensation renouvelle-t-il le rapport romantique à la nature ?",
+          "Contact",
+          "Le contact avec la nature fait naître des sensations chez le poète."
+        ],
+        [
+          "Comment Roman prend-il ses distances avec la grandiloquence romantique ?",
+          "Dix-sept ans",
+          "Il évoque les amours adolescentes avec humour et oralité."
+        ],
+        [
+          "Quel héritage formel Rimbaud reçoit-il du Parnasse ?",
+          "Vers",
+          "Le goût du travail minutieux de la forme poétique."
+        ],
+        [
+          "Quelle forme de lyrisme Rimbaud hérite-t-il du Parnasse ?",
+          "Moi en retrait",
+          "Le lyrisme impersonnel, qui se distingue de l’épanchement du moi."
+        ],
+        [
+          "Quel idéal parnassien Rimbaud remet-il en cause ?",
+          "Art pour l’Art",
+          "La recherche d’une beauté idéale comme finalité de l’art."
+        ],
+        [
+          "Comment Vénus Anadyomène détourne-t-il la tradition ?",
+          "Blason",
+          "Il parodie le blason en présentant une figure de Vénus repoussante."
+        ]
+      ],
+      "questions": [
+        {
+          "id": "rimbaud-heritage-1",
+          "prompt": "Quel personnage de Molière Rimbaud reprend-il ?",
+          "answer": "Tartuffe, dans Le Châtiment de Tartufe.",
+          "distractors": [
+            "Dom Juan",
+            "Harpagon",
+            "Alceste"
+          ],
+          "explanation": "Tartuffe, dans Le Châtiment de Tartufe."
+        },
+        {
+          "id": "rimbaud-heritage-2",
+          "prompt": "À quelle œuvre renvoie Ophélie ?",
+          "answer": "Hamlet de Shakespeare.",
+          "distractors": [
+            "Roméo et Juliette de Shakespeare",
+            "Le Cid de Corneille",
+            "Phèdre de Racine"
+          ],
+          "explanation": "Hamlet de Shakespeare."
+        },
+        {
+          "id": "rimbaud-heritage-3",
+          "prompt": "Quel héritage historique apparaît dans Le Forgeron ?",
+          "answer": "La Révolution française.",
+          "distractors": [
+            "Les guerres napoléoniennes.",
+            "La révolution industrielle.",
+            "La guerre de 1870."
+          ],
+          "explanation": "La Révolution française."
+        },
+        {
+          "id": "rimbaud-heritage-4",
+          "prompt": "Quel rapprochement littéraire peut-on faire avec Le Bal des pendus ?",
+          "answer": "La Ballade des pendus de François Villon.",
+          "distractors": [
+            "Les Effarés de Rimbaud.",
+            "Melancholia de Victor Hugo.",
+            "Le Lac de Lamartine."
+          ],
+          "explanation": "La Ballade des pendus de François Villon."
+        },
+        {
+          "id": "rimbaud-heritage-5",
+          "prompt": "Quelle conception du rôle du poète Rimbaud partage-t-il avec les romantiques ?",
+          "answer": "Le poète peut dénoncer les injustices sociales.",
+          "distractors": [
+            "Le poète doit se limiter à ses sentiments.",
+            "Le poète doit éviter les sujets politiques.",
+            "Le poète doit rechercher uniquement la beauté."
+          ],
+          "explanation": "Le poète peut dénoncer les injustices sociales."
+        },
+        {
+          "id": "rimbaud-heritage-6",
+          "prompt": "Quel poème de Hugo peut-on rapprocher des Effarés ?",
+          "answer": "Melancholia, qui dénonce notamment la misère des enfants.",
+          "distractors": [
+            "Le Lac, qui évoque le souvenir amoureux.",
+            "Demain, dès l’aube, qui évoque le deuil.",
+            "Oceano Nox, qui évoque les marins disparus."
+          ],
+          "explanation": "Melancholia, qui dénonce notamment la misère des enfants."
+        },
+        {
+          "id": "rimbaud-heritage-7",
+          "prompt": "Quel rôle de la nature Rimbaud partage-t-il avec les romantiques ?",
+          "answer": "Elle constitue un refuge et une source d’inspiration.",
+          "distractors": [
+            "Elle représente uniquement un décor réaliste.",
+            "Elle sert exclusivement à évoquer le passé.",
+            "Elle symbolise toujours une menace."
+          ],
+          "explanation": "Elle constitue un refuge et une source d’inspiration."
+        },
+        {
+          "id": "rimbaud-heritage-8",
+          "prompt": "Que désigne un paysage état d’âme ?",
+          "answer": "Un paysage qui reflète les sentiments du personnage ou du poète.",
+          "distractors": [
+            "Un paysage décrit sans aucune émotion.",
+            "Un paysage imaginaire sans lien avec le moi.",
+            "Un paysage qui illustre un événement historique."
+          ],
+          "explanation": "Un paysage qui reflète les sentiments du personnage ou du poète."
+        },
+        {
+          "id": "rimbaud-heritage-9",
+          "prompt": "Comment Sensation renouvelle-t-il le rapport romantique à la nature ?",
+          "answer": "Le contact avec la nature fait naître des sensations chez le poète.",
+          "distractors": [
+            "Le poète projette uniquement sa tristesse sur le paysage.",
+            "Le paysage sert à raconter un souvenir douloureux.",
+            "Le poète observe la nature sans éprouver de sensations."
+          ],
+          "explanation": "Le contact avec la nature fait naître des sensations chez le poète."
+        },
+        {
+          "id": "rimbaud-heritage-10",
+          "prompt": "Comment Roman prend-il ses distances avec la grandiloquence romantique ?",
+          "answer": "Il évoque les amours adolescentes avec humour et oralité.",
+          "distractors": [
+            "Il présente l’amour comme une passion tragique.",
+            "Il supprime toute expression des sentiments.",
+            "Il idéalise l’amour dans un langage solennel."
+          ],
+          "explanation": "Il évoque les amours adolescentes avec humour et oralité."
+        },
+        {
+          "id": "rimbaud-heritage-11",
+          "prompt": "Quel héritage formel Rimbaud reçoit-il du Parnasse ?",
+          "answer": "Le goût du travail minutieux de la forme poétique.",
+          "distractors": [
+            "Le rejet de toute contrainte métrique.",
+            "La préférence exclusive pour la prose.",
+            "Le refus de travailler les sonorités."
+          ],
+          "explanation": "Le goût du travail minutieux de la forme poétique."
+        },
+        {
+          "id": "rimbaud-heritage-12",
+          "prompt": "Quelle forme de lyrisme Rimbaud hérite-t-il du Parnasse ?",
+          "answer": "Le lyrisme impersonnel, qui se distingue de l’épanchement du moi.",
+          "distractors": [
+            "Le lyrisme autobiographique centré sur les souvenirs.",
+            "Le lyrisme amoureux fondé sur la confidence.",
+            "Le lyrisme élégiaque centré sur la plainte."
+          ],
+          "explanation": "Le lyrisme impersonnel, qui se distingue de l’épanchement du moi."
+        },
+        {
+          "id": "rimbaud-heritage-13",
+          "prompt": "Quel idéal parnassien Rimbaud remet-il en cause ?",
+          "answer": "La recherche d’une beauté idéale comme finalité de l’art.",
+          "distractors": [
+            "Le travail des sonorités et du rythme.",
+            "La maîtrise des formes poétiques fixes.",
+            "La mise à distance de la confidence personnelle."
+          ],
+          "explanation": "La recherche d’une beauté idéale comme finalité de l’art."
+        },
+        {
+          "id": "rimbaud-heritage-14",
+          "prompt": "Comment Vénus Anadyomène détourne-t-il la tradition ?",
+          "answer": "Il parodie le blason en présentant une figure de Vénus repoussante.",
+          "distractors": [
+            "Il célèbre la beauté idéale de la déesse.",
+            "Il transforme le blason en récit héroïque.",
+            "Il reprend fidèlement les codes de l’éloge amoureux."
+          ],
+          "explanation": "Il parodie le blason en présentant une figure de Vénus repoussante."
+        }
+      ]
     },
     {
       "id": "lettres-du-voyant",
@@ -1818,8 +2044,330 @@
       "expectedCount": 20,
       "testSize": 15,
       "readingUrl": "./lecture-guidee-rimbaud-lettres-du-voyant.html",
-      "memorySheet": [],
-      "questions": []
+      "memorySheet": [
+        [
+          "À qui Rimbaud adresse-t-il la première lettre du voyant ?",
+          "Professeur",
+          "Georges Izambard."
+        ],
+        [
+          "À qui adresse-t-il la seconde lettre du voyant ?",
+          "Poète et éditeur",
+          "Paul Demeny."
+        ],
+        [
+          "Comment situer les lettres par rapport aux Cahiers de Douai ?",
+          "1870 / 1871",
+          "Elles sont postérieures aux poèmes du recueil."
+        ],
+        [
+          "Que traduit le ton provocateur envers Izambard ?",
+          "Conformisme",
+          "Le refus de se soumettre aux conventions sociales et littéraires."
+        ],
+        [
+          "Quelle émancipation sociale Rimbaud envisage-t-il également ?",
+          "Femmes",
+          "L’émancipation des femmes."
+        ],
+        [
+          "Quel objectif Rimbaud assigne-t-il au voyant ?",
+          "Inconnu",
+          "Accéder à ce que les perceptions habituelles ne révèlent pas."
+        ],
+        [
+          "Par quel moyen le poète cherche-t-il à devenir voyant ?",
+          "Sens",
+          "Par le dérèglement de tous les sens."
+        ],
+        [
+          "Que signifie le dérèglement des sens dans ce projet ?",
+          "Perception",
+          "Transformer ses habitudes de perception pour explorer l’inconnu."
+        ],
+        [
+          "Pourquoi Rimbaud présente-t-il la voyance comme un travail ?",
+          "Transformation",
+          "Elle exige une démarche active de transformation du regard."
+        ],
+        [
+          "Quelle conception de la poésie Rimbaud critique-t-il chez Izambard ?",
+          "Subjectivité",
+          "Une poésie subjective limitée à l’expression du moi."
+        ],
+        [
+          "Quel est le sens de « Je est un autre » ?",
+          "Identité",
+          "La pensée poétique ne se réduit pas au moi conscient du poète."
+        ],
+        [
+          "Quel domaine fournit les métaphores de la naissance de la pensée ?",
+          "Clairon, archet",
+          "La musique."
+        ],
+        [
+          "Que montrent les métaphores musicales ?",
+          "Éclosion",
+          "Le poète assiste à la naissance d’une pensée dont il ne maîtrise pas entièrement l’origine."
+        ],
+        [
+          "À quel personnage mythologique renvoie le « voleur de feu » ?",
+          "Mythe grec",
+          "Prométhée."
+        ],
+        [
+          "Pourquoi comparer le poète à un voleur de feu ?",
+          "Humanité",
+          "Il explore l’inconnu et transmet ses découvertes à l’humanité."
+        ],
+        [
+          "Quelle dimension collective possède la mission du voyant ?",
+          "Âme universelle",
+          "Il cherche à transmettre une expérience qui dépasse sa personne."
+        ],
+        [
+          "Quelles sensations la langue nouvelle doit-elle réunir ?",
+          "Trois domaines",
+          "Les parfums, les sons et les couleurs."
+        ],
+        [
+          "Pourquoi le voyant doit-il inventer une langue ?",
+          "Restituer",
+          "Pour transmettre des expériences que le langage habituel ne suffit pas à exprimer."
+        ],
+        [
+          "Que demande Rimbaud aux poètes de renouveler ?",
+          "Deux aspects",
+          "Les idées et les formes."
+        ],
+        [
+          "Comment les lettres éclairent-elles les Cahiers de Douai ?",
+          "Rétrospectivement",
+          "Elles explicitent une recherche déjà amorcée dans le recueil, sans y être entièrement réalisée."
+        ]
+      ],
+      "questions": [
+        {
+          "id": "rimbaud-lettres-du-voyant-1",
+          "prompt": "À qui Rimbaud adresse-t-il la première lettre du voyant ?",
+          "answer": "Georges Izambard.",
+          "distractors": [
+            "Paul Demeny.",
+            "Paul Verlaine.",
+            "Victor Hugo."
+          ],
+          "explanation": "Georges Izambard."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-2",
+          "prompt": "À qui adresse-t-il la seconde lettre du voyant ?",
+          "answer": "Paul Demeny.",
+          "distractors": [
+            "Georges Izambard.",
+            "Paul Verlaine.",
+            "Théodore de Banville."
+          ],
+          "explanation": "Paul Demeny."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-3",
+          "prompt": "Comment situer les lettres par rapport aux Cahiers de Douai ?",
+          "answer": "Elles sont postérieures aux poèmes du recueil.",
+          "distractors": [
+            "Elles précèdent la rédaction du recueil.",
+            "Elles constituent la préface du recueil.",
+            "Elles sont écrites après les Illuminations."
+          ],
+          "explanation": "Elles sont postérieures aux poèmes du recueil."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-4",
+          "prompt": "Que traduit le ton provocateur envers Izambard ?",
+          "answer": "Le refus de se soumettre aux conventions sociales et littéraires.",
+          "distractors": [
+            "Le désir de reproduire les modèles scolaires.",
+            "La volonté de renoncer à la poésie.",
+            "L’adhésion aux valeurs de son professeur."
+          ],
+          "explanation": "Le refus de se soumettre aux conventions sociales et littéraires."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-5",
+          "prompt": "Quelle émancipation sociale Rimbaud envisage-t-il également ?",
+          "answer": "L’émancipation des femmes.",
+          "distractors": [
+            "Le retour aux privilèges aristocratiques.",
+            "Le renforcement de l’autorité scolaire.",
+            "La défense du nationalisme."
+          ],
+          "explanation": "L’émancipation des femmes."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-6",
+          "prompt": "Quel objectif Rimbaud assigne-t-il au voyant ?",
+          "answer": "Accéder à ce que les perceptions habituelles ne révèlent pas.",
+          "distractors": [
+            "Décrire fidèlement les apparences familières.",
+            "Retrouver les règles de la poésie classique.",
+            "Exprimer exclusivement ses souvenirs personnels."
+          ],
+          "explanation": "Accéder à ce que les perceptions habituelles ne révèlent pas."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-7",
+          "prompt": "Par quel moyen le poète cherche-t-il à devenir voyant ?",
+          "answer": "Par le dérèglement de tous les sens.",
+          "distractors": [
+            "Par la seule imitation des grands auteurs.",
+            "Par le respect des règles académiques.",
+            "Par la suppression de toute sensation."
+          ],
+          "explanation": "Par le dérèglement de tous les sens."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-8",
+          "prompt": "Que signifie le dérèglement des sens dans ce projet ?",
+          "answer": "Transformer ses habitudes de perception pour explorer l’inconnu.",
+          "distractors": [
+            "Décrire méthodiquement les objets visibles.",
+            "Renoncer à toute expérience sensible.",
+            "Classer les sensations selon leur intensité."
+          ],
+          "explanation": "Transformer ses habitudes de perception pour explorer l’inconnu."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-9",
+          "prompt": "Pourquoi Rimbaud présente-t-il la voyance comme un travail ?",
+          "answer": "Elle exige une démarche active de transformation du regard.",
+          "distractors": [
+            "Elle dépend uniquement d’un don reçu à la naissance.",
+            "Elle consiste à attendre passivement l’inspiration.",
+            "Elle repose sur la répétition de modèles anciens."
+          ],
+          "explanation": "Elle exige une démarche active de transformation du regard."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-10",
+          "prompt": "Quelle conception de la poésie Rimbaud critique-t-il chez Izambard ?",
+          "answer": "Une poésie subjective limitée à l’expression du moi.",
+          "distractors": [
+            "Une poésie qui renouvelle les formes.",
+            "Une poésie fondée sur les sensations.",
+            "Une poésie qui explore l’inconnu."
+          ],
+          "explanation": "Une poésie subjective limitée à l’expression du moi."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-11",
+          "prompt": "Quel est le sens de « Je est un autre » ?",
+          "answer": "La pensée poétique ne se réduit pas au moi conscient du poète.",
+          "distractors": [
+            "Le poète doit raconter la vie d’un autre personnage.",
+            "Le poète doit écrire uniquement à la troisième personne.",
+            "Le poète doit dissimuler son identité civile."
+          ],
+          "explanation": "La pensée poétique ne se réduit pas au moi conscient du poète."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-12",
+          "prompt": "Quel domaine fournit les métaphores de la naissance de la pensée ?",
+          "answer": "La musique.",
+          "distractors": [
+            "La peinture.",
+            "L’architecture.",
+            "La sculpture."
+          ],
+          "explanation": "La musique."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-13",
+          "prompt": "Que montrent les métaphores musicales ?",
+          "answer": "Le poète assiste à la naissance d’une pensée dont il ne maîtrise pas entièrement l’origine.",
+          "distractors": [
+            "Le poète contrôle entièrement chaque pensée avant de l’exprimer.",
+            "Le poète doit remplacer les mots par des notes de musique.",
+            "Le poète doit reproduire les règles de la composition musicale."
+          ],
+          "explanation": "Le poète assiste à la naissance d’une pensée dont il ne maîtrise pas entièrement l’origine."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-14",
+          "prompt": "À quel personnage mythologique renvoie le « voleur de feu » ?",
+          "answer": "Prométhée.",
+          "distractors": [
+            "Orphée.",
+            "Icare.",
+            "Narcisse."
+          ],
+          "explanation": "Prométhée."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-15",
+          "prompt": "Pourquoi comparer le poète à un voleur de feu ?",
+          "answer": "Il explore l’inconnu et transmet ses découvertes à l’humanité.",
+          "distractors": [
+            "Il conserve ses découvertes pour lui seul.",
+            "Il protège les traditions contre toute innovation.",
+            "Il recherche avant tout la gloire personnelle."
+          ],
+          "explanation": "Il explore l’inconnu et transmet ses découvertes à l’humanité."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-16",
+          "prompt": "Quelle dimension collective possède la mission du voyant ?",
+          "answer": "Il cherche à transmettre une expérience qui dépasse sa personne.",
+          "distractors": [
+            "Il cherche à imposer ses goûts personnels aux lecteurs.",
+            "Il réserve la poésie aux spécialistes de la littérature.",
+            "Il se limite à raconter ses propres aventures."
+          ],
+          "explanation": "Il cherche à transmettre une expérience qui dépasse sa personne."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-17",
+          "prompt": "Quelles sensations la langue nouvelle doit-elle réunir ?",
+          "answer": "Les parfums, les sons et les couleurs.",
+          "distractors": [
+            "Les souvenirs, les dates et les lieux.",
+            "Les gestes, les règles et les raisonnements.",
+            "Les arguments, les exemples et les conclusions."
+          ],
+          "explanation": "Les parfums, les sons et les couleurs."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-18",
+          "prompt": "Pourquoi le voyant doit-il inventer une langue ?",
+          "answer": "Pour transmettre des expériences que le langage habituel ne suffit pas à exprimer.",
+          "distractors": [
+            "Pour rendre volontairement tous ses textes incompréhensibles.",
+            "Pour remplacer la poésie par un discours scientifique.",
+            "Pour retrouver une langue conforme aux règles anciennes."
+          ],
+          "explanation": "Pour transmettre des expériences que le langage habituel ne suffit pas à exprimer."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-19",
+          "prompt": "Que demande Rimbaud aux poètes de renouveler ?",
+          "answer": "Les idées et les formes.",
+          "distractors": [
+            "Les titres et les signatures.",
+            "Les thèmes uniquement.",
+            "Les rimes uniquement."
+          ],
+          "explanation": "Les idées et les formes."
+        },
+        {
+          "id": "rimbaud-lettres-du-voyant-20",
+          "prompt": "Comment les lettres éclairent-elles les Cahiers de Douai ?",
+          "answer": "Elles explicitent une recherche déjà amorcée dans le recueil, sans y être entièrement réalisée.",
+          "distractors": [
+            "Elles prouvent que le recueil applique intégralement un programme déjà formulé.",
+            "Elles montrent que le recueil ne contient aucune recherche de nouveauté.",
+            "Elles constituent le dernier ensemble de poèmes du recueil."
+          ],
+          "explanation": "Elles explicitent une recherche déjà amorcée dans le recueil, sans y être entièrement réalisée."
+        }
+      ]
     }
   ],
   "final": {
