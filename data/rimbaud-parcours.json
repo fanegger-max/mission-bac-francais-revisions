@@ -2372,6 +2372,172 @@
   ],
   "final": {
     "testSize": 15,
-    "questions": []
+    "questions": [
+      {
+        "id": "rimbaud-final-1",
+        "prompt": "Quel rapprochement entre Sensation et Ma Bohème éclaire le parcours ?",
+        "answer": "La liberté de mouvement nourrit une expérience sensible et créatrice.",
+        "distractors": [
+          "La fuite conduit au rejet de toute forme poétique.",
+          "La nature sert surtout à dénoncer le pouvoir impérial.",
+          "La marche exprime principalement le regret du passé."
+        ],
+        "explanation": "Dans Sensation, la marche ouvre aux sensations ; dans Ma Bohème, l’errance nourrit l’écriture, notamment avec les rimes et la muse."
+      },
+      {
+        "id": "rimbaud-final-2",
+        "prompt": "Que rapprochent Le Mal et Le Dormeur du val ?",
+        "answer": "Une dénonciation de la guerre par le contraste entre nature et violence.",
+        "distractors": [
+          "Une célébration du courage militaire par le paysage.",
+          "Une critique de la guerre fondée sur la caricature impériale.",
+          "Une évocation nostalgique de la vie des soldats."
+        ],
+        "explanation": "Le Mal oppose la nature aux massacres ; Le Dormeur du val oppose le cadre paisible à la mort révélée dans le dernier vers."
+      },
+      {
+        "id": "rimbaud-final-3",
+        "prompt": "Comment Le Châtiment de Tartufe et Vénus Anadyomène illustrent-ils l’émancipation créatrice ?",
+        "answer": "Ils détournent des figures héritées pour remettre en cause des valeurs établies.",
+        "distractors": [
+          "Ils abandonnent le sonnet pour renouveler la poésie.",
+          "Ils réhabilitent les idéaux religieux et mythologiques.",
+          "Ils privilégient la confidence amoureuse et personnelle."
+        ],
+        "explanation": "Le premier reprend le faux dévot de Molière ; le second détourne la figure mythologique de Vénus. Tous deux utilisent le sonnet."
+      },
+      {
+        "id": "rimbaud-final-4",
+        "prompt": "Quel lien unit Les Effarés et Le Forgeron ?",
+        "answer": "La poésie donne une place centrale aux classes populaires.",
+        "distractors": [
+          "La poésie présente le peuple comme responsable de la guerre.",
+          "La poésie célèbre principalement les institutions monarchiques.",
+          "La poésie décrit la pauvreté sans dimension sociale."
+        ],
+        "explanation": "Les enfants pauvres des Effarés et le travailleur du Forgeron illustrent l’attention portée aux dominés."
+      },
+      {
+        "id": "rimbaud-final-5",
+        "prompt": "Quel contraste entre Roman et Ophélie montre la diversité du lyrisme ?",
+        "answer": "L’humour amoureux adolescent côtoie une évocation tragique impersonnelle.",
+        "distractors": [
+          "Les deux poèmes racontent directement la même expérience autobiographique.",
+          "Roman relève du lyrisme tragique et Ophélie de la satire politique.",
+          "Les deux poèmes rejettent toute expression de sentiments."
+        ],
+        "explanation": "Roman joue avec les codes amoureux ; Ophélie mobilise un personnage littéraire et un lyrisme impersonnel."
+      },
+      {
+        "id": "rimbaud-final-6",
+        "prompt": "Quelle interprétation du sonnet chez Rimbaud est la plus pertinente ?",
+        "answer": "Une forme héritée peut devenir un instrument de rupture.",
+        "distractors": [
+          "Une forme fixe interdit toute innovation poétique.",
+          "Le sonnet sert exclusivement à célébrer la beauté.",
+          "La modernité impose de supprimer toute structure régulière."
+        ],
+        "explanation": "Vénus Anadyomène et Le Dormeur du val montrent comment une structure traditionnelle peut produire des effets inattendus."
+      },
+      {
+        "id": "rimbaud-final-7",
+        "prompt": "Comment rapprocher À la musique et L’Éclatante Victoire de Sarrebrück ?",
+        "answer": "La caricature et l’ironie contestent des figures de pouvoir ou de prestige.",
+        "distractors": [
+          "La description réaliste vise à célébrer les élites.",
+          "Le lyrisme amoureux remplace toute critique sociale.",
+          "La nature devient le principal objet de contemplation."
+        ],
+        "explanation": "À la musique caricature les bourgeois ; L’Éclatante Victoire de Sarrebrück ridiculise la propagande impériale."
+      },
+      {
+        "id": "rimbaud-final-8",
+        "prompt": "Quel lien entre Le Mal et Le Châtiment de Tartufe peut nourrir une dissertation ?",
+        "answer": "La critique religieuse vise notamment l’indifférence et l’hypocrisie.",
+        "distractors": [
+          "La religion est présentée comme un refuge sans ambiguïté.",
+          "Les deux poèmes défendent la monarchie de droit divin.",
+          "Les deux poèmes dénoncent uniquement les conventions métriques."
+        ],
+        "explanation": "Le Mal oppose les souffrances humaines à l’indifférence divine ; Le Châtiment de Tartufe dénonce la fausse dévotion."
+      },
+      {
+        "id": "rimbaud-final-9",
+        "prompt": "Comment Ma Bohème renouvelle-t-il la figure traditionnelle du poète ?",
+        "answer": "Il associe la vocation poétique à l’errance et à la pauvreté matérielle.",
+        "distractors": [
+          "Il représente le poète comme un savant retiré du monde.",
+          "Il fait de la richesse la condition de la création.",
+          "Il exclut les références à la tradition poétique."
+        ],
+        "explanation": "La muse et le sonnet coexistent avec les poches crevées et les souliers blessés : la création naît de l’errance."
+      },
+      {
+        "id": "rimbaud-final-10",
+        "prompt": "Quel lien peut-on établir entre Sensation et les Lettres du voyant ?",
+        "answer": "L’attention aux sensations annonce une recherche approfondie en 1871.",
+        "distractors": [
+          "Sensation applique intégralement une théorie déjà publiée.",
+          "Les lettres condamnent toute expérience de la nature.",
+          "Les deux textes réduisent la poésie à la description objective."
+        ],
+        "explanation": "Le contact sensible avec le monde en 1870 peut éclairer la recherche de perceptions nouvelles formulée en 1871."
+      },
+      {
+        "id": "rimbaud-final-11",
+        "prompt": "Pourquoi l’oralité de Roman participe-t-elle à la modernité poétique ?",
+        "answer": "Elle rapproche le langage poétique de la parole familière.",
+        "distractors": [
+          "Elle supprime nécessairement toute régularité métrique.",
+          "Elle transforme le poème en argumentation politique.",
+          "Elle rétablit le ton solennel de la poésie amoureuse."
+        ],
+        "explanation": "Le ton familier et la formule « On n’est pas sérieux quand on a dix-sept ans » mettent à distance la grandiloquence."
+      },
+      {
+        "id": "rimbaud-final-12",
+        "prompt": "Quel rapprochement entre Vénus Anadyomène et le projet du voyant est pertinent ?",
+        "answer": "Le refus des conventions esthétiques ouvre une recherche de formes et de regards nouveaux.",
+        "distractors": [
+          "La laideur constitue à elle seule tout le programme du voyant.",
+          "Le poème abandonne déjà toutes les formes fixes.",
+          "Les lettres imposent de reprendre les sujets mythologiques."
+        ],
+        "explanation": "La parodie du blason manifeste une liberté esthétique que les lettres permettent de situer dans une recherche plus vaste."
+      },
+      {
+        "id": "rimbaud-final-13",
+        "prompt": "Comment articuler engagement et création dans les Cahiers de Douai ?",
+        "answer": "Les procédés poétiques renforcent la contestation sociale et politique.",
+        "distractors": [
+          "L’engagement oblige Rimbaud à renoncer au travail du vers.",
+          "La création poétique reste indépendante de toute critique.",
+          "Les poèmes engagés se limitent à exposer des faits historiques."
+        ],
+        "explanation": "Les contrastes du Dormeur du val et l’ironie de Sarrebrück montrent que la forme participe à la dénonciation."
+      },
+      {
+        "id": "rimbaud-final-14",
+        "prompt": "Quel plan répond le mieux à un sujet sur la liberté créatrice de Rimbaud ?",
+        "answer": "Les contraintes contestées, les héritages transformés, les nouvelles possibilités poétiques.",
+        "distractors": [
+          "La biographie du poète, la liste des titres, la réception du recueil.",
+          "Les poèmes longs, les poèmes courts, les lettres privées.",
+          "La guerre de 1870, les paysages français, les personnages mythologiques."
+        ],
+        "explanation": "Ce plan articule émancipation et création plutôt que de juxtaposer des connaissances."
+      },
+      {
+        "id": "rimbaud-final-15",
+        "prompt": "Quelle synthèse rend le mieux compte des Émancipations créatrices ?",
+        "answer": "La conquête de libertés multiples s’accompagne d’un renouvellement progressif de l’écriture.",
+        "distractors": [
+          "La rupture poétique suppose le rejet intégral de tout héritage.",
+          "La liberté du poète se limite à ses déplacements géographiques.",
+          "Le recueil réalise entièrement la théorie du voyant formulée en 1871."
+        ],
+        "explanation": "Les Cahiers conjuguent révoltes, expériences sensibles et transformations formelles ; les lettres prolongent cette recherche."
+      }
+    ]
   }
 }
