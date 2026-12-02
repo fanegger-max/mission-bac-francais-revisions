@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "les-cahiers-de-douai",
+  "status": "draft",
+  "themes": [
+    {
+      "id": "introduction",
+      "title": "Comprendre l’œuvre et le parcours",
+      "expectedCount": 16,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-rimbaud-introduction.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "politique",
+      "title": "L’émancipation politique",
+      "expectedCount": 13,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-rimbaud-politique.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "religion",
+      "title": "Le rejet de la religion",
+      "expectedCount": 7,
+      "testSize": 7,
+      "readingUrl": "./lecture-guidee-rimbaud-religion.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "engagement",
+      "title": "Un poète engagé",
+      "expectedCount": 9,
+      "testSize": 9,
+      "readingUrl": "./lecture-guidee-rimbaud-engagement.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "emancipation-physique",
+      "title": "L’émancipation physique",
+      "expectedCount": 14,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-rimbaud-emancipation-physique.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "nature",
+      "title": "La nature",
+      "expectedCount": 15,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-rimbaud-nature.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "lyrisme",
+      "title": "Le lyrisme",
+      "expectedCount": 13,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-rimbaud-lyrisme.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "formes-poetiques",
+      "title": "Les formes poétiques",
+      "expectedCount": 20,
+      "testSize": 15,
+      "readingUrl": "./lecture-guidee-rimbaud-formes-poetiques.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "heritage",
+      "title": "Héritage et rupture",
+      "expectedCount": 14,
+      "testSize": 10,
+      "readingUrl": "./lecture-guidee-rimbaud-heritage.html",
+      "memorySheet": [],
+      "questions": []
+    },
+    {
+      "id": "lettres-du-voyant",
+      "title": "Les Lettres du voyant",
+      "expectedCount": 20,
+      "testSize": 15,
+      "readingUrl": "./lecture-guidee-rimbaud-lettres-du-voyant.html",
+      "memorySheet": [],
+      "questions": []
+    }
+  ],
+  "final": {
+    "testSize": 15,
+    "questions": []
+  }
+}
