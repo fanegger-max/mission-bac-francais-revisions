@@ -1259,8 +1259,218 @@
       "expectedCount": 13,
       "testSize": 10,
       "readingUrl": "./lecture-guidee-rimbaud-lyrisme.html",
-      "memorySheet": [],
-      "questions": []
+      "memorySheet": [
+        [
+          "Quelle dimension de l’amour Rimbaud met-il particulièrement en valeur ?",
+          "Corps, sens",
+          "La sensualité et le désir charnel."
+        ],
+        [
+          "Comment le désir charnel est-il exprimé dans Les Réparties de Nina ?",
+          "Métaphores naturelles",
+          "Par des métaphores naturelles : « On sent dans les choses ouvertes / Frémir des chairs »."
+        ],
+        [
+          "Comment Rimbaud évoque-t-il la rencontre amoureuse dans Première Soirée ?",
+          "Rire, déshabillée",
+          "Il souligne la sensualité et la légèreté de la rencontre : « joli rire de cristal », « fort déshabillée »."
+        ],
+        [
+          "En quoi les amours évoquées par Rimbaud se distinguent-elles des amours romantiques solennelles ?",
+          "Adolescence",
+          "Elles sont simples, sensuelles, légères et souvent passagères."
+        ],
+        [
+          "Quelle citation de Roman exprime l’insouciance de la jeunesse ?",
+          "Premier vers",
+          "« On n’est pas sérieux, quand on a dix-sept ans »"
+        ],
+        [
+          "Quelle expression de Roman souligne le caractère passager de l’amour adolescent ?",
+          "Durée",
+          "« jusqu’au mois d’août »"
+        ],
+        [
+          "Comment Rimbaud se moque-t-il de la grandiloquence amoureuse dans Ma Bohème ?",
+          "Interjection",
+          "Il introduit l’oralité dans « Oh ! là ! là ! que d’amours splendides j’ai rêvées »."
+        ],
+        [
+          "De quel mouvement littéraire Rimbaud hérite-t-il le goût pour un lyrisme impersonnel ?",
+          "Refus de l’épanchement personnel",
+          "Le Parnasse, qui se démarque du lyrisme personnel des romantiques."
+        ],
+        [
+          "Qu’est-ce que le lyrisme impersonnel ?",
+          "Moi, universalité",
+          "Une expression des sentiments qui ne sont pas centrés sur la personne du poète."
+        ],
+        [
+          "Quel procédé donne une dimension universelle à l’expérience adolescente dans Roman ?",
+          "Pronom indéfini",
+          "L’emploi du pronom indéfini « on » à la place du « je »."
+        ],
+        [
+          "Comment Rimbaud efface-t-il son identité dans Les Réparties de Nina ?",
+          "Deux pronoms",
+          "Il met en scène un « Lui » face à un « Elle »."
+        ],
+        [
+          "Comment Le Dormeur du val illustre-t-il le lyrisme impersonnel ?",
+          "Absence du je",
+          "Le « je » est absent, mais l’horreur de la mort est perceptible à travers l’insistance sur le sommeil : « il dort »."
+        ],
+        [
+          "En quoi le renouvellement du lyrisme participe-t-il aux émancipations créatrices ?",
+          "Tradition romantique",
+          "Rimbaud renouvelle l’expression des sentiments par la sensualité, l’oralité et le dépassement du moi personnel."
+        ]
+      ],
+      "questions": [
+        {
+          "id": "rimbaud-lyrisme-1",
+          "prompt": "Quelle dimension de l’amour Rimbaud met-il particulièrement en valeur ?",
+          "answer": "La sensualité et le désir charnel.",
+          "distractors": [
+            "La fidélité conjugale.",
+            "La souffrance liée au deuil.",
+            "L’amour idéal et inaccessible."
+          ],
+          "explanation": "La sensualité et le désir charnel."
+        },
+        {
+          "id": "rimbaud-lyrisme-2",
+          "prompt": "Comment le désir charnel est-il exprimé dans Les Réparties de Nina ?",
+          "answer": "Par des métaphores naturelles : « On sent dans les choses ouvertes / Frémir des chairs ».",
+          "distractors": [
+            "Par des références aux exploits guerriers.",
+            "Par une description abstraite des sentiments.",
+            "Par une évocation de la beauté idéale des déesses."
+          ],
+          "explanation": "Par des métaphores naturelles : « On sent dans les choses ouvertes / Frémir des chairs »."
+        },
+        {
+          "id": "rimbaud-lyrisme-3",
+          "prompt": "Comment Rimbaud évoque-t-il la rencontre amoureuse dans Première Soirée ?",
+          "answer": "Il souligne la sensualité et la légèreté de la rencontre : « joli rire de cristal », « fort déshabillée ».",
+          "distractors": [
+            "Il insiste sur la douleur de la séparation.",
+            "Il présente un amour inaccessible et idéalisé.",
+            "Il décrit une rencontre dépourvue de toute sensation."
+          ],
+          "explanation": "Il souligne la sensualité et la légèreté de la rencontre : « joli rire de cristal », « fort déshabillée »."
+        },
+        {
+          "id": "rimbaud-lyrisme-4",
+          "prompt": "En quoi les amours évoquées par Rimbaud se distinguent-elles des amours romantiques solennelles ?",
+          "answer": "Elles sont simples, sensuelles, légères et souvent passagères.",
+          "distractors": [
+            "Elles sont toujours tragiques et impossibles.",
+            "Elles excluent le plaisir des sens.",
+            "Elles sont présentées comme des engagements éternels."
+          ],
+          "explanation": "Elles sont simples, sensuelles, légères et souvent passagères."
+        },
+        {
+          "id": "rimbaud-lyrisme-5",
+          "prompt": "Quelle citation de Roman exprime l’insouciance de la jeunesse ?",
+          "answer": "« On n’est pas sérieux, quand on a dix-sept ans »",
+          "distractors": [
+            "« Nature ! ô toi qui fis ces hommes saintement ! »",
+            "« Je ne parlerai pas, je ne penserai rien »",
+            "« Muse ! et j’étais ton féal »"
+          ],
+          "explanation": "« On n’est pas sérieux, quand on a dix-sept ans »"
+        },
+        {
+          "id": "rimbaud-lyrisme-6",
+          "prompt": "Quelle expression de Roman souligne le caractère passager de l’amour adolescent ?",
+          "answer": "« jusqu’au mois d’août »",
+          "distractors": [
+            "« les bons soirs de juin »",
+            "« dix-sept ans »",
+            "« On divague »"
+          ],
+          "explanation": "« jusqu’au mois d’août »"
+        },
+        {
+          "id": "rimbaud-lyrisme-7",
+          "prompt": "Comment Rimbaud se moque-t-il de la grandiloquence amoureuse dans Ma Bohème ?",
+          "answer": "Il introduit l’oralité dans « Oh ! là ! là ! que d’amours splendides j’ai rêvées ».",
+          "distractors": [
+            "Il emploie exclusivement un registre soutenu.",
+            "Il supprime toute référence à l’amour.",
+            "Il présente l’amour comme une expérience tragique."
+          ],
+          "explanation": "Il introduit l’oralité dans « Oh ! là ! là ! que d’amours splendides j’ai rêvées »."
+        },
+        {
+          "id": "rimbaud-lyrisme-8",
+          "prompt": "De quel mouvement littéraire Rimbaud hérite-t-il le goût pour un lyrisme impersonnel ?",
+          "answer": "Le Parnasse, qui se démarque du lyrisme personnel des romantiques.",
+          "distractors": [
+            "Le romantisme, qui privilégie l’expression du moi.",
+            "Le classicisme, qui impose les règles du théâtre.",
+            "Le naturalisme, qui étudie les milieux sociaux."
+          ],
+          "explanation": "Le Parnasse, qui se démarque du lyrisme personnel des romantiques."
+        },
+        {
+          "id": "rimbaud-lyrisme-9",
+          "prompt": "Qu’est-ce que le lyrisme impersonnel ?",
+          "answer": "Une expression des sentiments qui ne sont pas centrés sur la personne du poète.",
+          "distractors": [
+            "Une poésie qui exclut toute émotion.",
+            "Une poésie qui exprime uniquement les souvenirs personnels du poète.",
+            "Une poésie qui se limite à décrire objectivement des paysages."
+          ],
+          "explanation": "Une expression des sentiments qui ne sont pas centrés sur la personne du poète."
+        },
+        {
+          "id": "rimbaud-lyrisme-10",
+          "prompt": "Quel procédé donne une dimension universelle à l’expérience adolescente dans Roman ?",
+          "answer": "L’emploi du pronom indéfini « on » à la place du « je ».",
+          "distractors": [
+            "L’emploi exclusif de la première personne.",
+            "L’emploi du pronom « vous » pour désigner Nina.",
+            "La multiplication des noms propres."
+          ],
+          "explanation": "L’emploi du pronom indéfini « on » à la place du « je »."
+        },
+        {
+          "id": "rimbaud-lyrisme-11",
+          "prompt": "Comment Rimbaud efface-t-il son identité dans Les Réparties de Nina ?",
+          "answer": "Il met en scène un « Lui » face à un « Elle ».",
+          "distractors": [
+            "Il raconte son enfance à la première personne.",
+            "Il nomme explicitement le poète dans chaque strophe.",
+            "Il supprime tout dialogue."
+          ],
+          "explanation": "Il met en scène un « Lui » face à un « Elle »."
+        },
+        {
+          "id": "rimbaud-lyrisme-12",
+          "prompt": "Comment Le Dormeur du val illustre-t-il le lyrisme impersonnel ?",
+          "answer": "Le « je » est absent, mais l’horreur de la mort est perceptible à travers l’insistance sur le sommeil : « il dort ».",
+          "distractors": [
+            "Le poète raconte directement sa propre souffrance.",
+            "Le poème ne suscite aucune émotion.",
+            "Le poète exprime son admiration pour les combats."
+          ],
+          "explanation": "Le « je » est absent, mais l’horreur de la mort est perceptible à travers l’insistance sur le sommeil : « il dort »."
+        },
+        {
+          "id": "rimbaud-lyrisme-13",
+          "prompt": "En quoi le renouvellement du lyrisme participe-t-il aux émancipations créatrices ?",
+          "answer": "Rimbaud renouvelle l’expression des sentiments par la sensualité, l’oralité et le dépassement du moi personnel.",
+          "distractors": [
+            "Il abandonne toute expression des sentiments.",
+            "Il reprend sans modification le lyrisme romantique.",
+            "Il remplace les sentiments par des descriptions scientifiques."
+          ],
+          "explanation": "Rimbaud renouvelle l’expression des sentiments par la sensualité, l’oralité et le dépassement du moi personnel."
+        }
+      ]
     },
     {
       "id": "formes-poetiques",
@@ -1268,8 +1478,330 @@
       "expectedCount": 20,
       "testSize": 15,
       "readingUrl": "./lecture-guidee-rimbaud-formes-poetiques.html",
-      "memorySheet": [],
-      "questions": []
+      "memorySheet": [
+        [
+          "Comment Rimbaud renouvelle-t-il la forme du sonnet ?",
+          "Tradition, liberté",
+          "Il conserve cette forme traditionnelle tout en modifiant certaines de ses règles."
+        ],
+        [
+          "Quelle disposition des rimes Rimbaud privilégie-t-il dans les quatrains du Mal et de Rêvé pour l’hiver ?",
+          "Quatrains",
+          "Des rimes croisées plutôt que des rimes embrassées."
+        ],
+        [
+          "Quelle autre liberté Rimbaud prend-il avec les rimes des quatrains dans ces sonnets ?",
+          "Nombre",
+          "Il utilise quatre rimes différentes au lieu de deux."
+        ],
+        [
+          "Qu’est-ce que la volta dans un sonnet ?",
+          "Articulation",
+          "Un changement de sens ou de thème, généralement entre les quatrains et les tercets."
+        ],
+        [
+          "Comment Rimbaud atténue-t-il la volta dans Ma Bohème ?",
+          "Vers 8 et 9",
+          "La synesthésie « Mes étoiles au ciel avaient un doux frou-frou » se poursuit par « Et je les écoutais »."
+        ],
+        [
+          "Quel exemple montre que Rimbaud respecte parfois la césure traditionnelle de l’alexandrin ?",
+          "Sensation",
+          "« Par les soirs bleus d’été, / j’irai dans les sentiers »"
+        ],
+        [
+          "Quels rejets renouvellent le rythme du vers dans Le Dormeur du val ?",
+          "Deux rejets",
+          "« D’argent » et « Luit »."
+        ],
+        [
+          "Quel effet produit le rejet « D’argent » dans Le Dormeur du val ?",
+          "Haillons",
+          "Il transforme la valeur péjorative des « haillons » en une image lumineuse."
+        ],
+        [
+          "Qu’est-ce qu’un poème hétérométrique ?",
+          "Longueur",
+          "Un poème qui associe des vers de longueurs différentes."
+        ],
+        [
+          "Quels types de vers Rimbaud associe-t-il dans Les Réparties de Nina ?",
+          "8 et 4",
+          "Des octosyllabes et des tétrasyllabes."
+        ],
+        [
+          "Comment sont construits les groupes de trois vers dans Les Effarés ?",
+          "Trois vers",
+          "Deux octosyllabes suivis d’un tétrasyllabe."
+        ],
+        [
+          "Quel signe de ponctuation permet notamment d’introduire le dialogue dans Les Réparties de Nina ?",
+          "Dialogue",
+          "Le tiret."
+        ],
+        [
+          "Quel effet produit le tiret au vers 9 du Buffet ?",
+          "Réalité, imaginaire",
+          "Il marque l’introduction d’une dimension imaginaire dans la description du meuble."
+        ],
+        [
+          "Quel effet produit le tiret au vers 25 d’À la musique ?",
+          "Moi",
+          "Il marque l’entrée en scène du poète et son opposition à l’univers bourgeois."
+        ],
+        [
+          "Quels signes de ponctuation favorisent l’oralité dans Première Soirée ?",
+          "Émotions, paroles",
+          "Les points d’exclamation, les points de suspension et les guillemets."
+        ],
+        [
+          "Quel néologisme Rimbaud invente-t-il dans Roman ?",
+          "Robinson",
+          "« Mon cœur robinsonne »"
+        ],
+        [
+          "Quel exemple illustre le mélange des niveaux de langue dans Ma Bohème ?",
+          "Soutenu, quotidien",
+          "Le mot soutenu « féal » côtoie les « souliers blessés »."
+        ],
+        [
+          "Quel exemple montre que Rimbaud introduit des réalités ordinaires dans le langage poétique ?",
+          "Nourriture",
+          "Les « tartines de beurre » dans Au Cabaret-Vert."
+        ],
+        [
+          "Quel effet produit la réplique finale « Et mon bureau ? » dans Les Réparties de Nina ?",
+          "Réalité prosaïque",
+          "Elle détruit les illusions amoureuses du jeune homme en revenant à la réalité quotidienne."
+        ],
+        [
+          "Dans quels domaines Rimbaud renouvelle-t-il les formes poétiques ?",
+          "Structure, rythme, langue",
+          "La structure du sonnet, le rythme du vers, la ponctuation et le vocabulaire."
+        ]
+      ],
+      "questions": [
+        {
+          "id": "rimbaud-formes-poetiques-1",
+          "prompt": "Comment Rimbaud renouvelle-t-il la forme du sonnet ?",
+          "answer": "Il conserve cette forme traditionnelle tout en modifiant certaines de ses règles.",
+          "distractors": [
+            "Il abandonne systématiquement les quatorze vers.",
+            "Il respecte toutes les règles sans exception.",
+            "Il remplace systématiquement les sonnets par des poèmes en prose."
+          ],
+          "explanation": "Il conserve cette forme traditionnelle tout en modifiant certaines de ses règles."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-2",
+          "prompt": "Quelle disposition des rimes Rimbaud privilégie-t-il dans les quatrains du Mal et de Rêvé pour l’hiver ?",
+          "answer": "Des rimes croisées plutôt que des rimes embrassées.",
+          "distractors": [
+            "Des rimes plates plutôt que des rimes croisées.",
+            "Des rimes embrassées dans les deux poèmes.",
+            "Une absence complète de rimes."
+          ],
+          "explanation": "Des rimes croisées plutôt que des rimes embrassées."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-3",
+          "prompt": "Quelle autre liberté Rimbaud prend-il avec les rimes des quatrains dans ces sonnets ?",
+          "answer": "Il utilise quatre rimes différentes au lieu de deux.",
+          "distractors": [
+            "Il utilise une seule rime au lieu de deux.",
+            "Il supprime toutes les rimes.",
+            "Il utilise deux rimes au lieu de quatre."
+          ],
+          "explanation": "Il utilise quatre rimes différentes au lieu de deux."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-4",
+          "prompt": "Qu’est-ce que la volta dans un sonnet ?",
+          "answer": "Un changement de sens ou de thème, généralement entre les quatrains et les tercets.",
+          "distractors": [
+            "La pause située au milieu d’un alexandrin.",
+            "La répétition d’un mot au début de plusieurs vers.",
+            "Le retour d’une même rime à la fin de deux vers."
+          ],
+          "explanation": "Un changement de sens ou de thème, généralement entre les quatrains et les tercets."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-5",
+          "prompt": "Comment Rimbaud atténue-t-il la volta dans Ma Bohème ?",
+          "answer": "La synesthésie « Mes étoiles au ciel avaient un doux frou-frou » se poursuit par « Et je les écoutais ».",
+          "distractors": [
+            "Il introduit un sujet sans rapport avec les quatrains.",
+            "Il supprime les deux tercets.",
+            "Il introduit un dialogue entre deux personnages."
+          ],
+          "explanation": "La synesthésie « Mes étoiles au ciel avaient un doux frou-frou » se poursuit par « Et je les écoutais »."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-6",
+          "prompt": "Quel exemple montre que Rimbaud respecte parfois la césure traditionnelle de l’alexandrin ?",
+          "answer": "« Par les soirs bleus d’été, / j’irai dans les sentiers »",
+          "distractors": [
+            "« On sent dans les choses ouvertes »",
+            "« Et mon bureau ? »",
+            "« Mon cœur robinsonne »"
+          ],
+          "explanation": "« Par les soirs bleus d’été, / j’irai dans les sentiers »"
+        },
+        {
+          "id": "rimbaud-formes-poetiques-7",
+          "prompt": "Quels rejets renouvellent le rythme du vers dans Le Dormeur du val ?",
+          "answer": "« D’argent » et « Luit ».",
+          "distractors": [
+            "« Il dort » et « il a froid ».",
+            "« Nature » et « rivière ».",
+            "« Verdure » et « soleil »."
+          ],
+          "explanation": "« D’argent » et « Luit »."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-8",
+          "prompt": "Quel effet produit le rejet « D’argent » dans Le Dormeur du val ?",
+          "answer": "Il transforme la valeur péjorative des « haillons » en une image lumineuse.",
+          "distractors": [
+            "Il accentue la laideur du paysage.",
+            "Il souligne la pauvreté matérielle du soldat.",
+            "Il annonce explicitement la mort du soldat."
+          ],
+          "explanation": "Il transforme la valeur péjorative des « haillons » en une image lumineuse."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-9",
+          "prompt": "Qu’est-ce qu’un poème hétérométrique ?",
+          "answer": "Un poème qui associe des vers de longueurs différentes.",
+          "distractors": [
+            "Un poème dont tous les vers ont douze syllabes.",
+            "Un poème dépourvu de rimes.",
+            "Un poème qui comporte plusieurs types de strophes mais des vers de même longueur."
+          ],
+          "explanation": "Un poème qui associe des vers de longueurs différentes."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-10",
+          "prompt": "Quels types de vers Rimbaud associe-t-il dans Les Réparties de Nina ?",
+          "answer": "Des octosyllabes et des tétrasyllabes.",
+          "distractors": [
+            "Des alexandrins et des décasyllabes.",
+            "Des hexasyllabes et des alexandrins.",
+            "Des décasyllabes et des octosyllabes."
+          ],
+          "explanation": "Des octosyllabes et des tétrasyllabes."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-11",
+          "prompt": "Comment sont construits les groupes de trois vers dans Les Effarés ?",
+          "answer": "Deux octosyllabes suivis d’un tétrasyllabe.",
+          "distractors": [
+            "Deux alexandrins suivis d’un octosyllabe.",
+            "Trois octosyllabes.",
+            "Un tétrasyllabe suivi de deux alexandrins."
+          ],
+          "explanation": "Deux octosyllabes suivis d’un tétrasyllabe."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-12",
+          "prompt": "Quel signe de ponctuation permet notamment d’introduire le dialogue dans Les Réparties de Nina ?",
+          "answer": "Le tiret.",
+          "distractors": [
+            "Le point-virgule.",
+            "Les parenthèses.",
+            "Les deux-points exclusivement."
+          ],
+          "explanation": "Le tiret."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-13",
+          "prompt": "Quel effet produit le tiret au vers 9 du Buffet ?",
+          "answer": "Il marque l’introduction d’une dimension imaginaire dans la description du meuble.",
+          "distractors": [
+            "Il introduit une dispute entre deux personnages.",
+            "Il marque le passage à une description scientifique.",
+            "Il signale la fin définitive de la description."
+          ],
+          "explanation": "Il marque l’introduction d’une dimension imaginaire dans la description du meuble."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-14",
+          "prompt": "Quel effet produit le tiret au vers 25 d’À la musique ?",
+          "answer": "Il marque l’entrée en scène du poète et son opposition à l’univers bourgeois.",
+          "distractors": [
+            "Il introduit la description du notaire.",
+            "Il annonce un changement de lieu.",
+            "Il marque la fin du concert."
+          ],
+          "explanation": "Il marque l’entrée en scène du poète et son opposition à l’univers bourgeois."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-15",
+          "prompt": "Quels signes de ponctuation favorisent l’oralité dans Première Soirée ?",
+          "answer": "Les points d’exclamation, les points de suspension et les guillemets.",
+          "distractors": [
+            "Les virgules et les points-virgules uniquement.",
+            "Les parenthèses et les crochets.",
+            "Les points uniquement."
+          ],
+          "explanation": "Les points d’exclamation, les points de suspension et les guillemets."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-16",
+          "prompt": "Quel néologisme Rimbaud invente-t-il dans Roman ?",
+          "answer": "« Mon cœur robinsonne »",
+          "distractors": [
+            "« Mon auberge était à la Grande Ourse »",
+            "« Mes étoiles au ciel avaient un doux frou-frou »",
+            "« Je ne penserai rien »"
+          ],
+          "explanation": "« Mon cœur robinsonne »"
+        },
+        {
+          "id": "rimbaud-formes-poetiques-17",
+          "prompt": "Quel exemple illustre le mélange des niveaux de langue dans Ma Bohème ?",
+          "answer": "Le mot soutenu « féal » côtoie les « souliers blessés ».",
+          "distractors": [
+            "Les mots « étoiles » et « ciel » appartiennent au même champ lexical.",
+            "Les expressions « je m’en allais » et « j’allais » se répètent.",
+            "Les mots « Muse » et « étoiles » évoquent l’inspiration."
+          ],
+          "explanation": "Le mot soutenu « féal » côtoie les « souliers blessés »."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-18",
+          "prompt": "Quel exemple montre que Rimbaud introduit des réalités ordinaires dans le langage poétique ?",
+          "answer": "Les « tartines de beurre » dans Au Cabaret-Vert.",
+          "distractors": [
+            "La référence à Zeus dans L’Éclatante Victoire de Sarrebrück.",
+            "L’évocation de la Muse dans Ma Bohème.",
+            "La référence à Ophélie dans le poème du même nom."
+          ],
+          "explanation": "Les « tartines de beurre » dans Au Cabaret-Vert."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-19",
+          "prompt": "Quel effet produit la réplique finale « Et mon bureau ? » dans Les Réparties de Nina ?",
+          "answer": "Elle détruit les illusions amoureuses du jeune homme en revenant à la réalité quotidienne.",
+          "distractors": [
+            "Elle confirme que Nina partage tous les rêves du jeune homme.",
+            "Elle transforme le dialogue amoureux en éloge de la nature.",
+            "Elle renforce la solennité de la déclaration amoureuse."
+          ],
+          "explanation": "Elle détruit les illusions amoureuses du jeune homme en revenant à la réalité quotidienne."
+        },
+        {
+          "id": "rimbaud-formes-poetiques-20",
+          "prompt": "Dans quels domaines Rimbaud renouvelle-t-il les formes poétiques ?",
+          "answer": "La structure du sonnet, le rythme du vers, la ponctuation et le vocabulaire.",
+          "distractors": [
+            "Uniquement les thèmes des poèmes.",
+            "Uniquement le nombre de syllabes des vers.",
+            "Uniquement les rimes des sonnets."
+          ],
+          "explanation": "La structure du sonnet, le rythme du vers, la ponctuation et le vocabulaire."
+        }
+      ]
     },
     {
       "id": "heritage",
