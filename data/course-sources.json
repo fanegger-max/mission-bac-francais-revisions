@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "works": [
+    {
+      "id": "rimbaud",
+      "moduleId": "les-cahiers-de-douai",
+      "wordpressPageId": 742,
+      "courseUrl": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "modules": [
+        {
+          "id": "introduction",
+          "title": "Comprendre l’œuvre et le parcours",
+          "anchor": "cours",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-rimbaud-introduction.html",
+          "scope": "transversal",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "politique",
+          "title": "L’émancipation politique",
+          "anchor": "emancipation-politique",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-rimbaud-politique.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "religion",
+          "title": "Le rejet de la religion",
+          "anchor": "religion",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-rimbaud-religion.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "engagement",
+          "title": "Un poète engagé",
+          "anchor": "engagement",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-rimbaud-engagement.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "emancipation-physique",
+          "title": "L’émancipation physique",
+          "anchor": "emancipation-physique",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-rimbaud-emancipation-physique.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "nature",
+          "title": "La nature",
+          "anchor": "nature",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-rimbaud-nature.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "lyrisme",
+          "title": "Le lyrisme",
+          "anchor": "lyrisme",
+          "anchorVerified": false,
+          "readingPath": "lecture-guidee-rimbaud-lyrisme.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "formes-poetiques",
+          "title": "Les formes poétiques",
+          "anchor": "formes-poetiques",
+          "anchorVerified": false,
+          "readingPath": "lecture-guidee-rimbaud-formes-poetiques.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "heritage",
+          "title": "Héritage et rupture",
+          "anchor": "heritage",
+          "anchorVerified": false,
+          "readingPath": "lecture-guidee-rimbaud-heritage.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "lettres-du-voyant",
+          "title": "Les Lettres du voyant",
+          "anchor": "lettres-du-voyant",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-rimbaud-lettres-du-voyant.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontenelle",
+      "moduleId": "entretiens-sur-la-pluralite-des-mondes",
+      "wordpressPageId": 738,
+      "courseUrl": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/",
+      "modules": [
+        {
+          "id": "auteur",
+          "title": "Fontenelle : l’auteur",
+          "anchor": "auteur",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-fontenelle-auteur.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "presentation",
+          "title": "Présentation générale",
+          "anchor": "presentation",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-fontenelle-presentation.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "personnage-feminin",
+          "title": "Le choix du personnage féminin",
+          "anchor": "marquise",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-fontenelle-personnage-feminin.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "dialogue",
+          "title": "Le choix de la forme dialoguée",
+          "anchor": "dialogue",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-fontenelle-dialogue.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "construction",
+          "title": "La construction de l’œuvre",
+          "anchor": "construction",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-fontenelle-construction.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "connaissances",
+          "title": "Les connaissances scientifiques",
+          "anchor": "connaissances",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-fontenelle-connaissances.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "demarche",
+          "title": "La démarche scientifique",
+          "anchor": "demarche",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-fontenelle-demarche.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "imagination",
+          "title": "Instruire par l’imagination",
+          "anchor": "imagination",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-fontenelle-imagination.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "plaisir",
+          "title": "La science comme plaisir de l’intellect",
+          "anchor": "plaisir",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-fontenelle-plaisir.html",
+          "scope": "section",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        },
+        {
+          "id": "gout-science",
+          "title": "Le goût de la science",
+          "anchor": "cours",
+          "anchorVerified": true,
+          "readingPath": "lecture-guidee-fontenelle-gout-science.html",
+          "scope": "transversal",
+          "reviewTargets": [
+            "reading",
+            "questions",
+            "memorySheet",
+            "final"
+          ]
+        }
+      ]
+    }
+  ]
+}
