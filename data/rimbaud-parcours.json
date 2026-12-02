@@ -9,8 +9,266 @@
       "expectedCount": 16,
       "testSize": 10,
       "readingUrl": "./lecture-guidee-rimbaud-introduction.html",
-      "memorySheet": [],
-      "questions": []
+      "memorySheet": [
+        [
+          "Au sens juridique, que signifie le mot « émancipation » ?",
+          "Mineur",
+          "Au sens juridique, l’émancipation permet à un mineur d’accéder à certains droits normalement réservés aux adultes."
+        ],
+        [
+          "Au sens large, que signifie s’émanciper ?",
+          "Contraintes",
+          "L’émancipation désigne l’affranchissement des contraintes familiales, politiques, religieuses ou intellectuelles."
+        ],
+        [
+          "Que signifie l’adjectif « créatrice » dans l’intitulé du parcours ?",
+          "Nouveauté",
+          "L’adjectif souligne la capacité à inventer et à renouveler les formes d’expression."
+        ],
+        [
+          "Quelle question correspond le mieux aux enjeux du parcours « Émancipations créatrices » ?",
+          "Écriture et liberté",
+          "Le parcours invite à étudier les liens entre la conquête de la liberté et la création poétique."
+        ],
+        [
+          "Quelle affirmation rend le mieux compte de la modernité des Cahiers de Douai ?",
+          "Formes et thèmes",
+          "La modernité de Rimbaud repose notamment sur la transformation des formes et des thèmes hérités de la tradition."
+        ],
+        [
+          "Quels thèmes témoignent de l’inscription des Cahiers de Douai dans la tradition poétique ?",
+          "Quatre thèmes",
+          "L’amour, la mort, la nature et le temps sont des thèmes traditionnels que Rimbaud reprend dans son recueil."
+        ],
+        [
+          "Quelle affirmation concernant la composition du recueil est exacte ?",
+          "Deux nombres",
+          "Le recueil comporte 22 poèmes, dont 11 sonnets. Cette proportion témoigne de l’importance de la tradition formelle."
+        ],
+        [
+          "Quelle description de la jeunesse de Rimbaud est exacte ?",
+          "Famille et école",
+          "Rimbaud est un élève brillant, qui compose notamment des vers latins et obtient des prix académiques."
+        ],
+        [
+          "Quel rôle Georges Izambard joue-t-il dans la formation de Rimbaud ?",
+          "Professeur",
+          "Georges Izambard est son professeur de rhétorique. Il encourage le jeune Rimbaud dans son activité poétique."
+        ],
+        [
+          "Dans quelles circonstances Rimbaud rencontre-t-il Paul Demeny ?",
+          "Fugues",
+          "Les fugues de 1870 conduisent Rimbaud à Douai, où il rencontre Paul Demeny, auquel il confie ses poèmes."
+        ],
+        [
+          "Comment les deux ensembles de poèmes confiés à Paul Demeny sont-ils constitués ?",
+          "Deux ensembles",
+          "Rimbaud confie quinze poèmes à Demeny, puis sept autres en octobre 1870."
+        ],
+        [
+          "Quel élément montre que les Cahiers de Douai n’ont pas été constitués par Rimbaud en vue de leur publication ?",
+          "1871",
+          "En 1871, Rimbaud demande à Demeny de brûler les poèmes qu’il lui a confiés. Il ne s’agit donc pas d’un recueil organisé par Rimbaud pour être publié."
+        ],
+        [
+          "Quelles œuvres Rimbaud écrit-il après les Cahiers de Douai ?",
+          "Deux titres",
+          "Une saison en enfer et les Illuminations prolongent la recherche poétique amorcée dans les Cahiers de Douai."
+        ],
+        [
+          "Quel conflit constitue le contexte historique de la rédaction des Cahiers de Douai ?",
+          "Prusse",
+          "En juillet 1870, la France de Napoléon III entre en guerre contre la Prusse et ses alliés."
+        ],
+        [
+          "Quelle conséquence politique la défaite de Sedan entraîne-t-elle ?",
+          "Changement de régime",
+          "La défaite de Sedan entraîne la chute du régime impérial et la proclamation de la IIIe République."
+        ],
+        [
+          "Quels aspects du recueil le contexte historique de 1870 permet-il particulièrement d’éclairer ?",
+          "Trois cibles",
+          "Le contexte historique permet de mieux comprendre la dimension politique et sociale de la révolte de Rimbaud."
+        ]
+      ],
+      "questions": [
+        {
+          "id": "rimbaud-introduction-1",
+          "prompt": "Au sens juridique, que signifie le mot « émancipation » ?",
+          "answer": "L’accès d’un mineur à certains droits d’un adulte.",
+          "distractors": [
+            "L’acquisition de la totalité des droits politiques.",
+            "La possibilité de choisir librement sa profession.",
+            "La suppression de toutes les obligations légales."
+          ],
+          "explanation": "Au sens juridique, l’émancipation permet à un mineur d’accéder à certains droits normalement réservés aux adultes."
+        },
+        {
+          "id": "rimbaud-introduction-2",
+          "prompt": "Au sens large, que signifie s’émanciper ?",
+          "answer": "S’affranchir des contraintes qui limitent sa liberté.",
+          "distractors": [
+            "Remettre en question ses propres connaissances.",
+            "Adopter les valeurs d’un nouveau groupe social.",
+            "Défendre sa liberté en respectant les conventions."
+          ],
+          "explanation": "L’émancipation désigne l’affranchissement des contraintes familiales, politiques, religieuses ou intellectuelles."
+        },
+        {
+          "id": "rimbaud-introduction-3",
+          "prompt": "Que signifie l’adjectif « créatrice » dans l’intitulé du parcours ?",
+          "answer": "Qui donne naissance à des formes nouvelles.",
+          "distractors": [
+            "Qui s’inspire principalement de la nature.",
+            "Qui privilégie l’expression de l’imagination.",
+            "Qui respecte les principes de la création artistique."
+          ],
+          "explanation": "L’adjectif souligne la capacité à inventer et à renouveler les formes d’expression."
+        },
+        {
+          "id": "rimbaud-introduction-4",
+          "prompt": "Quelle question correspond le mieux aux enjeux du parcours « Émancipations créatrices » ?",
+          "answer": "Comment l’écriture permet-elle au poète de s’affranchir de ses contraintes ?",
+          "distractors": [
+            "Comment la poésie permet-elle de raconter son adolescence ?",
+            "Comment la culture scolaire forme-t-elle un jeune poète ?",
+            "Comment la poésie témoigne-t-elle d’une époque historique ?"
+          ],
+          "explanation": "Le parcours invite à étudier les liens entre la conquête de la liberté et la création poétique."
+        },
+        {
+          "id": "rimbaud-introduction-5",
+          "prompt": "Quelle affirmation rend le mieux compte de la modernité des Cahiers de Douai ?",
+          "answer": "Rimbaud conserve certains héritages poétiques tout en les détournant.",
+          "distractors": [
+            "Rimbaud renouvelle les thèmes mais respecte toutes les règles poétiques.",
+            "Rimbaud abandonne les formes traditionnelles pour inventer une poésie entièrement nouvelle.",
+            "Rimbaud imite les poètes qui l’ont précédé sans modifier leur esthétique."
+          ],
+          "explanation": "La modernité de Rimbaud repose notamment sur la transformation des formes et des thèmes hérités de la tradition."
+        },
+        {
+          "id": "rimbaud-introduction-6",
+          "prompt": "Quels thèmes témoignent de l’inscription des Cahiers de Douai dans la tradition poétique ?",
+          "answer": "L’amour, la mort, la nature et le temps.",
+          "distractors": [
+            "Le progrès, la science, la ville et le travail.",
+            "La religion, la monarchie, l’école et la famille.",
+            "La création, le langage, la lecture et l’écriture."
+          ],
+          "explanation": "L’amour, la mort, la nature et le temps sont des thèmes traditionnels que Rimbaud reprend dans son recueil."
+        },
+        {
+          "id": "rimbaud-introduction-7",
+          "prompt": "Quelle affirmation concernant la composition du recueil est exacte ?",
+          "answer": "Il contient 22 poèmes, dont 11 sonnets.",
+          "distractors": [
+            "Il contient 22 poèmes, tous écrits sous forme de sonnets.",
+            "Il contient 22 poèmes, dont 7 sonnets.",
+            "Il contient 15 poèmes, dont 11 sonnets."
+          ],
+          "explanation": "Le recueil comporte 22 poèmes, dont 11 sonnets. Cette proportion témoigne de l’importance de la tradition formelle."
+        },
+        {
+          "id": "rimbaud-introduction-8",
+          "prompt": "Quelle description de la jeunesse de Rimbaud est exacte ?",
+          "answer": "Il reçoit une éducation stricte et se distingue par ses résultats scolaires.",
+          "distractors": [
+            "Il reçoit une éducation libérale mais rencontre des difficultés scolaires.",
+            "Il découvre la poésie après avoir quitté définitivement l’école.",
+            "Il reçoit une éducation stricte et se désintéresse de la littérature classique."
+          ],
+          "explanation": "Rimbaud est un élève brillant, qui compose notamment des vers latins et obtient des prix académiques."
+        },
+        {
+          "id": "rimbaud-introduction-9",
+          "prompt": "Quel rôle Georges Izambard joue-t-il dans la formation de Rimbaud ?",
+          "answer": "Il l’encourage à écrire et à publier ses poèmes.",
+          "distractors": [
+            "Il rassemble les deux cahiers en vue de leur publication.",
+            "Il lui demande de renoncer aux formes poétiques classiques.",
+            "Il l’accompagne dans ses voyages avec Verlaine."
+          ],
+          "explanation": "Georges Izambard est son professeur de rhétorique. Il encourage le jeune Rimbaud dans son activité poétique."
+        },
+        {
+          "id": "rimbaud-introduction-10",
+          "prompt": "Dans quelles circonstances Rimbaud rencontre-t-il Paul Demeny ?",
+          "answer": "À l’occasion de ses fugues à Douai en 1870.",
+          "distractors": [
+            "Lors de son installation à Paris avec Verlaine.",
+            "Lors de ses études à Charleville.",
+            "Après la rédaction d’Une saison en enfer."
+          ],
+          "explanation": "Les fugues de 1870 conduisent Rimbaud à Douai, où il rencontre Paul Demeny, auquel il confie ses poèmes."
+        },
+        {
+          "id": "rimbaud-introduction-11",
+          "prompt": "Comment les deux ensembles de poèmes confiés à Paul Demeny sont-ils constitués ?",
+          "answer": "Un premier ensemble de 15 poèmes, puis un second de 7.",
+          "distractors": [
+            "Un premier ensemble de 11 poèmes, puis un second de 11.",
+            "Un premier ensemble de 7 poèmes, puis un second de 15.",
+            "Un premier ensemble de 22 poèmes, puis un second de 7."
+          ],
+          "explanation": "Rimbaud confie quinze poèmes à Demeny, puis sept autres en octobre 1870."
+        },
+        {
+          "id": "rimbaud-introduction-12",
+          "prompt": "Quel élément montre que les Cahiers de Douai n’ont pas été constitués par Rimbaud en vue de leur publication ?",
+          "answer": "Il demande ensuite à Demeny de brûler ses poèmes.",
+          "distractors": [
+            "Il confie ses poèmes à un autre poète.",
+            "Il compose des poèmes de formes différentes.",
+            "Il rédige ses poèmes pendant ses fugues."
+          ],
+          "explanation": "En 1871, Rimbaud demande à Demeny de brûler les poèmes qu’il lui a confiés. Il ne s’agit donc pas d’un recueil organisé par Rimbaud pour être publié."
+        },
+        {
+          "id": "rimbaud-introduction-13",
+          "prompt": "Quelles œuvres Rimbaud écrit-il après les Cahiers de Douai ?",
+          "answer": "Une saison en enfer et les Illuminations.",
+          "distractors": [
+            "Les Fleurs du mal et les Illuminations.",
+            "Une saison en enfer et Les Contemplations.",
+            "Les Contemplations et les Illuminations."
+          ],
+          "explanation": "Une saison en enfer et les Illuminations prolongent la recherche poétique amorcée dans les Cahiers de Douai."
+        },
+        {
+          "id": "rimbaud-introduction-14",
+          "prompt": "Quel conflit constitue le contexte historique de la rédaction des Cahiers de Douai ?",
+          "answer": "Une guerre entre la France et la Prusse et ses alliés.",
+          "distractors": [
+            "Une guerre entre la France et l’Angleterre.",
+            "Une guerre entre la France et l’Autriche.",
+            "Une guerre entre la France et la Russie."
+          ],
+          "explanation": "En juillet 1870, la France de Napoléon III entre en guerre contre la Prusse et ses alliés."
+        },
+        {
+          "id": "rimbaud-introduction-15",
+          "prompt": "Quelle conséquence politique la défaite de Sedan entraîne-t-elle ?",
+          "answer": "La chute du Second Empire et la proclamation de la IIIe République.",
+          "distractors": [
+            "Le rétablissement de la monarchie.",
+            "Le renforcement du pouvoir de Napoléon III.",
+            "La proclamation du Second Empire."
+          ],
+          "explanation": "La défaite de Sedan entraîne la chute du régime impérial et la proclamation de la IIIe République."
+        },
+        {
+          "id": "rimbaud-introduction-16",
+          "prompt": "Quels aspects du recueil le contexte historique de 1870 permet-il particulièrement d’éclairer ?",
+          "answer": "La dénonciation de la guerre, du pouvoir impérial et de la bourgeoisie.",
+          "distractors": [
+            "Le renouvellement du sonnet et de la versification.",
+            "La représentation de la nature et des sensations.",
+            "La légèreté des amours adolescentes."
+          ],
+          "explanation": "Le contexte historique permet de mieux comprendre la dimension politique et sociale de la révolte de Rimbaud."
+        }
+      ]
     },
     {
       "id": "politique",
