@@ -40,6 +40,23 @@ function insert(text){const r=range();if(!r)return;r.deleteContents();const n=do
 function format(tag,color,move,circle=false,underline=false){const r=range();if(!r||r.collapsed){if(move)$('movement-status').textContent='Sélectionne d’abord un passage du texte à gauche.';return}const selectedText=r.toString();if(move&&active.dataset.key!=='source'){$('status').textContent='Pour une accolade, sélectionne un passage dans le texte étudié à gauche.';return}const walker=document.createTreeWalker(active,NodeFilter.SHOW_TEXT);const nodes=[];while(walker.nextNode()){const n=walker.currentNode;if(r.intersectsNode(n)&&n.textContent.length)nodes.push({n,start:n===r.startContainer?r.startOffset:0,end:n===r.endContainer?r.endOffset:n.length})}if(move)active.querySelectorAll('[data-movement="'+move+'"]').forEach(n=>n.removeAttribute('data-movement'));for(const {n,start,end} of nodes){if(end<=start)continue;const part=document.createRange();part.setStart(n,start);part.setEnd(n,end);const wrapper=document.createElement(tag);if(color)wrapper.style.backgroundColor=color;if(circle)wrapper.dataset.circled='true';if(underline)wrapper.dataset.underlined='true';if(move)wrapper.dataset.movement=move;part.surroundContents(wrapper)}savedRange=null;update();if(move){const message="Mouvement "+move+" délimité"+(storage?" et enregistré.":" ; sauvegarde indisponible : enregistre une copie.");$("movement-status").textContent=message+" Début : « "+selectedText.trim().slice(0,65)+"… »";document.querySelectorAll("button[data-move]").forEach(b=>b.setAttribute("aria-pressed",String(!!editors.find(e=>e.dataset.key==='source').querySelector('[data-movement="'+b.dataset.move+'"]'))));}}
 document.querySelectorAll('.tools button, .movement-actions button').forEach(b=>{b.onpointerdown=e=>e.preventDefault();b.onclick=()=>{if(b.dataset.symbol)insert(b.dataset.symbol);else if(b.dataset.circle)format('span',null,null,true);else if(b.dataset.underline)format('span',null,null,false,true);else format(b.dataset.format||'span',b.dataset.color,b.dataset.move)}});
 editors.forEach(e=>{e.oninput=update;e.onpaste=event=>{event.preventDefault();active=e;const s=getSelection();if(s.rangeCount)savedRange=s.getRangeAt(0).cloneRange();insert(event.clipboardData.getData('text/plain'))}});
+
+// Réutiliser les références saisies manuellement, sans écraser les notes de l'élève.
+const manualReference=editors.find(e=>e.dataset.key==='reference');
+const manualPresentation=editors.find(e=>e.dataset.key==='oeuvre');
+let lastGeneratedPresentation=null;
+function syncManualReference(){
+ const raw=manualReference.textContent.trim();
+ if(!raw)return;
+ const existing=manualPresentation.textContent.trim();
+ if(existing && existing!==lastGeneratedPresentation)return;
+ const parts=raw.split(/\s*[·—,;]\s*/).filter(Boolean);
+ const lines=parts.map((part,i)=> (/^(?:auteur|œuvre|oeuvre|date)\s*:/i.test(part)?part:(/^\d{4}$/.test(part)?'Date : ':i===0?'Auteur : ':i===1?'Œuvre : ':'')+part)+' →');
+ lastGeneratedPresentation=lines.join('\n');
+ manualPresentation.textContent=lastGeneratedPresentation;
+ update();
+}
+manualReference.addEventListener('blur',syncManualReference);
 $('size').onchange=update;
 function fit(){for(const size of ['11','10','9']){$('size').value=size;if(render()){update();return true}}update();return false}
 $('fit').onclick=fit;$('print').onclick=()=>{if(fit())window.print();else $('status').scrollIntoView({block:'center'})};
