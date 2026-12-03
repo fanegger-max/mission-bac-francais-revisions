@@ -1,0 +1,161 @@
+@media screen {
+  .revision-app { background: #f3f5f8; }
+  .revision-app main { max-width: 1320px; padding: 24px 32px 48px; }
+  .revision-app header.welcome { padding: 22px 30px; border-radius: 20px; margin-bottom: 16px; border-bottom-width: 3px; }
+  .revision-app .welcome h1 { font-size: clamp(1.65rem, 3vw, 2.25rem); margin: 8px 0; }
+  .revision-app .welcome-mascot { width: 100px; height: 100px; }
+  .revision-app .journey { margin-top: 12px; }
+  .revision-app .journey span { background: transparent; padding: 3px 11px; }
+  .vocabulary-shortcut { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; padding: 12px 18px; border-color: #dce3ec; background: #fff; }
+  .vocabulary-shortcut a { font-weight: 700; color: #295e53; }
+  .vocabulary-shortcut p { margin: 0; color: #58677a; font-size: .9rem; }
+  .revision-app #app { background: transparent; box-shadow: none; border: 0; padding: 0; }
+  .revision-app .workspace-nav { top: 8px; padding: 6px; margin: 0 0 22px; box-shadow: 0 4px 16px #23364e09; border-radius: 13px; }
+  .revision-app .workspace-nav button { font-size: .9rem; min-height: 44px; }
+  #preview.revision-workspace { margin: 0; border: 0; background: transparent; padding: 0; }
+  .revision-workspace .eyebrow { font-size: .75rem; font-weight: 800; letter-spacing: .1em; margin: 0 0 8px; color: #68778b; }
+  .plan-overview { display: flex; align-items: center; justify-content: space-between; gap: 28px; margin: 0 0 26px; padding: 0 4px; }
+  .plan-overview h2 { font-size: clamp(1.7rem, 3vw, 2rem); line-height: 1.2; letter-spacing: -.035em; margin: 0 0 10px; }
+  .plan-description { color: #58677a; margin: 0; max-width: 560px; }
+  .plan-progress { flex: 0 0 260px; background: #e8f1ed; border: 1px solid #d1e2d9; border-radius: 14px; padding: 15px 18px; }
+  .plan-progress strong { font-size: .95rem; color: #245c4e; }
+  .plan-progress progress { display: block; width: 100%; height: 7px; margin: 12px 0 8px; accent-color: #287c64; }
+  .plan-progress small { display: block; font-size: .78rem; line-height: 1.5; color: #47675c; }
+  .plan-layout { display: grid; grid-template-columns: 252px minmax(0, 1fr); align-items: start; gap: 22px; }
+  .plan-sidebar { padding: 20px 14px; border: 1px solid #dce3ec; border-radius: 16px; background: #fff; position: sticky; top: 90px; }
+  .plan-sidebar-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 6px; }
+  .plan-sidebar-heading h3 { font-size: 1rem; margin: 0; }
+  .notion-count { background: #eef1f6; color: #526174; border-radius: 7px; padding: 0 8px; font-size: .8rem; font-weight: 700; }
+  .sidebar-caption { margin: 4px 6px 20px; font-size: .8rem; color: #68778b; }
+  .notion-navigation { display: flex; flex-direction: column; gap: 7px; max-height: min(480px, calc(100dvh - 360px)); overflow-y: auto; min-height: 60px; }
+  .revision-workspace .notion-link { display: flex; text-align: left; align-items: flex-start; gap: 11px; width: 100%; min-width: 0; background: transparent; color: #425168; padding: 13px 10px; border: 1px solid transparent; border-radius: 10px; }
+  .revision-workspace .notion-link[aria-current=step] { background: #eaf1f7; border-color: #cbd9e7; color: #24394e; }
+  .notion-marker { display: grid; place-items: center; border: 1px solid #d9e1eb; border-radius: 8px; background: #fff; font-size: .75rem; width: 28px; height: 28px; flex-shrink: 0; color: #6a788b; }
+  .notion-link[aria-current=step] .notion-marker { background: #2b435f; color: white; border-color: #2b435f; }
+  .notion-link[data-done=true] .notion-marker { background: #e5f3eb; color: #21624e; border-color: #b7d8c6; }
+  .notion-label { min-width: 0; }
+  .notion-label strong { display: block; font-size: .92rem; line-height: 1.4; }
+  .notion-label small { display: block; font-size: .75rem; line-height: 1.5; margin-top: 5px; font-weight: 450; color: #68778b; }
+  .sidebar-actions { border-top: 1px solid #e5e9ef; padding: 12px 4px 0; margin-top: 20px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+  .revision-workspace .text-button { color: #52677e; background: transparent; padding: 8px 2px; text-align: left; border: 0; font-size: .82rem; font-weight: 600; }
+  .plan-work { min-width: 0; }
+  #preview .notion-workspace { margin: 0; padding: 0; border: 1px solid #dce3ec; border-radius: 17px; overflow: hidden; box-shadow: 0 4px 18px #24364b04; scroll-margin-top: 90px; }
+  .notion-print-title { display: none; }
+  .work-content { padding: 20px 30px; margin: 0; }
+  .notion-heading { background: #fff; padding: 26px 30px 24px; }
+  #preview .notion-heading h3 { font-size: clamp(1.6rem, 3vw, 2rem); margin: 0 0 10px; letter-spacing: -.025em; line-height: 1.2; }
+  .notion-objective { color: #58677a; line-height: 1.6; margin: 0; max-width: 700px; font-size: .94rem; }
+  .stage-navigation { display: flex; align-items: stretch; background: #f7f9fc; border-top: 1px solid #e5e9ef; border-bottom: 1px solid #e5e9ef; padding: 0 18px; gap: 6px; overflow-x: auto; scrollbar-width: thin; }
+  .revision-workspace .stage-tab { display: flex; flex: 1 0 auto; align-items: center; justify-content: center; gap: 7px; min-height: 66px; padding: 13px 9px; color: #68778b; background: transparent; border-radius: 0; border-bottom: 3px solid transparent; font-size: .8rem; font-weight: 650; white-space: nowrap; }
+  .revision-workspace .stage-tab[aria-pressed=true] { border-bottom-color: #b7515c; color: #963b48; }
+  .stage-marker { display: grid; place-items: center; width: 23px; height: 23px; border-radius: 50%; background: #e8edf4; color: #68778b; font-size: .72rem; }
+  .stage-tab[aria-pressed=true] .stage-marker { background: #f7e6e8; color: #963b48; }
+  .stage-tab[data-done=true] .stage-marker { background: #e4f1e9; color: #22624c; }
+  .stage-navigation[data-multipart=true] { flex-wrap: wrap; }
+  .stage-navigation[data-multipart=true] .stage-tab { flex: 1 1 145px; white-space: normal; font-size: .85rem; text-align: left; justify-content: flex-start; }
+  .part-practice { margin-top: 28px; padding-top: 24px; border-top: 1px solid #e5e9ef; }
+  .part-practice h5 { font-size: 1.1rem; margin: 0 0 10px; }
+  #preview .part-course-link { margin: 0 0 8px; }
+  .part-course-note { display: block; color: #68778b; font-size: .85rem; }
+  .part-practice .practice-question { display: block; padding: 18px; margin: 18px 0; border-color: #dce3ec; background: #fff; }
+  .part-practice .practice-question legend { color: #52677e; font-size: .85rem; }
+  .part-practice .practice-question .quiz-prompt { font-size: 1rem; }
+  .part-practice .practice-question .choice { margin: 8px 0; padding: 12px; font-size: .95rem; }
+  .part-completion-note { display: block; color: #68778b; font-size: .8rem; margin-top: 8px; max-width: 430px; }
+  .extra-practice { margin-top: 22px; color: #52677e; font-size: .9rem; }
+  .extra-practice summary { cursor: pointer; }
+  .stage-body { padding: 28px 30px 32px; min-height: 285px; background: white; }
+  .stage-heading h4 { font-size: 1.25rem; line-height: 1.4; margin: 0 0 12px; color: #26394f; }
+  .stage-heading .eyebrow { color: #a24956; font-size: .7rem; }
+  .stage-instruction { color: #58677a; margin: 0 0 24px; font-size: .94rem; }
+  .resource-card { display: grid; grid-template-columns: 48px minmax(0,1fr); align-items: center; gap: 12px 16px; background: #f6f8fb; border: 1px solid #dee5ee; border-radius: 13px; padding: 20px; margin-top: 22px; }
+  .resource-icon { display: grid; place-items: center; width: 48px; height: 48px; background: #e4ebf3; color: #3a5675; border-radius: 12px; font-size: 1.35rem; font-family: Georgia, serif; }
+  .resource-card strong { display: block; font-size: 1rem; }
+  .resource-card small { display: block; color: #68778b; font-size: .8rem; margin-top: 5px; line-height: 1.5; }
+  #preview .resource-button { grid-column: 2; justify-self: start; display: inline-flex; align-items: center; min-height: 44px; margin: 3px 0 0; padding: 9px 18px; background: #2c4562; color: white; text-decoration: none; border-radius: 8px; font-size: .88rem; font-weight: 700; }
+  #preview .resource-button:hover { background: #1d334c; }
+  .stage-footer { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 18px 30px; border-top: 1px solid #e5e9ef; background: #fbfcfe; }
+  .task-completion { display: flex; align-items: center; gap: 10px; margin: 0; cursor: pointer; font-size: .86rem; color: #526174; }
+  .task-completion input { width: 19px; height: 19px; flex-shrink: 0; accent-color: #287c64; }
+  .task-completion:has(input:checked) { color: #21624e; }
+  .revision-workspace .next-stage { background: #28765e; color: #fff; flex-shrink: 0; font-size: .86rem; padding: 10px 18px; min-height: 44px; }
+  .revision-workspace .next-stage:hover { background: #1d614b; }
+  .revision-workspace .secondary-button { background: white; border: 1px solid #d5deea; color: #42556e; min-height: 44px; font-size: .84rem; padding: 9px 15px; }
+  .notion-footer { display: flex; justify-content: space-between; gap: 10px; align-items: center; margin: 18px 0 0; }
+  .notion-footer > span { font-size: .8rem; color: #68778b; }
+  .recall-navigation { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+  .revision-workspace .recall-navigation button { border: 1px solid #d5deea; border-radius: 8px; color: #52677e; background: white; padding: 6px; min-width: 38px; min-height: 38px; font-size: .85rem; }
+  .revision-workspace .recall-navigation button[aria-pressed=true] { background: #2c4562; border-color: #2c4562; color: white; }
+  .recall-prompt { font-size: 1.08rem; font-weight: 650; color: #26394f; margin: 0; }
+  .recall-prompt textarea { margin-top: 15px; font-size: 1rem; font-weight: 400; resize: vertical; min-height: 130px; padding: 14px; border-color: #bccbdb; background: #fcfdff; line-height: 1.65; }
+  .recall-correction { background: #edf4f0; border: 1px solid #d1e3d8; border-radius: 10px; margin: 16px 0; padding: 12px 16px; }
+  .recall-correction summary { color: #2a6651; font-size: .88rem; font-weight: 650; cursor: pointer; }
+  .recall-correction p { font-size: .95rem; }
+  .recall-correction small { color: #47675c; font-size: .8rem; }
+  .recall-controls { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 20px 0 0; }
+  .recall-controls > span { font-size: .8rem; color: #68778b; }
+  .draft-note { font-size: .78rem; color: #68778b; line-height: 1.6; margin: 20px 0 0; }
+  .revision-workspace .stage-panel .assessment { border: 0; padding: 0; background: transparent; margin: 0; }
+  .revision-workspace .stage-panel .assessment > h4 { display: none; }
+  .revision-workspace .stage-panel .assessment > div > p:first-child { font-size: .94rem; color: #58677a; }
+  .revision-workspace .stage-panel .assessment .quiz-options { border: 0; padding: 0; margin: 18px 0; }
+  .revision-workspace .stage-panel .assessment .quiz-options .choice { padding: 14px; border-radius: 10px; margin: 10px 0; }
+  .revision-workspace .stage-panel .assessment progress { height: 7px; }
+  .plan-balance { margin: 24px 0 0; border: 1px solid #dce3ec; border-radius: 13px; background: white; }
+  .balance-toggle { cursor: pointer; font-weight: 650; font-size: .92rem; padding: 17px 22px; color: #42556e; }
+  .plan-balance .finish-panel { border: 0; border-top: 1px solid #dce3ec; border-radius: 0 0 13px 13px; margin: 0; box-shadow: none; }
+  .plan-storage-note { margin: 16px 4px 0; color: #68778b; font-size: .78rem; line-height: 1.6; }
+  .revision-workspace button:not(:disabled):hover { box-shadow: none; }
+  .revision-workspace .notion-link:hover, .revision-workspace .text-button:hover { background: #f1f5f9; }
+  .revision-workspace [tabindex="-1"]:focus { outline: none; }
+  .revision-workspace button:focus-visible, .revision-workspace summary:focus-visible, .revision-workspace textarea:focus-visible { outline: 3px solid #b98531; outline-offset: 3px; }
+  @media (max-width: 1000px) {
+    .revision-app main { padding: 18px; }
+    .plan-layout { grid-template-columns: 215px minmax(0,1fr); gap: 16px; }
+    .plan-progress { flex-basis: 225px; }
+    .stage-navigation { padding: 0 10px; gap: 0; }
+    .revision-workspace .stage-tab { flex-direction: column; gap: 4px; padding: 10px; font-size: .75rem; }
+    .notion-heading, .stage-body { padding: 24px; }
+    .stage-footer { padding: 18px 24px; }
+  }
+  @media (max-width: 760px) {
+    .revision-app main { padding: 10px 12px 30px; }
+    .revision-app header.welcome { padding: 18px; }
+    .revision-app .welcome-mascot { width: 70px; height: 70px; }
+    .revision-app .workspace-nav { position: static; display: flex; flex-wrap: nowrap; overflow-x: auto; margin-bottom: 20px; gap: 3px; }
+    .revision-app .workspace-nav button { flex: 0 0 auto; font-size: .8rem; padding: 9px 12px; }
+    .plan-overview { flex-direction: column; align-items: stretch; gap: 16px; margin-bottom: 18px; }
+    .plan-description { font-size: .92rem; }
+    .plan-progress { flex-basis: auto; padding: 12px 16px; }
+    .plan-progress small { font-size: .75rem; }
+    .plan-layout { display: flex; flex-direction: column; gap: 16px; }
+    .plan-sidebar { width: 100%; position: static; padding: 14px; }
+    .sidebar-caption { display: none; }
+    .notion-navigation { flex-direction: row; overflow-x: auto; overflow-y: hidden; max-height: none; margin: 12px 0 0; padding-bottom: 3px; }
+    .revision-workspace .notion-link { flex: 0 0 210px; padding: 10px; }
+    .notion-navigation:has(.notion-link:only-child) .notion-link { flex-basis: 100%; }
+    .sidebar-actions { flex-direction: row; flex-wrap: wrap; gap: 3px 14px; margin-top: 10px; padding-top: 8px; }
+    .revision-workspace .text-button { font-size: .78rem; }
+    .plan-work { width: 100%; }
+    #preview .notion-workspace { scroll-margin-top: 14px; }
+    .notion-heading { padding: 22px 20px; }
+    .notion-objective { font-size: .9rem; }
+    .stage-body { padding: 24px 20px; min-height: 240px; }
+    .stage-navigation { padding: 0 7px; }
+    .revision-workspace .stage-tab { font-size: .72rem; padding: 10px 8px; min-height: 64px; }
+    .stage-navigation[data-multipart=true] { flex-wrap: nowrap; }
+    .stage-navigation[data-multipart=true] .stage-tab { flex: 0 0 150px; flex-direction: row; font-size: .85rem; }
+    .stage-footer { align-items: stretch; flex-direction: column; gap: 16px; padding: 18px 20px; }
+    .task-completion { min-height: 32px; }
+    .resource-card { padding: 16px; gap: 12px; }
+    #preview .resource-button { grid-column: 1/-1; justify-self: stretch; justify-content: center; margin-top: 4px; }
+    .recall-navigation { gap: 6px; }
+    .revision-workspace .recall-navigation button { min-width: 40px; min-height: 40px; }
+    .recall-controls > span { font-size: .75rem; }
+    .revision-workspace .secondary-button { padding: 8px 10px; font-size: .8rem; }
+    .vocabulary-shortcut { padding: 10px 14px; }
+    .vocabulary-shortcut a { font-size: .85rem; }
+    .vocabulary-shortcut p { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { .revision-workspace * { scroll-behavior: auto !important; transition: none !important; } }
+}

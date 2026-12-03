@@ -1,0 +1,407 @@
+"use strict";
+
+// Presentation and navigation only. Progress and assessment remain in the main engine.
+window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
+  const { parent, chosen, completed, assessments, testStatus, save, renderAssessment,
+    onProgress, onSelect, onSheets, planTitle, rimbaudProgress, addRimbaudLink, workProgress } = options;
+  const el = (tag, text, into, className) => {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (className) node.className = className;
+    if (into) into.append(node);
+    return node;
+  };
+  const button = (text, into, action, className) => {
+    const node = el("button", text, into, className);
+    node.type = "button";
+    node.onclick = action;
+    return node;
+  };
+  const tasksFor = module => module.tasks || [
+    { id: "cours", title: "Relire le cours" },
+    { id: "exercices", title: "Faire les exercices" },
+    { id: "synthese", title: "Reformuler les points essentiels" }
+  ];
+  const navKey = "mission-bac-francais-navigation-v1";
+  let position = {};
+  try { const saved = JSON.parse(localStorage.getItem(navKey) || "{}"); if (saved && typeof saved === "object" && !Array.isArray(saved)) position = saved; } catch {}
+  const remember = () => { try { localStorage.setItem(navKey, JSON.stringify(position)); } catch {} };
+  if (!position.training || typeof position.training !== "object" || Array.isArray(position.training)) position.training = {};
+  function training(module, part) {
+    const key = module.id + "|" + part.id;
+    const signature = JSON.stringify(part.questionIds.map(id => module.questions.find(question => question.id === id)));
+    const state = position.training[key];
+    if (!state || state.signature !== signature || !Array.isArray(state.answers)) {
+      position.training[key] = { signature, answers: [], done: false };
+    }
+    return position.training[key];
+  }
+  function completePart(module, part, done) {
+    training(module, part).done = done;
+    for (const taskId of new Set(module.learningParts.map(item => item.taskId))) {
+      const related = module.learningParts.filter(item => item.taskId === taskId);
+      const key = module.id + "|" + taskId;
+      if (related.every(item => training(module, item).done)) completed.add(key);
+      else if (!done && taskId === part.taskId) completed.delete(key);
+    }
+    if (module.tasks.some(task => task.id === "exercices") && module.learningParts.every(item => training(module, item).done)) completed.add(module.id + "|exercices");
+    else if (!done) completed.delete(module.id + "|exercices");
+    remember(); update(); save(); onProgress();
+  }
+  const root = el("section", "", parent, "revision-workspace");
+  root.id = "preview";
+  const hero = el("div", "", root, "plan-overview");
+  const intro = el("div", "", hero);
+  el("p", "MON ESPACE DE RÉVISION", intro, "eyebrow");
+  el("h2", planTitle || "Un pas après l’autre.", intro);
+  el("p", "Choisis une notion, avance à ton rythme et vérifie ce que tu as retenu.", intro, "plan-description");
+  const overall = el("div", "", hero, "plan-progress");
+  const progressText = el("strong", "", overall);
+  const progress = el("progress", "", overall);
+  progress.setAttribute("aria-label", "Activités réalisées dans mon parcours");
+  el("small", "Activités réalisées · la maîtrise se vérifie avec les mini-tests.", overall);
+  const layout = el("div", "", root, "plan-layout");
+  const aside = el("aside", "", layout, "plan-sidebar");
+  const asideHead = el("div", "", aside, "plan-sidebar-heading");
+  el("h3", "Mes notions", asideHead);
+  el("span", String(chosen.length), asideHead, "notion-count");
+  el("p", "Ton parcours, à ton rythme", aside, "sidebar-caption");
+  const list = el("nav", "", aside, "notion-navigation");
+  list.setAttribute("aria-label", "Notions de mon parcours");
+  const sidebarActions = el("div", "", aside, "sidebar-actions");
+  button("Modifier mes notions", sidebarActions, onSelect, "text-button");
+  button("Mes fiches de mémorisation", sidebarActions, onSheets, "text-button");
+  const work = el("div", "", layout, "plan-work");
+  const entries = [];
+  let active = null;
+
+  function update() {
+    let total = 0, count = 0;
+    for (const entry of entries) {
+      const { module, nav, meta, fold, stages } = entry;
+      const tasks = tasksFor(module);
+      const rimbaud = module.id === "les-cahiers-de-douai";
+      const r = rimbaud ? rimbaudProgress() : workProgress?.(module);
+      const done = r ? r.done : tasks.filter(task => completed.has(module.id + "|" + task.id)).length;
+      const size = r ? r.total : tasks.length;
+      count += done; total += size;
+      const status = testStatus(module);
+      const testLabel = status ? "Mini-test : " + status.score + "/" + status.total : assessments.has(module.id) ? "Mini-test en cours" : "Mini-test à faire";
+      meta.textContent = r ? `${done}/${size} étapes réalisées` : `${done}/${size} activités · ${testLabel}`;
+      const finished = done === size && (r ? r.done === r.total : !!status);
+      fold.dataset.done = String(finished);
+      nav.dataset.done = String(finished);
+      entry.marker.textContent = finished ? "✓" : String(entries.indexOf(entry) + 1).padStart(2, "0");
+      for (const stage of stages) {
+        const checked = stage.part ? training(module, stage.part).done : stage.id === "test" ? !!status : completed.has(module.id + "|" + stage.id);
+        stage.nav.dataset.done = String(checked);
+        stage.nav.setAttribute("aria-label", stage.label + (checked ? ", terminé" : "") + (stage === entry.current ? ", étape affichée" : ""));
+        stage.marker.textContent = checked ? "✓" : String(stages.indexOf(stage) + 1);
+      }
+    }
+    progress.max = total || 1; progress.value = count;
+    progressText.textContent = `${count} / ${total} activités réalisées`;
+  }
+
+  function activate(entry, focus = false) {
+    active = entry;
+    for (const other of entries) {
+      other.fold.hidden = other !== entry;
+      other.nav.setAttribute("aria-current", other === entry ? "step" : "false");
+    }
+    entry.fold.open = true;
+    position.module = entry.module.id;
+    remember();
+    if (focus) { entry.title.focus({ preventScroll: true }); entry.fold.scrollIntoView({ block: "start", behavior: "auto" }); }
+  }
+
+  function showStage(entry, stage, focus = false) {
+    entry.current = stage;
+    for (const item of entry.stages) {
+      item.panel.hidden = item !== stage;
+      item.nav.setAttribute("aria-pressed", String(item === stage));
+      item.nav.setAttribute("aria-controls", item.panel.id);
+    }
+    position.stages = position.stages && typeof position.stages === "object" ? position.stages : {};
+    position.stages[entry.module.id] = stage.id;
+    remember(); update();
+    if (focus) {
+      stage.nav.scrollIntoView({ block: "nearest", inline: "nearest" });
+      stage.title.focus({ preventScroll: true });
+    }
+  }
+
+  function addRecall(task, module, panel) {
+    const recall = el("div", "", panel, "recall-workspace");
+    el("p", "Sans regarder le cours, réponds avec tes mots. Ouvre ensuite la correction pour comparer.", recall, "stage-instruction");
+    const nav = el("nav", "", recall, "recall-navigation");
+    nav.setAttribute("aria-label", "Questions de reformulation");
+    const cards = [];
+    const choose = (index, focus = false) => {
+      cards.forEach((card, i) => { card.panel.hidden = i !== index; card.button.setAttribute("aria-pressed", String(i === index)); });
+      counter.textContent = `Question ${index + 1} sur ${cards.length}`;
+      previous.disabled = index === 0;
+      next.disabled = index === cards.length - 1;
+      current = index;
+      if (focus) cards[index].field.focus({ preventScroll: true });
+    };
+    for (const [index, question] of task.recall.entries()) {
+      const select = button(String(index + 1), nav, () => choose(index, true));
+      select.setAttribute("aria-label", `Question ${index + 1} : ${question.prompt}`);
+      const card = el("div", "", recall, "recall-card");
+      const label = el("label", question.prompt, card, "recall-prompt");
+      const field = el("textarea", "", label);
+      field.rows = 4; field.placeholder = "J’explique avec mes propres mots…";
+      const correction = el("details", "", card, "recall-correction");
+      el("summary", "Comparer avec la correction", correction);
+      el("p", question.answer, correction);
+      el("small", "Cette proposition t’aide à comparer. Ta réponse rédigée n’est pas évaluée automatiquement.", correction);
+      cards.push({ panel: card, button: select, field });
+    }
+    const controls = el("div", "", recall, "recall-controls");
+    const previous = button("Précédente", controls, () => choose(current - 1, true), "secondary-button");
+    const counter = el("span", "", controls);
+    const next = button("Suivante", controls, () => choose(current + 1, true), "secondary-button");
+    let current = 0;
+    choose(0);
+    el("p", "Tes réponses restent présentes lorsque tu changes d’étape pendant cette séance. Elles ne sont pas conservées si tu recharges la page.", recall, "draft-note");
+  }
+
+  function addPractice(module, part, parent, onChange) {
+    const state = training(module, part);
+    const box = el("div", "", parent, "part-practice");
+    el("h5", `À toi : ${part.questionIds.length} questions sur cette partie`, box);
+    el("p", "Essaie sans regarder le cours, puis lis chaque explication. Cet entraînement prépare le mini-test général.", box, "stage-instruction");
+    const checks = [];
+    for (const [index, id] of part.questionIds.entries()) {
+      const question = module.questions.find(item => item.id === id);
+      const card = el("fieldset", "", box, "quiz-options practice-question");
+      el("legend", `Question ${index + 1}`, card);
+      el("p", question.prompt, card, "quiz-prompt");
+      const options = [question.answer, ...question.distractors];
+      for (let i = options.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [options[i], options[j]] = [options[j], options[i]]; }
+      let choice = null;
+      const radios = [];
+      for (const option of options) {
+        const label = el("label", "", card, "choice");
+        const radio = el("input", "", label);
+        radio.type = "radio"; radio.name = `practice-${module.id}-${part.id}-${index}`; radio.value = option;
+        el("span", option, label); radios.push(radio);
+        radio.onchange = () => { choice = option; validate.disabled = false; };
+      }
+      const feedback = el("div", "", card);
+      feedback.setAttribute("role", "status");
+      const validate = button("Vérifier cette réponse", card, () => {
+        if (choice === null) return;
+        state.answers[index] = choice;
+        remember(); reveal(choice); onChange();
+      });
+      validate.disabled = true;
+      function reveal(answer) {
+        const correct = answer === question.answer;
+        feedback.replaceChildren();
+        feedback.className = "quiz-feedback " + (correct ? "correct" : "retry");
+        el("strong", correct ? "Bonne réponse" : "Ce point est à revoir", feedback);
+        if (!correct) el("p", "Réponse attendue : " + question.answer, feedback);
+        el("p", question.explanation, feedback);
+        for (const radio of radios) { radio.disabled = true; radio.checked = radio.value === answer; }
+        validate.hidden = true;
+        const retry = button("Réessayer cette question", feedback, () => {
+          state.answers[index] = null;
+          completePart(module, part, false);
+          for (const radio of radios) { radio.disabled = false; radio.checked = false; }
+          choice = null; validate.hidden = false; validate.disabled = true;
+          feedback.replaceChildren(); onChange();
+        }, "secondary-button");
+      }
+      const saved = state.answers[index];
+      if (options.includes(saved)) reveal(saved);
+      checks.push(() => options.includes(state.answers[index]));
+    }
+    return () => checks.every(check => check());
+  }
+
+  for (const [index, module] of chosen.entries()) {
+    const nav = button("", list, () => activate(entry, true), "notion-link");
+    const marker = el("span", String(index + 1).padStart(2, "0"), nav, "notion-marker");
+    const navText = el("span", "", nav, "notion-label");
+    el("strong", module.title, navText);
+    const meta = el("small", "", navText);
+    const fold = el("details", "", work, "revision-step notion-workspace");
+    fold.id = "revision-" + module.id; fold.open = true;
+    el("summary", module.title, fold, "notion-print-title");
+    const heading = el("div", "", fold, "notion-heading");
+    el("p", module.category + (module.group ? " / " + module.group : ""), heading, "eyebrow");
+    const title = el("h3", module.title, heading);
+    title.tabIndex = -1;
+    el("p", module.objective || "Revoir les connaissances essentielles de cette notion.", heading, "notion-objective");
+    const entry = { module, nav, marker, meta, fold, title, stages: [], current: null };
+    entries.push(entry);
+    fold.updateRevisionSummary = update;
+    fold.activateRevision = () => activate(entry, true);
+
+    if (module.id === "les-cahiers-de-douai") {
+      const card = el("div", "", fold, "stage-body");
+      el("h4", "Explore l’œuvre, thème par thème", card);
+      el("p", "Retrouve les lectures guidées, les mini-tests et les fiches de mémorisation dans ton espace consacré à Rimbaud.", card);
+      addRimbaudLink(card);
+      const custom = addRimbaudLink(card);
+      custom.textContent = "Choisir mes thèmes";
+      custom.href = "./parcours-rimbaud.html?mode=personnalise";
+      continue;
+    }
+
+    if (/^oeuvres\b/i.test(module.category.replace(/œ/gi, "oe"))) {
+      fold.classList.add("work-specific-layout");
+      const card = el("div", "", fold, "stage-body");
+      el("h4", "Mon parcours de lecture, de révision et de mémorisation", card);
+      el("p", "Choisis tes thèmes. Pour chacun : revois le cours, fais le mini-test et travaille la fiche de mémorisation. Termine par un défi transversal.", card);
+      for (const [label, custom] of [["Accéder au parcours de l’œuvre", false], ["Choisir mes thèmes", true]]) {
+        const link = el("a", label, card, "resource-button");
+        link.href = "./parcours-oeuvres.html?oeuvre=" + encodeURIComponent(module.id) + (custom ? "&mode=personnalise" : "");
+      }
+      const resources = el("details", "", card, "extra-practice");
+      el("summary", "Mes autres ressources pour cette œuvre", resources);
+      for (const task of tasksFor(module).filter(task => task.url)) {
+        const link = el("a", task.title, resources); link.href = task.url; link.target = "_blank"; link.rel = "noopener noreferrer";
+        el("br", "", resources);
+      }
+      continue;
+    }
+
+    const tabs = el("nav", "", fold, "stage-navigation");
+    tabs.setAttribute("aria-label", "Étapes pour " + module.title);
+    const tasks = tasksFor(module);
+    const hasTest = Array.isArray(module.questions) && module.questions.length >= 5;
+    const multipart = Array.isArray(module.learningParts) && module.learningParts.length > 0;
+    tabs.dataset.multipart = String(multipart);
+    const normalStep = task => ({ id: task.id, task, label: ({ cours: "Le cours", video: "La vidéo", exercices: "Je m’entraîne", synthese: "De mémoire" })[task.id] || task.title });
+    const steps = multipart ? [
+      ...module.learningParts.map(part => ({ id: "part-" + part.id, part, label: part.title })),
+      ...(hasTest ? [{ id: "test", label: "Mon mini-test" }] : []),
+      ...tasks.filter(task => task.recall?.length || task.id === "synthese").map(normalStep)
+    ] : [...tasks.map(normalStep), ...(hasTest ? [{ id: "test", label: "Mon mini-test" }] : [])];
+    for (const [stepIndex, step] of steps.entries()) {
+      const panel = el("div", "", fold, "stage-panel");
+      panel.id = `stage-${module.id}-${step.id}`;
+      const stageNav = button("", tabs, () => showStage(entry, stage, true), "stage-tab");
+      const stageMarker = el("span", String(stepIndex + 1), stageNav, "stage-marker");
+      el("span", step.label, stageNav);
+      const body = el("div", "", panel, "stage-body");
+      const stageHeading = el("div", "", body, "stage-heading");
+      el("p", `ÉTAPE ${stepIndex + 1} SUR ${steps.length}`, stageHeading, "eyebrow");
+      const stageTitle = el("h4", step.part ? step.part.title : step.task ? step.task.title : "À toi de jouer !", stageHeading);
+      stageTitle.tabIndex = -1;
+      const stage = { ...step, panel, nav: stageNav, marker: stageMarker, title: stageTitle };
+      entry.stages.push(stage);
+      if (step.part) {
+        const part = step.part;
+        el("p", "Relis uniquement cette partie du cours, puis entraîne-toi avec les questions ci-dessous.", body, "stage-instruction");
+        const link = el("a", "Revoir cette partie du cours", body, "resource-button part-course-link");
+        link.href = part.url; link.target = "_blank"; link.rel = "noopener noreferrer";
+        el("small", "Le cours s’ouvre dans un nouvel onglet. Reviens ensuite à tes questions.", body, "part-course-note");
+        let ready = () => false;
+        const refreshCompletion = () => {
+          if (!checkbox) return;
+          checkbox.disabled = !ready();
+          checkbox.checked = training(module, part).done;
+          reminder.textContent = ready() ? "Prends le temps de relire les explications, puis indique que tu as terminé." : "Vérifie chaque réponse avant de terminer cette partie. Tu peux aussi poursuivre et y revenir.";
+        };
+        let checkbox = null, reminder = null;
+        ready = addPractice(module, part, body, refreshCompletion);
+        const footer = el("div", "", panel, "stage-footer");
+        const checkArea = el("div", "", footer);
+        const label = el("label", "", checkArea, "task-completion");
+        checkbox = el("input", "", label); checkbox.type = "checkbox";
+        el("span", "J’ai revu cette partie et corrigé mes réponses", label);
+        checkbox.onchange = () => { if (ready()) completePart(module, part, checkbox.checked); };
+        reminder = el("small", "", checkArea, "part-completion-note");
+        refreshCompletion();
+        if (stepIndex + 1 < steps.length) button(steps[stepIndex + 1].id === "test" ? "Passer au mini-test général" : "Partie suivante", footer, () => showStage(entry, entry.stages[stepIndex + 1], true), "next-stage");
+      } else if (step.task) {
+        const task = step.task;
+        if (module.status === "preview") el("p", "Cette activité est en préparation. Tu peux poursuivre les autres étapes.", body, "stage-instruction");
+        if (task.recall?.length) addRecall(task, module, body);
+        else {
+          const instructions = {
+            cours: "Repère les idées essentielles et les exemples. Quand tu es prêt, reviens ici pour poursuivre.",
+            video: "Regarde la vidéo à ton rythme. Tu peux faire une pause et revoir les passages utiles.",
+            exercices: "Mets la notion en pratique, puis prends le temps de comprendre la correction.",
+            synthese: "Ferme tes ressources et reformule les idées importantes avec tes propres mots."
+          };
+          el("p", instructions[task.id] || "Prends le temps de réaliser cette activité avant de poursuivre.", body, "stage-instruction");
+          if (task.url) {
+            try {
+              const url = new URL(task.url, location.href);
+              if (["https:", "http:"].includes(url.protocol)) {
+                const resource = el("div", "", body, "resource-card");
+                const icon = el("span", ({ cours: "Aa", video: "▷", exercices: "✎" })[task.id] || "↗", resource, "resource-icon");
+                icon.setAttribute("aria-hidden", "true");
+                const copy = el("div", "", resource);
+                el("strong", ({ cours: "Comprendre l’essentiel", video: "Voir la notion autrement", exercices: "Passer à la pratique" })[task.id] || "Ma ressource", copy);
+                el("small", "La ressource s’ouvre dans un nouvel onglet. Ton parcours reste ici.", copy);
+                const link = el("a", ({ cours: "Ouvrir le cours", video: "Regarder la vidéo", exercices: "Faire l’exercice" })[task.id] || "Ouvrir la ressource", resource, "resource-button");
+                link.href = url.href; link.target = "_blank"; link.rel = "noopener noreferrer";
+              }
+            } catch { el("p", "Cette ressource est momentanément indisponible.", body, "stage-instruction"); }
+          }
+        }
+        const footer = el("div", "", panel, "stage-footer");
+        const label = el("label", "", footer, "task-completion");
+        const checkbox = el("input", "", label);
+        checkbox.type = "checkbox";
+        checkbox.checked = completed.has(module.id + "|" + task.id);
+        el("span", task.recall?.length ? "J’ai répondu et comparé mes réponses" : "J’ai terminé cette activité", label);
+        checkbox.onchange = () => {
+          const key = module.id + "|" + task.id;
+          if (checkbox.checked) completed.add(key); else completed.delete(key);
+          update(); save(); onProgress();
+        };
+        if (stepIndex + 1 < steps.length) button("Étape suivante", footer, () => showStage(entry, entry.stages[stepIndex + 1], true), "next-stage");
+      } else {
+        el("p", "Cinq questions pour faire le point. Tes erreurs t’aideront à savoir quoi revoir.", body, "stage-instruction");
+        renderAssessment(module, body);
+        const afterTest = el("div", "", panel, "stage-footer");
+        button("Revoir mes activités", afterTest, () => showStage(entry, entry.stages[0], true), "secondary-button");
+        if (multipart && steps[stepIndex + 1]) button("Tout reprendre de mémoire", afterTest, () => showStage(entry, entry.stages[stepIndex + 1], true), "next-stage");
+        else button("Mes fiches de mémorisation", afterTest, onSheets, "next-stage");
+        if (multipart && module.additionalResources?.length) {
+          const extra = el("details", "", body, "extra-practice");
+          el("summary", "Pour aller plus loin (facultatif)", extra);
+          for (const resource of module.additionalResources) { const link = el("a", resource.title, extra); link.href = resource.url; link.target = "_blank"; link.rel = "noopener noreferrer"; }
+        }
+      }
+    }
+    const remembered = position.stages?.[module.id];
+    const firstPending = entry.stages.find(stage => stage.part ? !training(module, stage.part).done : stage.id === "test" ? !testStatus(module) : !completed.has(module.id + "|" + stage.id));
+    const initial = entry.stages.find(stage => stage.id === remembered) || firstPending || entry.stages[0];
+    if (initial) showStage(entry, initial);
+  }
+
+  const bottom = el("div", "", work, "notion-footer");
+  const previous = button("Notion précédente", bottom, () => {
+    const index = entries.indexOf(active); if (index > 0) activate(entries[index - 1], true);
+  }, "secondary-button");
+  const positionText = el("span", "", bottom);
+  const next = button("Notion suivante", bottom, () => {
+    const index = entries.indexOf(active); if (index + 1 < entries.length) activate(entries[index + 1], true);
+  }, "secondary-button");
+  const baseActivate = activate;
+  activate = function (entry, focus = false) {
+    baseActivate(entry, focus);
+    const index = entries.indexOf(entry);
+    previous.disabled = index === 0; next.disabled = index === entries.length - 1;
+    positionText.textContent = `Notion ${index + 1} sur ${entries.length}`;
+  };
+  bottom.hidden = entries.length < 2;
+  const balance = el("details", "", root, "plan-balance");
+  const summary = el("summary", "Voir mon bilan de parcours", balance);
+  summary.className = "balance-toggle";
+  const finish = el("section", "", balance, "finish-panel"); finish.id = "finish-host";
+  button("Voir mon bilan", sidebarActions, () => { balance.open = true; balance.scrollIntoView({ block: "start" }); }, "text-button");
+  el("p", "Ta progression est enregistrée dans ce navigateur lorsque le stockage local est disponible. Les activités cochées décrivent ton travail ; les mini-tests t’aident à évaluer tes connaissances.", root, "plan-storage-note");
+  const initial = entries.find(entry => entry.module.id === position.module) || entries.find(entry => entry.fold.dataset.done !== "true") || entries[0];
+  update();
+  if (initial) activate(initial);
+  return root;
+};

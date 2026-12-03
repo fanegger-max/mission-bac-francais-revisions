@@ -437,8 +437,7 @@
         },
         {
           "id": "exercices",
-          "title": "Faire le bilan interactif de 24 questions",
-          "url": "https://missionbacfrancais.fr/la-versification/#me-tester"
+          "title": "Faire les exercices courts des différentes parties"
         },
         {
           "id": "synthese",
@@ -1131,6 +1130,89 @@
           "Consonne / voyelle",
           "Allitération : répétition d’un son consonantique (serpents qui sifflent : [s]).\nAssonance : répétition d’un son vocalique (il crie, il rit : [i])."
         ]
+      ],
+      "learningParts": [
+        {
+          "id": "vers-strophes",
+          "title": "Vers et strophes",
+          "url": "https://missionbacfrancais.fr/la-versification/#v0",
+          "taskId": "cours",
+          "questionIds": [
+            "la-versification-v2-1",
+            "la-versification-v2-3",
+            "la-versification-v2-18"
+          ]
+        },
+        {
+          "id": "e-muet",
+          "title": "Le e muet",
+          "url": "https://missionbacfrancais.fr/la-versification/#v2",
+          "taskId": "cours",
+          "questionIds": [
+            "la-versification-v2-4",
+            "la-versification-v2-5",
+            "la-versification-v2-6"
+          ]
+        },
+        {
+          "id": "disposition-rimes",
+          "title": "La disposition des rimes",
+          "url": "https://missionbacfrancais.fr/la-versification/#v3",
+          "taskId": "rimes",
+          "questionIds": [
+            "la-versification-v2-8",
+            "la-versification-v2-17"
+          ]
+        },
+        {
+          "id": "genre-richesse",
+          "title": "Le genre et la richesse des rimes",
+          "url": "https://missionbacfrancais.fr/la-versification/#v3",
+          "taskId": "rimes",
+          "questionIds": [
+            "la-versification-v2-9",
+            "la-versification-v2-19",
+            "la-versification-v2-20"
+          ]
+        },
+        {
+          "id": "cesure",
+          "title": "La césure et les hémistiches",
+          "url": "https://missionbacfrancais.fr/la-versification/#v4",
+          "taskId": "rythme",
+          "questionIds": [
+            "la-versification-v2-11",
+            "la-versification-v2-25"
+          ]
+        },
+        {
+          "id": "enjambement",
+          "title": "Enjambement, rejet et contre-rejet",
+          "url": "https://missionbacfrancais.fr/la-versification/#v5",
+          "taskId": "rythme",
+          "questionIds": [
+            "la-versification-v2-12",
+            "la-versification-v2-13",
+            "la-versification-v2-22"
+          ]
+        },
+        {
+          "id": "sonorites",
+          "title": "Diérèse et sonorités",
+          "url": "https://missionbacfrancais.fr/la-versification/#v6",
+          "taskId": "rythme",
+          "questionIds": [
+            "la-versification-v2-2",
+            "la-versification-v2-14",
+            "la-versification-v2-24"
+          ]
+        }
+      ],
+      "additionalResources": [
+        {
+          "title": "Faire le bilan complémentaire de 24 questions",
+          "url": "https://missionbacfrancais.fr/la-versification/#me-tester"
+        }
       ]
     },
     {
@@ -2033,6 +2115,50 @@
           "3 étapes",
           "Relever précisément, identifier et justifier la figure, interpréter son effet dans le contexte. Une même figure peut produire des effets différents selon le texte."
         ]
+      ],
+      "learningParts": [
+        {
+          "id": "construction",
+          "title": "Les figures de construction",
+          "url": "https://missionbacfrancais.fr/les-figures-de-style/#construction",
+          "taskId": "construction",
+          "questionIds": [
+            "les-figures-de-style-7",
+            "les-figures-de-style-9",
+            "les-figures-de-style-10"
+          ]
+        },
+        {
+          "id": "mots",
+          "title": "Les figures de mots",
+          "url": "https://missionbacfrancais.fr/les-figures-de-style/#mots",
+          "taskId": "mots",
+          "questionIds": [
+            "les-figures-de-style-1",
+            "les-figures-de-style-2"
+          ]
+        },
+        {
+          "id": "images",
+          "title": "Les figures d’image",
+          "url": "https://missionbacfrancais.fr/les-figures-de-style/#images",
+          "taskId": "images",
+          "questionIds": [
+            "les-figures-de-style-3",
+            "les-figures-de-style-5",
+            "les-figures-de-style-6"
+          ]
+        },
+        {
+          "id": "attenuation",
+          "title": "Les figures d’atténuation",
+          "url": "https://missionbacfrancais.fr/les-figures-de-style/#attenuation",
+          "taskId": "attenuation",
+          "questionIds": [
+            "les-figures-de-style-11",
+            "les-figures-de-style-12"
+          ]
+        }
       ]
     },
     {
