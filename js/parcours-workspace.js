@@ -85,7 +85,7 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       }
       const q=bank.find(x=>x.id===s.ids[index]);
       el("h3","Exercice "+(index+1)+" / "+s.ids.length,body);
-      el("p",q.text,body,"resource-card");
+      el("p",q.text,body,"differentiated-sentence");
       el("small","Phrase construite",body);
       el("p",q.prompt,body,"stage-instruction");
       if(q.hint && state.level!=="autonomous"){
