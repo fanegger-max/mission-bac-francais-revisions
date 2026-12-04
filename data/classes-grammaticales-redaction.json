@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "les-classes-grammaticales",
+  "source": "Phrases construites",
+  "intermediate": [
+    {
+      "id": "I01",
+      "text": "La patience de Nora impressionnait ses camarades.",
+      "prompt": "Classe les noms patience et Nora.",
+      "hint": "L’un désigne une qualité, l’autre une personne particulière.",
+      "correction": "Patience : nom commun, précédé de la. Nora : nom propre désignant une personne particulière.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I02",
+      "text": "Il restait du pain sur cette table.",
+      "prompt": "Identifie et classe les déterminants.",
+      "hint": "Observe la quantité de pain et la désignation de la table.",
+      "correction": "Du : article partitif, quantité non dénombrée. Cette : déterminant démonstratif, accompagne table.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I03",
+      "text": "Trois hirondelles survolaient les maisons.",
+      "prompt": "Classe trois et les.",
+      "hint": "Distingue quantité et identification.",
+      "correction": "Trois : déterminant numéral cardinal. Les : article défini.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I04",
+      "text": "Une voix douce et rassurante résonna dans le couloir.",
+      "prompt": "Relève les adjectifs et remplace voix par discours au pluriel.",
+      "hint": "Accorde les adjectifs avec le nouveau nom.",
+      "correction": "Douce et rassurante caractérisent voix. Des discours doux et rassurants.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I05",
+      "text": "Lequel de ces tableaux préfères-tu ?",
+      "prompt": "Classe lequel et ces et justifie.",
+      "hint": "Cherche lequel des deux accompagne un nom.",
+      "correction": "Lequel : pronom interrogatif, désigne un tableau à identifier. Ces : déterminant démonstratif, accompagne tableaux.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I06",
+      "text": "Le manteau que tu portes appartient à mon frère.",
+      "prompt": "Identifie que et justifie son emploi.",
+      "hint": "Reconstruis la phrase tu portes…",
+      "correction": "Que : pronom relatif, reprend manteau. Tu portes le manteau.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I07",
+      "text": "Les feuilles jaunissent et tombent.",
+      "prompt": "Relève les verbes et transpose à l’imparfait.",
+      "hint": "Change le temps de la phrase.",
+      "correction": "Jaunissent et tombent : verbes conjugués. Les feuilles jaunissaient et tombaient.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I08",
+      "text": "Heureusement, la pluie cessa rapidement.",
+      "prompt": "Identifie les adverbes et leur portée.",
+      "hint": "Distingue commentaire du locuteur et manière.",
+      "correction": "Heureusement porte sur la phrase entière ; rapidement modifie cessa.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I09",
+      "text": "Avant le départ, chacun vérifia son équipement.",
+      "prompt": "Délimite le groupe introduit par avant et remplace cette préposition.",
+      "hint": "Essaie après.",
+      "correction": "Avant le départ : groupe prépositionnel. Après le départ inverse le rapport temporel.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I10",
+      "text": "Il ne voulait ni parler ni écouter.",
+      "prompt": "Identifie les conjonctions et les éléments reliés.",
+      "hint": "Repère les infinitifs.",
+      "correction": "Ni… ni : coordination de parler et écouter, deux infinitifs.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I11",
+      "text": "Elle murmura parce que son frère dormait.",
+      "prompt": "Identifie la locution conjonctive et la proposition introduite.",
+      "hint": "Repère le second verbe conjugué.",
+      "correction": "Parce que : locution conjonctive de subordination ; parce que son frère dormait dépend de la principale.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I12",
+      "text": "Aïe ! Cette branche m’a griffé.",
+      "prompt": "Identifie Aïe et teste sa suppression.",
+      "hint": "Quel sentiment ou sensation exprime ce mot ?",
+      "correction": "Aïe : interjection exprimant la douleur. Cette branche m’a griffé reste grammaticalement complète.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I13",
+      "text": "Le calme revint. Le professeur calme les élèves.",
+      "prompt": "Classe les deux emplois de calme et justifie.",
+      "hint": "Remplace le premier mot et change le temps du second.",
+      "correction": "Le calme : nom commun, remplaçable par le silence. Calme : verbe, devient calmait.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I14",
+      "text": "Extrêmement fière de son résultat, Lina souriait.",
+      "prompt": "Délimite le groupe adjectival et trouve son noyau.",
+      "hint": "Quel adjectif caractérise Lina ?",
+      "correction": "Extrêmement fière de son résultat : groupe adjectival, noyau fière, modifié par extrêmement et complété par de son résultat.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "I15",
+      "text": "Personne ne connaissait vraiment cette histoire.",
+      "prompt": "Classe tous les mots et justifie personne, vraiment et cette.",
+      "hint": "Cherche les mots qui accompagnent un nom.",
+      "correction": "Personne : pronom indéfini ; ne et vraiment : adverbes ; connaissait : verbe ; cette : déterminant démonstratif ; histoire : nom commun. Personne n’accompagne aucun nom, vraiment modifie le verbe, cette accompagne histoire.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    }
+  ],
+  "autonomous": [
+    {
+      "id": "A01",
+      "text": "Le courage d’Élise força l’admiration.",
+      "prompt": "Classe les noms et justifie tes réponses.",
+      "hint": null,
+      "correction": "Courage et admiration : noms communs désignant des notions abstraites, accompagnés d’articles. Élise : nom propre désignant une personne.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "A02",
+      "text": "Quelle surprise ! Tous mes amis sont venus.",
+      "prompt": "Identifie et classe les déterminants.",
+      "hint": null,
+      "correction": "Quelle : déterminant exclamatif. Tous : déterminant indéfini associé à mes, déterminant possessif. Trois déterminants exprimés.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "A03",
+      "text": "Les longues journées hivernales semblaient interminables.",
+      "prompt": "Relève les adjectifs et justifie leurs accords.",
+      "hint": null,
+      "correction": "Longues, hivernales, interminables : adjectifs accordés avec journées. Au masculin singulier : Le long jour hivernal semblait interminable.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "A04",
+      "text": "Ceux qui hésitent peuvent rejoindre les nôtres.",
+      "prompt": "Identifie et classe les pronoms.",
+      "hint": null,
+      "correction": "Ceux : démonstratif ; qui : relatif reprenant ceux ; les nôtres : possessif désignant des personnes appartenant à notre groupe.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "A05",
+      "text": "Elle avait promis de revenir avant midi.",
+      "prompt": "Analyse les formes verbales et justifie.",
+      "hint": null,
+      "correction": "Avait promis : verbe promettre au plus-que-parfait, auxiliaire conjugué et participe passé. Revenir : infinitif, sans marque de personne.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "A06",
+      "text": "Même les plus jeunes comprenaient parfaitement.",
+      "prompt": "Analyse les adverbes et leur portée.",
+      "hint": null,
+      "correction": "Même souligne le groupe les plus jeunes ; plus marque le degré de jeunes ; parfaitement modifie comprenaient.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "A07",
+      "text": "À travers les vitres, on distinguait une lueur près du mur.",
+      "prompt": "Identifie les prépositions et délimite les groupes introduits.",
+      "hint": null,
+      "correction": "À travers et près de : locutions prépositionnelles. Groupes : à travers les vitres, près du mur (du = de + le).",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "A08",
+      "text": "Puisqu’il connaissait la réponse, il leva la main.",
+      "prompt": "Analyse le mot puisque et justifie.",
+      "hint": null,
+      "correction": "Puisque : conjonction de subordination introduisant puisqu’il connaissait la réponse, proposition dépendante exprimant la cause.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "A09",
+      "text": "Tout le quartier dormait. Elle avançait tout doucement.",
+      "prompt": "Analyse les deux emplois de tout et justifie.",
+      "hint": null,
+      "correction": "Tout le quartier : déterminant indéfini associé à le, varie dans toute la ville. Tout doucement : adverbe modifiant doucement, remplaçable par très.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    },
+    {
+      "id": "A10",
+      "text": "Une petite barque aux voiles rouges glissait très lentement sur l’eau.",
+      "prompt": "Délimite et classe les principaux groupes, en indiquant leurs noyaux.",
+      "hint": null,
+      "correction": "GN une petite barque aux voiles rouges, noyau barque ; GV glissait très lentement sur l’eau, noyau glissait ; groupe adverbial très lentement, noyau lentement ; groupes prépositionnels aux voiles rouges et sur l’eau.",
+      "criteria": [
+        "J’ai identifié les classes ou groupes demandés.",
+        "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+      ]
+    }
+  ]
+}
