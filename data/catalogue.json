@@ -4656,10 +4656,10 @@
           },
           {
             "id": "NA9",
-            "text": "Une veste de laine chaude pendait au crochet.",
-            "prompt": "Indique les fonctions de de laine chaude et de chaude, en retenant la lecture où la laine est chaude.",
+            "text": "Une boîte en bois précieux reposait sur la table.",
+            "prompt": "Indique la nature et la fonction de « en bois précieux » et de « précieux ». Précise à quel nom chacun se rapporte.",
             "hint": null,
-            "correction": "De laine chaude : CDN de veste ; chaude : adjectif épithète de laine dans cette lecture.",
+            "correction": "« En bois précieux » est un groupe prépositionnel nominal, complément du nom « boîte ». « Précieux » est un adjectif, épithète du nom « bois » : il s’accorde avec ce nom masculin singulier.",
             "criteria": [
               "J’ai identifié les fonctions demandées.",
               "J’ai justifié les réponses lorsque la consigne le demandait."
