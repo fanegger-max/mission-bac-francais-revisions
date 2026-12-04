@@ -1,0 +1,748 @@
+{
+  "guided": [
+    {
+      "id": "VEG1",
+      "text": "Je doute qu’il sache la réponse.",
+      "target": "sache",
+      "prompt": "Quel est le mode ?",
+      "answer": "Subjonctif",
+      "options": [
+        "Subjonctif",
+        "Indicatif",
+        "Impératif",
+        "Infinitif"
+      ],
+      "explanation": "Le doute motive le subjonctif.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG2",
+      "text": "Prenez vos manteaux !",
+      "target": "Prenez",
+      "prompt": "Quel est le mode ?",
+      "answer": "Impératif",
+      "options": [
+        "Impératif",
+        "Indicatif",
+        "Subjonctif",
+        "Participe"
+      ],
+      "explanation": "Le verbe sans sujet exprimé formule un ordre.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG3",
+      "text": "Ayant perdu son billet, il attendit.",
+      "target": "Ayant perdu",
+      "prompt": "Quelle est la forme ?",
+      "answer": "Participe composé",
+      "options": [
+        "Participe composé",
+        "Infinitif passé",
+        "Passé composé",
+        "Plus-que-parfait"
+      ],
+      "explanation": "Ayant est le participe présent de avoir.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG4",
+      "text": "Elle aurait compris.",
+      "target": "aurait compris",
+      "prompt": "Quel est le temps ?",
+      "answer": "Conditionnel passé",
+      "options": [
+        "Conditionnel passé",
+        "Futur antérieur",
+        "Plus-que-parfait",
+        "Conditionnel présent"
+      ],
+      "explanation": "Auxiliaire au conditionnel présent et participe passé.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG5",
+      "text": "Il eut terminé son ouvrage.",
+      "target": "eut terminé",
+      "prompt": "Quel est le temps ?",
+      "answer": "Passé antérieur",
+      "options": [
+        "Passé antérieur",
+        "Passé composé",
+        "Plus-que-parfait",
+        "Futur antérieur"
+      ],
+      "explanation": "Auxiliaire au passé simple.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG6",
+      "text": "Qu’il ait raison ou non, écoute-le.",
+      "target": "ait",
+      "prompt": "Quel est le mode ?",
+      "answer": "Subjonctif",
+      "options": [
+        "Subjonctif",
+        "Indicatif",
+        "Impératif",
+        "Infinitif"
+      ],
+      "explanation": "La concession introduite par que appelle ici le subjonctif.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG7",
+      "text": "Elle avait cousu le costume.",
+      "target": "avait cousu",
+      "prompt": "Quel aspect marque cette forme ?",
+      "answer": "Accompli",
+      "options": [
+        "Accompli",
+        "Inaccompli",
+        "Habitude",
+        "Énonciation"
+      ],
+      "explanation": "Le temps composé envisage le procès comme achevé.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG8",
+      "text": "Il construisait une cabane.",
+      "target": "construisait",
+      "prompt": "Quel aspect marque cette forme ?",
+      "answer": "Inaccompli",
+      "options": [
+        "Inaccompli",
+        "Accompli",
+        "Antériorité",
+        "État résultant"
+      ],
+      "explanation": "L’imparfait envisage le procès dans son déroulement.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG9",
+      "text": "Elle retrouva le bracelet qu’elle avait égaré.",
+      "target": "avait égaré",
+      "prompt": "Quelle valeur domine ?",
+      "answer": "Antériorité",
+      "options": [
+        "Antériorité",
+        "Habitude",
+        "Ordre",
+        "Souhait"
+      ],
+      "explanation": "La perte précède la découverte.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG10",
+      "text": "Il a peint le mur : celui-ci est encore humide.",
+      "target": "a peint",
+      "prompt": "Quelle valeur le contexte souligne-t-il ?",
+      "answer": "État résultant",
+      "options": [
+        "État résultant",
+        "Habitude",
+        "Futur dans le passé",
+        "Ordre"
+      ],
+      "explanation": "L’humidité est le résultat de la peinture.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG11",
+      "text": "Je vous félicite pour ce travail.",
+      "target": "félicite",
+      "prompt": "Quelle valeur du présent ?",
+      "answer": "Énonciation",
+      "options": [
+        "Énonciation",
+        "Habitude",
+        "Narration",
+        "Vérité générale"
+      ],
+      "explanation": "La félicitation a lieu au moment de la parole.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG12",
+      "text": "Chaque mercredi, elle répète au théâtre.",
+      "target": "répète",
+      "prompt": "Quelle valeur du présent ?",
+      "answer": "Habitude",
+      "options": [
+        "Habitude",
+        "Énonciation",
+        "Narration",
+        "Futur proche"
+      ],
+      "explanation": "Chaque mercredi marque la répétition.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG13",
+      "text": "Un carré possède quatre angles droits.",
+      "target": "possède",
+      "prompt": "Quelle valeur du présent ?",
+      "answer": "Vérité générale",
+      "options": [
+        "Vérité générale",
+        "Habitude",
+        "Narration",
+        "Énonciation"
+      ],
+      "explanation": "La propriété géométrique est permanente.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG14",
+      "text": "En 1492, Colomb atteint les Caraïbes.",
+      "target": "atteint",
+      "prompt": "Quelle valeur du présent ?",
+      "answer": "Narration",
+      "options": [
+        "Narration",
+        "Énonciation",
+        "Habitude",
+        "Futur proche"
+      ],
+      "explanation": "La date situe l’événement dans le passé.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG15",
+      "text": "La mer était grise et agitée.",
+      "target": "était",
+      "prompt": "Quelle valeur de l’imparfait ?",
+      "answer": "Description",
+      "options": [
+        "Description",
+        "Habitude",
+        "Fait ultérieur",
+        "Succession d’actions"
+      ],
+      "explanation": "Les adjectifs décrivent le paysage.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG16",
+      "text": "Le voyageur marchait lorsqu’un orage éclata.",
+      "target": "éclata",
+      "prompt": "Quelle valeur du passé simple ?",
+      "answer": "Action délimitée de premier plan",
+      "options": [
+        "Action délimitée de premier plan",
+        "Second plan",
+        "Habitude",
+        "Description"
+      ],
+      "explanation": "L’événement survient pendant la marche.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG17",
+      "text": "On sonne : ce sera notre voisin.",
+      "target": "sera",
+      "prompt": "Quelle valeur du futur ?",
+      "answer": "Hypothèse",
+      "options": [
+        "Hypothèse",
+        "Ordre",
+        "Action à venir",
+        "Atténuation"
+      ],
+      "explanation": "Le locuteur suppose l’identité du visiteur.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG18",
+      "text": "Vous aurez remis vos copies avant onze heures !",
+      "target": "aurez remis",
+      "prompt": "Quelle valeur du futur antérieur ?",
+      "answer": "Ordre ou conseil",
+      "options": [
+        "Ordre ou conseil",
+        "Hypothèse",
+        "Regret",
+        "Habitude"
+      ],
+      "explanation": "Le locuteur impose une échéance.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG19",
+      "text": "Il assurait qu’il reviendrait bientôt.",
+      "target": "reviendrait",
+      "prompt": "Quelle valeur du conditionnel ?",
+      "answer": "Futur dans le passé",
+      "options": [
+        "Futur dans le passé",
+        "Souhait",
+        "Demande polie",
+        "Regret"
+      ],
+      "explanation": "Le retour est postérieur à une parole passée.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    },
+    {
+      "id": "VEG20",
+      "text": "Sans ton aide, j’aurais échoué.",
+      "target": "aurais échoué",
+      "prompt": "Quelle valeur du conditionnel passé ?",
+      "answer": "Fait possible non réalisé",
+      "options": [
+        "Fait possible non réalisé",
+        "Futur dans le passé",
+        "Demande polie",
+        "Habitude"
+      ],
+      "explanation": "L’échec ne s’est pas produit.",
+      "hint": "Observe la forme verbale et les indices du contexte."
+    }
+  ],
+  "intermediate": [
+    {
+      "id": "VEI1",
+      "text": "Je crains qu’elle ne perde son chemin.",
+      "prompt": "Identifie le mode et le temps de « perde », puis justifie.",
+      "hint": "Observe le verbe craindre.",
+      "correction": "Subjonctif présent : la crainte présente le fait comme envisagé.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI2",
+      "text": "Finis ton dessin !",
+      "prompt": "Identifie le mode et sa valeur.",
+      "hint": "Observe l’absence de sujet exprimé.",
+      "correction": "Impératif présent : ordre ou conseil.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI3",
+      "text": "Après avoir rangé, elle sortit.",
+      "prompt": "Identifie « avoir rangé » et sa relation temporelle avec « sortit ».",
+      "hint": "Observe l’infinitif de l’auxiliaire.",
+      "correction": "Infinitif passé : rangement antérieur à la sortie.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI4",
+      "text": "Il aura réparé la bicyclette.",
+      "prompt": "Identifie le mode, le temps et l’aspect.",
+      "hint": "Auxiliaire au futur.",
+      "correction": "Indicatif futur antérieur, aspect accompli.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI5",
+      "text": "Qu’il eût compris semblait improbable.",
+      "prompt": "Identifie le mode et le temps de « eût compris ».",
+      "hint": "Observe eût avec accent circonflexe.",
+      "correction": "Subjonctif plus-que-parfait.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI6",
+      "text": "Elle chantait. Elle avait chanté.",
+      "prompt": "Compare les aspects des deux formes.",
+      "hint": "Simple ou composé ?",
+      "correction": "Imparfait : inaccompli ; plus-que-parfait : accompli.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI7",
+      "text": "Le gardien avait fermé les grilles lorsque les visiteurs arrivèrent.",
+      "prompt": "Identifie le temps de « avait fermé » et sa valeur.",
+      "hint": "Quelle action précède l’autre ?",
+      "correction": "Plus-que-parfait de l’indicatif : antériorité.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI8",
+      "text": "Le vase est tombé : il est en morceaux.",
+      "prompt": "Explique la valeur de « est tombé ».",
+      "hint": "Observe la conséquence présente.",
+      "correction": "Passé composé : état résultant mis en évidence par les morceaux.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI9",
+      "text": "Nous déménageons lundi prochain.",
+      "prompt": "Identifie la valeur du présent.",
+      "hint": "Observe le complément de temps.",
+      "correction": "Futur proche : lundi prochain situe le déménagement après l’énonciation.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI10",
+      "text": "Je viens de recevoir ton message.",
+      "prompt": "Identifie la valeur du présent de « viens ».",
+      "hint": "Observe venir de + infinitif.",
+      "correction": "Passé proche : réception immédiatement antérieure.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI11",
+      "text": "À cette époque, elle prenait le tram chaque matin.",
+      "prompt": "Justifie la valeur de l’imparfait.",
+      "hint": "Repère la fréquence.",
+      "correction": "Habitude : chaque matin indique la répétition.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI12",
+      "text": "Le train roulait quand un signal retentit.",
+      "prompt": "Compare les valeurs des deux temps.",
+      "hint": "Quelle action constitue l’arrière-plan ?",
+      "correction": "Roulait : imparfait de second plan ; retentit : passé simple de premier plan.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI13",
+      "text": "Il obtint son brevet. Deux mois plus tard, il entrait au lycée.",
+      "prompt": "Explique la valeur de « entrait ».",
+      "hint": "Observe deux mois plus tard.",
+      "correction": "Imparfait exprimant un fait ultérieur dans un récit au passé.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI14",
+      "text": "Elle naquit en 1920 et deviendra architecte.",
+      "prompt": "Justifie la valeur du futur.",
+      "hint": "Compare les deux moments du récit.",
+      "correction": "Anticipation dans un récit au passé.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI15",
+      "text": "Je vous dirai que cette décision me surprend.",
+      "prompt": "Explique la valeur de « dirai ».",
+      "hint": "Le locuteur donne déjà son avis.",
+      "correction": "Atténuation de l’expression de l’avis.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI16",
+      "text": "Si nous avions une carte, nous trouverions le chemin.",
+      "prompt": "Identifie le temps et la valeur de « trouverions ».",
+      "hint": "Observe la condition.",
+      "correction": "Conditionnel présent de l’indicatif : hypothèse.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI17",
+      "text": "Je souhaiterais apprendre le violon.",
+      "prompt": "Identifie le temps et sa valeur.",
+      "hint": "Observe le sens de souhaiter.",
+      "correction": "Conditionnel présent : souhait.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI18",
+      "text": "Auriez-vous l’amabilité de patienter ?",
+      "prompt": "Identifie le temps et la valeur de « auriez ».",
+      "hint": "Observe la formulation de la demande.",
+      "correction": "Conditionnel présent : demande polie.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI19",
+      "text": "Je regrette qu’il soit parti.",
+      "prompt": "Identifie le mode et le temps de « soit parti ».",
+      "hint": "Auxiliaire au subjonctif présent.",
+      "correction": "Subjonctif passé : le départ est envisagé à travers le regret.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEI20",
+      "text": "Je constate qu’elle comprend ; je souhaite qu’elle progresse.",
+      "prompt": "Compare les modes et justifie.",
+      "hint": "Constat ou souhait ?",
+      "correction": "Comprend : indicatif présent, constat ; progresse : subjonctif présent, souhait.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    }
+  ],
+  "autonomous": [
+    {
+      "id": "VEA1",
+      "text": "Chaque hiver, les habitants quittaient le village. Cette année-là, ils décidèrent de rester. Ils espéraient que le temps s’améliorerait.",
+      "prompt": "Identifie les temps, modes et valeurs des quatre verbes conjugués.",
+      "hint": null,
+      "correction": "Quittaient : imparfait de l’indicatif, habitude ; décidèrent : passé simple, premier plan ; espéraient : imparfait, second plan ; s’améliorerait : conditionnel présent, futur dans le passé.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA2",
+      "text": "Le ciel était couvert. Une rafale souleva les feuilles, brisa une branche et disparut.",
+      "prompt": "Analyse les temps et leurs valeurs.",
+      "hint": null,
+      "correction": "Était : imparfait descriptif ; souleva, brisa, disparut : passés simples, succession d’actions de premier plan.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA3",
+      "text": "Elle ouvrit le paquet qu’elle avait reçu la veille. Elle souriait.",
+      "prompt": "Analyse les trois formes conjuguées et leurs relations temporelles.",
+      "hint": null,
+      "correction": "Ouvrit : passé simple, premier plan ; avait reçu : plus-que-parfait, antériorité ; souriait : imparfait, second plan.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA4",
+      "text": "Le boulanger pétrit la pâte chaque nuit. Demain, il ferme exceptionnellement sa boutique.",
+      "prompt": "Compare les deux présents.",
+      "hint": null,
+      "correction": "Pétrit : présent d’habitude ; ferme : présent à valeur de futur proche.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA5",
+      "text": "Je t’annonce que nous partons ce soir. Prépare ta valise !",
+      "prompt": "Identifie les modes, temps et valeurs des trois verbes.",
+      "hint": null,
+      "correction": "Annonce : indicatif présent d’énonciation ; partons : indicatif présent de futur proche ; prépare : impératif présent, ordre.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA6",
+      "text": "Il a oublié son parapluie : il est trempé. Il avait pourtant consulté la météo avant de sortir.",
+      "prompt": "Analyse les temps composés et leur valeur.",
+      "hint": null,
+      "correction": "A oublié : passé composé, état résultant mis en évidence par il est trempé ; avait consulté : plus-que-parfait, antériorité.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA7",
+      "text": "Quand vous aurez terminé, vous déposerez vos dossiers sur mon bureau.",
+      "prompt": "Analyse les deux futurs et leur relation temporelle.",
+      "hint": null,
+      "correction": "Aurez terminé : futur antérieur, accompli et antérieur au dépôt ; déposerez : futur simple, ordre dans ce contexte.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA8",
+      "text": "Il naquit à Rouen. Il deviendra un écrivain célèbre. À quinze ans, il écrivait déjà des poèmes.",
+      "prompt": "Analyse les trois temps et leurs valeurs.",
+      "hint": null,
+      "correction": "Naquit : passé simple, fait délimité ; deviendra : futur d’anticipation ; écrivait : imparfait de second plan.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA9",
+      "text": "Si elle connaissait le chemin, elle arriverait plus vite. Elle aurait préféré prendre le bus.",
+      "prompt": "Analyse les formes conjuguées et les valeurs des conditionnels.",
+      "hint": null,
+      "correction": "Connaissait : imparfait de l’indicatif dans la condition ; arriverait : conditionnel présent, hypothèse ; aurait préféré : conditionnel passé, regret.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA10",
+      "text": "Je sais que vous êtes disponibles, mais je voudrais que vous veniez demain.",
+      "prompt": "Identifie les modes et temps et justifie le subjonctif.",
+      "hint": null,
+      "correction": "Sais, êtes : indicatif présent ; voudrais : conditionnel présent, souhait ; veniez : subjonctif présent commandé par le souhait.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA11",
+      "text": "Ayant terminé son repas, elle se leva et sortit.",
+      "prompt": "Analyse la forme impersonnelle et les temps du récit.",
+      "hint": null,
+      "correction": "Ayant terminé : participe composé, antériorité ; se leva, sortit : passé simple de l’indicatif, succession.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA12",
+      "text": "Il faut que tu sois prêt lorsque le taxi arrivera.",
+      "prompt": "Analyse les trois verbes conjugués.",
+      "hint": null,
+      "correction": "Faut : indicatif présent ; sois : subjonctif présent, nécessité ; arrivera : indicatif futur, action à venir.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA13",
+      "text": "La glace fond à température ambiante. Regarde : elle fond déjà !",
+      "prompt": "Compare les deux emplois de « fond » et analyse « regarde ». ",
+      "hint": null,
+      "correction": "Premier fond : présent de vérité générale ; second : présent d’énonciation ; regarde : impératif présent, invitation.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA14",
+      "text": "Le public attendait. Soudain, le rideau se lève et les acteurs apparaissent.",
+      "prompt": "Explique le changement de temps.",
+      "hint": null,
+      "correction": "Attendait : imparfait de second plan ; se lève et apparaissent : présents de narration, actualisation des événements.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA15",
+      "text": "Il affirma qu’il aurait fini avant notre arrivée.",
+      "prompt": "Identifie les temps et explique la relation temporelle.",
+      "hint": null,
+      "correction": "Affirma : passé simple ; aurait fini : conditionnel passé, futur antérieur dans le passé, achèvement prévu avant l’arrivée.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA16",
+      "text": "Pourvu qu’elle ait reçu notre lettre ! Nous espérons qu’elle répondra.",
+      "prompt": "Compare les modes et les temps.",
+      "hint": null,
+      "correction": "Ait reçu : subjonctif passé, souhait portant sur un fait antérieur ; espérons : indicatif présent ; répondra : indicatif futur.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA17",
+      "text": "Il pleuvait depuis l’aube lorsque la rivière déborda. Les habitants avaient quitté les maisons.",
+      "prompt": "Analyse les trois temps et leurs relations.",
+      "hint": null,
+      "correction": "Pleuvait : imparfait, second plan ; déborda : passé simple, premier plan ; avaient quitté : plus-que-parfait, antériorité.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA18",
+      "text": "Vous pourriez me renseigner ? Je cherche un ouvrage que j’ai réservé.",
+      "prompt": "Analyse les trois formes conjuguées.",
+      "hint": null,
+      "correction": "Pourriez : conditionnel présent, demande polie ; cherche : présent d’énonciation ; ai réservé : passé composé, antériorité.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA19",
+      "text": "Ne touche pas à ce tableau ! Il se peut que la peinture soit encore fraîche.",
+      "prompt": "Analyse les modes et justifie leurs emplois.",
+      "hint": null,
+      "correction": "Touche : impératif présent, interdiction ; peut : indicatif présent ; soit : subjonctif présent, possibilité.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    },
+    {
+      "id": "VEA20",
+      "text": "Après avoir franchi le col, les marcheurs aperçurent le refuge. Ils savaient qu’ils y dormiraient.",
+      "prompt": "Analyse les quatre formes verbales et leurs valeurs.",
+      "hint": null,
+      "correction": "Avoir franchi : infinitif passé, antériorité ; aperçurent : passé simple, premier plan ; savaient : imparfait, second plan ; dormiraient : conditionnel présent, futur dans le passé.",
+      "criteria": [
+        "J’ai identifié les formes demandées.",
+        "J’ai justifié leurs valeurs lorsque la consigne le demande."
+      ]
+    }
+  ]
+}
