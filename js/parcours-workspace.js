@@ -85,9 +85,13 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       }
       const q=bank.find(x=>x.id===s.ids[index]);
       el("h3","Exercice "+(index+1)+" / "+s.ids.length,body);
-      el("p",q.text,body,"differentiated-sentence");
+      const target = state.level==="guided" && q.target ? q.target.replace(/ \(première phrase\)$/, "") : "";
+      const at = target ? q.text.toLocaleLowerCase("fr").indexOf(target.toLocaleLowerCase("fr")) : -1;
+      const prompt = el("p",at>=0 ? (q.answer==="Groupe nominal" ? "Quelle est la nature du groupe de mots en gras ?" : "Quelle est la nature du mot en gras ?") : q.prompt,body,"differentiated-prompt");
+      prompt.style.cssText="font-size:1.15rem;font-weight:700;color:#2b2d42;margin:12px 0;";
+      const sentence=el("p","",body,"differentiated-sentence");
+      if(at>=0){sentence.append(document.createTextNode(q.text.slice(0,at)));el("strong",q.text.slice(at,at+target.length),sentence);sentence.append(document.createTextNode(q.text.slice(at+target.length)));}else sentence.textContent=q.text;
       el("small","Phrase construite",body);
-      el("p",q.prompt,body,"stage-instruction");
       if(q.hint && state.level!=="autonomous"){
         const details=el("details","",body);el("summary","Besoin d’un indice ?",details);el("p",q.hint,details);
       }
@@ -99,10 +103,10 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       if(state.level==="guided"){
         s.order ||= shuffle(q.options);persist();
         const choices=el("div","",body,"differentiated-choices");
-        choices.style.cssText="display:grid !important;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)) !important;gap:16px !important;margin:20px 0 !important;";
+        choices.style.cssText="display:flex !important;flex-wrap:wrap !important;gap:12px !important;margin:16px 0 !important;";
         for(const opt of s.order){
           const b=button(opt,choices,()=>{s.choice=opt;s.checked=true;persist();draw();},"resource-button");
-          b.style.cssText="width:100% !important;margin:0 !important;white-space:normal !important;padding:14px 18px !important;";
+          b.style.cssText="flex:1 1 40% !important;width:auto !important;min-width:min(100%,200px) !important;max-width:100% !important;margin:0 !important;white-space:normal !important;padding:9px 14px !important;min-height:42px !important;background:#fff !important;color:#285c98 !important;border:1px solid #b9c9d8 !important;font-size:1rem !important;";
           b.disabled=s.checked;
         }
         if(s.checked){
