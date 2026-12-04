@@ -6369,17 +6369,19 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase en utilisant un terme précis pour exprimer la même idée. Rédige une phrase complète, puis compare-la avec la correction. Consulte le glossaire si nécessaire.",
               "items": [
                 {
-                  "phrase": "Fontenelle rend des connaissances spécialisées accessibles à un public non spécialiste. Quel verbe convient ?",
+                  "phrase": "Fontenelle rend des connaissances spécialisées accessibles à un public non spécialiste.",
                   "aides": [
                     "vulgariser-01"
                   ],
-                  "correction": "Vulgariser — Rendre des connaissances spécialisées accessibles à des personnes qui ne sont pas spécialistes.",
+                  "correction": "Fontenelle vulgarise des connaissances spécialisées auprès d’un public non spécialiste.\n\nVulgariser — Rendre des connaissances spécialisées accessibles à des personnes qui ne sont pas spécialistes.",
                   "criteres": [
-                    "Ma réponse exprime le sens précis du terme."
-                  ]
+                    "J’ai rédigé une phrase complète.",
+                    "Le terme est correctement employé et le sens initial est conservé."
+                  ],
+                  "consigne": "Utilise un verbe précis dans ta reformulation."
                 }
               ]
             },
@@ -6432,17 +6434,19 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase en utilisant un terme précis pour exprimer la même idée. Rédige une phrase complète, puis compare-la avec la correction. Consulte le glossaire si nécessaire.",
               "items": [
                 {
-                  "phrase": "Le philosophe appuie une idée sur des arguments. Quel verbe convient ?",
+                  "phrase": "Le philosophe appuie une idée sur des arguments.",
                   "aides": [
                     "etayer-01"
                   ],
-                  "correction": "Étayer — Renforcer une affirmation ou un raisonnement à l'aide d'arguments, de faits ou d'exemples.",
+                  "correction": "Le philosophe étaye son idée par des arguments.\n\nÉtayer — Renforcer une affirmation ou un raisonnement à l'aide d'arguments, de faits ou d'exemples.",
                   "criteres": [
-                    "Ma réponse exprime le sens précis du terme."
-                  ]
+                    "J’ai rédigé une phrase complète.",
+                    "Le terme est correctement employé et le sens initial est conservé."
+                  ],
+                  "consigne": "Utilise un verbe précis dans ta reformulation."
                 }
               ]
             },
@@ -6495,17 +6499,19 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase en utilisant un terme précis pour exprimer la même idée. Rédige une phrase complète, puis compare-la avec la correction. Consulte le glossaire si nécessaire.",
               "items": [
                 {
-                  "phrase": "Un interlocuteur montre qu’un argument est faux. Quel verbe convient ?",
+                  "phrase": "Un interlocuteur montre qu’un argument est faux.",
                   "aides": [
                     "refuter-01"
                   ],
-                  "correction": "Réfuter — Contester une affirmation en montrant, par des arguments, qu'elle est fausse ou insuffisamment fondée.",
+                  "correction": "Un interlocuteur réfute un argument.\n\nRéfuter — Contester une affirmation en montrant, par des arguments, qu'elle est fausse ou insuffisamment fondée.",
                   "criteres": [
-                    "Ma réponse exprime le sens précis du terme."
-                  ]
+                    "J’ai rédigé une phrase complète.",
+                    "Le terme est correctement employé et le sens initial est conservé."
+                  ],
+                  "consigne": "Utilise un verbe précis dans ta reformulation."
                 }
               ]
             },
@@ -6558,17 +6564,19 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase en utilisant un terme précis pour exprimer la même idée. Rédige une phrase complète, puis compare-la avec la correction. Consulte le glossaire si nécessaire.",
               "items": [
                 {
-                  "phrase": "Le lecteur apprend à ne plus considérer son propre monde comme le centre de tout. Quel nom convient ?",
+                  "phrase": "Le lecteur apprend à ne plus considérer son propre monde comme le centre de tout.",
                   "aides": [
                     "decentrement-01"
                   ],
-                  "correction": "Décentrement — Changement de point de vue qui consiste à ne plus considérer sa propre position comme le centre ou la référence unique.",
+                  "correction": "Le lecteur opère un décentrement en cessant de considérer son propre monde comme le centre de tout.\n\nDécentrement — Changement de point de vue qui consiste à ne plus considérer sa propre position comme le centre ou la référence unique.",
                   "criteres": [
-                    "Ma réponse exprime le sens précis du terme."
-                  ]
+                    "J’ai rédigé une phrase complète.",
+                    "Le terme est correctement employé et le sens initial est conservé."
+                  ],
+                  "consigne": "Utilise un nom précis dans ta reformulation."
                 }
               ]
             },
