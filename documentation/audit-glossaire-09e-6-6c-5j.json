@@ -1,0 +1,27 @@
+{
+  "lot": "09E.6.6C.5J",
+  "glossaire": {
+    "revision": "66e0abf6acabefbf09381e6632f56fc8291528f9",
+    "entrees": 891,
+    "identifiantsDupliques": 0,
+    "referencesContextuelles": 51,
+    "fichesDistinctes": 39,
+    "referencesInvalides": 0
+  },
+  "entrainements": {
+    "questionsAssociees": 10,
+    "questionsDansLearningParts": 8,
+    "horsLearningParts": [
+      "la-versification-v2-26",
+      "les-figures-de-style-4"
+    ],
+    "miniTestsNonModifies": true
+  },
+  "limites": [
+    "Contrôle statique uniquement, aucun test navigateur exécuté",
+    "Banques grammaticales non raccordées",
+    "Comptabilisation des aides à traiter",
+    "Niveau lexical partagé via stockage local, sélecteur disponible dans les lectures guidées"
+  ],
+  "statut": "controle-statique-effectue-validation-fonctionnelle-en-attente"
+}
