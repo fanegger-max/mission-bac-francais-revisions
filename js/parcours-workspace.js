@@ -87,7 +87,7 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       el("h3","Exercice "+(index+1)+" / "+s.ids.length,body);
       const target = state.level==="guided" && q.target ? q.target.replace(/ \(première phrase\)$/, "") : "";
       const at = target ? q.text.toLocaleLowerCase("fr").indexOf(target.toLocaleLowerCase("fr")) : -1;
-      const prompt = el("p",at>=0 ? (q.answer==="Groupe nominal" ? "Quelle est la nature du groupe de mots en gras ?" : "Quelle est la nature du mot en gras ?") : q.prompt,body,"differentiated-prompt");
+      const prompt = el("p",at>=0 && module.id==="les-classes-grammaticales" ? (q.answer==="Groupe nominal" ? "Quelle est la nature du groupe de mots en gras ?" : "Quelle est la nature du mot en gras ?") : q.prompt,body,"differentiated-prompt");
       prompt.style.cssText="font-size:1.15rem;font-weight:700;color:#2b2d42;margin:12px 0;";
       const sentence=el("p","",body,"differentiated-sentence");
       if(at>=0){sentence.append(document.createTextNode(q.text.slice(0,at)));el("strong",q.text.slice(at,at+target.length),sentence);sentence.append(document.createTextNode(q.text.slice(at+target.length)));}else sentence.textContent=q.text;
