@@ -6380,6 +6380,714 @@
       ]
     },
     {
+      "id": "les-manipulations-grammaticales",
+      "title": "Les manipulations grammaticales",
+      "category": "Grammaire",
+      "group": "Notions grammaticales",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Utiliser et combiner substitution, déplacement et suppression pour justifier une analyse.",
+      "summary": "Les manipulations sont des tests dont les résultats doivent être croisés.",
+      "example": "Le chat dort le matin : Le matin, le chat dort ; Le chat dort.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/les-manipulations-grammaticales/"
+        },
+        {
+          "id": "exercices",
+          "title": "Je m’entraîne"
+        },
+        {
+          "id": "synthese",
+          "title": "De mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce qu’une manipulation grammaticale ?",
+              "answer": "Une opération sur un mot ou groupe pour l’analyser."
+            },
+            {
+              "prompt": "Qu’est-ce que la substitution ?",
+              "answer": "Remplacer un élément par un autre sans modifier la structure syntaxique."
+            },
+            {
+              "prompt": "Qu’est-ce que le déplacement ?",
+              "answer": "Changer la place d’un élément sans modifier sa construction ni le sens essentiel."
+            },
+            {
+              "prompt": "Qu’est-ce que la suppression ?",
+              "answer": "Retirer un élément et vérifier la grammaticalité et le sens essentiel."
+            },
+            {
+              "prompt": "Quels tests aident à reconnaître un CC ?",
+              "answer": "Suppression et déplacement, à combiner avec le sens et la construction."
+            },
+            {
+              "prompt": "Peut-on déplacer librement un COD ?",
+              "answer": "Non : le détachement peut nécessiter un pronom de reprise."
+            },
+            {
+              "prompt": "La suppression suffit-elle à identifier une fonction ?",
+              "answer": "Non : plusieurs fonctions sont supprimables ; il faut croiser les tests."
+            }
+          ]
+        }
+      ],
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "MG1",
+            "text": "Elle avance lentement.",
+            "target": "lentement",
+            "prompt": "Quel remplacement conserve la classe grammaticale du mot en gras ?",
+            "answer": "rapidement",
+            "options": [
+              "rapidement",
+              "rapide",
+              "la lenteur",
+              "ralentir"
+            ],
+            "explanation": "Rapidement est également un adverbe.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG2",
+            "text": "Il a froid.",
+            "target": "a",
+            "prompt": "Quel remplacement permet de reconnaître le verbe avoir ?",
+            "answer": "avait",
+            "options": [
+              "avait",
+              "vers",
+              "et",
+              "chez"
+            ],
+            "explanation": "Avait est une autre forme conjuguée du verbe avoir.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG3",
+            "text": "Le chien suit son maître.",
+            "target": "son maître",
+            "prompt": "Quel remplacement permet de vérifier la fonction COD ?",
+            "answer": "le",
+            "options": [
+              "le",
+              "lui",
+              "y",
+              "en"
+            ],
+            "explanation": "Le chien le suit.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG4",
+            "text": "Elle pense à son examen.",
+            "target": "à son examen",
+            "prompt": "Quel pronom peut remplacer le groupe en gras ?",
+            "answer": "y",
+            "options": [
+              "y",
+              "le",
+              "la",
+              "les"
+            ],
+            "explanation": "Elle y pense : le groupe est COI.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG5",
+            "text": "Les feuilles tombent en automne.",
+            "target": "en automne",
+            "prompt": "Quel déplacement conserve la construction ?",
+            "answer": "En automne, les feuilles tombent.",
+            "options": [
+              "En automne, les feuilles tombent.",
+              "Les en automne feuilles tombent.",
+              "Les feuilles en tombent automne.",
+              "En feuilles, les tombent automne."
+            ],
+            "explanation": "Le groupe entier est déplacé en tête de phrase.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG6",
+            "text": "Nous sortirons dès que la pluie cessera.",
+            "target": "dès que la pluie cessera",
+            "prompt": "Quel déplacement conserve la construction ?",
+            "answer": "Dès que la pluie cessera, nous sortirons.",
+            "options": [
+              "Dès que la pluie cessera, nous sortirons.",
+              "Dès que nous sortirons la pluie cessera.",
+              "La pluie, nous sortirons dès que cessera.",
+              "Nous dès que sortirons la pluie cessera."
+            ],
+            "explanation": "La subordonnée entière peut être déplacée.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG7",
+            "text": "Épuisée par la marche, Inès s’assit.",
+            "target": "Épuisée par la marche",
+            "prompt": "Quel déplacement conserve la construction ?",
+            "answer": "Inès s’assit, épuisée par la marche.",
+            "options": [
+              "Inès s’assit, épuisée par la marche.",
+              "Inès épuisée s’assit par la marche.",
+              "Par la marche, Inès épuisée s’assit.",
+              "Inès par la marche s’assit épuisée."
+            ],
+            "explanation": "Le groupe adjectival apposé peut être déplacé en fin de phrase.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG8",
+            "text": "Le peintre termine sa toile.",
+            "target": "sa toile",
+            "prompt": "Quelle phrase illustre un détachement avec reprise pronominale ?",
+            "answer": "Sa toile, le peintre la termine.",
+            "options": [
+              "Sa toile, le peintre la termine.",
+              "Sa toile le peintre termine.",
+              "Le peintre sa toile termine.",
+              "La toile, le peintre lui termine."
+            ],
+            "explanation": "Le COD détaché est repris par la.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG9",
+            "text": "Une lampe ancienne éclairait la pièce.",
+            "target": "ancienne",
+            "prompt": "Quelle phrase obtient-on en supprimant le mot en gras ?",
+            "answer": "Une lampe éclairait la pièce.",
+            "options": [
+              "Une lampe éclairait la pièce.",
+              "Ancienne éclairait la pièce.",
+              "Une éclairait la pièce.",
+              "Une lampe ancienne éclairait."
+            ],
+            "explanation": "L’épithète est supprimable.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG10",
+            "text": "Le toit de la grange s’effondra.",
+            "target": "de la grange",
+            "prompt": "Quelle phrase obtient-on en supprimant le groupe en gras ?",
+            "answer": "Le toit s’effondra.",
+            "options": [
+              "Le toit s’effondra.",
+              "Le s’effondra.",
+              "La grange s’effondra.",
+              "Le toit de s’effondra."
+            ],
+            "explanation": "Le complément du nom est supprimable.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG11",
+            "text": "Lina, qui connaît le quartier, nous guide.",
+            "target": "qui connaît le quartier",
+            "prompt": "Quelle phrase obtient-on en supprimant la relative ?",
+            "answer": "Lina nous guide.",
+            "options": [
+              "Lina nous guide.",
+              "Qui nous guide.",
+              "Lina connaît le quartier.",
+              "Le quartier nous guide."
+            ],
+            "explanation": "La relative apposée est supprimable.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG12",
+            "text": "Il réside à Nantes.",
+            "target": "à Nantes",
+            "prompt": "Que montre la suppression du groupe en gras ?",
+            "answer": "Elle retire une information essentielle à cet emploi du verbe.",
+            "options": [
+              "Elle retire une information essentielle à cet emploi du verbe.",
+              "Elle prouve que le groupe est un COD.",
+              "Elle prouve que le groupe est une épithète.",
+              "Elle transforme le verbe en nom."
+            ],
+            "explanation": "Le lieu est étroitement lié à la construction de résider.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG13",
+            "text": "Elle chante après le dîner.",
+            "target": "après le dîner",
+            "prompt": "Quel remplacement conserve la valeur temporelle ?",
+            "answer": "quand le dîner est terminé",
+            "options": [
+              "quand le dîner est terminé",
+              "parce qu’elle a faim",
+              "pour divertir ses amis",
+              "malgré la fatigue"
+            ],
+            "explanation": "La subordonnée de temps remplace le groupe prépositionnel.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG14",
+            "text": "Le bébé dort paisiblement.",
+            "target": "paisiblement",
+            "prompt": "Quelle manipulation aide à identifier un adverbe ?",
+            "answer": "Remplacer par tranquillement.",
+            "options": [
+              "Remplacer par tranquillement.",
+              "Remplacer par paisible.",
+              "Accorder avec bébé.",
+              "Remplacer par un déterminant."
+            ],
+            "explanation": "Tranquillement appartient à la même classe.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          },
+          {
+            "id": "MG15",
+            "text": "Le train s’arrête pendant quelques minutes.",
+            "target": "pendant quelques minutes",
+            "prompt": "Quels tests permettent de justifier la fonction circonstancielle ?",
+            "answer": "Suppression et déplacement du groupe.",
+            "options": [
+              "Suppression et déplacement du groupe.",
+              "Accord du groupe avec train.",
+              "Remplacement du train par il.",
+              "Conjugaison du verbe au futur."
+            ],
+            "explanation": "Le train s’arrête ; Pendant quelques minutes, le train s’arrête.",
+            "hint": "Effectue la manipulation mentalement et vérifie que la phrase reste correcte."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "MI1",
+            "text": "Le public applaudit chaleureusement.",
+            "prompt": "Remplace « chaleureusement » par un mot de même classe et indique sa nature.",
+            "hint": "Cherche un mot en -ment.",
+            "correction": "Le public applaudit vivement. Chaleureusement est un adverbe.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI2",
+            "text": "Elle est attentive.",
+            "prompt": "Remplace « est » par une forme à l’imparfait et indique sa nature.",
+            "hint": "Change le temps.",
+            "correction": "Elle était attentive. Est est une forme du verbe être.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI3",
+            "text": "Il range ses outils.",
+            "prompt": "Remplace « ses outils » par un pronom et indique sa fonction.",
+            "hint": "Utilise les.",
+            "correction": "Il les range. COD de range.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI4",
+            "text": "Nous parlons de cette découverte.",
+            "prompt": "Remplace le groupe « de cette découverte » par un pronom et indique sa fonction.",
+            "hint": "Essaie en.",
+            "correction": "Nous en parlons. COI de parlons.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI5",
+            "text": "Les oiseaux chantent au lever du jour.",
+            "prompt": "Déplace « au lever du jour » sans changer ses mots.",
+            "hint": "Place-le en tête.",
+            "correction": "Au lever du jour, les oiseaux chantent. CC de temps.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI6",
+            "text": "Elle téléphonera quand elle arrivera.",
+            "prompt": "Déplace la subordonnée sans changer ses mots.",
+            "hint": "Commence par quand.",
+            "correction": "Quand elle arrivera, elle téléphonera. CC de temps.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI7",
+            "text": "Surpris par le bruit, Hugo se retourna.",
+            "prompt": "Déplace le groupe adjectival apposé en fin de phrase.",
+            "hint": "Conserve les mots du groupe.",
+            "correction": "Hugo se retourna, surpris par le bruit.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI8",
+            "text": "Le jardinier taille les haies.",
+            "prompt": "Détache le COD en tête de phrase en ajoutant le pronom nécessaire.",
+            "hint": "Utilise les.",
+            "correction": "Les haies, le jardinier les taille. Le déplacement nécessite une reprise.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI9",
+            "text": "Un épais brouillard recouvrait la vallée.",
+            "prompt": "Supprime l’épithète et explique ce que montre le test.",
+            "hint": "Conserve brouillard.",
+            "correction": "Un brouillard recouvrait la vallée. Épais est une expansion facultative.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI10",
+            "text": "La poignée du tiroir se détacha.",
+            "prompt": "Supprime le complément du nom.",
+            "hint": "Conserve poignée.",
+            "correction": "La poignée se détacha. Du tiroir est supprimable.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI11",
+            "text": "Ma sœur, qui étudie à Lille, revient demain.",
+            "prompt": "Supprime la relative apposée.",
+            "hint": "Retire aussi les virgules.",
+            "correction": "Ma sœur revient demain. La relative ajoute une information facultative.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI12",
+            "text": "Nous restons à la maison parce qu’il neige.",
+            "prompt": "Supprime la subordonnée et indique sa fonction.",
+            "hint": "Repère parce que.",
+            "correction": "Nous restons à la maison. CC de cause.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI13",
+            "text": "Elle pose son sac sur la chaise.",
+            "prompt": "Supprime « sur la chaise » et explique la limite du test.",
+            "hint": "Observe le sens de poser.",
+            "correction": "Elle pose son sac. La destination n’est plus précisée ; le complément est lié à la construction de poser dans cet emploi. La suppression seule ne suffit pas.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI14",
+            "text": "Le spectacle commence à vingt heures.",
+            "prompt": "Remplace le groupe temporel par un adverbe.",
+            "hint": "Essaie bientôt.",
+            "correction": "Le spectacle commence bientôt. Le remplacement conserve la fonction CC de temps, mais pas la précision horaire.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MI15",
+            "text": "Le chien aboie derrière la clôture.",
+            "prompt": "Déplace puis supprime le groupe de lieu et conclus.",
+            "hint": "Effectue deux tests distincts.",
+            "correction": "Derrière la clôture, le chien aboie. Le chien aboie. Le groupe est CC de lieu.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "MA1",
+            "text": "La foule se dispersa après la cérémonie.",
+            "prompt": "Justifie la fonction de « après la cérémonie » par trois manipulations.",
+            "hint": null,
+            "correction": "Après la cérémonie, la foule se dispersa. La foule se dispersa. La foule se dispersa quand la cérémonie fut terminée. CC de temps.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MA2",
+            "text": "Le guide observe les sommets. Le guide marche vers les sommets.",
+            "prompt": "Compare les groupes compléments à l’aide de la substitution et du déplacement.",
+            "hint": null,
+            "correction": "Le guide les observe : COD. Vers les sommets, le guide marche : groupe de direction déplaçable ; la pronominalisation par les ne convient pas. Le contexte et la construction du verbe sont nécessaires.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MA3",
+            "text": "Une robe élégante ornait la vitrine. La robe semblait élégante.",
+            "prompt": "Supprime « élégante » dans chaque phrase et compare les résultats.",
+            "hint": null,
+            "correction": "Une robe ornait la vitrine : épithète supprimable. La robe semblait : construction incomplète dans cet emploi ; élégante est attribut du sujet.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MA4",
+            "text": "Le récit de l’expédition passionne les lecteurs.",
+            "prompt": "Justifie les fonctions de « de l’expédition » et « les lecteurs » par des manipulations.",
+            "hint": null,
+            "correction": "Le récit passionne les lecteurs : CDN supprimable. Le récit de l’expédition les passionne : COD pronominalisable.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MA5",
+            "text": "Les élèves travaillent dans le CDI. Les élèves se rendent au CDI.",
+            "prompt": "Compare les compléments de lieu en utilisant la suppression et en tenant compte du sens du verbe.",
+            "hint": null,
+            "correction": "Les élèves travaillent : CC de lieu supprimable. Les élèves se rendent : le sens de se rendre change ou reste incomplet sans destination ; complément essentiel de lieu.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MA6",
+            "text": "Elle répond avec calme.",
+            "prompt": "Remplace « avec calme » par un adverbe, puis déplace et supprime ce groupe.",
+            "hint": null,
+            "correction": "Elle répond calmement. Avec calme, elle répond. Elle répond. CC de manière.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MA7",
+            "text": "Le médecin trouve cette décision imprudente.",
+            "prompt": "Pronominalise le COD et explique pourquoi « imprudente » n’est pas une épithète.",
+            "hint": null,
+            "correction": "Le médecin la trouve imprudente. L’adjectif reste après la pronominalisation : attribut du COD.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MA8",
+            "text": "Les voyageurs, fatigués par le trajet, attendent sur le quai.",
+            "prompt": "Déplace puis supprime le groupe adjectival et le CC de lieu, séparément.",
+            "hint": null,
+            "correction": "Les voyageurs attendent sur le quai, fatigués par le trajet. Sur le quai, les voyageurs, fatigués par le trajet, attendent. Les voyageurs attendent sur le quai. Les voyageurs, fatigués par le trajet, attendent.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MA9",
+            "text": "Il a posé le dossier à côté du clavier.",
+            "prompt": "Utilise une substitution pour distinguer « a » et « à ».",
+            "hint": null,
+            "correction": "Il avait posé le dossier à côté du clavier : a est le verbe avoir. À appartient à la locution prépositionnelle à côté de ; le remplacement par avait est impossible.",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          },
+          {
+            "id": "MA10",
+            "text": "Pendant la pause, les techniciens vérifient les câbles du projecteur.",
+            "prompt": "Identifie le CC, le COD et le CDN en combinant des manipulations.",
+            "hint": null,
+            "correction": "Pendant la pause : CC de temps (suppression et déplacement). Les câbles du projecteur : COD (les vérifient). Du projecteur : CDN de câbles (les techniciens vérifient les câbles).",
+            "criteria": [
+              "J’ai effectué les manipulations demandées.",
+              "J’ai formulé la conclusion attendue."
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "manip-test-0",
+          "prompt": "Remplacer « souvent » par « rarement » relève de quelle manipulation ?",
+          "answer": "Substitution",
+          "explanation": "Le mot est remplacé.",
+          "distractors": [
+            "Déplacement",
+            "Suppression"
+          ],
+          "topic": "manipulations"
+        },
+        {
+          "id": "manip-test-1",
+          "prompt": "Passer de « Il lit le soir » à « Le soir, il lit » relève de quelle manipulation ?",
+          "answer": "Déplacement",
+          "explanation": "Le groupe change de place.",
+          "distractors": [
+            "Substitution",
+            "Suppression"
+          ],
+          "topic": "manipulations"
+        },
+        {
+          "id": "manip-test-2",
+          "prompt": "Passer de « Un chien noir aboie » à « Un chien aboie » relève de quelle manipulation ?",
+          "answer": "Suppression",
+          "explanation": "L’adjectif est retiré.",
+          "distractors": [
+            "Substitution",
+            "Déplacement"
+          ],
+          "topic": "manipulations"
+        },
+        {
+          "id": "manip-test-3",
+          "prompt": "Quel test effectue-t-on en remplaçant « les fleurs » par « les » ?",
+          "answer": "Substitution",
+          "explanation": "La pronominalisation est une substitution.",
+          "distractors": [
+            "Déplacement",
+            "Suppression"
+          ],
+          "topic": "manipulations"
+        },
+        {
+          "id": "manip-test-4",
+          "prompt": "Quel test effectue-t-on en retirant « sous la pluie » ?",
+          "answer": "Suppression",
+          "explanation": "Le groupe est retiré.",
+          "distractors": [
+            "Substitution",
+            "Déplacement"
+          ],
+          "topic": "manipulations"
+        },
+        {
+          "id": "manip-test-5",
+          "prompt": "Quel test effectue-t-on en plaçant un CC final en début de phrase ?",
+          "answer": "Déplacement",
+          "explanation": "Le groupe change de place.",
+          "distractors": [
+            "Substitution",
+            "Suppression"
+          ],
+          "topic": "manipulations"
+        }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce qu’une manipulation grammaticale ?",
+          "Opération",
+          "Une opération sur un mot ou groupe pour l’analyser."
+        ],
+        [
+          "Qu’est-ce que la substitution ?",
+          "Remplacement",
+          "Remplacer un élément par un autre sans modifier la structure syntaxique."
+        ],
+        [
+          "Qu’est-ce que le déplacement ?",
+          "Place",
+          "Changer la place d’un élément sans modifier sa construction ni le sens essentiel."
+        ],
+        [
+          "Qu’est-ce que la suppression ?",
+          "Retrait",
+          "Retirer un élément et vérifier la grammaticalité et le sens essentiel."
+        ],
+        [
+          "Quels tests aident à reconnaître un CC ?",
+          "Deux tests",
+          "Suppression et déplacement, à combiner avec le sens et la construction."
+        ],
+        [
+          "Peut-on déplacer librement un COD ?",
+          "Reprise",
+          "Non : le détachement peut nécessiter un pronom de reprise."
+        ],
+        [
+          "La suppression suffit-elle à identifier une fonction ?",
+          "Limites",
+          "Non : plusieurs fonctions sont supprimables ; il faut croiser les tests."
+        ]
+      ],
+      "reportSections": [
+        {
+          "title": "Manipulations grammaticales",
+          "items": [
+            [
+              "Qu’est-ce qu’une manipulation grammaticale ?",
+              "Une opération sur un mot ou groupe pour l’analyser."
+            ],
+            [
+              "Qu’est-ce que la substitution ?",
+              "Remplacer un élément par un autre sans modifier la structure syntaxique."
+            ],
+            [
+              "Qu’est-ce que le déplacement ?",
+              "Changer la place d’un élément sans modifier sa construction ni le sens essentiel."
+            ],
+            [
+              "Qu’est-ce que la suppression ?",
+              "Retirer un élément et vérifier la grammaticalité et le sens essentiel."
+            ],
+            [
+              "Quels tests aident à reconnaître un CC ?",
+              "Suppression et déplacement, à combiner avec le sens et la construction."
+            ],
+            [
+              "Peut-on déplacer librement un COD ?",
+              "Non : le détachement peut nécessiter un pronom de reprise."
+            ],
+            [
+              "La suppression suffit-elle à identifier une fonction ?",
+              "Non : plusieurs fonctions sont supprimables ; il faut croiser les tests."
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "les-types-et-formes-de-phrase",
       "title": "Les types et formes de phrase",
       "category": "Grammaire",
