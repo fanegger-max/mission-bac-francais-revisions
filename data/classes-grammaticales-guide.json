@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "les-classes-grammaticales",
+  "source": "Phrases construites",
+  "guided": [
+    {
+      "id": "G01",
+      "text": "Une étrange inquiétude envahissait le village.",
+      "target": "inquiétude",
+      "answer": "Nom commun",
+      "explanation": "Ce mot désigne un sentiment et est accompagné de « une ».",
+      "hint": "Observe le déterminant."
+    },
+    {
+      "id": "G02",
+      "text": "Plusieurs voyageurs attendaient leur train.",
+      "target": "plusieurs",
+      "answer": "Déterminant indéfini",
+      "explanation": "Il accompagne voyageurs et indique une quantité imprécise.",
+      "hint": "La quantité est-elle précise ?"
+    },
+    {
+      "id": "G03",
+      "text": "Quels chemins emprunterons-nous demain ?",
+      "target": "quels",
+      "answer": "Déterminant interrogatif",
+      "explanation": "Il accompagne chemins et introduit une interrogation.",
+      "hint": "Quel nom accompagne-t-il ?"
+    },
+    {
+      "id": "G04",
+      "text": "Les fenêtres étroites laissaient passer une lumière pâle.",
+      "target": "étroites",
+      "answer": "Adjectif",
+      "explanation": "Il caractérise fenêtres et s’accorde au féminin pluriel.",
+      "hint": "Observe le nom fenêtres."
+    },
+    {
+      "id": "G05",
+      "text": "Certains préfèrent attendre.",
+      "target": "certains",
+      "answer": "Pronom indéfini",
+      "explanation": "Il désigne des personnes sans accompagner de nom.",
+      "hint": "Cherche un nom accompagné."
+    },
+    {
+      "id": "G06",
+      "text": "Cette écharpe ressemble à la mienne.",
+      "target": "la mienne",
+      "answer": "Pronom possessif",
+      "explanation": "Il reprend une écharpe en indiquant son possesseur.",
+      "hint": "Le groupe remplace-t-il un nom ?"
+    },
+    {
+      "id": "G07",
+      "text": "Les spectateurs applaudissaient encore.",
+      "target": "applaudissaient",
+      "answer": "Verbe",
+      "explanation": "Au présent : applaudissent. La forme varie selon le temps.",
+      "hint": "Change le temps."
+    },
+    {
+      "id": "G08",
+      "text": "Le jeune garçon semblait particulièrement inquiet.",
+      "target": "particulièrement",
+      "answer": "Adverbe",
+      "explanation": "Il modifie inquiet et reste inchangé dans particulièrement inquiètes.",
+      "hint": "Observe inquiet."
+    },
+    {
+      "id": "G09",
+      "text": "Malgré le brouillard, les pêcheurs quittèrent le port.",
+      "target": "malgré",
+      "answer": "Préposition",
+      "explanation": "Elle introduit le groupe malgré le brouillard.",
+      "hint": "Délimite le groupe initial."
+    },
+    {
+      "id": "G10",
+      "text": "Le chemin était long mais agréable.",
+      "target": "mais",
+      "answer": "Conjonction de coordination",
+      "explanation": "Elle relie deux adjectifs de même fonction.",
+      "hint": "Quels mots sont reliés ?"
+    },
+    {
+      "id": "G11",
+      "text": "Nous rentrerons lorsque la nuit tombera.",
+      "target": "lorsque",
+      "answer": "Conjonction de subordination",
+      "explanation": "Elle introduit la proposition lorsque la nuit tombera.",
+      "hint": "Repère les deux verbes conjugués."
+    },
+    {
+      "id": "G12",
+      "text": "Hélas ! Le dernier bateau avait quitté le quai.",
+      "target": "hélas",
+      "answer": "Interjection",
+      "explanation": "Elle exprime ici le regret.",
+      "hint": "Quel sentiment est exprimé ?"
+    },
+    {
+      "id": "G13",
+      "text": "Cette étoffe coûte cher. Le marchand propose un tissu cher.",
+      "target": "cher (première phrase)",
+      "answer": "Adverbe",
+      "explanation": "Il modifie coûte ; dans un tissu cher, cher est adjectif : une étoffe chère.",
+      "hint": "Compare une étoffe chère et coûte cher."
+    },
+    {
+      "id": "G14",
+      "text": "Une immense forêt de sapins bordait la route.",
+      "target": "une immense forêt de sapins",
+      "answer": "Groupe nominal",
+      "explanation": "Son noyau est le nom forêt.",
+      "hint": "Quel nom commande les accords ?"
+    },
+    {
+      "id": "G15",
+      "text": "Soudain, une silhouette apparut derrière lui.",
+      "target": "lui",
+      "answer": "Pronom personnel",
+      "explanation": "Il désigne une personne sans accompagner un nom.",
+      "hint": "Observe le groupe derrière lui."
+    }
+  ]
+}
