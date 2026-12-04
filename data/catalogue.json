@@ -13199,6 +13199,718 @@
           "Identifier son noyau : nom, verbe, adjectif, pronom ou adverbe ; un groupe prépositionnel est introduit par une préposition."
         ]
       ]
+    },
+    {
+      "id": "les-fonctions-liees-au-nom",
+      "title": "Les fonctions liées au nom",
+      "category": "Grammaire",
+      "group": "Nature et fonctions",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Identifier et justifier les fonctions des expansions du nom.",
+      "summary": "Épithète, complément du nom et apposition précisent un nom selon des constructions différentes.",
+      "example": "Un bateau rouge : rouge est épithète de bateau.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/les-fonctions-grammaticales/"
+        },
+        {
+          "id": "exercices",
+          "title": "Je m’entraîne"
+        },
+        {
+          "id": "synthese",
+          "title": "De mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce qu’une fonction grammaticale ?",
+              "answer": "Le rôle d’un mot ou groupe dans la phrase."
+            },
+            {
+              "prompt": "Comment reconnaître une épithète ?",
+              "answer": "Elle précise un nom auquel elle est directement liée."
+            },
+            {
+              "prompt": "Quelles natures peut avoir une épithète ?",
+              "answer": "Adjectif, groupe adjectival, nom, relative."
+            },
+            {
+              "prompt": "Comment reconnaître un complément du nom ?",
+              "answer": "Il précise un nom par l’intermédiaire d’une préposition."
+            },
+            {
+              "prompt": "Quelles natures peut avoir un CDN ?",
+              "answer": "Groupe prépositionnel nominal ou infinitif."
+            },
+            {
+              "prompt": "Comment reconnaître une apposition ?",
+              "answer": "Elle précise un nom ou GN dont elle est détachée."
+            },
+            {
+              "prompt": "Comment distinguer CDN et COI ?",
+              "answer": "Le CDN complète un nom, le COI un verbe."
+            },
+            {
+              "prompt": "Comment distinguer épithète et attribut du sujet ?",
+              "answer": "L’épithète est liée directement au nom, l’attribut passe par un verbe attributif."
+            }
+          ]
+        }
+      ],
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "NG1",
+            "text": "Un sentier sinueux traversait la lande.",
+            "target": "sinueux",
+            "answer": "Épithète",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : sentier. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Adjectif directement lié à sentier ; on peut le supprimer."
+          },
+          {
+            "id": "NG2",
+            "text": "La boîte en cuivre brillait.",
+            "target": "en cuivre",
+            "answer": "Complément du nom",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : boîte. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe prépositionnel introduit par en, qui précise la matière de la boîte."
+          },
+          {
+            "id": "NG3",
+            "text": "Le gardien, inquiet, ferma la grille.",
+            "target": "inquiet",
+            "answer": "Apposition",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : gardien. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Adjectif détaché par deux virgules."
+          },
+          {
+            "id": "NG4",
+            "text": "Une enfant fière de sa réussite souriait.",
+            "target": "fière de sa réussite",
+            "answer": "Épithète",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : enfant. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe adjectival directement lié au nom enfant."
+          },
+          {
+            "id": "NG5",
+            "text": "Le besoin de comprendre grandissait.",
+            "target": "de comprendre",
+            "answer": "Complément du nom",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : besoin. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe prépositionnel infinitif complétant besoin."
+          },
+          {
+            "id": "NG6",
+            "text": "Léa, une violoniste talentueuse, entra.",
+            "target": "une violoniste talentueuse",
+            "answer": "Apposition",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : Léa. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe nominal détaché qui précise l’identité de Léa."
+          },
+          {
+            "id": "NG7",
+            "text": "Le village qui surplombe la rivière attire les visiteurs.",
+            "target": "qui surplombe la rivière",
+            "answer": "Épithète",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : village. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Relative directement liée à village, sans virgule."
+          },
+          {
+            "id": "NG8",
+            "text": "Les cyclistes, qui avaient soif, firent halte.",
+            "target": "qui avaient soif",
+            "answer": "Apposition",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : cyclistes. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Relative détachée par des virgules."
+          },
+          {
+            "id": "NG9",
+            "text": "Un garçon apprenti observait le menuisier.",
+            "target": "apprenti",
+            "answer": "Épithète",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : garçon. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Nom directement lié à garçon, selon la terminologie du cours."
+          },
+          {
+            "id": "NG10",
+            "text": "La porte du grenier grinçait.",
+            "target": "du grenier",
+            "answer": "Complément du nom",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : porte. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe prépositionnel : du = de + le ; il complète porte."
+          },
+          {
+            "id": "NG11",
+            "text": "La candidate, satisfaite de son résultat, partit.",
+            "target": "satisfaite de son résultat",
+            "answer": "Apposition",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : candidate. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe adjectival détaché."
+          },
+          {
+            "id": "NG12",
+            "text": "Le projet de restaurer le moulin enthousiasme les habitants.",
+            "target": "de restaurer le moulin",
+            "answer": "Complément du nom",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : projet. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe prépositionnel infinitif lié à projet."
+          },
+          {
+            "id": "NG13",
+            "text": "Une faible lueur éclairait le quai.",
+            "target": "faible",
+            "answer": "Épithète",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : lueur. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Adjectif directement lié à lueur."
+          },
+          {
+            "id": "NG14",
+            "text": "Le capitaine, marin, connaissait les courants.",
+            "target": "marin",
+            "answer": "Apposition",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : capitaine. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Nom détaché qui précise capitaine."
+          },
+          {
+            "id": "NG15",
+            "text": "Les rideaux à rayures masquaient la fenêtre.",
+            "target": "à rayures",
+            "answer": "Complément du nom",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : rideaux. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe prépositionnel qui précise rideaux."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "NI1",
+            "text": "Une brise fraîche agitait les branches.",
+            "prompt": "Relève l’épithète, indique sa nature et le nom qu’elle précise.",
+            "hint": "Cherche un adjectif lié directement au nom.",
+            "correction": "Fraîche : adjectif, épithète de brise.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI2",
+            "text": "La cabane de mon oncle domine le lac.",
+            "prompt": "Relève le complément du nom et indique le nom qu’il précise.",
+            "hint": "Repère la préposition de.",
+            "correction": "De mon oncle : groupe prépositionnel, complément du nom cabane.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI3",
+            "text": "Le chat, immobile, guettait une souris.",
+            "prompt": "Identifie la nature et la fonction de immobile. Justifie.",
+            "hint": "Observe les virgules.",
+            "correction": "Immobile : adjectif, apposition à chat, détaché par des virgules.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI4",
+            "text": "Un homme soucieux de son avenir consulta une conseillère.",
+            "prompt": "Délimite le groupe adjectival et indique sa fonction.",
+            "hint": "Pars de soucieux.",
+            "correction": "Soucieux de son avenir : groupe adjectival, épithète de homme.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI5",
+            "text": "La crainte de perdre son emploi le préoccupait.",
+            "prompt": "Délimite le complément du nom et précise sa nature.",
+            "hint": "Repère l’infinitif.",
+            "correction": "De perdre son emploi : groupe prépositionnel infinitif, complément de crainte.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI6",
+            "text": "Mina, architecte, dessina les plans.",
+            "prompt": "Indique la nature et la fonction de architecte.",
+            "hint": "Observe le détachement.",
+            "correction": "Architecte : nom commun, apposition à Mina.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI7",
+            "text": "Le chien qui aboie appartient à notre voisin.",
+            "prompt": "Délimite la relative et indique sa fonction.",
+            "hint": "Repère qui et le verbe.",
+            "correction": "Qui aboie : relative, épithète de chien selon le cours.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI8",
+            "text": "Les arbres, qui perdaient leurs feuilles, bordaient la route.",
+            "prompt": "Délimite la relative et justifie sa fonction.",
+            "hint": "Observe les virgules.",
+            "correction": "Qui perdaient leurs feuilles : relative, apposition à arbres.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI9",
+            "text": "Le sac en toile est lourd.",
+            "prompt": "Distingue le complément du nom et l’attribut du sujet.",
+            "hint": "Repère le verbe être.",
+            "correction": "En toile : CDN de sac ; lourd : attribut du sujet le sac en toile.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI10",
+            "text": "Elle parle de son voyage. Le récit de son voyage captive ses amis.",
+            "prompt": "Indique la fonction de de son voyage dans chaque phrase.",
+            "hint": "Quel mot le groupe complète-t-il ?",
+            "correction": "COI de parle dans la première ; CDN de récit dans la seconde.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI11",
+            "text": "Un manteau épais protégeait le pêcheur.",
+            "prompt": "Supprime l’épithète et explique ce que montre la manipulation.",
+            "hint": "Conserve le nom manteau.",
+            "correction": "Un manteau protégeait le pêcheur. Épais est une expansion supprimable, directement liée à manteau.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI12",
+            "text": "Le musicien fatigué rangea son instrument.",
+            "prompt": "Transforme l’épithète en apposition sans changer les mots.",
+            "hint": "Ajoute une ponctuation.",
+            "correction": "Le musicien, fatigué, rangea son instrument. L’adjectif est détaché.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI13",
+            "text": "La statue de marbre, imposante, dominait la place.",
+            "prompt": "Relève deux expansions de statue et indique leurs fonctions.",
+            "hint": "Observe de et les virgules.",
+            "correction": "De marbre : CDN ; imposante : apposition.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI14",
+            "text": "Une femme ingénieure dirigeait le chantier.",
+            "prompt": "Indique la nature et la fonction de ingénieure.",
+            "hint": "Ce mot désigne une profession.",
+            "correction": "Nom commun, épithète de femme selon le cours.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI15",
+            "text": "Le souhait de partir semblait raisonnable.",
+            "prompt": "Identifie le complément du nom et justifie sa fonction.",
+            "hint": "Distingue souhait et semblait.",
+            "correction": "De partir : groupe prépositionnel infinitif, CDN de souhait ; il ne complète pas semblait.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "NA1",
+            "text": "Le vieux phare de granit, abandonné depuis longtemps, résistait aux tempêtes.",
+            "prompt": "Relève trois expansions de phare, indique leur nature et leur fonction.",
+            "hint": null,
+            "correction": "Vieux : adjectif épithète ; de granit : groupe prépositionnel CDN ; abandonné depuis longtemps : groupe adjectival apposé.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA2",
+            "text": "Le garçon qui portait un bonnet attendait. Le garçon, qui portait un bonnet, attendait.",
+            "prompt": "Compare la fonction des relatives et l’effet du détachement.",
+            "hint": null,
+            "correction": "Première : épithète, permet notamment d’identifier le garçon ; seconde : apposition, ajoute une information détachée.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA3",
+            "text": "Le désir de réussir animait Zoé, une élève persévérante.",
+            "prompt": "Analyse les expansions de désir et de Zoé, puis celle de élève.",
+            "hint": null,
+            "correction": "De réussir : CDN de désir ; une élève persévérante : GN apposé à Zoé ; persévérante : adjectif épithète de élève.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA4",
+            "text": "Il rêve de vacances. Les souvenirs de vacances le réjouissent.",
+            "prompt": "Compare les fonctions de de vacances et justifie par le mot complété.",
+            "hint": null,
+            "correction": "COI de rêve ; CDN de souvenirs.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA5",
+            "text": "Les roses parfumées embellissent le jardin. Les roses semblent parfumées.",
+            "prompt": "Compare les fonctions de parfumées.",
+            "hint": null,
+            "correction": "Épithète de roses dans la première ; attribut du sujet les roses par semblent dans la seconde.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA6",
+            "text": "Le train, bondé, quitta la gare de province.",
+            "prompt": "Analyse les expansions de train et gare, puis supprime-les.",
+            "hint": null,
+            "correction": "Bondé : adjectif apposé à train ; de province : groupe prépositionnel CDN de gare. Le train quitta la gare.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA7",
+            "text": "Un homme fier de ses enfants, ancien instituteur, habitait ici.",
+            "prompt": "Analyse les deux expansions de homme.",
+            "hint": null,
+            "correction": "Fier de ses enfants : groupe adjectival épithète ; ancien instituteur : GN apposé.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA8",
+            "text": "La promesse de revenir rassura les enfants qui attendaient.",
+            "prompt": "Analyse les expansions de promesse et enfants.",
+            "hint": null,
+            "correction": "De revenir : groupe prépositionnel infinitif CDN de promesse ; qui attendaient : relative épithète de enfants.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA9",
+            "text": "Une veste de laine chaude pendait au crochet.",
+            "prompt": "Indique les fonctions de de laine chaude et de chaude, en retenant la lecture où la laine est chaude.",
+            "hint": null,
+            "correction": "De laine chaude : CDN de veste ; chaude : adjectif épithète de laine dans cette lecture.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA10",
+            "text": "Le jardinier, heureux de sa récolte, offrit des tomates mûres à sa voisine.",
+            "prompt": "Relève les expansions de jardinier et tomates, puis distingue le COI.",
+            "hint": null,
+            "correction": "Heureux de sa récolte : groupe adjectival apposé à jardinier ; mûres : adjectif épithète de tomates ; à sa voisine : COI de offrit.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "nom-test-0",
+          "prompt": "Dans « Un ciel limpide nous accueillit », fonction de limpide ?",
+          "answer": "Épithète",
+          "explanation": "Adjectif directement lié à ciel.",
+          "distractors": [
+            "Complément du nom",
+            "Apposition",
+            "Attribut du sujet"
+          ],
+          "topic": "fonctions-nom"
+        },
+        {
+          "id": "nom-test-1",
+          "prompt": "Dans « La clé du coffre a disparu », fonction de du coffre ?",
+          "answer": "Complément du nom",
+          "explanation": "Précise clé.",
+          "distractors": [
+            "Épithète",
+            "Apposition",
+            "Attribut du sujet"
+          ],
+          "topic": "fonctions-nom"
+        },
+        {
+          "id": "nom-test-2",
+          "prompt": "Dans « Paul, impatient, attend », fonction de impatient ?",
+          "answer": "Apposition",
+          "explanation": "Adjectif détaché.",
+          "distractors": [
+            "Épithète",
+            "Complément du nom",
+            "Attribut du sujet"
+          ],
+          "topic": "fonctions-nom"
+        },
+        {
+          "id": "nom-test-3",
+          "prompt": "Dans « L’envie de lire revient », fonction de de lire ?",
+          "answer": "Complément du nom",
+          "explanation": "Complète envie.",
+          "distractors": [
+            "Épithète",
+            "Apposition",
+            "Attribut du sujet"
+          ],
+          "topic": "fonctions-nom"
+        },
+        {
+          "id": "nom-test-4",
+          "prompt": "Dans « Les passants qui courent sont pressés », fonction de qui courent ?",
+          "answer": "Épithète",
+          "explanation": "Relative directement liée à passants.",
+          "distractors": [
+            "Complément du nom",
+            "Apposition",
+            "Attribut du sujet"
+          ],
+          "topic": "fonctions-nom"
+        },
+        {
+          "id": "nom-test-5",
+          "prompt": "Dans « La guide, une historienne, explique le tableau », fonction de une historienne ?",
+          "answer": "Apposition",
+          "explanation": "GN détaché.",
+          "distractors": [
+            "Épithète",
+            "Complément du nom",
+            "Attribut du sujet"
+          ],
+          "topic": "fonctions-nom"
+        }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce qu’une fonction grammaticale ?",
+          "Rôle",
+          "Le rôle d’un mot ou groupe dans la phrase."
+        ],
+        [
+          "Comment reconnaître une épithète ?",
+          "Lien direct",
+          "Elle précise un nom auquel elle est directement liée."
+        ],
+        [
+          "Quelles natures peut avoir une épithète ?",
+          "Quatre",
+          "Adjectif, groupe adjectival, nom, relative."
+        ],
+        [
+          "Comment reconnaître un complément du nom ?",
+          "Préposition",
+          "Il précise un nom par l’intermédiaire d’une préposition."
+        ],
+        [
+          "Quelles natures peut avoir un CDN ?",
+          "Deux",
+          "Groupe prépositionnel nominal ou infinitif."
+        ],
+        [
+          "Comment reconnaître une apposition ?",
+          "Détachement",
+          "Elle précise un nom ou GN dont elle est détachée."
+        ],
+        [
+          "Comment distinguer CDN et COI ?",
+          "Mot complété",
+          "Le CDN complète un nom, le COI un verbe."
+        ],
+        [
+          "Comment distinguer épithète et attribut du sujet ?",
+          "Verbe",
+          "L’épithète est liée directement au nom, l’attribut passe par un verbe attributif."
+        ]
+      ],
+      "reportSections": [
+        {
+          "title": "Fonctions liées au nom",
+          "items": [
+            [
+              "Qu’est-ce qu’une fonction grammaticale ?",
+              "Le rôle d’un mot ou groupe dans la phrase."
+            ],
+            [
+              "Comment reconnaître une épithète ?",
+              "Elle précise un nom auquel elle est directement liée."
+            ],
+            [
+              "Quelles natures peut avoir une épithète ?",
+              "Adjectif, groupe adjectival, nom, relative."
+            ],
+            [
+              "Comment reconnaître un complément du nom ?",
+              "Il précise un nom par l’intermédiaire d’une préposition."
+            ],
+            [
+              "Quelles natures peut avoir un CDN ?",
+              "Groupe prépositionnel nominal ou infinitif."
+            ],
+            [
+              "Comment reconnaître une apposition ?",
+              "Elle précise un nom ou GN dont elle est détachée."
+            ],
+            [
+              "Comment distinguer CDN et COI ?",
+              "Le CDN complète un nom, le COI un verbe."
+            ],
+            [
+              "Comment distinguer épithète et attribut du sujet ?",
+              "L’épithète est liée directement au nom, l’attribut passe par un verbe attributif."
+            ]
+          ]
+        }
+      ]
     }
   ]
 }
