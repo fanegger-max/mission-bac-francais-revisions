@@ -40,6 +40,8 @@ export function installerGlossaire(parent) {
 }
 
 const aidesParOeuvre = {
+ "la-versification-v2": {12:["egrener-01","auberge-01"],13:["astre-01"]},
+ "les-figures-de-style": {4:["auberge-01"]},
 "fontenelle-auteur":{"1":["accessible-01"],"3":["nuancer-01"]},
 "fontenelle-connaissances":{"2":["mobiliser-01","astronomie-01"],"3":["divertir-01"]},
 "fontenelle-construction":{"2":["decentrement-01"],"3":["rigueur-01","nuancer-01"]},
