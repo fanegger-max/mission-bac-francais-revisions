@@ -98,8 +98,9 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       };
       if(state.level==="guided"){
         s.order ||= shuffle(q.options);persist();
+        const choices=el("div","",body,"differentiated-choices");
         for(const opt of s.order){
-          const b=button(opt,body,()=>{s.choice=opt;s.checked=true;persist();draw();},"resource-button");
+          const b=button(opt,choices,()=>{s.choice=opt;s.checked=true;persist();draw();},"resource-button");
           b.disabled=s.checked;
         }
         if(s.checked){
@@ -114,7 +115,8 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           el("h4","Correction",body);el("p",q.correction,body);
           el("p","Compare ta réponse aux critères suivants.",body);
           for(const criterion of q.criteria)el("p","• "+criterion,body);
-          for(const [label,score] of [["À revoir",0],["Partiellement réussi",1],["Réussi",2]])button(label,body,()=>record(score),"resource-button");
+          const ratings=el("div","",body,"differentiated-choices");
+          for(const [label,score] of [["À revoir",0],["Partiellement réussi",1],["Réussi",2]])button(label,ratings,()=>record(score),"resource-button");
         }
       }
     }
