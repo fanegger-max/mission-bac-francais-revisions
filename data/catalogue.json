@@ -12473,6 +12473,732 @@
           "Il peut rompre avec l’intrigue progressive, les dialogues cohérents et les personnages clairement définis."
         ]
       ]
+    },
+    {
+      "id": "les-classes-grammaticales",
+      "title": "Les classes grammaticales",
+      "category": "Grammaire",
+      "group": "Nature et fonctions",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Identifier les classes grammaticales et justifier son analyse.",
+      "summary": "La nature grammaticale indique la catégorie d’un mot. On distingue cinq classes variables et cinq classes invariables.",
+      "example": "Un récit captivant : un est un déterminant, récit un nom et captivant un adjectif.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/la-nature-des-mots/"
+        },
+        {
+          "id": "exercices",
+          "title": "Je m’entraîne"
+        },
+        {
+          "id": "synthese",
+          "title": "De mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce que la nature grammaticale ?",
+              "answer": "La catégorie à laquelle appartient un mot."
+            },
+            {
+              "prompt": "Quelles sont les classes variables ?",
+              "answer": "Nom, déterminant, adjectif, pronom, verbe."
+            },
+            {
+              "prompt": "Quelles sont les classes invariables ?",
+              "answer": "Adverbe, préposition, conjonction de coordination, conjonction de subordination, interjection."
+            },
+            {
+              "prompt": "Comment reconnaître un déterminant ?",
+              "answer": "Il accompagne un nom."
+            },
+            {
+              "prompt": "Comment reconnaître un pronom ?",
+              "answer": "Il reprend un élément du discours ou désigne un participant."
+            },
+            {
+              "prompt": "Comment reconnaître un adjectif ?",
+              "answer": "Il caractérise un nom ou un pronom et s’accorde généralement avec lui."
+            },
+            {
+              "prompt": "Comment reconnaître un groupe ?",
+              "answer": "Identifier son noyau : nom, verbe, adjectif, pronom ou adverbe ; un groupe prépositionnel est introduit par une préposition."
+            }
+          ]
+        }
+      ],
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "G01",
+            "text": "Une étrange inquiétude envahissait le village.",
+            "target": "inquiétude",
+            "answer": "Nom commun",
+            "explanation": "Ce mot désigne un sentiment et est accompagné de « une ».",
+            "hint": "Observe le déterminant.",
+            "prompt": "Identifie la classe ou la nature de « inquiétude ».",
+            "options": [
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif",
+              "Adjectif"
+            ]
+          },
+          {
+            "id": "G02",
+            "text": "Plusieurs voyageurs attendaient leur train.",
+            "target": "plusieurs",
+            "answer": "Déterminant indéfini",
+            "explanation": "Il accompagne voyageurs et indique une quantité imprécise.",
+            "hint": "La quantité est-elle précise ?",
+            "prompt": "Identifie la classe ou la nature de « plusieurs ».",
+            "options": [
+              "Déterminant indéfini",
+              "Nom commun",
+              "Déterminant interrogatif",
+              "Adjectif"
+            ]
+          },
+          {
+            "id": "G03",
+            "text": "Quels chemins emprunterons-nous demain ?",
+            "target": "quels",
+            "answer": "Déterminant interrogatif",
+            "explanation": "Il accompagne chemins et introduit une interrogation.",
+            "hint": "Quel nom accompagne-t-il ?",
+            "prompt": "Identifie la classe ou la nature de « quels ».",
+            "options": [
+              "Déterminant interrogatif",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Adjectif"
+            ]
+          },
+          {
+            "id": "G04",
+            "text": "Les fenêtres étroites laissaient passer une lumière pâle.",
+            "target": "étroites",
+            "answer": "Adjectif",
+            "explanation": "Il caractérise fenêtres et s’accorde au féminin pluriel.",
+            "hint": "Observe le nom fenêtres.",
+            "prompt": "Identifie la classe ou la nature de « étroites ».",
+            "options": [
+              "Adjectif",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G05",
+            "text": "Certains préfèrent attendre.",
+            "target": "certains",
+            "answer": "Pronom indéfini",
+            "explanation": "Il désigne des personnes sans accompagner de nom.",
+            "hint": "Cherche un nom accompagné.",
+            "prompt": "Identifie la classe ou la nature de « certains ».",
+            "options": [
+              "Pronom indéfini",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G06",
+            "text": "Cette écharpe ressemble à la mienne.",
+            "target": "la mienne",
+            "answer": "Pronom possessif",
+            "explanation": "Il reprend une écharpe en indiquant son possesseur.",
+            "hint": "Le groupe remplace-t-il un nom ?",
+            "prompt": "Identifie la classe ou la nature de « la mienne ».",
+            "options": [
+              "Pronom possessif",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G07",
+            "text": "Les spectateurs applaudissaient encore.",
+            "target": "applaudissaient",
+            "answer": "Verbe",
+            "explanation": "Au présent : applaudissent. La forme varie selon le temps.",
+            "hint": "Change le temps.",
+            "prompt": "Identifie la classe ou la nature de « applaudissaient ».",
+            "options": [
+              "Verbe",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G08",
+            "text": "Le jeune garçon semblait particulièrement inquiet.",
+            "target": "particulièrement",
+            "answer": "Adverbe",
+            "explanation": "Il modifie inquiet et reste inchangé dans particulièrement inquiètes.",
+            "hint": "Observe inquiet.",
+            "prompt": "Identifie la classe ou la nature de « particulièrement ».",
+            "options": [
+              "Adverbe",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G09",
+            "text": "Malgré le brouillard, les pêcheurs quittèrent le port.",
+            "target": "malgré",
+            "answer": "Préposition",
+            "explanation": "Elle introduit le groupe malgré le brouillard.",
+            "hint": "Délimite le groupe initial.",
+            "prompt": "Identifie la classe ou la nature de « malgré ».",
+            "options": [
+              "Préposition",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G10",
+            "text": "Le chemin était long mais agréable.",
+            "target": "mais",
+            "answer": "Conjonction de coordination",
+            "explanation": "Elle relie deux adjectifs de même fonction.",
+            "hint": "Quels mots sont reliés ?",
+            "prompt": "Identifie la classe ou la nature de « mais ».",
+            "options": [
+              "Conjonction de coordination",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G11",
+            "text": "Nous rentrerons lorsque la nuit tombera.",
+            "target": "lorsque",
+            "answer": "Conjonction de subordination",
+            "explanation": "Elle introduit la proposition lorsque la nuit tombera.",
+            "hint": "Repère les deux verbes conjugués.",
+            "prompt": "Identifie la classe ou la nature de « lorsque ».",
+            "options": [
+              "Conjonction de subordination",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G12",
+            "text": "Hélas ! Le dernier bateau avait quitté le quai.",
+            "target": "hélas",
+            "answer": "Interjection",
+            "explanation": "Elle exprime ici le regret.",
+            "hint": "Quel sentiment est exprimé ?",
+            "prompt": "Identifie la classe ou la nature de « hélas ».",
+            "options": [
+              "Interjection",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G13",
+            "text": "Cette étoffe coûte cher. Le marchand propose un tissu cher.",
+            "target": "cher (première phrase)",
+            "answer": "Adverbe",
+            "explanation": "Il modifie coûte ; dans un tissu cher, cher est adjectif : une étoffe chère.",
+            "hint": "Compare une étoffe chère et coûte cher.",
+            "prompt": "Identifie la classe ou la nature de « cher (première phrase) ».",
+            "options": [
+              "Adverbe",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G14",
+            "text": "Une immense forêt de sapins bordait la route.",
+            "target": "une immense forêt de sapins",
+            "answer": "Groupe nominal",
+            "explanation": "Son noyau est le nom forêt.",
+            "hint": "Quel nom commande les accords ?",
+            "prompt": "Identifie la classe ou la nature de « une immense forêt de sapins ».",
+            "options": [
+              "Groupe nominal",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G15",
+            "text": "Soudain, une silhouette apparut derrière lui.",
+            "target": "lui",
+            "answer": "Pronom personnel",
+            "explanation": "Il désigne une personne sans accompagner un nom.",
+            "hint": "Observe le groupe derrière lui.",
+            "prompt": "Identifie la classe ou la nature de « lui ».",
+            "options": [
+              "Pronom personnel",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "I01",
+            "text": "La patience de Nora impressionnait ses camarades.",
+            "prompt": "Classe les noms patience et Nora.",
+            "hint": "L’un désigne une qualité, l’autre une personne particulière.",
+            "correction": "Patience : nom commun, précédé de la. Nora : nom propre désignant une personne particulière.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I02",
+            "text": "Il restait du pain sur cette table.",
+            "prompt": "Identifie et classe les déterminants.",
+            "hint": "Observe la quantité de pain et la désignation de la table.",
+            "correction": "Du : article partitif, quantité non dénombrée. Cette : déterminant démonstratif, accompagne table.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I03",
+            "text": "Trois hirondelles survolaient les maisons.",
+            "prompt": "Classe trois et les.",
+            "hint": "Distingue quantité et identification.",
+            "correction": "Trois : déterminant numéral cardinal. Les : article défini.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I04",
+            "text": "Une voix douce et rassurante résonna dans le couloir.",
+            "prompt": "Relève les adjectifs et remplace voix par discours au pluriel.",
+            "hint": "Accorde les adjectifs avec le nouveau nom.",
+            "correction": "Douce et rassurante caractérisent voix. Des discours doux et rassurants.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I05",
+            "text": "Lequel de ces tableaux préfères-tu ?",
+            "prompt": "Classe lequel et ces et justifie.",
+            "hint": "Cherche lequel des deux accompagne un nom.",
+            "correction": "Lequel : pronom interrogatif, désigne un tableau à identifier. Ces : déterminant démonstratif, accompagne tableaux.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I06",
+            "text": "Le manteau que tu portes appartient à mon frère.",
+            "prompt": "Identifie que et justifie son emploi.",
+            "hint": "Reconstruis la phrase tu portes…",
+            "correction": "Que : pronom relatif, reprend manteau. Tu portes le manteau.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I07",
+            "text": "Les feuilles jaunissent et tombent.",
+            "prompt": "Relève les verbes et transpose à l’imparfait.",
+            "hint": "Change le temps de la phrase.",
+            "correction": "Jaunissent et tombent : verbes conjugués. Les feuilles jaunissaient et tombaient.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I08",
+            "text": "Heureusement, la pluie cessa rapidement.",
+            "prompt": "Identifie les adverbes et leur portée.",
+            "hint": "Distingue commentaire du locuteur et manière.",
+            "correction": "Heureusement porte sur la phrase entière ; rapidement modifie cessa.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I09",
+            "text": "Avant le départ, chacun vérifia son équipement.",
+            "prompt": "Délimite le groupe introduit par avant et remplace cette préposition.",
+            "hint": "Essaie après.",
+            "correction": "Avant le départ : groupe prépositionnel. Après le départ inverse le rapport temporel.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I10",
+            "text": "Il ne voulait ni parler ni écouter.",
+            "prompt": "Identifie les conjonctions et les éléments reliés.",
+            "hint": "Repère les infinitifs.",
+            "correction": "Ni… ni : coordination de parler et écouter, deux infinitifs.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I11",
+            "text": "Elle murmura parce que son frère dormait.",
+            "prompt": "Identifie la locution conjonctive et la proposition introduite.",
+            "hint": "Repère le second verbe conjugué.",
+            "correction": "Parce que : locution conjonctive de subordination ; parce que son frère dormait dépend de la principale.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I12",
+            "text": "Aïe ! Cette branche m’a griffé.",
+            "prompt": "Identifie Aïe et teste sa suppression.",
+            "hint": "Quel sentiment ou sensation exprime ce mot ?",
+            "correction": "Aïe : interjection exprimant la douleur. Cette branche m’a griffé reste grammaticalement complète.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I13",
+            "text": "Le calme revint. Le professeur calme les élèves.",
+            "prompt": "Classe les deux emplois de calme et justifie.",
+            "hint": "Remplace le premier mot et change le temps du second.",
+            "correction": "Le calme : nom commun, remplaçable par le silence. Calme : verbe, devient calmait.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I14",
+            "text": "Extrêmement fière de son résultat, Lina souriait.",
+            "prompt": "Délimite le groupe adjectival et trouve son noyau.",
+            "hint": "Quel adjectif caractérise Lina ?",
+            "correction": "Extrêmement fière de son résultat : groupe adjectival, noyau fière, modifié par extrêmement et complété par de son résultat.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I15",
+            "text": "Personne ne connaissait vraiment cette histoire.",
+            "prompt": "Classe tous les mots et justifie personne, vraiment et cette.",
+            "hint": "Cherche les mots qui accompagnent un nom.",
+            "correction": "Personne : pronom indéfini ; ne et vraiment : adverbes ; connaissait : verbe ; cette : déterminant démonstratif ; histoire : nom commun. Personne n’accompagne aucun nom, vraiment modifie le verbe, cette accompagne histoire.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "A01",
+            "text": "Le courage d’Élise força l’admiration.",
+            "prompt": "Classe les noms et justifie tes réponses.",
+            "hint": null,
+            "correction": "Courage et admiration : noms communs désignant des notions abstraites, accompagnés d’articles. Élise : nom propre désignant une personne.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A02",
+            "text": "Quelle surprise ! Tous mes amis sont venus.",
+            "prompt": "Identifie et classe les déterminants.",
+            "hint": null,
+            "correction": "Quelle : déterminant exclamatif. Tous : déterminant indéfini associé à mes, déterminant possessif. Trois déterminants exprimés.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A03",
+            "text": "Les longues journées hivernales semblaient interminables.",
+            "prompt": "Relève les adjectifs et justifie leurs accords.",
+            "hint": null,
+            "correction": "Longues, hivernales, interminables : adjectifs accordés avec journées. Au masculin singulier : Le long jour hivernal semblait interminable.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A04",
+            "text": "Ceux qui hésitent peuvent rejoindre les nôtres.",
+            "prompt": "Identifie et classe les pronoms.",
+            "hint": null,
+            "correction": "Ceux : démonstratif ; qui : relatif reprenant ceux ; les nôtres : possessif désignant des personnes appartenant à notre groupe.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A05",
+            "text": "Elle avait promis de revenir avant midi.",
+            "prompt": "Analyse les formes verbales et justifie.",
+            "hint": null,
+            "correction": "Avait promis : verbe promettre au plus-que-parfait, auxiliaire conjugué et participe passé. Revenir : infinitif, sans marque de personne.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A06",
+            "text": "Même les plus jeunes comprenaient parfaitement.",
+            "prompt": "Analyse les adverbes et leur portée.",
+            "hint": null,
+            "correction": "Même souligne le groupe les plus jeunes ; plus marque le degré de jeunes ; parfaitement modifie comprenaient.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A07",
+            "text": "À travers les vitres, on distinguait une lueur près du mur.",
+            "prompt": "Identifie les prépositions et délimite les groupes introduits.",
+            "hint": null,
+            "correction": "À travers et près de : locutions prépositionnelles. Groupes : à travers les vitres, près du mur (du = de + le).",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A08",
+            "text": "Puisqu’il connaissait la réponse, il leva la main.",
+            "prompt": "Analyse le mot puisque et justifie.",
+            "hint": null,
+            "correction": "Puisque : conjonction de subordination introduisant puisqu’il connaissait la réponse, proposition dépendante exprimant la cause.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A09",
+            "text": "Tout le quartier dormait. Elle avançait tout doucement.",
+            "prompt": "Analyse les deux emplois de tout et justifie.",
+            "hint": null,
+            "correction": "Tout le quartier : déterminant indéfini associé à le, varie dans toute la ville. Tout doucement : adverbe modifiant doucement, remplaçable par très.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A10",
+            "text": "Une petite barque aux voiles rouges glissait très lentement sur l’eau.",
+            "prompt": "Délimite et classe les principaux groupes, en indiquant leurs noyaux.",
+            "hint": null,
+            "correction": "GN une petite barque aux voiles rouges, noyau barque ; GV glissait très lentement sur l’eau, noyau glissait ; groupe adverbial très lentement, noyau lentement ; groupes prépositionnels aux voiles rouges et sur l’eau.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "classes-test-0",
+          "prompt": "Dans « Une décision difficile », quelle est la classe de difficile ?",
+          "answer": "Adjectif",
+          "distractors": [
+            "Nom",
+            "Adverbe",
+            "Verbe"
+          ],
+          "explanation": "Il caractérise décision.",
+          "topic": "classes-0"
+        },
+        {
+          "id": "classes-test-1",
+          "prompt": "Dans « Elles partiront bientôt », quelle est la classe de bientôt ?",
+          "answer": "Adverbe",
+          "distractors": [
+            "Préposition",
+            "Adjectif",
+            "Pronom"
+          ],
+          "explanation": "Il précise le moment du départ.",
+          "topic": "classes-1"
+        },
+        {
+          "id": "classes-test-2",
+          "prompt": "Dans « Chaque candidat répond », quelle est la classe de chaque ?",
+          "answer": "Déterminant indéfini",
+          "distractors": [
+            "Pronom indéfini",
+            "Article défini",
+            "Adverbe"
+          ],
+          "explanation": "Il accompagne candidat.",
+          "topic": "classes-2"
+        },
+        {
+          "id": "classes-test-3",
+          "prompt": "Dans « Il hésite car il doute », quelle est la classe de car ?",
+          "answer": "Conjonction de coordination",
+          "distractors": [
+            "Préposition",
+            "Adverbe",
+            "Conjonction de subordination"
+          ],
+          "explanation": "Elle relie deux propositions.",
+          "topic": "classes-3"
+        },
+        {
+          "id": "classes-test-4",
+          "prompt": "Dans « Nous avançons vers la sortie », quelle est la classe de vers ?",
+          "answer": "Préposition",
+          "distractors": [
+            "Adverbe",
+            "Nom",
+            "Pronom"
+          ],
+          "explanation": "Elle introduit vers la sortie.",
+          "topic": "classes-4"
+        },
+        {
+          "id": "classes-test-5",
+          "prompt": "Dans « Je sais que tu viens », quelle est la classe de que ?",
+          "answer": "Conjonction de subordination",
+          "distractors": [
+            "Pronom relatif",
+            "Préposition",
+            "Déterminant"
+          ],
+          "explanation": "Elle introduit une proposition dépendante sans reprendre d’antécédent.",
+          "topic": "classes-5"
+        },
+        {
+          "id": "classes-test-6",
+          "prompt": "Dans « Bravo ! », quelle est la classe de bravo ?",
+          "answer": "Interjection",
+          "distractors": [
+            "Verbe",
+            "Adjectif",
+            "Préposition"
+          ],
+          "explanation": "Elle exprime ici une réaction d’approbation.",
+          "topic": "classes-6"
+        }
+      ],
+      "reportSections": [
+        {
+          "title": "Classes grammaticales",
+          "items": [
+            [
+              "Qu’est-ce que la nature grammaticale ?",
+              "La catégorie à laquelle appartient un mot."
+            ],
+            [
+              "Quelles sont les classes variables ?",
+              "Nom, déterminant, adjectif, pronom, verbe."
+            ],
+            [
+              "Quelles sont les classes invariables ?",
+              "Adverbe, préposition, conjonction de coordination, conjonction de subordination, interjection."
+            ],
+            [
+              "Comment reconnaître un déterminant ?",
+              "Il accompagne un nom."
+            ],
+            [
+              "Comment reconnaître un pronom ?",
+              "Il reprend un élément du discours ou désigne un participant."
+            ],
+            [
+              "Comment reconnaître un adjectif ?",
+              "Il caractérise un nom ou un pronom et s’accorde généralement avec lui."
+            ],
+            [
+              "Comment reconnaître un groupe ?",
+              "Identifier son noyau : nom, verbe, adjectif, pronom ou adverbe ; un groupe prépositionnel est introduit par une préposition."
+            ]
+          ]
+        }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce que la nature grammaticale ?",
+          "Identité",
+          "La catégorie à laquelle appartient un mot."
+        ],
+        [
+          "Quelles sont les classes variables ?",
+          "Cinq",
+          "Nom, déterminant, adjectif, pronom, verbe."
+        ],
+        [
+          "Quelles sont les classes invariables ?",
+          "Cinq",
+          "Adverbe, préposition, conjonction de coordination, conjonction de subordination, interjection."
+        ],
+        [
+          "Comment reconnaître un déterminant ?",
+          "Nom",
+          "Il accompagne un nom."
+        ],
+        [
+          "Comment reconnaître un pronom ?",
+          "Remplacement",
+          "Il reprend un élément du discours ou désigne un participant."
+        ],
+        [
+          "Comment reconnaître un adjectif ?",
+          "Accord",
+          "Il caractérise un nom ou un pronom et s’accorde généralement avec lui."
+        ],
+        [
+          "Comment reconnaître un groupe ?",
+          "Noyau",
+          "Identifier son noyau : nom, verbe, adjectif, pronom ou adverbe ; un groupe prépositionnel est introduit par une préposition."
+        ]
+      ]
     }
   ]
 }
