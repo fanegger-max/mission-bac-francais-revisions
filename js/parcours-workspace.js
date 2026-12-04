@@ -346,6 +346,10 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
         const vocab = el("a", "Travailler le vocabulaire", card, "resource-button");
         vocab.href = "./vocabulaire-musset.html";
       }
+      if (module.id === "entretiens-sur-la-pluralite-des-mondes") {
+        const vocab = el("a", "Travailler le vocabulaire", card, "resource-button");
+        vocab.href = "./vocabulaire-fontenelle.html";
+      }
       const resources = el("details", "", card, "extra-practice");
       el("summary", "Mes autres ressources pour cette œuvre", resources);
       for (const task of tasksFor(module).filter(task => task.url)) {
