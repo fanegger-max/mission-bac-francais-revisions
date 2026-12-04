@@ -5861,7 +5861,7 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase avec tes propres mots, en remplaçant le mot indiqué par une expression qui en explique le sens. Puis compare ta réponse avec la correction.",
               "items": [
                 {
                   "phrase": "Le philosophe avance une conjecture sur les habitants des planètes.",
@@ -5871,7 +5871,8 @@
                   "correction": "Une supposition encore incertaine. — Supposition fondée sur des indices ou un raisonnement, mais qui n'est pas établie avec certitude.",
                   "criteres": [
                     "Ma réponse exprime le sens précis du terme."
-                  ]
+                  ],
+                  "mot": "conjecture"
                 }
               ]
             },
@@ -5922,7 +5923,7 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase avec tes propres mots, en remplaçant le mot indiqué par une expression qui en explique le sens. Puis compare ta réponse avec la correction.",
               "items": [
                 {
                   "phrase": "La crédulité pousse certains lecteurs à accepter un récit merveilleux.",
@@ -5932,7 +5933,8 @@
                   "correction": "Une tendance à croire trop facilement. — Tendance à croire trop facilement ce que l'on entend ou lit, sans vérifier si c'est vrai.",
                   "criteres": [
                     "Ma réponse exprime le sens précis du terme."
-                  ]
+                  ],
+                  "mot": "crédulité"
                 }
               ]
             },
@@ -5983,7 +5985,7 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase avec tes propres mots, en remplaçant le mot indiqué par une expression qui en explique le sens. Puis compare ta réponse avec la correction.",
               "items": [
                 {
                   "phrase": "Le philosophe établit une analogie entre le monde et un spectacle.",
@@ -5993,7 +5995,8 @@
                   "correction": "Un rapprochement fondé sur une ressemblance. — Rapprochement entre deux réalités qui présentent des ressemblances, afin d'éclairer l'une par l'autre.",
                   "criteres": [
                     "Ma réponse exprime le sens précis du terme."
-                  ]
+                  ],
+                  "mot": "analogie"
                 }
               ]
             },
@@ -6044,7 +6047,7 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase avec tes propres mots, en remplaçant le mot indiqué par une expression qui en explique le sens. Puis compare ta réponse avec la correction.",
               "items": [
                 {
                   "phrase": "Il évite un exposé fastidieux.",
@@ -6054,7 +6057,8 @@
                   "correction": "Ennuyeux par sa longueur ou sa monotonie. — Qui provoque l'ennui par sa longueur ou son caractère répétitif.",
                   "criteres": [
                     "Ma réponse exprime le sens précis du terme."
-                  ]
+                  ],
+                  "mot": "fastidieux"
                 }
               ]
             },
