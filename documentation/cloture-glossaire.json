@@ -1,0 +1,17 @@
+{
+  "statut": "implementation-partielle-stabilisee-controle-navigateur-requis",
+  "index": 891,
+  "priorite": "Aide à la demande sans modification des scores",
+  "report": "documentation/audit-glossaire-09e-6-6c-5j.json",
+  "reportes": [
+    "comptabilisation détaillée",
+    "raccordement des banques grammaticales"
+  ],
+  "validationRestante": [
+    "ouvrir une lecture guidée et rechercher un mot",
+    "changer de niveau sans perdre les réponses",
+    "ouvrir une aide dans un entraînement littéraire",
+    "vérifier absence d'aide dans le mini-test"
+  ],
+  "testsNavigateurExecutes": false
+}
