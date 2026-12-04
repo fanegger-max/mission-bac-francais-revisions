@@ -342,6 +342,10 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
         const link = el("a", label, card, "resource-button");
         link.href = "./parcours-oeuvres.html?oeuvre=" + encodeURIComponent(module.id) + (custom ? "&mode=personnalise" : "");
       }
+      if (module.id === "on-ne-badine-pas-avec-l-amour") {
+        const vocab = el("a", "Travailler le vocabulaire", card, "resource-button");
+        vocab.href = "./vocabulaire-musset.html";
+      }
       const resources = el("details", "", card, "extra-practice");
       el("summary", "Mes autres ressources pour cette œuvre", resources);
       for (const task of tasksFor(module).filter(task => task.url)) {
