@@ -6,7 +6,7 @@
     {
       "id": "I01",
       "text": "La patience de Nora impressionnait ses camarades.",
-      "prompt": "Classe les noms patience et Nora.",
+      "prompt": "Indique si les noms patience et Nora sont des noms communs ou des noms propres. Justifie tes réponses.",
       "hint": "L’un désigne une qualité, l’autre une personne particulière.",
       "correction": "Patience : nom commun, précédé de la. Nora : nom propre désignant une personne particulière.",
       "criteria": [
@@ -17,7 +17,7 @@
     {
       "id": "I02",
       "text": "Il restait du pain sur cette table.",
-      "prompt": "Identifie et classe les déterminants.",
+      "prompt": "Relève les déterminants et précise à quelle catégorie chacun appartient.",
       "hint": "Observe la quantité de pain et la désignation de la table.",
       "correction": "Du : article partitif, quantité non dénombrée. Cette : déterminant démonstratif, accompagne table.",
       "criteria": [
@@ -28,7 +28,7 @@
     {
       "id": "I03",
       "text": "Trois hirondelles survolaient les maisons.",
-      "prompt": "Classe trois et les.",
+      "prompt": "Précise la catégorie grammaticale des déterminants trois et les.",
       "hint": "Distingue quantité et identification.",
       "correction": "Trois : déterminant numéral cardinal. Les : article défini.",
       "criteria": [
@@ -50,7 +50,7 @@
     {
       "id": "I05",
       "text": "Lequel de ces tableaux préfères-tu ?",
-      "prompt": "Classe lequel et ces et justifie.",
+      "prompt": "Indique la nature précise de lequel et de ces. Justifie tes réponses.",
       "hint": "Cherche lequel des deux accompagne un nom.",
       "correction": "Lequel : pronom interrogatif, désigne un tableau à identifier. Ces : déterminant démonstratif, accompagne tableaux.",
       "criteria": [
@@ -138,7 +138,7 @@
     {
       "id": "I13",
       "text": "Le calme revint. Le professeur calme les élèves.",
-      "prompt": "Classe les deux emplois de calme et justifie.",
+      "prompt": "Indique la nature du mot calme dans chacune des deux phrases. Justifie tes réponses.",
       "hint": "Remplace le premier mot et change le temps du second.",
       "correction": "Le calme : nom commun, remplaçable par le silence. Calme : verbe, devient calmait.",
       "criteria": [
@@ -160,7 +160,7 @@
     {
       "id": "I15",
       "text": "Personne ne connaissait vraiment cette histoire.",
-      "prompt": "Classe tous les mots et justifie personne, vraiment et cette.",
+      "prompt": "Indique la nature grammaticale de chaque mot. Justifie tes réponses pour personne, vraiment et cette.",
       "hint": "Cherche les mots qui accompagnent un nom.",
       "correction": "Personne : pronom indéfini ; ne et vraiment : adverbes ; connaissait : verbe ; cette : déterminant démonstratif ; histoire : nom commun. Personne n’accompagne aucun nom, vraiment modifie le verbe, cette accompagne histoire.",
       "criteria": [
@@ -173,7 +173,7 @@
     {
       "id": "A01",
       "text": "Le courage d’Élise força l’admiration.",
-      "prompt": "Classe les noms et justifie tes réponses.",
+      "prompt": "Relève les noms, précise s’il s’agit de noms communs ou de noms propres et justifie tes réponses.",
       "hint": null,
       "correction": "Courage et admiration : noms communs désignant des notions abstraites, accompagnés d’articles. Élise : nom propre désignant une personne.",
       "criteria": [
@@ -184,7 +184,7 @@
     {
       "id": "A02",
       "text": "Quelle surprise ! Tous mes amis sont venus.",
-      "prompt": "Identifie et classe les déterminants.",
+      "prompt": "Relève les déterminants et précise à quelle catégorie chacun appartient.",
       "hint": null,
       "correction": "Quelle : déterminant exclamatif. Tous : déterminant indéfini associé à mes, déterminant possessif. Trois déterminants exprimés.",
       "criteria": [
@@ -206,7 +206,7 @@
     {
       "id": "A04",
       "text": "Ceux qui hésitent peuvent rejoindre les nôtres.",
-      "prompt": "Identifie et classe les pronoms.",
+      "prompt": "Relève les pronoms et précise à quelle catégorie chacun appartient.",
       "hint": null,
       "correction": "Ceux : démonstratif ; qui : relatif reprenant ceux ; les nôtres : possessif désignant des personnes appartenant à notre groupe.",
       "criteria": [
@@ -272,7 +272,7 @@
     {
       "id": "A10",
       "text": "Une petite barque aux voiles rouges glissait très lentement sur l’eau.",
-      "prompt": "Délimite et classe les principaux groupes, en indiquant leurs noyaux.",
+      "prompt": "Délimite les principaux groupes de mots, indique leur nature et précise leur noyau lorsqu’ils en possèdent un.",
       "hint": null,
       "correction": "GN une petite barque aux voiles rouges, noyau barque ; GV glissait très lentement sur l’eau, noyau glissait ; groupe adverbial très lentement, noyau lentement ; groupes prépositionnels aux voiles rouges et sur l’eau.",
       "criteria": [
