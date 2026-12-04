@@ -20,7 +20,8 @@
       ],
       "paratext": "Beaumarchais — 1778, première représentation en 1784 · Acte V, scène 3",
       "notes": "Les Espagnes : les différents royaumes de l’Espagne.\nBrocher une comédie : écrire rapidement une comédie.\nSublime Porte : siège du gouvernement ottoman.\nBarca : région de l’actuelle Libye.\nCreusaient : se creusaient.\nRecors : auxiliaire d’huissier.\nUne question : un débat.",
-      "source": "https://missionbacfrancais.fr/beaumarchais-mariage-figaro-monologue/"
+      "source": "https://missionbacfrancais.fr/beaumarchais-mariage-figaro-monologue/",
+      "genre": "theatre"
     },
     {
       "id": "candide-esclave-surinam",
@@ -40,7 +41,8 @@
       ],
       "paratext": "Voltaire — 1759 · Chapitre XIX",
       "notes": "Négociant : personne qui fait du commerce.\nÉcus patagons : monnaie utilisée dans les échanges commerciaux.\nFétiches : objets auxquels sont attribués des pouvoirs sacrés.\nFortune : richesse, chance ou bonheur.\nPrêcheurs : personnes qui prononcent des sermons.",
-      "source": "https://missionbacfrancais.fr/candide-esclave-surinam/"
+      "source": "https://missionbacfrancais.fr/candide-esclave-surinam/",
+      "genre": "prose"
     },
     {
       "id": "gouges-declaration-postambule",
@@ -64,7 +66,8 @@
       ],
       "paratext": "Olympe de Gouges — 1791",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/gouges-declaration-postambule/"
+      "source": "https://missionbacfrancais.fr/gouges-declaration-postambule/",
+      "genre": "prose"
     },
     {
       "id": "gouges-declaration-preambule-articles-1-4",
@@ -100,7 +103,8 @@
       ],
       "paratext": "Olympe de Gouges — 1791",
       "notes": "Inaliénables : qui ne peuvent être ôtés.",
-      "source": "https://missionbacfrancais.fr/gouges-declaration-preambule-articles-1-4/"
+      "source": "https://missionbacfrancais.fr/gouges-declaration-preambule-articles-1-4/",
+      "genre": "prose"
     },
     {
       "id": "marivaux-ile-des-esclaves-scene-2",
@@ -124,7 +128,8 @@
       ],
       "paratext": "Marivaux — 1725 · Scène 2",
       "notes": "Ressentiment : rancune.\nOutrages : blessures, humiliations.\nConséquemment : en conséquence.\nSuperbes : orgueilleux.\nSains : en bonne santé, ici plus disposés au respect.",
-      "source": "https://missionbacfrancais.fr/marivaux-ile-des-esclaves-scene-2/"
+      "source": "https://missionbacfrancais.fr/marivaux-ile-des-esclaves-scene-2/",
+      "genre": "theatre"
     },
     {
       "id": "marivaux-ile-des-esclaves-scene-1",
@@ -148,7 +153,8 @@
       ],
       "paratext": "Marivaux — 1725",
       "notes": "Étiques : très maigres.\nCommodité : possibilité, risque.\nChaloupe : petit bateau de secours.\nNous tirer d’ici : quitter ce lieu.\nCases : habitations rudimentaires.\nJe ne saurais : je ne pourrais.\nCoquin : ici, valet insolent.\nCivil : bien élevé.",
-      "source": "https://missionbacfrancais.fr/marivaux-ile-des-esclaves-scene-1/"
+      "source": "https://missionbacfrancais.fr/marivaux-ile-des-esclaves-scene-1/",
+      "genre": "theatre"
     },
     {
       "id": "beckett-oh-les-beaux-jours-fin-acte-1",
@@ -168,7 +174,8 @@
       ],
       "paratext": "Samuel Beckett — 1963",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/beckett-oh-les-beaux-jours-fin-acte-1/"
+      "source": "https://missionbacfrancais.fr/beckett-oh-les-beaux-jours-fin-acte-1/",
+      "genre": "theatre"
     },
     {
       "id": "beckett-oh-les-beaux-jours-ouverture",
@@ -196,7 +203,8 @@
       ],
       "paratext": "Samuel Beckett — 1963 · Acte premier",
       "notes": "Mamelon : colline.\nTrès pompier : style de peinture très voyant, criard.\nPoitrine plantureuse : poitrine généreuse.",
-      "source": "https://missionbacfrancais.fr/beckett-oh-les-beaux-jours-ouverture/"
+      "source": "https://missionbacfrancais.fr/beckett-oh-les-beaux-jours-ouverture/",
+      "genre": "theatre"
     },
     {
       "id": "aragon-nous-dormirons-ensemble",
@@ -220,7 +228,8 @@
       ],
       "paratext": "Louis Aragon — Le Fou d’Elsa, 1963",
       "notes": "L’amble : allure de marche du cheval. Les bruits des sabots évoquent les battements du cœur.",
-      "source": "https://missionbacfrancais.fr/aragon-nous-dormirons-ensemble/"
+      "source": "https://missionbacfrancais.fr/aragon-nous-dormirons-ensemble/",
+      "genre": "poesie"
     },
     {
       "id": "eluard-la-courbe-de-tes-yeux",
@@ -240,7 +249,8 @@
       ],
       "paratext": "Paul Éluard — Capitale de la douleur, 1926",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/eluard-la-courbe-de-tes-yeux/"
+      "source": "https://missionbacfrancais.fr/eluard-la-courbe-de-tes-yeux/",
+      "genre": "poesie"
     },
     {
       "id": "contemplations-oh-je-fus-comme-fou",
@@ -260,7 +270,8 @@
       ],
       "paratext": "Victor Hugo — Les Contemplations, 1856 · Livre IV, IV",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/contemplations-oh-je-fus-comme-fou/"
+      "source": "https://missionbacfrancais.fr/contemplations-oh-je-fus-comme-fou/",
+      "genre": "poesie"
     },
     {
       "id": "contemplations-reponse-acte-accusation",
@@ -284,7 +295,8 @@
       ],
       "paratext": "Victor Hugo — Les Contemplations, 1856 · Livre I, VII",
       "notes": "Douairière : vieille dame de la haute société, ici associée à la sévérité.\nTropes : figures de style.\nAzur : bleu du ciel.\nSyllepse, hypallage, litote : figures de style.\nMajeurs : allusion aux droits et à la liberté des citoyens.\nHuns, Scythes, Daces : peuples anciens présentés comme barbares dans la tradition antique.",
-      "source": "https://missionbacfrancais.fr/contemplations-reponse-acte-accusation/"
+      "source": "https://missionbacfrancais.fr/contemplations-reponse-acte-accusation/",
+      "genre": "poesie"
     },
     {
       "id": "contemplations-elle-etait-dechaussee",
@@ -304,7 +316,8 @@
       ],
       "paratext": "Victor Hugo — Les Contemplations, 1856 · Livre I, XXI",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/contemplations-elle-etait-dechaussee/"
+      "source": "https://missionbacfrancais.fr/contemplations-elle-etait-dechaussee/",
+      "genre": "poesie"
     },
     {
       "id": "bel-ami-georges-duroy-ambitieux",
@@ -324,7 +337,8 @@
       ],
       "paratext": "Guy de Maupassant — 1885 · Première partie, chapitre II",
       "notes": "Toilette : tenue vestimentaire.\nDéfectueuse : pleine de défauts.\nFines : d’un cuir de qualité.\nCoquetterie : ici, goût pour le fait d’être bien chaussé.\nPlastron : pièce d’étoffe placée sur le devant d’une chemise pour la renforcer.\nAvaries : défauts.\nPar aventure : par hasard.\nGrotesque : ridicule.",
-      "source": "https://missionbacfrancais.fr/bel-ami-georges-duroy-ambitieux/"
+      "source": "https://missionbacfrancais.fr/bel-ami-georges-duroy-ambitieux/",
+      "genre": "prose"
     },
     {
       "id": "rouge-et-noir-discours-proces-julien",
@@ -344,7 +358,8 @@
       ],
       "paratext": "Stendhal — 1830 · Livre II, chapitre 41",
       "notes": "Prémédité : préparé avec calcul, avec réflexion.\nPairs : gens de la même classe sociale que Julien.",
-      "source": "https://missionbacfrancais.fr/rouge-et-noir-discours-proces-julien/"
+      "source": "https://missionbacfrancais.fr/rouge-et-noir-discours-proces-julien/",
+      "genre": "prose"
     },
     {
       "id": "rouge-et-noir-conquete-amoureuse",
@@ -364,7 +379,8 @@
       ],
       "paratext": "Stendhal — 1830 · Livre I, chapitre 9",
       "notes": "Languissait : perdait en vivacité.\nMe brûler la cervelle : expression désignant le suicide.",
-      "source": "https://missionbacfrancais.fr/rouge-et-noir-conquete-amoureuse/"
+      "source": "https://missionbacfrancais.fr/rouge-et-noir-conquete-amoureuse/",
+      "genre": "prose"
     },
     {
       "id": "rouge-et-noir-premiere-apparition-julien",
@@ -384,7 +400,8 @@
       ],
       "paratext": "Stendhal — 1830 · Livre I, chapitre 4",
       "notes": "Voix de stentor : voix puissante, qui porte loin.\nÉquarrissaient : taillaient.\nCinq ou six pieds : environ 1,5 mètre.\nManie : ici synonyme de folie.\nLestement : avec agilité.\nCalotte : claque sur la tête.\nMémorial de Sainte-Hélène : récit publié en 1823 par Emmanuel de Las Cases, rapportant ses entretiens avec Napoléon Ier pendant son exil.",
-      "source": "https://missionbacfrancais.fr/rouge-et-noir-premiere-apparition-julien/"
+      "source": "https://missionbacfrancais.fr/rouge-et-noir-premiere-apparition-julien/",
+      "genre": "prose"
     },
     {
       "id": "malade-imaginaire-acte-3-scene-12",
@@ -408,7 +425,8 @@
       ],
       "paratext": "Molière — 1673 · Spectacle et comédie",
       "notes": "Accident : événement inattendu.\nTrépassé : mort.\nPasser : mourir (euphémisme).\nDe quoi : à quoi.\nUn homme incommode à tout le monde : qui indispose tout le monde, peu conciliant, d’un caractère difficile.\nOraison funèbre : discours prononcé à l’enterrement de quelqu’un pour lui rendre hommage.\nEn me servant ta récompense est sûre : les services que tu me rendras seront récompensés.\nPar un bonheur : par bonheur.\nSans fruit : sans en profiter.",
-      "source": "https://missionbacfrancais.fr/malade-imaginaire-acte-3-scene-12-analyse-lineaire/"
+      "source": "https://missionbacfrancais.fr/malade-imaginaire-acte-3-scene-12-analyse-lineaire/",
+      "genre": "theatre"
     },
     {
       "id": "malade-imaginaire-acte-3-scene-5",
@@ -428,7 +446,8 @@
       ],
       "paratext": "Molière — 1673 · Spectacle et comédie",
       "notes": "Intempérie : dérèglement des humeurs.\nCorruption : pourrissement.\nFéculence : impureté.\nIncurable : qui ne peut être soigné.\nBradypepsie : digestion lente.\nDyspepsie : digestion difficile.\nApepsie : impossibilité de digérer.\nLienterie : diarrhée.\nDysenterie : diarrhée infectieuse grave.\nHydropisie : accumulation anormale de liquide dans les tissus ou les cavités du corps.",
-      "source": "https://missionbacfrancais.fr/malade-imaginaire-acte-3-scene-5-analyse-lineaire/"
+      "source": "https://missionbacfrancais.fr/malade-imaginaire-acte-3-scene-5-analyse-lineaire/",
+      "genre": "theatre"
     },
     {
       "id": "malade-imaginaire-acte-1-scene-2",
@@ -448,7 +467,8 @@
       ],
       "paratext": "Molière — 1673 · Spectacle et comédie",
       "notes": "Diantre soit fait de votre impatience : au diable, votre impatience.\nCarne : le coin, l’angle.\nÇamon : certes, vraiment.\nJ’en suis d’avis : je vous approuve.\nQuitte à quitte : nous sommes quittes.",
-      "source": "https://missionbacfrancais.fr/malade-imaginaire-acte-1-scene-2-analyse-lineaire/"
+      "source": "https://missionbacfrancais.fr/malade-imaginaire-acte-1-scene-2-analyse-lineaire/",
+      "genre": "theatre"
     },
     {
       "id": "pouvoir-des-fables",
@@ -472,7 +492,8 @@
       ],
       "paratext": "Jean de La Fontaine — Fables, livre VIII, fable 4 (1678)",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/pouvoir-des-fables-analyse-lineaire/"
+      "source": "https://missionbacfrancais.fr/pouvoir-des-fables-analyse-lineaire/",
+      "genre": "poesie"
     },
     {
       "id": "huitre-et-les-plaideurs",
@@ -496,7 +517,8 @@
       ],
       "paratext": "Jean de La Fontaine — Fables, livre IX, fable 9",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/huitre-et-les-plaideurs-analyse-lineaire/"
+      "source": "https://missionbacfrancais.fr/huitre-et-les-plaideurs-analyse-lineaire/",
+      "genre": "poesie"
     },
     {
       "id": "les-deux-coqs",
@@ -524,7 +546,8 @@
       ],
       "paratext": "Fables — Jean de La Fontaine, livre VII, fable XII (1678)",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/les-deux-coqs-analyse-lineaire/"
+      "source": "https://missionbacfrancais.fr/les-deux-coqs-analyse-lineaire/",
+      "genre": "poesie"
     },
     {
       "id": "dormeur-du-val",
@@ -548,7 +571,8 @@
       ],
       "paratext": "Arthur Rimbaud · Poésie · 1870",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "genre": "poesie"
     },
     {
       "id": "ma-boheme",
@@ -572,7 +596,8 @@
       ],
       "paratext": "Arthur Rimbaud · Poésie · 1870",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "genre": "poesie"
     },
     {
       "id": "reparties-de-nina",
@@ -596,7 +621,8 @@
       ],
       "paratext": "Arthur Rimbaud · Poésie · 1870",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "genre": "poesie"
     },
     {
       "id": "le-crapaud",
@@ -616,7 +642,8 @@
       ],
       "paratext": "Arthur Rimbaud · Poésie · 1870",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "genre": "poesie"
     },
     {
       "id": "badine-texte-1",
@@ -636,7 +663,8 @@
       ],
       "paratext": "Alfred de Musset · Théâtre · 1834",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+      "source": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/",
+      "genre": "theatre"
     },
     {
       "id": "badine-texte-2",
@@ -656,7 +684,8 @@
       ],
       "paratext": "Alfred de Musset · Théâtre · 1834",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+      "source": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/",
+      "genre": "theatre"
     },
     {
       "id": "badine-texte-3",
@@ -676,7 +705,8 @@
       ],
       "paratext": "Alfred de Musset · Théâtre · 1834",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+      "source": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/",
+      "genre": "theatre"
     },
     {
       "id": "fausses-confidences-texte-4",
@@ -696,7 +726,8 @@
       ],
       "paratext": "Alfred de Musset · Théâtre · 1834",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+      "source": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/",
+      "genre": "theatre"
     },
     {
       "id": "fontenelle-texte-1",
@@ -720,7 +751,8 @@
       ],
       "paratext": "Fontenelle · Littérature d’idées · 1686",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+      "source": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/",
+      "genre": "prose"
     },
     {
       "id": "fontenelle-texte-3",
@@ -744,7 +776,8 @@
       ],
       "paratext": "Fontenelle · Littérature d’idées · 1686",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+      "source": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/",
+      "genre": "prose"
     },
     {
       "id": "cent-millions-annees-texte-4",
@@ -768,7 +801,8 @@
       ],
       "paratext": "Fontenelle · Littérature d’idées · 1686",
       "notes": "",
-      "source": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+      "source": "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/",
+      "genre": "prose"
     }
   ]
 }
