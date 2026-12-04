@@ -119,11 +119,19 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
         if(!s.checked)button("Comparer avec la correction",body,()=>{if(!s.draft.trim()){input.focus();return;}s.checked=true;persist();draw();},"next-stage");
         else{
           el("h4","Correction",body);el("p",q.correction,body);
-          el("p","Compare ta réponse aux critères suivants.",body);
-          for(const criterion of q.criteria)el("p","• "+criterion,body);
-          const ratings=el("div","",body,"differentiated-choices");
-          ratings.style.cssText="display:flex !important;flex-wrap:wrap !important;gap:16px !important;margin:20px 0 !important;";
-          for(const [label,score] of [["À revoir",0],["Partiellement réussi",1],["Réussi",2]])button(label,ratings,()=>record(score),"resource-button");
+          const ratings=el("fieldset","",body,"differentiated-ratings");
+          ratings.style.cssText="border:0;padding:0;margin:16px 0;min-width:0;";
+          el("legend","Je m’autoévalue",ratings).style.fontWeight="700";
+          for(const [label,score] of [["J’ai trouvé toutes les réponses.",2],["Je n’ai trouvé qu’une partie des réponses.",1],["À revoir.",0]]){
+            const row=el("label","",ratings);
+            row.style.cssText="display:flex;align-items:center;gap:10px;padding:5px 0;cursor:pointer;";
+            const radio=el("input","",row);radio.type="radio";radio.name="mbf-rating-"+module.id;radio.value=String(score);radio.checked=s.rating===score;
+            radio.style.cssText="width:16px;height:16px;margin:0;flex:0 0 16px;";
+            el("span",label,row);
+            radio.onchange=()=>{s.rating=score;persist();next.disabled=false;};
+          }
+          const next=button("Exercice suivant",body,()=>{if(s.rating!=null){const score=s.rating;s.rating=null;record(score);}},"next-stage");
+          next.disabled=s.rating==null;
         }
       }
     }
