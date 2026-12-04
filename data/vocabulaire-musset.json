@@ -5117,7 +5117,7 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase avec tes propres mots, en remplaçant le mot indiqué par une expression qui en explique le sens. Puis compare ta réponse avec la correction.",
               "items": [
                 {
                   "phrase": "Par dépit, Perdican décide de séduire Rosette.",
@@ -5127,7 +5127,8 @@
                   "correction": "Une contrariété liée à son amour-propre blessé. — Sentiment de déception et de contrariété lorsque ce que l'on espérait ne se réalise pas.",
                   "criteres": [
                     "Ma réponse exprime le sens précis du terme."
-                  ]
+                  ],
+                  "mot": "dépit"
                 }
               ]
             },
@@ -5177,7 +5178,7 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase avec tes propres mots, en remplaçant le mot indiqué par une expression qui en explique le sens. Puis compare ta réponse avec la correction.",
               "items": [
                 {
                   "phrase": "L’orgueil empêche les deux jeunes gens de reconnaître leurs torts.",
@@ -5187,7 +5188,8 @@
                   "correction": "Une estime excessive de soi qui empêche de céder. — Fierté excessive qui pousse à se croire supérieur ou à refuser de reconnaître ses torts.",
                   "criteres": [
                     "Ma réponse exprime le sens précis du terme."
-                  ]
+                  ],
+                  "mot": "orgueil"
                 }
               ]
             },
@@ -5237,7 +5239,7 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase avec tes propres mots, en remplaçant le mot indiqué par une expression qui en explique le sens. Puis compare ta réponse avec la correction.",
               "items": [
                 {
                   "phrase": "Ses remarques pleines d’aigreur blessent son interlocuteur.",
@@ -5247,7 +5249,8 @@
                   "correction": "Une amertume qui se manifeste dans ses paroles. — Disposition à éprouver ou à exprimer de l'hostilité et de l'amertume après des déceptions.",
                   "criteres": [
                     "Ma réponse exprime le sens précis du terme."
-                  ]
+                  ],
+                  "mot": "aigreur"
                 }
               ]
             },
@@ -5297,7 +5300,7 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase avec tes propres mots, en remplaçant le mot indiqué par une expression qui en explique le sens. Puis compare ta réponse avec la correction.",
               "items": [
                 {
                   "phrase": "Il cherche à duper son interlocutrice en lui faisant une fausse promesse.",
@@ -5307,7 +5310,8 @@
                   "correction": "La tromper en lui faisant croire quelque chose de faux. — Tromper quelqu'un en lui faisant croire quelque chose de faux.",
                   "criteres": [
                     "Ma réponse exprime le sens précis du terme."
-                  ]
+                  ],
+                  "mot": "duper"
                 }
               ]
             },
