@@ -4856,8 +4856,7 @@
         },
         {
           "id": "exercices",
-          "title": "Faire les exercices interactifs",
-          "url": "https://missionbacfrancais.fr/entrainement-nature-et-fonctions/#fonctions-verbe"
+          "title": "Je m’entraîne"
         },
         {
           "id": "synthese",
@@ -5143,7 +5142,515 @@
           "Manipuler et expliquer",
           "Identifier le mot auquel se rapporte le groupe, effectuer une manipulation adaptée et expliquer ce qu’elle démontre."
         ]
-      ]
+      ],
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "VG1",
+            "text": "Au-dessus des toits planaient trois mouettes.",
+            "target": "trois mouettes",
+            "answer": "Sujet",
+            "explanation": "Ce sont trois mouettes qui planaient ; le verbe s’accorde avec ce GN.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Sujet",
+              "COD",
+              "COI",
+              "Attribut du sujet"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG2",
+            "text": "Le photographe observe les passants.",
+            "target": "les passants",
+            "answer": "COD",
+            "explanation": "Le photographe les observe.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "COD",
+              "COI",
+              "Attribut du sujet",
+              "Attribut du COD"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG3",
+            "text": "Le public réagit à cette annonce.",
+            "target": "à cette annonce",
+            "answer": "COI",
+            "explanation": "Le public y réagit.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "COI",
+              "Sujet",
+              "COD",
+              "Attribut du sujet"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG4",
+            "text": "La digue fut consolidée par des ouvriers.",
+            "target": "par des ouvriers",
+            "answer": "Complément d’agent",
+            "explanation": "Des ouvriers consolidèrent la digue.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Complément d’agent",
+              "COD",
+              "COI",
+              "Attribut du sujet"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG5",
+            "text": "Ces ruelles semblent désertes.",
+            "target": "désertes",
+            "answer": "Attribut du sujet",
+            "explanation": "L’adjectif caractérise ces ruelles par semblent.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Attribut du sujet",
+              "Sujet",
+              "COD",
+              "COI"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG6",
+            "text": "Le médecin juge cette intervention nécessaire.",
+            "target": "nécessaire",
+            "answer": "Attribut du COD",
+            "explanation": "Le médecin la juge nécessaire : l’adjectif caractérise le COD.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Attribut du COD",
+              "COD",
+              "COI",
+              "Attribut du sujet"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG7",
+            "text": "Partir si tôt surprend mes amis.",
+            "target": "Partir si tôt",
+            "answer": "Sujet",
+            "explanation": "C’est partir si tôt qui surprend mes amis.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Sujet",
+              "COD",
+              "COI",
+              "Attribut du sujet"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG8",
+            "text": "Le navigateur espère atteindre le rivage.",
+            "target": "atteindre le rivage",
+            "answer": "COD",
+            "explanation": "Le navigateur l’espère.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "COD",
+              "COI",
+              "Attribut du sujet",
+              "Attribut du COD"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG9",
+            "text": "La directrice leur répond.",
+            "target": "leur",
+            "answer": "COI",
+            "explanation": "Elle répond à ces personnes.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "COI",
+              "Sujet",
+              "COD",
+              "Attribut du sujet"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG10",
+            "text": "Ce chercheur est respecté de ses collègues.",
+            "target": "de ses collègues",
+            "answer": "Complément d’agent",
+            "explanation": "Ses collègues respectent ce chercheur.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Complément d’agent",
+              "COD",
+              "COI",
+              "Attribut du sujet"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG11",
+            "text": "Son voisin est devenu pilote.",
+            "target": "pilote",
+            "answer": "Attribut du sujet",
+            "explanation": "Pilote indique l’identité du sujet par devenu.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Attribut du sujet",
+              "Sujet",
+              "COD",
+              "COI"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG12",
+            "text": "Les habitants ont élu Malik président.",
+            "target": "président",
+            "answer": "Attribut du COD",
+            "explanation": "Les habitants l’ont élu président.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Attribut du COD",
+              "COD",
+              "COI",
+              "Attribut du sujet"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG13",
+            "text": "Que le train soit annulé inquiète les voyageurs.",
+            "target": "Que le train soit annulé",
+            "answer": "Sujet",
+            "explanation": "C’est que le train soit annulé qui inquiète les voyageurs.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Sujet",
+              "COD",
+              "COI",
+              "Attribut du sujet"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG14",
+            "text": "Nous pensons que le spectacle commencera bientôt.",
+            "target": "que le spectacle commencera bientôt",
+            "answer": "COD",
+            "explanation": "Nous le pensons.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "COD",
+              "COI",
+              "Attribut du sujet",
+              "Attribut du COD"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          },
+          {
+            "id": "VG15",
+            "text": "Elle renonce à vendre sa maison.",
+            "target": "à vendre sa maison",
+            "answer": "COI",
+            "explanation": "Elle y renonce.",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "COI",
+              "Sujet",
+              "COD",
+              "Attribut du sujet"
+            ],
+            "hint": "Repère le verbe et observe le lien entre celui-ci et le groupe en gras."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "VI1",
+            "text": "Sur le banc dormait un vieil homme.",
+            "prompt": "Relève le sujet de « dormait » et justifie par un encadrement.",
+            "hint": "Utilise « c’est… qui ».",
+            "correction": "Un vieil homme : sujet. C’est un vieil homme qui dormait sur le banc.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI2",
+            "text": "La libraire conseille ce roman.",
+            "prompt": "Relève le COD et remplace-le par un pronom.",
+            "hint": "Utilise le, la ou les.",
+            "correction": "Ce roman : COD de conseille. La libraire le conseille.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI3",
+            "text": "Nous discutons de ce projet.",
+            "prompt": "Relève le COI et remplace-le par un pronom.",
+            "hint": "Essaie en.",
+            "correction": "De ce projet : COI de discutons. Nous en discutons.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI4",
+            "text": "Le pont a été inspecté par une équipe spécialisée.",
+            "prompt": "Relève le complément d’agent et transforme à la voix active.",
+            "hint": "Qui accomplit l’action ?",
+            "correction": "Par une équipe spécialisée : complément d’agent. Une équipe spécialisée a inspecté le pont.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI5",
+            "text": "Les fruits paraissent mûrs.",
+            "prompt": "Identifie la fonction de « mûrs » et justifie.",
+            "hint": "Quel élément est caractérisé ?",
+            "correction": "Attribut du sujet les fruits, par le verbe attributif paraissent.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI6",
+            "text": "Cette nouvelle rend les enfants joyeux.",
+            "prompt": "Identifie la fonction de « joyeux » et remplace le COD par un pronom.",
+            "hint": "Remplace les enfants par les.",
+            "correction": "Attribut du COD les enfants. Cette nouvelle les rend joyeux.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI7",
+            "text": "Lire des romans enrichit le vocabulaire.",
+            "prompt": "Relève le sujet et précise sa nature.",
+            "hint": "Repère le verbe conjugué.",
+            "correction": "Lire des romans : groupe infinitif, sujet de enrichit.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI8",
+            "text": "Le témoin affirme qu’il a entendu un bruit.",
+            "prompt": "Délimite le COD et précise sa nature.",
+            "hint": "Remplace la proposition par le.",
+            "correction": "Qu’il a entendu un bruit : subordonnée conjonctive complétive, COD de affirme. Le témoin l’affirme.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI9",
+            "text": "Le concierge lui parle.",
+            "prompt": "Indique la fonction de « lui » et remplace ce pronom par un groupe nominal précédé d’une préposition.",
+            "hint": "Parler à quelqu’un.",
+            "correction": "Lui : COI de parle. Le concierge parle à un résident, par exemple.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI10",
+            "text": "La cour est entourée de hauts murs.",
+            "prompt": "Identifie le complément d’agent et transforme à la voix active.",
+            "hint": "Fais du groupe nominal le sujet.",
+            "correction": "De hauts murs : complément d’agent. De hauts murs entourent la cour.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI11",
+            "text": "Cette valise est la mienne.",
+            "prompt": "Indique la nature et la fonction de « la mienne ».",
+            "hint": "Observe le verbe être.",
+            "correction": "Pronom possessif, attribut du sujet cette valise.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI12",
+            "text": "Le jury considère cette proposition irréalisable.",
+            "prompt": "Identifie le COD et son attribut. Effectue une pronominalisation.",
+            "hint": "Remplace cette proposition.",
+            "correction": "Cette proposition : COD ; irréalisable : attribut du COD. Le jury la considère irréalisable.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI13",
+            "text": "Le facteur apporte un colis à sa voisine.",
+            "prompt": "Relève le COD et le COI et remplace-les par des pronoms.",
+            "hint": "Utilise le et lui.",
+            "correction": "Un colis : COD ; à sa voisine : COI. Le facteur le lui apporte.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI14",
+            "text": "Le silence de la salle étonne le comédien.",
+            "prompt": "Distingue le complément du nom et le COD.",
+            "hint": "Repère les mots complétés.",
+            "correction": "De la salle : CDN de silence ; le comédien : COD de étonne.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VI15",
+            "text": "Les coureurs restent confiants malgré la pluie.",
+            "prompt": "Distingue l’attribut du sujet et le complément circonstanciel.",
+            "hint": "Observe restent et le groupe supprimable.",
+            "correction": "Confiants : attribut du sujet les coureurs ; malgré la pluie : CC de concession.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "VA1",
+            "text": "Dans la cour résonnaient les voix des enfants.",
+            "prompt": "Identifie le sujet, précise sa nature et justifie par l’accord.",
+            "hint": null,
+            "correction": "Les voix des enfants : GN sujet de résonnaient. Au singulier : Dans la cour résonnait la voix des enfants.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VA2",
+            "text": "Le collectionneur montre ses estampes aux visiteurs.",
+            "prompt": "Analyse les compléments d’objet et effectue une pronominalisation.",
+            "hint": null,
+            "correction": "Ses estampes : GN COD ; aux visiteurs : groupe prépositionnel COI. Le collectionneur les leur montre.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VA3",
+            "text": "Les fresques furent découvertes par des archéologues.",
+            "prompt": "Analyse le sujet et le complément d’agent, puis transforme à la voix active.",
+            "hint": null,
+            "correction": "Les fresques : GN sujet ; par des archéologues : groupe prépositionnel complément d’agent. Des archéologues découvrirent les fresques.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VA4",
+            "text": "La salle paraît immense. Le décorateur trouve la salle immense.",
+            "prompt": "Compare les fonctions de « immense » et justifie.",
+            "hint": null,
+            "correction": "Attribut du sujet dans la première ; attribut du COD dans la seconde : Le décorateur la trouve immense.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VA5",
+            "text": "Elle admire un paysage magnifique. Elle juge ce paysage magnifique.",
+            "prompt": "Compare les fonctions de « magnifique » à l’aide de la pronominalisation.",
+            "hint": null,
+            "correction": "Épithète dans la première : Elle l’admire. Attribut du COD dans la seconde : Elle le juge magnifique.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VA6",
+            "text": "Le maire souhaite que les travaux commencent rapidement.",
+            "prompt": "Délimite le COD, indique sa nature et justifie.",
+            "hint": null,
+            "correction": "Que les travaux commencent rapidement : subordonnée conjonctive complétive COD de souhaite. Le maire le souhaite.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VA7",
+            "text": "Les bénévoles tiennent à accueillir chaque visiteur.",
+            "prompt": "Identifie le COI et le COD de l’infinitif.",
+            "hint": null,
+            "correction": "À accueillir chaque visiteur : groupe prépositionnel infinitif COI de tiennent ; chaque visiteur : GN COD de accueillir.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VA8",
+            "text": "Le nouveau règlement semble injuste aux employés.",
+            "prompt": "Identifie le sujet et son attribut, puis justifie l’accord.",
+            "hint": null,
+            "correction": "Le nouveau règlement : GN sujet ; injuste : adjectif attribut du sujet. Les nouveaux règlements semblent injustes aux employés.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VA9",
+            "text": "La tempête a rendu les chemins impraticables.",
+            "prompt": "Analyse le sujet, le COD et l’attribut du COD ; justifie ce dernier.",
+            "hint": null,
+            "correction": "La tempête : sujet ; les chemins : COD ; impraticables : attribut du COD. La tempête les a rendus impraticables.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "VA10",
+            "text": "Les lettres de Camille ont été lues par ses amis.",
+            "prompt": "Distingue le complément du nom et le complément d’agent ; transforme à la voix active.",
+            "hint": null,
+            "correction": "De Camille : CDN de lettres ; par ses amis : complément d’agent. Ses amis ont lu les lettres de Camille.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "les-types-et-formes-de-phrase",
