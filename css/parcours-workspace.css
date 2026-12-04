@@ -159,3 +159,5 @@
   }
   @media (prefers-reduced-motion: reduce) { .revision-workspace * { scroll-behavior: auto !important; transition: none !important; } }
 }
+
+.revision-workspace .differentiated-sentence { display:block; box-sizing:border-box; width:100%; min-width:0; max-width:100%; padding:16px 20px; margin:12px 0; background:#f4f6fa; border:1px solid #b9c9d8; border-radius:12px; color:#2b2d42; font-size:1.1rem; line-height:1.6; white-space:normal; word-break:normal; overflow-wrap:break-word; }
