@@ -13,7 +13,7 @@
         "Infinitif"
       ],
       "explanation": "Le doute motive le subjonctif.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Observe le sens de douter."
     },
     {
       "id": "VEG2",
@@ -28,7 +28,7 @@
         "Participe"
       ],
       "explanation": "Le verbe sans sujet exprimé formule un ordre.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Le sujet est-il exprimé ?"
     },
     {
       "id": "VEG3",
@@ -43,7 +43,7 @@
         "Plus-que-parfait"
       ],
       "explanation": "Ayant est le participe présent de avoir.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "À quelle forme est l’auxiliaire ayant ?"
     },
     {
       "id": "VEG4",
@@ -58,7 +58,7 @@
         "Conditionnel présent"
       ],
       "explanation": "Auxiliaire au conditionnel présent et participe passé.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Identifie le temps de l’auxiliaire aurait."
     },
     {
       "id": "VEG5",
@@ -73,7 +73,7 @@
         "Futur antérieur"
       ],
       "explanation": "Auxiliaire au passé simple.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Identifie le temps de l’auxiliaire eut."
     },
     {
       "id": "VEG6",
@@ -88,7 +88,7 @@
         "Infinitif"
       ],
       "explanation": "La concession introduite par que appelle ici le subjonctif.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Observe la construction qu’il… ou non."
     },
     {
       "id": "VEG7",
@@ -103,7 +103,7 @@
         "Énonciation"
       ],
       "explanation": "Le temps composé envisage le procès comme achevé.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "La forme est-elle simple ou composée ?"
     },
     {
       "id": "VEG8",
@@ -118,7 +118,7 @@
         "État résultant"
       ],
       "explanation": "L’imparfait envisage le procès dans son déroulement.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "L’action est-elle présentée dans son déroulement ?"
     },
     {
       "id": "VEG9",
@@ -133,7 +133,7 @@
         "Souhait"
       ],
       "explanation": "La perte précède la découverte.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Compare le moment de la perte et celui de la découverte."
     },
     {
       "id": "VEG10",
@@ -148,7 +148,7 @@
         "Ordre"
       ],
       "explanation": "L’humidité est le résultat de la peinture.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Que nous apprend la seconde proposition sur le mur ?"
     },
     {
       "id": "VEG11",
@@ -163,7 +163,7 @@
         "Vérité générale"
       ],
       "explanation": "La félicitation a lieu au moment de la parole.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Quand la félicitation est-elle formulée ?"
     },
     {
       "id": "VEG12",
@@ -178,7 +178,7 @@
         "Futur proche"
       ],
       "explanation": "Chaque mercredi marque la répétition.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Repère le complément de temps qui indique une fréquence."
     },
     {
       "id": "VEG13",
@@ -193,7 +193,7 @@
         "Énonciation"
       ],
       "explanation": "La propriété géométrique est permanente.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Cette propriété dépend-elle du moment de parole ?"
     },
     {
       "id": "VEG14",
@@ -208,7 +208,7 @@
         "Futur proche"
       ],
       "explanation": "La date situe l’événement dans le passé.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Compare la date donnée et le moment de parole."
     },
     {
       "id": "VEG15",
@@ -223,7 +223,7 @@
         "Succession d’actions"
       ],
       "explanation": "Les adjectifs décrivent le paysage.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Que nous apprennent les adjectifs sur la mer ?"
     },
     {
       "id": "VEG16",
@@ -238,7 +238,7 @@
         "Description"
       ],
       "explanation": "L’événement survient pendant la marche.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Quel événement survient pendant la marche ?"
     },
     {
       "id": "VEG17",
@@ -253,7 +253,7 @@
         "Atténuation"
       ],
       "explanation": "Le locuteur suppose l’identité du visiteur.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Le locuteur connaît-il avec certitude l’identité du visiteur ?"
     },
     {
       "id": "VEG18",
@@ -268,7 +268,7 @@
         "Habitude"
       ],
       "explanation": "Le locuteur impose une échéance.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Observe l’échéance imposée et la ponctuation."
     },
     {
       "id": "VEG19",
@@ -283,7 +283,7 @@
         "Regret"
       ],
       "explanation": "Le retour est postérieur à une parole passée.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "Compare le moment de la parole et celui du retour."
     },
     {
       "id": "VEG20",
@@ -298,7 +298,7 @@
         "Habitude"
       ],
       "explanation": "L’échec ne s’est pas produit.",
-      "hint": "Observe la forme verbale et les indices du contexte."
+      "hint": "L’échec s’est-il réellement produit ?"
     }
   ],
   "intermediate": [
@@ -592,8 +592,8 @@
     },
     {
       "id": "VEA7",
-      "text": "Quand vous aurez terminé, vous déposerez vos dossiers sur mon bureau.",
-      "prompt": "Analyse les deux futurs et leur relation temporelle.",
+      "text": "Le professeur donne ses consignes : « Quand vous aurez terminé, vous déposerez vos dossiers sur mon bureau. »",
+      "prompt": "Analyse les deux futurs dans les paroles du professeur et leur relation temporelle.",
       "hint": null,
       "correction": "Aurez terminé : futur antérieur, accompli et antérieur au dépôt ; déposerez : futur simple, ordre dans ce contexte.",
       "criteria": [
@@ -702,10 +702,10 @@
     },
     {
       "id": "VEA17",
-      "text": "Il pleuvait depuis l’aube lorsque la rivière déborda. Les habitants avaient quitté les maisons.",
+      "text": "Il pleuvait depuis l’aube lorsque la rivière déborda. Par précaution, les habitants avaient quitté les maisons avant la crue.",
       "prompt": "Analyse les trois temps et leurs relations.",
       "hint": null,
-      "correction": "Pleuvait : imparfait, second plan ; déborda : passé simple, premier plan ; avaient quitté : plus-que-parfait, antériorité.",
+      "correction": "Pleuvait : imparfait de second plan ; déborda : passé simple de premier plan ; avaient quitté : plus-que-parfait, antériorité explicitée par avant la crue.",
       "criteria": [
         "J’ai identifié les formes demandées.",
         "J’ai justifié leurs valeurs lorsque la consigne le demande."
