@@ -2,7 +2,8 @@ import { creerGlossaire } from "./acces.mjs";
 const api = creerGlossaire({base:"https://raw.githubusercontent.com/fanegger-max/mission-bac-francais-ressources/714fa05c63a72fa0a5f01d8ac959aac84318f47f/glossaire/"});
 export function installerGlossaire(parent) {
   if (!parent || parent.querySelector("[data-glossaire-commun]")) return;
-  installerAidesFontenelle();
+  const lecture = /lecture-guidee-/.test(location.pathname);
+  if(lecture) installerSelecteur(parent);
   const el=(tag,texte,p)=>{const n=document.createElement(tag);if(texte)n.textContent=texte;p.append(n);return n};
   const panel=el("details","",parent);panel.dataset.glossaireCommun="true";
   el("summary","Consulter le glossaire",panel);
@@ -54,7 +55,8 @@ const aidesParOeuvre = {
  "therese-raquin": {3:["durable-01"],6:["paralyse-01"],7:["anatomie-01","passion-01"],8:["denouement-01","reveler-01"]},
  "entretiens-sur-la-pluralite-des-mondes": {2:["interlocuteur-01","marquise-01","philosophe-01"],3:["astronomie-01"],7:["comparaison-01"]}
 };
-export function installerAideContextuelle(parent, questionId, onAide=()=>{}, niveau="guide") {
+export function installerAideContextuelle(parent, questionId, onAide=()=>{}, niveau=lireNiveau()) {
+ if(parent) inscriptions.set(parent,{questionId,onAide});
  const n=String(questionId).match(/^(.*)-(\d+)$/);
  const ids=n&&aidesParOeuvre[n[1]]?.[n[2]];
  if(niveau==="autonome"||!ids?.length||!parent||parent.querySelector("[data-aide-contextuelle]"))return;
@@ -72,4 +74,25 @@ export function installerAidesFontenelle() {
  const page=location.pathname.match(/lecture-guidee-(fontenelle-[a-z-]+)\.html$/);
  if(!page)return;
  document.querySelectorAll("#fields .question").forEach((card,i)=>installerAideContextuelle(card,page[1]+"-"+(i+1)));
+}
+
+const inscriptions=new Map();
+const cleNiveau="mbf-niveau-lexical-v1";
+let niveauCourant="guide";
+try{const n=localStorage.getItem(cleNiveau);if(["guide","intermediaire","autonome"].includes(n))niveauCourant=n}catch{}
+export function lireNiveau(){return niveauCourant}
+function installerSelecteur(parent){
+ const label=document.createElement("label"),select=document.createElement("select");
+ label.textContent="Accompagnement lexical : ";
+ for(const [v,t] of [["guide","Guidé"],["intermediaire","Intermédiaire"],["autonome","Autonome"]]){
+ const o=document.createElement("option");o.value=v;o.textContent=t;select.append(o)}
+ select.value=lireNiveau();label.append(select);parent.append(label);
+ function appliquer(){
+  const libre=parent.querySelector("[data-glossaire-commun]");
+  if(libre){libre.hidden=niveauCourant==="autonome";if(libre.hidden)libre.open=false}
+  for(const [card,info] of inscriptions){if(!card.isConnected){inscriptions.delete(card);continue}card.querySelector("[data-aide-contextuelle]")?.remove();installerAideContextuelle(card,info.questionId,info.onAide,niveauCourant)}
+ }
+ select.onchange=()=>{niveauCourant=select.value;try{localStorage.setItem(cleNiveau,niveauCourant)}catch{}appliquer()};
+ installerAidesFontenelle();
+ queueMicrotask(appliquer);
 }
