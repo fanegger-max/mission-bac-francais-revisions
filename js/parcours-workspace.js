@@ -48,6 +48,79 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     else if (!done) completed.delete(module.id + "|exercices");
     remember(); update(); save(); onProgress();
   }
+
+  function renderDifferentiated(module, body, finish) {
+    const key = module.id;
+    position.differentiated ||= {};
+    const state = position.differentiated[key] ||= {level:"guided",history:{},session:null};
+    const names = {guided:"Guidé",intermediate:"Intermédiaire",autonomous:"Autonome"};
+    const shuffle = a => a.map(x=>({x,n:Math.random()})).sort((a,b)=>a.n-b.n).map(v=>v.x);
+    const persist = () => remember();
+    function draw() {
+      body.replaceChildren();
+      el("p","Choisis ton niveau. Chaque séance comporte cinq exercices.",body,"stage-instruction");
+      const levels=el("div","",body,"stage-footer");
+      for(const level of Object.keys(names)){
+        const bank=module.differentiatedPractice[level];
+        const done=bank.filter(x=>state.history[x.id]?.score===2).length;
+        const b=button(names[level]+" · "+done+"/"+bank.length,levels,()=>{
+          if(state.level!==level){state.level=level;state.session=null;persist();draw();}
+        },"resource-button");
+        b.setAttribute("aria-pressed",String(state.level===level));
+      }
+      const bank=module.differentiatedPractice[state.level];
+      if(!state.session){
+        button("Commencer une séance",body,()=>{
+          const rank=x=>!state.history[x.id]?0:state.history[x.id].score<2?1:2;
+          state.session={ids:shuffle(bank).sort((a,b)=>rank(a)-rank(b)).slice(0,5).map(x=>x.id),answers:[],draft:"",checked:false};
+          persist();draw();
+        },"next-stage");return;
+      }
+      const s=state.session, index=s.answers.length;
+      if(index>=s.ids.length){
+        el("h3","Bilan de ta séance",body);
+        el("p",s.answers.filter(x=>x.score===2).length+" / "+s.ids.length+" exercices réussis ou autoévalués comme acquis.",body);
+        for(const a of s.answers)el("p",(a.score===2?"Acquis : ":"À revoir : ")+bank.find(x=>x.id===a.id).text,body);
+        button("Nouvelle séance",body,()=>{state.session=null;persist();draw();},"next-stage");return;
+      }
+      const q=bank.find(x=>x.id===s.ids[index]);
+      el("h3","Exercice "+(index+1)+" / "+s.ids.length,body);
+      el("p",q.text,body,"resource-card");
+      el("small","Phrase construite",body);
+      el("p",q.prompt,body,"stage-instruction");
+      if(q.hint && state.level!=="autonomous"){
+        const details=el("details","",body);el("summary","Besoin d’un indice ?",details);el("p",q.hint,details);
+      }
+      const record=score=>{
+        const a={id:q.id,score};s.answers.push(a);state.history[q.id]=a;
+        s.draft="";s.checked=false;s.choice=null;s.order=null;persist();
+        if(s.answers.length===s.ids.length)finish();draw();
+      };
+      if(state.level==="guided"){
+        s.order ||= shuffle(q.options);persist();
+        for(const opt of s.order){
+          const b=button(opt,body,()=>{s.choice=opt;s.checked=true;persist();draw();},"resource-button");
+          b.disabled=s.checked;
+        }
+        if(s.checked){
+          el("p",(s.choice===q.answer?"Bonne réponse. ":"À revoir. Réponse attendue : "+q.answer+". ")+q.explanation,body,"stage-instruction");
+          button("Exercice suivant",body,()=>record(s.choice===q.answer?2:0),"next-stage");
+        }
+      }else{
+        const input=el("textarea","",body);input.setAttribute("aria-label","Ta réponse");input.rows=5;input.style.width="100%";input.value=s.draft;input.disabled=s.checked;
+        input.oninput=()=>{s.draft=input.value;persist();};
+        if(!s.checked)button("Comparer avec la correction",body,()=>{if(!s.draft.trim()){input.focus();return;}s.checked=true;persist();draw();},"next-stage");
+        else{
+          el("h4","Correction",body);el("p",q.correction,body);
+          el("p","Compare ta réponse aux critères suivants.",body);
+          for(const criterion of q.criteria)el("p","• "+criterion,body);
+          for(const [label,score] of [["À revoir",0],["Partiellement réussi",1],["Réussi",2]])button(label,body,()=>record(score),"resource-button");
+        }
+      }
+    }
+    draw();
+  }
+
   const root = el("section", "", parent, "revision-workspace");
   root.id = "preview";
   const hero = el("div", "", root, "plan-overview");
@@ -318,6 +391,10 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
         reminder = el("small", "", checkArea, "part-completion-note");
         refreshCompletion();
         if (stepIndex + 1 < steps.length) button(steps[stepIndex + 1].id === "test" ? "Passer au mini-test général" : "Partie suivante", footer, () => showStage(entry, entry.stages[stepIndex + 1], true), "next-stage");
+      } else if (step.task?.id === "exercices" && module.differentiatedPractice) {
+        renderDifferentiated(module, body, () => { completed.add(module.id + "|exercices"); update(); save(); onProgress(); });
+        const footer = el("div", "", panel, "stage-footer");
+        if (stepIndex + 1 < steps.length) button("Étape suivante", footer, () => showStage(entry, entry.stages[stepIndex + 1], true), "next-stage");
       } else if (step.task) {
         const task = step.task;
         if (module.status === "preview") el("p", "Cette activité est en préparation. Tu peux poursuivre les autres étapes.", body, "stage-instruction");
