@@ -3397,10 +3397,1759 @@
       ]
     },
     {
+      "id": "les-classes-grammaticales",
+      "title": "Les classes grammaticales",
+      "category": "Grammaire",
+      "group": "Notions grammaticales",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Identifier les classes grammaticales et justifier son analyse.",
+      "summary": "La nature grammaticale indique la catégorie d’un mot. On distingue cinq classes variables et cinq classes invariables.",
+      "example": "Un récit captivant : un est un déterminant, récit un nom et captivant un adjectif.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/la-nature-des-mots/"
+        },
+        {
+          "id": "exercices",
+          "title": "Je m’entraîne"
+        },
+        {
+          "id": "synthese",
+          "title": "De mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce que la nature grammaticale ?",
+              "answer": "La catégorie à laquelle appartient un mot."
+            },
+            {
+              "prompt": "Quelles sont les classes variables ?",
+              "answer": "Nom, déterminant, adjectif, pronom, verbe."
+            },
+            {
+              "prompt": "Quelles sont les classes invariables ?",
+              "answer": "Adverbe, préposition, conjonction de coordination, conjonction de subordination, interjection."
+            },
+            {
+              "prompt": "Comment reconnaître un déterminant ?",
+              "answer": "Il accompagne un nom."
+            },
+            {
+              "prompt": "Comment reconnaître un pronom ?",
+              "answer": "Il reprend un élément du discours ou désigne un participant."
+            },
+            {
+              "prompt": "Comment reconnaître un adjectif ?",
+              "answer": "Il caractérise un nom ou un pronom et s’accorde généralement avec lui."
+            },
+            {
+              "prompt": "Comment reconnaître un groupe ?",
+              "answer": "Identifier son noyau : nom, verbe, adjectif, pronom ou adverbe ; un groupe prépositionnel est introduit par une préposition."
+            }
+          ]
+        }
+      ],
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "G01",
+            "text": "Une étrange inquiétude envahissait le village.",
+            "target": "inquiétude",
+            "answer": "Nom commun",
+            "explanation": "Ce mot désigne un sentiment et est accompagné de « une ».",
+            "hint": "Observe le déterminant.",
+            "prompt": "Identifie la classe ou la nature de « inquiétude ».",
+            "options": [
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif",
+              "Adjectif"
+            ]
+          },
+          {
+            "id": "G02",
+            "text": "Plusieurs voyageurs attendaient leur train.",
+            "target": "plusieurs",
+            "answer": "Déterminant indéfini",
+            "explanation": "Il accompagne voyageurs et indique une quantité imprécise.",
+            "hint": "La quantité est-elle précise ?",
+            "prompt": "Identifie la classe ou la nature de « plusieurs ».",
+            "options": [
+              "Déterminant indéfini",
+              "Nom commun",
+              "Déterminant interrogatif",
+              "Adjectif"
+            ]
+          },
+          {
+            "id": "G03",
+            "text": "Quels chemins emprunterons-nous demain ?",
+            "target": "quels",
+            "answer": "Déterminant interrogatif",
+            "explanation": "Il accompagne chemins et introduit une interrogation.",
+            "hint": "Quel nom accompagne-t-il ?",
+            "prompt": "Identifie la classe ou la nature de « quels ».",
+            "options": [
+              "Déterminant interrogatif",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Adjectif"
+            ]
+          },
+          {
+            "id": "G04",
+            "text": "Les fenêtres étroites laissaient passer une lumière pâle.",
+            "target": "étroites",
+            "answer": "Adjectif",
+            "explanation": "Il caractérise fenêtres et s’accorde au féminin pluriel.",
+            "hint": "Observe le nom fenêtres.",
+            "prompt": "Identifie la classe ou la nature de « étroites ».",
+            "options": [
+              "Adjectif",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G05",
+            "text": "Certains préfèrent attendre.",
+            "target": "certains",
+            "answer": "Pronom indéfini",
+            "explanation": "Il désigne des personnes sans accompagner de nom.",
+            "hint": "Cherche un nom accompagné.",
+            "prompt": "Identifie la classe ou la nature de « certains ».",
+            "options": [
+              "Pronom indéfini",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G06",
+            "text": "Cette écharpe ressemble à la mienne.",
+            "target": "la mienne",
+            "answer": "Pronom possessif",
+            "explanation": "Il reprend une écharpe en indiquant son possesseur.",
+            "hint": "Le groupe remplace-t-il un nom ?",
+            "prompt": "Identifie la classe ou la nature de « la mienne ».",
+            "options": [
+              "Pronom possessif",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G07",
+            "text": "Les spectateurs applaudissaient encore.",
+            "target": "applaudissaient",
+            "answer": "Verbe",
+            "explanation": "Au présent : applaudissent. La forme varie selon le temps.",
+            "hint": "Change le temps.",
+            "prompt": "Identifie la classe ou la nature de « applaudissaient ».",
+            "options": [
+              "Verbe",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G08",
+            "text": "Le jeune garçon semblait particulièrement inquiet.",
+            "target": "particulièrement",
+            "answer": "Adverbe",
+            "explanation": "Il modifie inquiet et reste inchangé dans particulièrement inquiètes.",
+            "hint": "Observe inquiet.",
+            "prompt": "Identifie la classe ou la nature de « particulièrement ».",
+            "options": [
+              "Adverbe",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G09",
+            "text": "Malgré le brouillard, les pêcheurs quittèrent le port.",
+            "target": "malgré",
+            "answer": "Préposition",
+            "explanation": "Elle introduit le groupe malgré le brouillard.",
+            "hint": "Délimite le groupe initial.",
+            "prompt": "Identifie la classe ou la nature de « malgré ».",
+            "options": [
+              "Préposition",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G10",
+            "text": "Le chemin était long mais agréable.",
+            "target": "mais",
+            "answer": "Conjonction de coordination",
+            "explanation": "Elle relie deux adjectifs de même fonction.",
+            "hint": "Quels mots sont reliés ?",
+            "prompt": "Identifie la classe ou la nature de « mais ».",
+            "options": [
+              "Conjonction de coordination",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G11",
+            "text": "Nous rentrerons lorsque la nuit tombera.",
+            "target": "lorsque",
+            "answer": "Conjonction de subordination",
+            "explanation": "Elle introduit la proposition lorsque la nuit tombera.",
+            "hint": "Repère les deux verbes conjugués.",
+            "prompt": "Identifie la classe ou la nature de « lorsque ».",
+            "options": [
+              "Conjonction de subordination",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G12",
+            "text": "Hélas ! Le dernier bateau avait quitté le quai.",
+            "target": "hélas",
+            "answer": "Interjection",
+            "explanation": "Elle exprime ici le regret.",
+            "hint": "Quel sentiment est exprimé ?",
+            "prompt": "Identifie la classe ou la nature de « hélas ».",
+            "options": [
+              "Interjection",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G13",
+            "text": "Cette étoffe coûte cher. Le marchand propose un tissu cher.",
+            "target": "cher (première phrase)",
+            "answer": "Adverbe",
+            "explanation": "Il modifie coûte ; dans un tissu cher, cher est adjectif : une étoffe chère.",
+            "hint": "Compare une étoffe chère et coûte cher.",
+            "prompt": "Identifie la classe ou la nature de « cher (première phrase) ».",
+            "options": [
+              "Adverbe",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G14",
+            "text": "Une immense forêt de sapins bordait la route.",
+            "target": "une immense forêt de sapins",
+            "answer": "Groupe nominal",
+            "explanation": "Son noyau est le nom forêt.",
+            "hint": "Quel nom commande les accords ?",
+            "prompt": "Identifie la classe ou la nature de « une immense forêt de sapins ».",
+            "options": [
+              "Groupe nominal",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          },
+          {
+            "id": "G15",
+            "text": "Soudain, une silhouette apparut derrière lui.",
+            "target": "lui",
+            "answer": "Pronom personnel",
+            "explanation": "Il désigne une personne sans accompagner un nom.",
+            "hint": "Observe le groupe derrière lui.",
+            "prompt": "Identifie la classe ou la nature de « lui ».",
+            "options": [
+              "Pronom personnel",
+              "Nom commun",
+              "Déterminant indéfini",
+              "Déterminant interrogatif"
+            ]
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "I01",
+            "text": "La patience de Nora impressionnait ses camarades.",
+            "prompt": "Indique si les noms patience et Nora sont des noms communs ou des noms propres. Justifie tes réponses.",
+            "hint": "L’un désigne une qualité, l’autre une personne particulière.",
+            "correction": "Patience : nom commun, précédé de la. Nora : nom propre désignant une personne particulière.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I02",
+            "text": "Il restait du pain sur cette table.",
+            "prompt": "Relève les déterminants et précise à quelle catégorie chacun appartient.",
+            "hint": "Observe la quantité de pain et la désignation de la table.",
+            "correction": "Du : article partitif, quantité non dénombrée. Cette : déterminant démonstratif, accompagne table.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I03",
+            "text": "Trois hirondelles survolaient les maisons.",
+            "prompt": "Précise la catégorie grammaticale des déterminants trois et les.",
+            "hint": "Distingue quantité et identification.",
+            "correction": "Trois : déterminant numéral cardinal. Les : article défini.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I04",
+            "text": "Une voix douce et rassurante résonna dans le couloir.",
+            "prompt": "Relève les adjectifs et remplace voix par discours au pluriel.",
+            "hint": "Accorde les adjectifs avec le nouveau nom.",
+            "correction": "Douce et rassurante caractérisent voix. Des discours doux et rassurants.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I05",
+            "text": "Lequel de ces tableaux préfères-tu ?",
+            "prompt": "Indique la nature précise de lequel et de ces. Justifie tes réponses.",
+            "hint": "Cherche lequel des deux accompagne un nom.",
+            "correction": "Lequel : pronom interrogatif, désigne un tableau à identifier. Ces : déterminant démonstratif, accompagne tableaux.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I06",
+            "text": "Le manteau que tu portes appartient à mon frère.",
+            "prompt": "Identifie que et justifie son emploi.",
+            "hint": "Reconstruis la phrase tu portes…",
+            "correction": "Que : pronom relatif, reprend manteau. Tu portes le manteau.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I07",
+            "text": "Les feuilles jaunissent et tombent.",
+            "prompt": "Relève les verbes et transpose à l’imparfait.",
+            "hint": "Change le temps de la phrase.",
+            "correction": "Jaunissent et tombent : verbes conjugués. Les feuilles jaunissaient et tombaient.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I08",
+            "text": "Heureusement, la pluie cessa rapidement.",
+            "prompt": "Identifie les adverbes et leur portée.",
+            "hint": "Distingue commentaire du locuteur et manière.",
+            "correction": "Heureusement porte sur la phrase entière ; rapidement modifie cessa.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I09",
+            "text": "Avant le départ, chacun vérifia son équipement.",
+            "prompt": "Délimite le groupe introduit par avant et remplace cette préposition.",
+            "hint": "Essaie après.",
+            "correction": "Avant le départ : groupe prépositionnel. Après le départ inverse le rapport temporel.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I10",
+            "text": "Il ne voulait ni parler ni écouter.",
+            "prompt": "Identifie les conjonctions et les éléments reliés.",
+            "hint": "Repère les infinitifs.",
+            "correction": "Ni… ni : coordination de parler et écouter, deux infinitifs.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I11",
+            "text": "Elle murmura parce que son frère dormait.",
+            "prompt": "Identifie la locution conjonctive et la proposition introduite.",
+            "hint": "Repère le second verbe conjugué.",
+            "correction": "Parce que : locution conjonctive de subordination ; parce que son frère dormait dépend de la principale.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I12",
+            "text": "Aïe ! Cette branche m’a griffé.",
+            "prompt": "Identifie Aïe et teste sa suppression.",
+            "hint": "Quel sentiment ou sensation exprime ce mot ?",
+            "correction": "Aïe : interjection exprimant la douleur. Cette branche m’a griffé reste grammaticalement complète.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I13",
+            "text": "Le calme revint. Le professeur calme les élèves.",
+            "prompt": "Indique la nature du mot calme dans chacune des deux phrases. Justifie tes réponses.",
+            "hint": "Remplace le premier mot et change le temps du second.",
+            "correction": "Le calme : nom commun, remplaçable par le silence. Calme : verbe, devient calmait.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I14",
+            "text": "Extrêmement fière de son résultat, Lina souriait.",
+            "prompt": "Délimite le groupe adjectival et trouve son noyau.",
+            "hint": "Quel adjectif caractérise Lina ?",
+            "correction": "Extrêmement fière de son résultat : groupe adjectival, noyau fière, modifié par extrêmement et complété par de son résultat.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "I15",
+            "text": "Personne ne connaissait vraiment cette histoire.",
+            "prompt": "Indique la nature grammaticale de chaque mot. Justifie tes réponses pour personne, vraiment et cette.",
+            "hint": "Cherche les mots qui accompagnent un nom.",
+            "correction": "Personne : pronom indéfini ; ne et vraiment : adverbes ; connaissait : verbe ; cette : déterminant démonstratif ; histoire : nom commun. Personne n’accompagne aucun nom, vraiment modifie le verbe, cette accompagne histoire.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "A01",
+            "text": "Le courage d’Élise força l’admiration.",
+            "prompt": "Relève les noms, précise s’il s’agit de noms communs ou de noms propres et justifie tes réponses.",
+            "hint": null,
+            "correction": "Courage et admiration : noms communs désignant des notions abstraites, accompagnés d’articles. Élise : nom propre désignant une personne.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A02",
+            "text": "Quelle surprise ! Tous mes amis sont venus.",
+            "prompt": "Relève les déterminants et précise à quelle catégorie chacun appartient.",
+            "hint": null,
+            "correction": "Quelle : déterminant exclamatif. Tous : déterminant indéfini associé à mes, déterminant possessif. Trois déterminants exprimés.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A03",
+            "text": "Les longues journées hivernales semblaient interminables.",
+            "prompt": "Relève les adjectifs et justifie leurs accords.",
+            "hint": null,
+            "correction": "Longues, hivernales, interminables : adjectifs accordés avec journées. Au masculin singulier : Le long jour hivernal semblait interminable.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A04",
+            "text": "Ceux qui hésitent peuvent rejoindre les nôtres.",
+            "prompt": "Relève les pronoms et précise à quelle catégorie chacun appartient.",
+            "hint": null,
+            "correction": "Ceux : démonstratif ; qui : relatif reprenant ceux ; les nôtres : possessif désignant des personnes appartenant à notre groupe.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A05",
+            "text": "Elle avait promis de revenir avant midi.",
+            "prompt": "Analyse les formes verbales et justifie.",
+            "hint": null,
+            "correction": "Avait promis : verbe promettre au plus-que-parfait, auxiliaire conjugué et participe passé. Revenir : infinitif, sans marque de personne.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A06",
+            "text": "Même les plus jeunes comprenaient parfaitement.",
+            "prompt": "Analyse les adverbes et leur portée.",
+            "hint": null,
+            "correction": "Même souligne le groupe les plus jeunes ; plus marque le degré de jeunes ; parfaitement modifie comprenaient.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A07",
+            "text": "À travers les vitres, on distinguait une lueur près du mur.",
+            "prompt": "Identifie les prépositions et délimite les groupes introduits.",
+            "hint": null,
+            "correction": "À travers et près de : locutions prépositionnelles. Groupes : à travers les vitres, près du mur (du = de + le).",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A08",
+            "text": "Puisqu’il connaissait la réponse, il leva la main.",
+            "prompt": "Analyse le mot puisque et justifie.",
+            "hint": null,
+            "correction": "Puisque : conjonction de subordination introduisant puisqu’il connaissait la réponse, proposition dépendante exprimant la cause.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A09",
+            "text": "Tout le quartier dormait. Elle avançait tout doucement.",
+            "prompt": "Analyse les deux emplois de tout et justifie.",
+            "hint": null,
+            "correction": "Tout le quartier : déterminant indéfini associé à le, varie dans toute la ville. Tout doucement : adverbe modifiant doucement, remplaçable par très.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          },
+          {
+            "id": "A10",
+            "text": "Une petite barque aux voiles rouges glissait très lentement sur l’eau.",
+            "prompt": "Délimite les principaux groupes de mots, indique leur nature et précise leur noyau lorsqu’ils en possèdent un.",
+            "hint": null,
+            "correction": "GN une petite barque aux voiles rouges, noyau barque ; GV glissait très lentement sur l’eau, noyau glissait ; groupe adverbial très lentement, noyau lentement ; groupes prépositionnels aux voiles rouges et sur l’eau.",
+            "criteria": [
+              "J’ai identifié les classes ou groupes demandés.",
+              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "classes-test-0",
+          "prompt": "Dans « Une décision difficile », quelle est la classe de difficile ?",
+          "answer": "Adjectif",
+          "distractors": [
+            "Nom",
+            "Adverbe",
+            "Verbe"
+          ],
+          "explanation": "Il caractérise décision.",
+          "topic": "classes-0"
+        },
+        {
+          "id": "classes-test-1",
+          "prompt": "Dans « Elles partiront bientôt », quelle est la classe de bientôt ?",
+          "answer": "Adverbe",
+          "distractors": [
+            "Préposition",
+            "Adjectif",
+            "Pronom"
+          ],
+          "explanation": "Il précise le moment du départ.",
+          "topic": "classes-1"
+        },
+        {
+          "id": "classes-test-2",
+          "prompt": "Dans « Chaque candidat répond », quelle est la classe de chaque ?",
+          "answer": "Déterminant indéfini",
+          "distractors": [
+            "Pronom indéfini",
+            "Article défini",
+            "Adverbe"
+          ],
+          "explanation": "Il accompagne candidat.",
+          "topic": "classes-2"
+        },
+        {
+          "id": "classes-test-3",
+          "prompt": "Dans « Il hésite car il doute », quelle est la classe de car ?",
+          "answer": "Conjonction de coordination",
+          "distractors": [
+            "Préposition",
+            "Adverbe",
+            "Conjonction de subordination"
+          ],
+          "explanation": "Elle relie deux propositions.",
+          "topic": "classes-3"
+        },
+        {
+          "id": "classes-test-4",
+          "prompt": "Dans « Nous avançons vers la sortie », quelle est la classe de vers ?",
+          "answer": "Préposition",
+          "distractors": [
+            "Adverbe",
+            "Nom",
+            "Pronom"
+          ],
+          "explanation": "Elle introduit vers la sortie.",
+          "topic": "classes-4"
+        },
+        {
+          "id": "classes-test-5",
+          "prompt": "Dans « Je sais que tu viens », quelle est la classe de que ?",
+          "answer": "Conjonction de subordination",
+          "distractors": [
+            "Pronom relatif",
+            "Préposition",
+            "Déterminant"
+          ],
+          "explanation": "Elle introduit une proposition dépendante sans reprendre d’antécédent.",
+          "topic": "classes-5"
+        },
+        {
+          "id": "classes-test-6",
+          "prompt": "Dans « Bravo ! », quelle est la classe de bravo ?",
+          "answer": "Interjection",
+          "distractors": [
+            "Verbe",
+            "Adjectif",
+            "Préposition"
+          ],
+          "explanation": "Elle exprime ici une réaction d’approbation.",
+          "topic": "classes-6"
+        }
+      ],
+      "reportSections": [
+        {
+          "title": "Classes grammaticales",
+          "items": [
+            [
+              "Qu’est-ce que la nature grammaticale ?",
+              "La catégorie à laquelle appartient un mot."
+            ],
+            [
+              "Quelles sont les classes variables ?",
+              "Nom, déterminant, adjectif, pronom, verbe."
+            ],
+            [
+              "Quelles sont les classes invariables ?",
+              "Adverbe, préposition, conjonction de coordination, conjonction de subordination, interjection."
+            ],
+            [
+              "Comment reconnaître un déterminant ?",
+              "Il accompagne un nom."
+            ],
+            [
+              "Comment reconnaître un pronom ?",
+              "Il reprend un élément du discours ou désigne un participant."
+            ],
+            [
+              "Comment reconnaître un adjectif ?",
+              "Il caractérise un nom ou un pronom et s’accorde généralement avec lui."
+            ],
+            [
+              "Comment reconnaître un groupe ?",
+              "Identifier son noyau : nom, verbe, adjectif, pronom ou adverbe ; un groupe prépositionnel est introduit par une préposition."
+            ]
+          ]
+        }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce que la nature grammaticale ?",
+          "Identité",
+          "La catégorie à laquelle appartient un mot."
+        ],
+        [
+          "Quelles sont les classes variables ?",
+          "Cinq",
+          "Nom, déterminant, adjectif, pronom, verbe."
+        ],
+        [
+          "Quelles sont les classes invariables ?",
+          "Cinq",
+          "Adverbe, préposition, conjonction de coordination, conjonction de subordination, interjection."
+        ],
+        [
+          "Comment reconnaître un déterminant ?",
+          "Nom",
+          "Il accompagne un nom."
+        ],
+        [
+          "Comment reconnaître un pronom ?",
+          "Remplacement",
+          "Il reprend un élément du discours ou désigne un participant."
+        ],
+        [
+          "Comment reconnaître un adjectif ?",
+          "Accord",
+          "Il caractérise un nom ou un pronom et s’accorde généralement avec lui."
+        ],
+        [
+          "Comment reconnaître un groupe ?",
+          "Noyau",
+          "Identifier son noyau : nom, verbe, adjectif, pronom ou adverbe ; un groupe prépositionnel est introduit par une préposition."
+        ]
+      ]
+    },
+    {
+      "id": "les-fonctions-liees-au-nom",
+      "title": "Les fonctions liées au nom",
+      "category": "Grammaire",
+      "group": "Notions grammaticales",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Identifier et justifier les fonctions des expansions du nom.",
+      "summary": "Épithète, complément du nom et apposition précisent un nom selon des constructions différentes.",
+      "example": "Un bateau rouge : rouge est épithète de bateau.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/les-fonctions-grammaticales/"
+        },
+        {
+          "id": "exercices",
+          "title": "Je m’entraîne"
+        },
+        {
+          "id": "synthese",
+          "title": "De mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce qu’une fonction grammaticale ?",
+              "answer": "Le rôle d’un mot ou groupe dans la phrase."
+            },
+            {
+              "prompt": "Comment reconnaître une épithète ?",
+              "answer": "Elle précise un nom auquel elle est directement liée."
+            },
+            {
+              "prompt": "Quelles natures peut avoir une épithète ?",
+              "answer": "Adjectif, groupe adjectival, nom, relative."
+            },
+            {
+              "prompt": "Comment reconnaître un complément du nom ?",
+              "answer": "Il précise un nom par l’intermédiaire d’une préposition."
+            },
+            {
+              "prompt": "Quelles natures peut avoir un CDN ?",
+              "answer": "Groupe prépositionnel nominal ou infinitif."
+            },
+            {
+              "prompt": "Comment reconnaître une apposition ?",
+              "answer": "Elle précise un nom ou GN dont elle est détachée."
+            },
+            {
+              "prompt": "Comment distinguer CDN et COI ?",
+              "answer": "Le CDN complète un nom, le COI un verbe."
+            },
+            {
+              "prompt": "Comment distinguer épithète et attribut du sujet ?",
+              "answer": "L’épithète est liée directement au nom, l’attribut passe par un verbe attributif."
+            }
+          ]
+        }
+      ],
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "NG1",
+            "text": "Un sentier sinueux traversait la lande.",
+            "target": "sinueux",
+            "answer": "Épithète",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : sentier. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Adjectif directement lié à sentier ; on peut le supprimer."
+          },
+          {
+            "id": "NG2",
+            "text": "La boîte en cuivre brillait.",
+            "target": "en cuivre",
+            "answer": "Complément du nom",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : boîte. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe prépositionnel introduit par en, qui précise la matière de la boîte."
+          },
+          {
+            "id": "NG3",
+            "text": "Le gardien, inquiet, ferma la grille.",
+            "target": "inquiet",
+            "answer": "Apposition",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : gardien. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Adjectif détaché par deux virgules."
+          },
+          {
+            "id": "NG4",
+            "text": "Une enfant fière de sa réussite souriait.",
+            "target": "fière de sa réussite",
+            "answer": "Épithète",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : enfant. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe adjectival directement lié au nom enfant."
+          },
+          {
+            "id": "NG5",
+            "text": "Le besoin de comprendre grandissait.",
+            "target": "de comprendre",
+            "answer": "Complément du nom",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : besoin. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe prépositionnel infinitif complétant besoin."
+          },
+          {
+            "id": "NG6",
+            "text": "Léa, une violoniste talentueuse, entra.",
+            "target": "une violoniste talentueuse",
+            "answer": "Apposition",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : Léa. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe nominal détaché qui précise l’identité de Léa."
+          },
+          {
+            "id": "NG7",
+            "text": "Le village qui surplombe la rivière attire les visiteurs.",
+            "target": "qui surplombe la rivière",
+            "answer": "Épithète",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : village. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Relative directement liée à village, sans virgule."
+          },
+          {
+            "id": "NG8",
+            "text": "Les cyclistes, qui avaient soif, firent halte.",
+            "target": "qui avaient soif",
+            "answer": "Apposition",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : cyclistes. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Relative détachée par des virgules."
+          },
+          {
+            "id": "NG9",
+            "text": "Un garçon apprenti observait le menuisier.",
+            "target": "apprenti",
+            "answer": "Épithète",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : garçon. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Nom directement lié à garçon, selon la terminologie du cours."
+          },
+          {
+            "id": "NG10",
+            "text": "La porte du grenier grinçait.",
+            "target": "du grenier",
+            "answer": "Complément du nom",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : porte. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe prépositionnel : du = de + le ; il complète porte."
+          },
+          {
+            "id": "NG11",
+            "text": "La candidate, satisfaite de son résultat, partit.",
+            "target": "satisfaite de son résultat",
+            "answer": "Apposition",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : candidate. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe adjectival détaché."
+          },
+          {
+            "id": "NG12",
+            "text": "Le projet de restaurer le moulin enthousiasme les habitants.",
+            "target": "de restaurer le moulin",
+            "answer": "Complément du nom",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : projet. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe prépositionnel infinitif lié à projet."
+          },
+          {
+            "id": "NG13",
+            "text": "Une faible lueur éclairait le quai.",
+            "target": "faible",
+            "answer": "Épithète",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : lueur. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Adjectif directement lié à lueur."
+          },
+          {
+            "id": "NG14",
+            "text": "Le capitaine, marin, connaissait les courants.",
+            "target": "marin",
+            "answer": "Apposition",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : capitaine. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Nom détaché qui précise capitaine."
+          },
+          {
+            "id": "NG15",
+            "text": "Les rideaux à rayures masquaient la fenêtre.",
+            "target": "à rayures",
+            "answer": "Complément du nom",
+            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
+            "options": [
+              "Épithète",
+              "Complément du nom",
+              "Apposition"
+            ],
+            "hint": "Repère le nom précisé : rideaux. Observe si l’expansion est détachée ou introduite par une préposition.",
+            "explanation": "Groupe prépositionnel qui précise rideaux."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "NI1",
+            "text": "Une brise fraîche agitait les branches.",
+            "prompt": "Relève l’épithète, indique sa nature et le nom qu’elle précise.",
+            "hint": "Cherche un adjectif lié directement au nom.",
+            "correction": "Fraîche : adjectif, épithète de brise.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI2",
+            "text": "La cabane de mon oncle domine le lac.",
+            "prompt": "Relève le complément du nom et indique le nom qu’il précise.",
+            "hint": "Repère la préposition de.",
+            "correction": "De mon oncle : groupe prépositionnel, complément du nom cabane.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI3",
+            "text": "Le chat, immobile, guettait une souris.",
+            "prompt": "Identifie la nature et la fonction de immobile. Justifie.",
+            "hint": "Observe les virgules.",
+            "correction": "Immobile : adjectif, apposition à chat, détaché par des virgules.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI4",
+            "text": "Un homme soucieux de son avenir consulta une conseillère.",
+            "prompt": "Délimite le groupe adjectival et indique sa fonction.",
+            "hint": "Pars de soucieux.",
+            "correction": "Soucieux de son avenir : groupe adjectival, épithète de homme.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI5",
+            "text": "La crainte de perdre son emploi le préoccupait.",
+            "prompt": "Délimite le complément du nom et précise sa nature.",
+            "hint": "Repère l’infinitif.",
+            "correction": "De perdre son emploi : groupe prépositionnel infinitif, complément de crainte.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI6",
+            "text": "Mina, architecte, dessina les plans.",
+            "prompt": "Indique la nature et la fonction de architecte.",
+            "hint": "Observe le détachement.",
+            "correction": "Architecte : nom commun, apposition à Mina.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI7",
+            "text": "Le chien qui aboie appartient à notre voisin.",
+            "prompt": "Délimite la relative et indique sa fonction.",
+            "hint": "Repère qui et le verbe.",
+            "correction": "Qui aboie : relative, épithète de chien selon le cours.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI8",
+            "text": "Les arbres, qui perdaient leurs feuilles, bordaient la route.",
+            "prompt": "Délimite la relative et justifie sa fonction.",
+            "hint": "Observe les virgules.",
+            "correction": "Qui perdaient leurs feuilles : relative, apposition à arbres.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI9",
+            "text": "Le sac en toile est lourd.",
+            "prompt": "Distingue le complément du nom et l’attribut du sujet.",
+            "hint": "Repère le verbe être.",
+            "correction": "En toile : CDN de sac ; lourd : attribut du sujet le sac en toile.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI10",
+            "text": "Elle parle de son voyage. Le récit de son voyage captive ses amis.",
+            "prompt": "Indique la fonction de de son voyage dans chaque phrase.",
+            "hint": "Quel mot le groupe complète-t-il ?",
+            "correction": "COI de parle dans la première ; CDN de récit dans la seconde.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI11",
+            "text": "Un manteau épais protégeait le pêcheur.",
+            "prompt": "Supprime l’épithète et explique ce que montre la manipulation.",
+            "hint": "Conserve le nom manteau.",
+            "correction": "Un manteau protégeait le pêcheur. Épais est une expansion supprimable, directement liée à manteau.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI12",
+            "text": "Le musicien fatigué rangea son instrument.",
+            "prompt": "Transforme l’épithète en apposition sans changer les mots.",
+            "hint": "Ajoute une ponctuation.",
+            "correction": "Le musicien, fatigué, rangea son instrument. L’adjectif est détaché.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI13",
+            "text": "La statue de marbre, imposante, dominait la place.",
+            "prompt": "Relève deux expansions de statue et indique leurs fonctions.",
+            "hint": "Observe de et les virgules.",
+            "correction": "De marbre : CDN ; imposante : apposition.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI14",
+            "text": "Une femme ingénieure dirigeait le chantier.",
+            "prompt": "Indique la nature et la fonction de ingénieure.",
+            "hint": "Ce mot désigne une profession.",
+            "correction": "Nom commun, épithète de femme selon le cours.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NI15",
+            "text": "Le souhait de partir semblait raisonnable.",
+            "prompt": "Identifie le complément du nom et justifie sa fonction.",
+            "hint": "Distingue souhait et semblait.",
+            "correction": "De partir : groupe prépositionnel infinitif, CDN de souhait ; il ne complète pas semblait.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "NA1",
+            "text": "Le vieux phare de granit, abandonné depuis longtemps, résistait aux tempêtes.",
+            "prompt": "Relève trois expansions de phare, indique leur nature et leur fonction.",
+            "hint": null,
+            "correction": "Vieux : adjectif épithète ; de granit : groupe prépositionnel CDN ; abandonné depuis longtemps : groupe adjectival apposé.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA2",
+            "text": "Le garçon qui portait un bonnet attendait. Le garçon, qui portait un bonnet, attendait.",
+            "prompt": "Compare la fonction des relatives et l’effet du détachement.",
+            "hint": null,
+            "correction": "Première : épithète, permet notamment d’identifier le garçon ; seconde : apposition, ajoute une information détachée.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA3",
+            "text": "Le désir de réussir animait Zoé, une élève persévérante.",
+            "prompt": "Analyse les expansions de désir et de Zoé, puis celle de élève.",
+            "hint": null,
+            "correction": "De réussir : CDN de désir ; une élève persévérante : GN apposé à Zoé ; persévérante : adjectif épithète de élève.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA4",
+            "text": "Il rêve de vacances. Les souvenirs de vacances le réjouissent.",
+            "prompt": "Compare les fonctions de de vacances et justifie par le mot complété.",
+            "hint": null,
+            "correction": "COI de rêve ; CDN de souvenirs.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA5",
+            "text": "Les roses parfumées embellissent le jardin. Les roses semblent parfumées.",
+            "prompt": "Compare les fonctions de parfumées.",
+            "hint": null,
+            "correction": "Épithète de roses dans la première ; attribut du sujet les roses par semblent dans la seconde.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA6",
+            "text": "Le train, bondé, quitta la gare de province.",
+            "prompt": "Analyse les expansions de train et gare, puis supprime-les.",
+            "hint": null,
+            "correction": "Bondé : adjectif apposé à train ; de province : groupe prépositionnel CDN de gare. Le train quitta la gare.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA7",
+            "text": "Un homme fier de ses enfants, ancien instituteur, habitait ici.",
+            "prompt": "Analyse les deux expansions de homme.",
+            "hint": null,
+            "correction": "Fier de ses enfants : groupe adjectival épithète ; ancien instituteur : GN apposé.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA8",
+            "text": "La promesse de revenir rassura les enfants qui attendaient.",
+            "prompt": "Analyse les expansions de promesse et enfants.",
+            "hint": null,
+            "correction": "De revenir : groupe prépositionnel infinitif CDN de promesse ; qui attendaient : relative épithète de enfants.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA9",
+            "text": "Une veste de laine chaude pendait au crochet.",
+            "prompt": "Indique les fonctions de de laine chaude et de chaude, en retenant la lecture où la laine est chaude.",
+            "hint": null,
+            "correction": "De laine chaude : CDN de veste ; chaude : adjectif épithète de laine dans cette lecture.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          },
+          {
+            "id": "NA10",
+            "text": "Le jardinier, heureux de sa récolte, offrit des tomates mûres à sa voisine.",
+            "prompt": "Relève les expansions de jardinier et tomates, puis distingue le COI.",
+            "hint": null,
+            "correction": "Heureux de sa récolte : groupe adjectival apposé à jardinier ; mûres : adjectif épithète de tomates ; à sa voisine : COI de offrit.",
+            "criteria": [
+              "J’ai identifié les fonctions demandées.",
+              "J’ai justifié les réponses lorsque la consigne le demandait."
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "nom-test-0",
+          "prompt": "Dans « Un ciel limpide nous accueillit », fonction de limpide ?",
+          "answer": "Épithète",
+          "explanation": "Adjectif directement lié à ciel.",
+          "distractors": [
+            "Complément du nom",
+            "Apposition",
+            "Attribut du sujet"
+          ],
+          "topic": "fonctions-nom"
+        },
+        {
+          "id": "nom-test-1",
+          "prompt": "Dans « La clé du coffre a disparu », fonction de du coffre ?",
+          "answer": "Complément du nom",
+          "explanation": "Précise clé.",
+          "distractors": [
+            "Épithète",
+            "Apposition",
+            "Attribut du sujet"
+          ],
+          "topic": "fonctions-nom"
+        },
+        {
+          "id": "nom-test-2",
+          "prompt": "Dans « Paul, impatient, attend », fonction de impatient ?",
+          "answer": "Apposition",
+          "explanation": "Adjectif détaché.",
+          "distractors": [
+            "Épithète",
+            "Complément du nom",
+            "Attribut du sujet"
+          ],
+          "topic": "fonctions-nom"
+        },
+        {
+          "id": "nom-test-3",
+          "prompt": "Dans « L’envie de lire revient », fonction de de lire ?",
+          "answer": "Complément du nom",
+          "explanation": "Complète envie.",
+          "distractors": [
+            "Épithète",
+            "Apposition",
+            "Attribut du sujet"
+          ],
+          "topic": "fonctions-nom"
+        },
+        {
+          "id": "nom-test-4",
+          "prompt": "Dans « Les passants qui courent sont pressés », fonction de qui courent ?",
+          "answer": "Épithète",
+          "explanation": "Relative directement liée à passants.",
+          "distractors": [
+            "Complément du nom",
+            "Apposition",
+            "Attribut du sujet"
+          ],
+          "topic": "fonctions-nom"
+        },
+        {
+          "id": "nom-test-5",
+          "prompt": "Dans « La guide, une historienne, explique le tableau », fonction de une historienne ?",
+          "answer": "Apposition",
+          "explanation": "GN détaché.",
+          "distractors": [
+            "Épithète",
+            "Complément du nom",
+            "Attribut du sujet"
+          ],
+          "topic": "fonctions-nom"
+        }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce qu’une fonction grammaticale ?",
+          "Rôle",
+          "Le rôle d’un mot ou groupe dans la phrase."
+        ],
+        [
+          "Comment reconnaître une épithète ?",
+          "Lien direct",
+          "Elle précise un nom auquel elle est directement liée."
+        ],
+        [
+          "Quelles natures peut avoir une épithète ?",
+          "Quatre",
+          "Adjectif, groupe adjectival, nom, relative."
+        ],
+        [
+          "Comment reconnaître un complément du nom ?",
+          "Préposition",
+          "Il précise un nom par l’intermédiaire d’une préposition."
+        ],
+        [
+          "Quelles natures peut avoir un CDN ?",
+          "Deux",
+          "Groupe prépositionnel nominal ou infinitif."
+        ],
+        [
+          "Comment reconnaître une apposition ?",
+          "Détachement",
+          "Elle précise un nom ou GN dont elle est détachée."
+        ],
+        [
+          "Comment distinguer CDN et COI ?",
+          "Mot complété",
+          "Le CDN complète un nom, le COI un verbe."
+        ],
+        [
+          "Comment distinguer épithète et attribut du sujet ?",
+          "Verbe",
+          "L’épithète est liée directement au nom, l’attribut passe par un verbe attributif."
+        ]
+      ],
+      "reportSections": [
+        {
+          "title": "Fonctions liées au nom",
+          "items": [
+            [
+              "Qu’est-ce qu’une fonction grammaticale ?",
+              "Le rôle d’un mot ou groupe dans la phrase."
+            ],
+            [
+              "Comment reconnaître une épithète ?",
+              "Elle précise un nom auquel elle est directement liée."
+            ],
+            [
+              "Quelles natures peut avoir une épithète ?",
+              "Adjectif, groupe adjectival, nom, relative."
+            ],
+            [
+              "Comment reconnaître un complément du nom ?",
+              "Il précise un nom par l’intermédiaire d’une préposition."
+            ],
+            [
+              "Quelles natures peut avoir un CDN ?",
+              "Groupe prépositionnel nominal ou infinitif."
+            ],
+            [
+              "Comment reconnaître une apposition ?",
+              "Elle précise un nom ou GN dont elle est détachée."
+            ],
+            [
+              "Comment distinguer CDN et COI ?",
+              "Le CDN complète un nom, le COI un verbe."
+            ],
+            [
+              "Comment distinguer épithète et attribut du sujet ?",
+              "L’épithète est liée directement au nom, l’attribut passe par un verbe attributif."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "les-fonctions-liees-au-verbe",
+      "title": "Les fonctions liées au verbe",
+      "category": "Grammaire",
+      "group": "Notions grammaticales",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Distinguer COD, COI, attribut du sujet et attribut du COD.",
+      "summary": "Une fonction grammaticale désigne le rôle d’un mot ou d’un groupe de mots dans la phrase. Les fonctions liées au verbe comprennent notamment le sujet, les compléments d’objet, les attributs et le complément d’agent. Le sujet commande l’accord du verbe. Le COD complète directement le verbe ; le COI est généralement introduit par une préposition. L’attribut du sujet caractérise le sujet par un verbe attributif ; l’attribut du COD caractérise le COD. Le complément d’agent désigne l’agent dans une construction passive. Les manipulations grammaticales permettent de justifier ces fonctions.",
+      "example": "« Je trouve ce livre intéressant. » → « Je le trouve intéressant. » Le groupe nominal « ce livre » est COD de « trouve » : il est remplacé par le pronom COD « le ». L’adjectif « intéressant » est attribut du COD : il reste présent après la pronominalisation et caractérise le livre.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/les-fonctions-grammaticales/#verbe"
+        },
+        {
+          "id": "exercices",
+          "title": "Faire les exercices interactifs",
+          "url": "https://missionbacfrancais.fr/entrainement-nature-et-fonctions/#fonctions-verbe"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce que le sujet ?",
+              "answer": "Il commande l’accord du verbe."
+            },
+            {
+              "prompt": "Comment identifier le sujet ?",
+              "answer": "Encadrement : Paul lit → C’est Paul qui lit ; vérifier l’accord."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un COD ?",
+              "answer": "Un complément directement lié au verbe."
+            },
+            {
+              "prompt": "Comment identifier un COD ?",
+              "answer": "Elle lit ce roman → Elle le lit ; si possible, transformation passive."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un COI ?",
+              "answer": "Un complément indirect du verbe, généralement introduit par une préposition."
+            },
+            {
+              "prompt": "Comment identifier un COI ?",
+              "answer": "Elle parle à ses amis → Elle leur parle."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un complément d’agent ?",
+              "answer": "Il désigne l’agent dans une construction passive."
+            },
+            {
+              "prompt": "Comment identifier le complément d’agent ?",
+              "answer": "Le roman est écrit par Zola → Zola écrit le roman."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un attribut du sujet ?",
+              "answer": "Il caractérise le sujet par l’intermédiaire d’un verbe attributif."
+            },
+            {
+              "prompt": "Comment identifier un attribut du sujet ?",
+              "answer": "Elles sont heureuses → Elles le sont, lorsque la pronominalisation est possible."
+            },
+            {
+              "prompt": "Qu’est-ce qu’un attribut du COD ?",
+              "answer": "Il caractérise le COD par l’intermédiaire du verbe."
+            },
+            {
+              "prompt": "Comment identifier un attribut du COD ?",
+              "answer": "Je trouve ce livre intéressant → Je le trouve intéressant : l’adjectif subsiste."
+            },
+            {
+              "prompt": "Qu’est-ce que la nature grammaticale ?",
+              "answer": "Ce qu’est un mot ou groupe de mots."
+            },
+            {
+              "prompt": "Qu’est-ce que la fonction grammaticale ?",
+              "answer": "Le rôle d’un mot ou groupe dans la phrase."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "les-fonctions-liees-au-verbe-1",
+          "prompt": "« Je lis un roman. » Quelle manipulation confirme le COD ?",
+          "answer": "Je le lis.",
+          "distractors": [
+            "Je lui lis.",
+            "J’y lis.",
+            "Je suis un roman."
+          ],
+          "explanation": "Le groupe un roman complète directement lis et se pronominalise par le. Il désigne ce qui est lu.",
+          "topic": "les-fonctions-liees-au-verbe-1"
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-2",
+          "prompt": "« Je parle à Léa. » Quelle manipulation confirme le COI ?",
+          "answer": "Je lui parle.",
+          "distractors": [
+            "Je la parle.",
+            "Je le parle.",
+            "Je parle d’elle."
+          ],
+          "explanation": "Le verbe parler est construit ici avec à ; lui reprend à Léa sans changer le sens. Parler d’elle modifierait la relation exprimée.",
+          "topic": "les-fonctions-liees-au-verbe-2"
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-3",
+          "prompt": "« Léa semble heureuse. » Pourquoi heureuse est-il attribut du sujet ?",
+          "answer": "Il caractérise Léa par le verbe sembler",
+          "distractors": [
+            "Il désigne l’objet de l’action de Léa",
+            "Il caractérise un COD du verbe sembler",
+            "Il complète directement le nom Léa"
+          ],
+          "explanation": "Heureuse s’accorde avec Léa et indique comment elle semble être. On peut remplacer sembler par être : « Léa est heureuse. »",
+          "topic": "les-fonctions-liees-au-verbe-3"
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-4",
+          "prompt": "« Je trouve Léa heureuse. » Quelle manipulation distingue heureuse du COD ?",
+          "answer": "Je la trouve heureuse.",
+          "distractors": [
+            "Je lui trouve heureuse.",
+            "Je trouve qu’elle heureuse.",
+            "Je trouve heureuse la."
+          ],
+          "explanation": "La reprend Léa, COD de trouve. Heureuse reste présent et caractérise ce COD ; il est attribut du COD.",
+          "topic": "les-fonctions-liees-au-verbe-4"
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-5",
+          "prompt": "« Il devient médecin. » Quelle fonction a médecin ?",
+          "answer": "Attribut du sujet",
+          "distractors": [
+            "Complément d’objet direct",
+            "Complément d’objet indirect",
+            "Attribut du COD"
+          ],
+          "explanation": "Devenir est ici un verbe attributif : médecin indique la profession du sujet il. On peut établir le lien « Il est médecin. »",
+          "topic": "les-fonctions-liees-au-verbe-5"
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-6",
+          "prompt": "« Elle pense à son avenir. » Quel remplacement par un pronom conserve le sens ?",
+          "answer": "Elle y pense.",
+          "distractors": [
+            "Elle le pense.",
+            "Elle en pense.",
+            "Elle lui pense."
+          ],
+          "explanation": "Y reprend le groupe prépositionnel à son avenir, COI de pense. En reprendrait généralement un complément introduit par de.",
+          "topic": "les-fonctions-liees-au-verbe-6"
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-7",
+          "prompt": "« On a élu Léa présidente. » Quelle fonction a Léa ?",
+          "answer": "COD de a élu",
+          "distractors": [
+            "COI de a élu",
+            "Attribut du sujet on",
+            "Attribut du COD présidente"
+          ],
+          "explanation": "La pronominalisation « On l’a élue présidente » identifie Léa comme COD. Le participe passé s’accorde avec ce COD placé avant l’auxiliaire avoir.",
+          "topic": "les-fonctions-liees-au-verbe-7"
+        },
+        {
+          "id": "les-fonctions-liees-au-verbe-8",
+          "prompt": "« On a élu Léa présidente. » Quelle fonction a présidente ?",
+          "answer": "Attribut du COD Léa",
+          "distractors": [
+            "COD de a élu",
+            "Attribut du sujet on",
+            "Épithète du nom Léa"
+          ],
+          "explanation": "Dans « On l’a élue présidente », présidente reste après la pronominalisation du COD. Il indique la fonction attribuée à Léa par l’élection.",
+          "topic": "les-fonctions-liees-au-verbe-8"
+        }
+      ],
+      "reportSections": [
+        {
+          "title": "Sujet et compléments",
+          "items": [
+            [
+              "Sujet",
+              "Commande l’accord ; encadrement c’est… qui : Ce sont les oiseaux qui traversent le ciel."
+            ],
+            [
+              "COD",
+              "Complète directement le verbe ; pronominalisation le/la/les ; devient sujet au passif si possible."
+            ],
+            [
+              "COI",
+              "Complète le verbe par une préposition, parfois non visible ; lui, leur, y, en : Elle leur répond."
+            ],
+            [
+              "Complément d’agent",
+              "Introduit généralement par par ou de ; devient sujet à l’actif : Une artiste illustre le roman."
+            ]
+          ]
+        },
+        {
+          "title": "Attributs",
+          "items": [
+            [
+              "Attribut du sujet",
+              "Caractérise le sujet par un verbe attributif : La mer semble agitée."
+            ],
+            [
+              "Attribut du COD",
+              "Caractérise le COD et subsiste après pronominalisation : Je trouve ce roman passionnant → Je le trouve passionnant."
+            ],
+            [
+              "Épithète ou attribut",
+              "Je lis un roman passionnant → Je le lis : épithète ; Je le trouve passionnant : attribut du COD."
+            ]
+          ]
+        },
+        {
+          "title": "Méthode",
+          "items": [
+            [
+              "Nature et fonction",
+              "La nature indique ce qu’est un mot ou un groupe de mots ; la fonction indique son rôle dans la phrase."
+            ],
+            [
+              "Sujet : encadrement et accord",
+              "Paul lit → C’est Paul qui lit. Paul et Lina lisent : le sujet commande l’accord du verbe."
+            ],
+            [
+              "COD : pronominalisation et transformation passive",
+              "Elle lit ce roman → Elle le lit → Ce roman est lu par elle. Le groupe est remplacé par le pronom COD le et devient sujet au passif lorsque la transformation est possible."
+            ],
+            [
+              "COI : pronominalisation",
+              "Elle parle à ses amis → Elle leur parle. Le pronom leur reprend le complément indirect du verbe parler."
+            ],
+            [
+              "Attribut du sujet : pronominalisation",
+              "Elles sont heureuses → Elles le sont. Le pronom le, invariable, reprend l’attribut qui caractérise le sujet par l’intermédiaire du verbe attributif."
+            ],
+            [
+              "Attribut du COD : pronominalisation du COD",
+              "Je trouve ce livre intéressant → Je le trouve intéressant. L’adjectif subsiste et caractérise le COD. À l’inverse, Je lis un livre intéressant → Je le lis : l’épithète disparaît avec le groupe nominal remplacé."
+            ],
+            [
+              "Complément d’agent : transformation active",
+              "Le roman est écrit par Zola → Zola écrit le roman. Le complément d’agent devient sujet de la phrase active."
+            ],
+            [
+              "Justifier son analyse",
+              "Identifier le mot auquel se rapporte le groupe, effectuer une manipulation adaptée et expliquer ce qu’elle démontre. Croiser les indices : une manipulation isolée ne suffit pas toujours."
+            ]
+          ]
+        }
+      ],
+      "memorySheet": [
+        [
+          "Quelle différence entre nature et fonction ?",
+          "Identité / rôle",
+          "La nature indique ce qu’est un mot ou groupe ; la fonction indique son rôle dans la phrase.\nEx. Paul dort : Paul est un nom propre (nature), sujet de dort (fonction)."
+        ],
+        [
+          "Comment identifier le sujet ?",
+          "Accord, encadrement",
+          "Il commande l’accord du verbe ; on peut souvent l’encadrer par c’est… qui.\nEx. Paul lit → C’est Paul qui lit."
+        ],
+        [
+          "Comment identifier le COD ?",
+          "Le/la/les, passif",
+          "Il complète directement le verbe.\nEx. Paul lit le livre → Paul le lit → Le livre est lu par Paul."
+        ],
+        [
+          "Comment identifier le COI ?",
+          "Préposition, pronoms",
+          "Il complète indirectement le verbe.\nEx. Elle parle à ses amis → Elle leur parle."
+        ],
+        [
+          "Comment identifier l’attribut du sujet ?",
+          "Verbe attributif",
+          "Il caractérise le sujet par un verbe attributif.\nEx. Elles sont heureuses → Elles le sont."
+        ],
+        [
+          "Comment identifier l’attribut du COD ?",
+          "Pronominaliser le COD",
+          "Il caractérise le COD et subsiste après sa pronominalisation.\nEx. Je trouve ce livre intéressant → Je le trouve intéressant."
+        ],
+        [
+          "Comment distinguer épithète et attribut du COD ?",
+          "Disparaît ou subsiste ?",
+          "Épithète : Je lis un livre intéressant → Je le lis.\nAttribut du COD : Je trouve ce livre intéressant → Je le trouve intéressant."
+        ],
+        [
+          "Comment identifier le complément d’agent ?",
+          "Passif → actif",
+          "Il devient sujet à l’actif.\nEx. Le roman est écrit par Zola → Zola écrit le roman."
+        ],
+        [
+          "Comment justifier une fonction ?",
+          "Manipuler et expliquer",
+          "Identifier le mot auquel se rapporte le groupe, effectuer une manipulation adaptée et expliquer ce qu’elle démontre."
+        ]
+      ]
+    },
+    {
       "id": "les-types-et-formes-de-phrase",
       "title": "Les types et formes de phrase",
       "category": "Grammaire",
-      "group": "Phrase et propositions",
+      "group": "Notions grammaticales",
       "status": "ready",
       "levels": [
         "Seconde",
@@ -3655,7 +5404,7 @@
       "id": "la-phrase-complexe",
       "title": "La phrase complexe",
       "category": "Grammaire",
-      "group": "Phrase et propositions",
+      "group": "Notions grammaticales",
       "status": "ready",
       "levels": [
         "Seconde",
@@ -3931,7 +5680,7 @@
       "id": "la-subordonnee-relative",
       "title": "La subordonnée relative",
       "category": "Grammaire",
-      "group": "Phrase et propositions",
+      "group": "Notions grammaticales",
       "status": "ready",
       "levels": [
         "Seconde",
@@ -4208,7 +5957,7 @@
       "id": "la-subordonnee-circonstancielle",
       "title": "La subordonnée circonstancielle",
       "category": "Grammaire",
-      "group": "Phrase et propositions",
+      "group": "Notions grammaticales",
       "status": "ready",
       "levels": [
         "Seconde",
@@ -4571,10 +6320,294 @@
       ]
     },
     {
+      "id": "l-interrogation",
+      "title": "L’interrogation",
+      "category": "Grammaire",
+      "group": "Notions grammaticales",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Distinguer interrogation directe et indirecte, totale et partielle.",
+      "summary": "L’interrogation est un type de phrase qui permet de poser une question. Elle peut aussi servir à exprimer indirectement un ordre, une invitation ou une affirmation. L’interrogation directe constitue une question autonome ; l’interrogation indirecte est intégrée à une phrase complexe. L’interrogation totale appelle une réponse par oui ou non ; l’interrogation partielle porte sur un élément précis. Dans l’interrogation indirecte totale, si introduit la subordonnée.",
+      "example": "« Je me demande où il va » : interrogative indirecte partielle, COD de me demande.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/parcours-linterrogation/#analyse"
+        },
+        {
+          "id": "exercices",
+          "title": "Faire les exercices interactifs",
+          "url": "https://missionbacfrancais.fr/entrainement-l-interrogation/#interrogation-exercice1"
+        },
+        {
+          "id": "oral",
+          "title": "Dans la banque interactive, choisir la notion : L’interrogation",
+          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/#revision-notion"
+        },
+        {
+          "id": "synthese",
+          "title": "Reformuler les notions de mémoire",
+          "recall": [
+            {
+              "prompt": "Qu’est-ce qu’une interrogation totale ?",
+              "answer": "Elle porte sur l’ensemble de la proposition et appelle une réponse par oui ou non : Viendras-tu ?"
+            },
+            {
+              "prompt": "Qu’est-ce qu’une interrogation partielle ?",
+              "answer": "Elle porte sur un élément précis : Quand rentreras-tu ?"
+            },
+            {
+              "prompt": "Comment reconnaître une interrogation directe ?",
+              "answer": "Elle pose directement une question, généralement avec un point d’interrogation : Où vas-tu ?"
+            },
+            {
+              "prompt": "Comment reconnaître une interrogation indirecte ?",
+              "answer": "Elle est intégrée à une autre proposition : Je me demande où tu vas. Elle est introduite par si ou un mot interrogatif."
+            },
+            {
+              "prompt": "Quelle est la fonction habituelle de la subordonnée interrogative indirecte ?",
+              "answer": "COD du verbe de la principale : Je me demande où tu vas."
+            },
+            {
+              "prompt": "Comment formuler une interrogation en registre soutenu ?",
+              "answer": "Avec inversion du sujet : Partiras-tu ?"
+            },
+            {
+              "prompt": "Comment formuler une interrogation en registre courant ?",
+              "answer": "Avec est-ce que : Est-ce que tu partiras ?"
+            },
+            {
+              "prompt": "Comment formuler une interrogation en registre familier ?",
+              "answer": "En conservant l’ordre sujet-verbe : Tu partiras ?"
+            },
+            {
+              "prompt": "Quels sont les buts possibles de l’interrogation ?",
+              "answer": "Demander une information, inviter, exprimer un ordre ou affirmer indirectement."
+            },
+            {
+              "prompt": "Qu’est-ce qu’une interrogation oratoire ?",
+              "answer": "Une question qui n’attend pas réellement de réponse et permet notamment d’affirmer une idée."
+            },
+            {
+              "prompt": "Comment transformer une interrogation directe en interrogation indirecte ?",
+              "answer": "Le musée est-il ouvert ? → Je me demande si le musée est ouvert. Dans cet exemple, on supprime l’inversion du sujet et le point d’interrogation, et on introduit la subordonnée par « si »."
+            },
+            {
+              "prompt": "Comment transformer une interrogation indirecte en interrogation directe ?",
+              "answer": "Je me demande où tu habites → Où habites-tu ? Rétablir la ponctuation et choisir une construction interrogative."
+            },
+            {
+              "prompt": "Comment écrire correctement une inversion du sujet pronominal ?",
+              "answer": "Employer les traits d’union et, si nécessaire, le t euphonique : arrivera-t-elle, mais vient-il."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "l-interrogation-1",
+          "prompt": "« Viens-tu ? » Quelle analyse complète ?",
+          "answer": "Directe totale, avec inversion du sujet",
+          "distractors": [
+            "Directe partielle, avec inversion du sujet",
+            "Indirecte totale, avec inversion du sujet",
+            "Directe totale, avec est-ce que"
+          ],
+          "explanation": "La question est posée directement et se termine par un point d’interrogation. On peut y répondre par oui ou non. Le sujet tu est placé après le verbe viens.",
+          "topic": "l-interrogation-1"
+        },
+        {
+          "id": "l-interrogation-2",
+          "prompt": "« Où vas-tu ? » Quelle analyse complète ?",
+          "answer": "Directe partielle, portant sur le lieu",
+          "distractors": [
+            "Directe totale, portant sur le déplacement",
+            "Indirecte partielle, portant sur le lieu",
+            "Directe partielle, portant sur la cause"
+          ],
+          "explanation": "Où est un adverbe interrogatif de lieu. Une réponse précise est attendue, par exemple « À Marseille », et non simplement oui ou non.",
+          "topic": "l-interrogation-2"
+        },
+        {
+          "id": "l-interrogation-3",
+          "prompt": "« Je demande si tu viens. » Nature et fonction de si tu viens ?",
+          "answer": "Subordonnée interrogative indirecte totale, COD de demande",
+          "distractors": [
+            "Subordonnée circonstancielle de condition",
+            "Subordonnée interrogative indirecte partielle, COD de demande",
+            "Subordonnée relative, complément de demande"
+          ],
+          "explanation": "La question directe correspondante est « Viens-tu ? ». Si introduit l’interrogative totale ; « Je le demande » confirme la fonction COD.",
+          "topic": "l-interrogation-3"
+        },
+        {
+          "id": "l-interrogation-4",
+          "prompt": "« Je demande pourquoi tu pars. » Quelle analyse de pourquoi ?",
+          "answer": "Adverbe interrogatif, complément circonstanciel de cause",
+          "distractors": [
+            "Adverbe interrogatif, complément circonstanciel de manière",
+            "Pronom interrogatif, complément d’objet direct de pars",
+            "Conjonction de subordination introduisant une cause"
+          ],
+          "explanation": "Pourquoi interroge la raison du départ : « Pour quelle raison pars-tu ? ». La subordonnée est interrogative indirecte partielle, non circonstancielle de cause.",
+          "topic": "l-interrogation-4"
+        },
+        {
+          "id": "l-interrogation-5",
+          "prompt": "Transformer « Où vas-tu ? » après « Je demande ».",
+          "answer": "Je demande où tu vas.",
+          "distractors": [
+            "Je demande où vas-tu.",
+            "Je demande si tu vas.",
+            "Je demande où est-ce que tu vas."
+          ],
+          "explanation": "Dans cette interrogative indirecte, on rétablit l’ordre sujet-verbe, conserve où et supprime le point d’interrogation de la question initiale.",
+          "topic": "l-interrogation-5"
+        },
+        {
+          "id": "l-interrogation-6",
+          "prompt": "« Qui vient ? » Quelle manipulation établit la fonction de qui ?",
+          "answer": "Paul vient : qui occupe la place du sujet.",
+          "distractors": [
+            "Il voit Paul : qui occupe la place du COD.",
+            "Il parle à Paul : qui occupe la place du COI.",
+            "Il est Paul : qui occupe la place de l’attribut."
+          ],
+          "explanation": "La réponse « Paul vient » remplace qui par un groupe nominal sujet du même verbe. Qui est un pronom interrogatif sujet de vient.",
+          "topic": "l-interrogation-6"
+        },
+        {
+          "id": "l-interrogation-7",
+          "prompt": "« Que lis-tu ? » Quelle analyse de que ?",
+          "answer": "Pronom interrogatif COD de lis",
+          "distractors": [
+            "Pronom relatif COD de lis",
+            "Conjonction de subordination sans fonction",
+            "Pronom interrogatif sujet de lis"
+          ],
+          "explanation": "La réponse « Je lis un roman » montre que que interroge le COD ; « Je le lis » confirme cette fonction. Aucun antécédent n’est repris.",
+          "topic": "l-interrogation-7"
+        },
+        {
+          "id": "l-interrogation-8",
+          "prompt": "« Est-ce que tu viens ? » et « Quand est-ce que tu viens ? » : quelle différence ?",
+          "answer": "La première est totale, la seconde partielle",
+          "distractors": [
+            "Les deux sont totales à cause de est-ce que",
+            "La première est partielle, la seconde totale",
+            "La première est directe, la seconde indirecte"
+          ],
+          "explanation": "La première appelle oui ou non. La seconde porte sur le moment de la venue, marqué par quand. Est-ce que ne suffit donc pas à déterminer la portée.",
+          "topic": "l-interrogation-8"
+        }
+      ],
+      "reportSections": [
+        {
+          "title": "Portée et construction",
+          "items": [
+            [
+              "Totale / partielle",
+              "Oui/non pour la totale ; information précise pour la partielle : Quand rentreras-tu ?"
+            ],
+            [
+              "Directe",
+              "Proposition indépendante, point d’interrogation ; inversion, est-ce que ou mot interrogatif."
+            ],
+            [
+              "Indirecte",
+              "Subordonnée introduite par si ou un mot interrogatif, généralement COD d’un verbe de question ou d’ignorance."
+            ]
+          ]
+        },
+        {
+          "title": "Registre et visée",
+          "items": [
+            [
+              "Niveaux",
+              "Soutenu : Partiras-tu ? Courant : Est-ce que tu partiras ? Familier : Tu partiras ?"
+            ],
+            [
+              "Buts",
+              "Demander, souhaiter/inviter, ordonner ou affirmer (question oratoire)."
+            ]
+          ]
+        },
+        {
+          "title": "Transformations",
+          "items": [
+            [
+              "Directe vers indirecte",
+              "Le musée est-il ouvert ? → Je me demande si le musée est ouvert. Dans cet exemple, on supprime l’inversion du sujet et le point d’interrogation, et on introduit la subordonnée par « si »."
+            ],
+            [
+              "Indirecte vers directe",
+              "Je me demande où tu habites → Où habites-tu ? Choisir le registre, rétablir ponctuation et inversion si nécessaire."
+            ],
+            [
+              "Orthographe",
+              "Traits d’union et t euphonique : arrivera-t-elle, mais vient-il."
+            ]
+          ]
+        }
+      ],
+      "memorySheet": [
+        [
+          "Qu’est-ce qu’une interrogation ?",
+          "Intention",
+          "Un type de phrase permettant de poser une question ; elle peut aussi avoir une autre visée.\nEx. Viens-tu ?"
+        ],
+        [
+          "Comment distinguer interrogation totale et partielle ?",
+          "Oui/non ?",
+          "Totale : réponse oui/non. Partielle : porte sur un élément précis.\nTotale : Viens-tu ?\nPartielle : Où vas-tu ?"
+        ],
+        [
+          "Comment reconnaître une interrogation directe ?",
+          "Autonome",
+          "Question autonome, généralement terminée par un point d’interrogation.\nEx. Où vas-tu ?"
+        ],
+        [
+          "Comment reconnaître une interrogation indirecte ?",
+          "Dans une autre proposition",
+          "Subordonnée introduite par si ou un mot interrogatif, généralement COD d’un verbe de question ou d’ignorance.\nEx. Je demande où tu vas."
+        ],
+        [
+          "Quel mot introduit une interrogation indirecte totale ?",
+          "Deux lettres",
+          "Si.\nEx. Je me demande si tu viens."
+        ],
+        [
+          "Quels sont les trois registres de l’interrogation directe ?",
+          "Inversion / est-ce que / ordre habituel",
+          "Soutenu : Partiras-tu ?\nCourant : Est-ce que tu partiras ?\nFamilier : Tu partiras ?"
+        ],
+        [
+          "Comment transformer Le musée est-il ouvert ? en interrogation indirecte ?",
+          "Si, ordre des mots",
+          "Je me demande si le musée est ouvert. Suppression de l’inversion et du point d’interrogation."
+        ],
+        [
+          "Quelles autres visées peut avoir une interrogation ?",
+          "Pas seulement informer",
+          "Invitation, ordre, souhait ou affirmation (question oratoire).\nEx. Peux-tu fermer la porte ? (ordre) / Qui ne le sait pas ? (affirmation)."
+        ],
+        [
+          "Quand ajoute-t-on un t euphonique ?",
+          "Inversion avec il, elle, on",
+          "On ajoute -t- si la forme verbale ne se termine pas déjà par t ou d et que l’inversion l’exige.\nEx. Arrivera-t-elle ? / Aime-t-il ? / Vient-il ? / Prend-il ?"
+        ]
+      ]
+    },
+    {
       "id": "la-negation",
       "title": "La négation",
       "category": "Grammaire",
-      "group": "Phrase et propositions",
+      "group": "Notions grammaticales",
       "status": "ready",
       "levels": [
         "Seconde",
@@ -5000,601 +7033,6 @@
           "Quel mot permet de coordonner des éléments niés ?",
           "2 lettres",
           "Ni.\nEx. Elle n’achète ni pommes ni poires."
-        ]
-      ]
-    },
-    {
-      "id": "l-interrogation",
-      "title": "L’interrogation",
-      "category": "Grammaire",
-      "group": "Phrase et propositions",
-      "status": "ready",
-      "levels": [
-        "Seconde",
-        "Première générale",
-        "Première technologique"
-      ],
-      "objective": "Distinguer interrogation directe et indirecte, totale et partielle.",
-      "summary": "L’interrogation est un type de phrase qui permet de poser une question. Elle peut aussi servir à exprimer indirectement un ordre, une invitation ou une affirmation. L’interrogation directe constitue une question autonome ; l’interrogation indirecte est intégrée à une phrase complexe. L’interrogation totale appelle une réponse par oui ou non ; l’interrogation partielle porte sur un élément précis. Dans l’interrogation indirecte totale, si introduit la subordonnée.",
-      "example": "« Je me demande où il va » : interrogative indirecte partielle, COD de me demande.",
-      "tasks": [
-        {
-          "id": "cours",
-          "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/parcours-linterrogation/#analyse"
-        },
-        {
-          "id": "exercices",
-          "title": "Faire les exercices interactifs",
-          "url": "https://missionbacfrancais.fr/entrainement-l-interrogation/#interrogation-exercice1"
-        },
-        {
-          "id": "oral",
-          "title": "Dans la banque interactive, choisir la notion : L’interrogation",
-          "url": "https://missionbacfrancais.fr/banque-questions-grammaire-bac/#revision-notion"
-        },
-        {
-          "id": "synthese",
-          "title": "Reformuler les notions de mémoire",
-          "recall": [
-            {
-              "prompt": "Qu’est-ce qu’une interrogation totale ?",
-              "answer": "Elle porte sur l’ensemble de la proposition et appelle une réponse par oui ou non : Viendras-tu ?"
-            },
-            {
-              "prompt": "Qu’est-ce qu’une interrogation partielle ?",
-              "answer": "Elle porte sur un élément précis : Quand rentreras-tu ?"
-            },
-            {
-              "prompt": "Comment reconnaître une interrogation directe ?",
-              "answer": "Elle pose directement une question, généralement avec un point d’interrogation : Où vas-tu ?"
-            },
-            {
-              "prompt": "Comment reconnaître une interrogation indirecte ?",
-              "answer": "Elle est intégrée à une autre proposition : Je me demande où tu vas. Elle est introduite par si ou un mot interrogatif."
-            },
-            {
-              "prompt": "Quelle est la fonction habituelle de la subordonnée interrogative indirecte ?",
-              "answer": "COD du verbe de la principale : Je me demande où tu vas."
-            },
-            {
-              "prompt": "Comment formuler une interrogation en registre soutenu ?",
-              "answer": "Avec inversion du sujet : Partiras-tu ?"
-            },
-            {
-              "prompt": "Comment formuler une interrogation en registre courant ?",
-              "answer": "Avec est-ce que : Est-ce que tu partiras ?"
-            },
-            {
-              "prompt": "Comment formuler une interrogation en registre familier ?",
-              "answer": "En conservant l’ordre sujet-verbe : Tu partiras ?"
-            },
-            {
-              "prompt": "Quels sont les buts possibles de l’interrogation ?",
-              "answer": "Demander une information, inviter, exprimer un ordre ou affirmer indirectement."
-            },
-            {
-              "prompt": "Qu’est-ce qu’une interrogation oratoire ?",
-              "answer": "Une question qui n’attend pas réellement de réponse et permet notamment d’affirmer une idée."
-            },
-            {
-              "prompt": "Comment transformer une interrogation directe en interrogation indirecte ?",
-              "answer": "Le musée est-il ouvert ? → Je me demande si le musée est ouvert. Dans cet exemple, on supprime l’inversion du sujet et le point d’interrogation, et on introduit la subordonnée par « si »."
-            },
-            {
-              "prompt": "Comment transformer une interrogation indirecte en interrogation directe ?",
-              "answer": "Je me demande où tu habites → Où habites-tu ? Rétablir la ponctuation et choisir une construction interrogative."
-            },
-            {
-              "prompt": "Comment écrire correctement une inversion du sujet pronominal ?",
-              "answer": "Employer les traits d’union et, si nécessaire, le t euphonique : arrivera-t-elle, mais vient-il."
-            }
-          ]
-        }
-      ],
-      "questions": [
-        {
-          "id": "l-interrogation-1",
-          "prompt": "« Viens-tu ? » Quelle analyse complète ?",
-          "answer": "Directe totale, avec inversion du sujet",
-          "distractors": [
-            "Directe partielle, avec inversion du sujet",
-            "Indirecte totale, avec inversion du sujet",
-            "Directe totale, avec est-ce que"
-          ],
-          "explanation": "La question est posée directement et se termine par un point d’interrogation. On peut y répondre par oui ou non. Le sujet tu est placé après le verbe viens.",
-          "topic": "l-interrogation-1"
-        },
-        {
-          "id": "l-interrogation-2",
-          "prompt": "« Où vas-tu ? » Quelle analyse complète ?",
-          "answer": "Directe partielle, portant sur le lieu",
-          "distractors": [
-            "Directe totale, portant sur le déplacement",
-            "Indirecte partielle, portant sur le lieu",
-            "Directe partielle, portant sur la cause"
-          ],
-          "explanation": "Où est un adverbe interrogatif de lieu. Une réponse précise est attendue, par exemple « À Marseille », et non simplement oui ou non.",
-          "topic": "l-interrogation-2"
-        },
-        {
-          "id": "l-interrogation-3",
-          "prompt": "« Je demande si tu viens. » Nature et fonction de si tu viens ?",
-          "answer": "Subordonnée interrogative indirecte totale, COD de demande",
-          "distractors": [
-            "Subordonnée circonstancielle de condition",
-            "Subordonnée interrogative indirecte partielle, COD de demande",
-            "Subordonnée relative, complément de demande"
-          ],
-          "explanation": "La question directe correspondante est « Viens-tu ? ». Si introduit l’interrogative totale ; « Je le demande » confirme la fonction COD.",
-          "topic": "l-interrogation-3"
-        },
-        {
-          "id": "l-interrogation-4",
-          "prompt": "« Je demande pourquoi tu pars. » Quelle analyse de pourquoi ?",
-          "answer": "Adverbe interrogatif, complément circonstanciel de cause",
-          "distractors": [
-            "Adverbe interrogatif, complément circonstanciel de manière",
-            "Pronom interrogatif, complément d’objet direct de pars",
-            "Conjonction de subordination introduisant une cause"
-          ],
-          "explanation": "Pourquoi interroge la raison du départ : « Pour quelle raison pars-tu ? ». La subordonnée est interrogative indirecte partielle, non circonstancielle de cause.",
-          "topic": "l-interrogation-4"
-        },
-        {
-          "id": "l-interrogation-5",
-          "prompt": "Transformer « Où vas-tu ? » après « Je demande ».",
-          "answer": "Je demande où tu vas.",
-          "distractors": [
-            "Je demande où vas-tu.",
-            "Je demande si tu vas.",
-            "Je demande où est-ce que tu vas."
-          ],
-          "explanation": "Dans cette interrogative indirecte, on rétablit l’ordre sujet-verbe, conserve où et supprime le point d’interrogation de la question initiale.",
-          "topic": "l-interrogation-5"
-        },
-        {
-          "id": "l-interrogation-6",
-          "prompt": "« Qui vient ? » Quelle manipulation établit la fonction de qui ?",
-          "answer": "Paul vient : qui occupe la place du sujet.",
-          "distractors": [
-            "Il voit Paul : qui occupe la place du COD.",
-            "Il parle à Paul : qui occupe la place du COI.",
-            "Il est Paul : qui occupe la place de l’attribut."
-          ],
-          "explanation": "La réponse « Paul vient » remplace qui par un groupe nominal sujet du même verbe. Qui est un pronom interrogatif sujet de vient.",
-          "topic": "l-interrogation-6"
-        },
-        {
-          "id": "l-interrogation-7",
-          "prompt": "« Que lis-tu ? » Quelle analyse de que ?",
-          "answer": "Pronom interrogatif COD de lis",
-          "distractors": [
-            "Pronom relatif COD de lis",
-            "Conjonction de subordination sans fonction",
-            "Pronom interrogatif sujet de lis"
-          ],
-          "explanation": "La réponse « Je lis un roman » montre que que interroge le COD ; « Je le lis » confirme cette fonction. Aucun antécédent n’est repris.",
-          "topic": "l-interrogation-7"
-        },
-        {
-          "id": "l-interrogation-8",
-          "prompt": "« Est-ce que tu viens ? » et « Quand est-ce que tu viens ? » : quelle différence ?",
-          "answer": "La première est totale, la seconde partielle",
-          "distractors": [
-            "Les deux sont totales à cause de est-ce que",
-            "La première est partielle, la seconde totale",
-            "La première est directe, la seconde indirecte"
-          ],
-          "explanation": "La première appelle oui ou non. La seconde porte sur le moment de la venue, marqué par quand. Est-ce que ne suffit donc pas à déterminer la portée.",
-          "topic": "l-interrogation-8"
-        }
-      ],
-      "reportSections": [
-        {
-          "title": "Portée et construction",
-          "items": [
-            [
-              "Totale / partielle",
-              "Oui/non pour la totale ; information précise pour la partielle : Quand rentreras-tu ?"
-            ],
-            [
-              "Directe",
-              "Proposition indépendante, point d’interrogation ; inversion, est-ce que ou mot interrogatif."
-            ],
-            [
-              "Indirecte",
-              "Subordonnée introduite par si ou un mot interrogatif, généralement COD d’un verbe de question ou d’ignorance."
-            ]
-          ]
-        },
-        {
-          "title": "Registre et visée",
-          "items": [
-            [
-              "Niveaux",
-              "Soutenu : Partiras-tu ? Courant : Est-ce que tu partiras ? Familier : Tu partiras ?"
-            ],
-            [
-              "Buts",
-              "Demander, souhaiter/inviter, ordonner ou affirmer (question oratoire)."
-            ]
-          ]
-        },
-        {
-          "title": "Transformations",
-          "items": [
-            [
-              "Directe vers indirecte",
-              "Le musée est-il ouvert ? → Je me demande si le musée est ouvert. Dans cet exemple, on supprime l’inversion du sujet et le point d’interrogation, et on introduit la subordonnée par « si »."
-            ],
-            [
-              "Indirecte vers directe",
-              "Je me demande où tu habites → Où habites-tu ? Choisir le registre, rétablir ponctuation et inversion si nécessaire."
-            ],
-            [
-              "Orthographe",
-              "Traits d’union et t euphonique : arrivera-t-elle, mais vient-il."
-            ]
-          ]
-        }
-      ],
-      "memorySheet": [
-        [
-          "Qu’est-ce qu’une interrogation ?",
-          "Intention",
-          "Un type de phrase permettant de poser une question ; elle peut aussi avoir une autre visée.\nEx. Viens-tu ?"
-        ],
-        [
-          "Comment distinguer interrogation totale et partielle ?",
-          "Oui/non ?",
-          "Totale : réponse oui/non. Partielle : porte sur un élément précis.\nTotale : Viens-tu ?\nPartielle : Où vas-tu ?"
-        ],
-        [
-          "Comment reconnaître une interrogation directe ?",
-          "Autonome",
-          "Question autonome, généralement terminée par un point d’interrogation.\nEx. Où vas-tu ?"
-        ],
-        [
-          "Comment reconnaître une interrogation indirecte ?",
-          "Dans une autre proposition",
-          "Subordonnée introduite par si ou un mot interrogatif, généralement COD d’un verbe de question ou d’ignorance.\nEx. Je demande où tu vas."
-        ],
-        [
-          "Quel mot introduit une interrogation indirecte totale ?",
-          "Deux lettres",
-          "Si.\nEx. Je me demande si tu viens."
-        ],
-        [
-          "Quels sont les trois registres de l’interrogation directe ?",
-          "Inversion / est-ce que / ordre habituel",
-          "Soutenu : Partiras-tu ?\nCourant : Est-ce que tu partiras ?\nFamilier : Tu partiras ?"
-        ],
-        [
-          "Comment transformer Le musée est-il ouvert ? en interrogation indirecte ?",
-          "Si, ordre des mots",
-          "Je me demande si le musée est ouvert. Suppression de l’inversion et du point d’interrogation."
-        ],
-        [
-          "Quelles autres visées peut avoir une interrogation ?",
-          "Pas seulement informer",
-          "Invitation, ordre, souhait ou affirmation (question oratoire).\nEx. Peux-tu fermer la porte ? (ordre) / Qui ne le sait pas ? (affirmation)."
-        ],
-        [
-          "Quand ajoute-t-on un t euphonique ?",
-          "Inversion avec il, elle, on",
-          "On ajoute -t- si la forme verbale ne se termine pas déjà par t ou d et que l’inversion l’exige.\nEx. Arrivera-t-elle ? / Aime-t-il ? / Vient-il ? / Prend-il ?"
-        ]
-      ]
-    },
-    {
-      "id": "les-fonctions-liees-au-verbe",
-      "title": "Les fonctions liées au verbe",
-      "category": "Grammaire",
-      "group": "Phrase et propositions",
-      "status": "ready",
-      "levels": [
-        "Seconde",
-        "Première générale",
-        "Première technologique"
-      ],
-      "objective": "Distinguer COD, COI, attribut du sujet et attribut du COD.",
-      "summary": "Une fonction grammaticale désigne le rôle d’un mot ou d’un groupe de mots dans la phrase. Les fonctions liées au verbe comprennent notamment le sujet, les compléments d’objet, les attributs et le complément d’agent. Le sujet commande l’accord du verbe. Le COD complète directement le verbe ; le COI est généralement introduit par une préposition. L’attribut du sujet caractérise le sujet par un verbe attributif ; l’attribut du COD caractérise le COD. Le complément d’agent désigne l’agent dans une construction passive. Les manipulations grammaticales permettent de justifier ces fonctions.",
-      "example": "« Je trouve ce livre intéressant. » → « Je le trouve intéressant. » Le groupe nominal « ce livre » est COD de « trouve » : il est remplacé par le pronom COD « le ». L’adjectif « intéressant » est attribut du COD : il reste présent après la pronominalisation et caractérise le livre.",
-      "tasks": [
-        {
-          "id": "cours",
-          "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/les-fonctions-grammaticales/#verbe"
-        },
-        {
-          "id": "exercices",
-          "title": "Faire les exercices interactifs",
-          "url": "https://missionbacfrancais.fr/entrainement-nature-et-fonctions/#fonctions-verbe"
-        },
-        {
-          "id": "synthese",
-          "title": "Reformuler les notions de mémoire",
-          "recall": [
-            {
-              "prompt": "Qu’est-ce que le sujet ?",
-              "answer": "Il commande l’accord du verbe."
-            },
-            {
-              "prompt": "Comment identifier le sujet ?",
-              "answer": "Encadrement : Paul lit → C’est Paul qui lit ; vérifier l’accord."
-            },
-            {
-              "prompt": "Qu’est-ce qu’un COD ?",
-              "answer": "Un complément directement lié au verbe."
-            },
-            {
-              "prompt": "Comment identifier un COD ?",
-              "answer": "Elle lit ce roman → Elle le lit ; si possible, transformation passive."
-            },
-            {
-              "prompt": "Qu’est-ce qu’un COI ?",
-              "answer": "Un complément indirect du verbe, généralement introduit par une préposition."
-            },
-            {
-              "prompt": "Comment identifier un COI ?",
-              "answer": "Elle parle à ses amis → Elle leur parle."
-            },
-            {
-              "prompt": "Qu’est-ce qu’un complément d’agent ?",
-              "answer": "Il désigne l’agent dans une construction passive."
-            },
-            {
-              "prompt": "Comment identifier le complément d’agent ?",
-              "answer": "Le roman est écrit par Zola → Zola écrit le roman."
-            },
-            {
-              "prompt": "Qu’est-ce qu’un attribut du sujet ?",
-              "answer": "Il caractérise le sujet par l’intermédiaire d’un verbe attributif."
-            },
-            {
-              "prompt": "Comment identifier un attribut du sujet ?",
-              "answer": "Elles sont heureuses → Elles le sont, lorsque la pronominalisation est possible."
-            },
-            {
-              "prompt": "Qu’est-ce qu’un attribut du COD ?",
-              "answer": "Il caractérise le COD par l’intermédiaire du verbe."
-            },
-            {
-              "prompt": "Comment identifier un attribut du COD ?",
-              "answer": "Je trouve ce livre intéressant → Je le trouve intéressant : l’adjectif subsiste."
-            },
-            {
-              "prompt": "Qu’est-ce que la nature grammaticale ?",
-              "answer": "Ce qu’est un mot ou groupe de mots."
-            },
-            {
-              "prompt": "Qu’est-ce que la fonction grammaticale ?",
-              "answer": "Le rôle d’un mot ou groupe dans la phrase."
-            }
-          ]
-        }
-      ],
-      "questions": [
-        {
-          "id": "les-fonctions-liees-au-verbe-1",
-          "prompt": "« Je lis un roman. » Quelle manipulation confirme le COD ?",
-          "answer": "Je le lis.",
-          "distractors": [
-            "Je lui lis.",
-            "J’y lis.",
-            "Je suis un roman."
-          ],
-          "explanation": "Le groupe un roman complète directement lis et se pronominalise par le. Il désigne ce qui est lu.",
-          "topic": "les-fonctions-liees-au-verbe-1"
-        },
-        {
-          "id": "les-fonctions-liees-au-verbe-2",
-          "prompt": "« Je parle à Léa. » Quelle manipulation confirme le COI ?",
-          "answer": "Je lui parle.",
-          "distractors": [
-            "Je la parle.",
-            "Je le parle.",
-            "Je parle d’elle."
-          ],
-          "explanation": "Le verbe parler est construit ici avec à ; lui reprend à Léa sans changer le sens. Parler d’elle modifierait la relation exprimée.",
-          "topic": "les-fonctions-liees-au-verbe-2"
-        },
-        {
-          "id": "les-fonctions-liees-au-verbe-3",
-          "prompt": "« Léa semble heureuse. » Pourquoi heureuse est-il attribut du sujet ?",
-          "answer": "Il caractérise Léa par le verbe sembler",
-          "distractors": [
-            "Il désigne l’objet de l’action de Léa",
-            "Il caractérise un COD du verbe sembler",
-            "Il complète directement le nom Léa"
-          ],
-          "explanation": "Heureuse s’accorde avec Léa et indique comment elle semble être. On peut remplacer sembler par être : « Léa est heureuse. »",
-          "topic": "les-fonctions-liees-au-verbe-3"
-        },
-        {
-          "id": "les-fonctions-liees-au-verbe-4",
-          "prompt": "« Je trouve Léa heureuse. » Quelle manipulation distingue heureuse du COD ?",
-          "answer": "Je la trouve heureuse.",
-          "distractors": [
-            "Je lui trouve heureuse.",
-            "Je trouve qu’elle heureuse.",
-            "Je trouve heureuse la."
-          ],
-          "explanation": "La reprend Léa, COD de trouve. Heureuse reste présent et caractérise ce COD ; il est attribut du COD.",
-          "topic": "les-fonctions-liees-au-verbe-4"
-        },
-        {
-          "id": "les-fonctions-liees-au-verbe-5",
-          "prompt": "« Il devient médecin. » Quelle fonction a médecin ?",
-          "answer": "Attribut du sujet",
-          "distractors": [
-            "Complément d’objet direct",
-            "Complément d’objet indirect",
-            "Attribut du COD"
-          ],
-          "explanation": "Devenir est ici un verbe attributif : médecin indique la profession du sujet il. On peut établir le lien « Il est médecin. »",
-          "topic": "les-fonctions-liees-au-verbe-5"
-        },
-        {
-          "id": "les-fonctions-liees-au-verbe-6",
-          "prompt": "« Elle pense à son avenir. » Quel remplacement par un pronom conserve le sens ?",
-          "answer": "Elle y pense.",
-          "distractors": [
-            "Elle le pense.",
-            "Elle en pense.",
-            "Elle lui pense."
-          ],
-          "explanation": "Y reprend le groupe prépositionnel à son avenir, COI de pense. En reprendrait généralement un complément introduit par de.",
-          "topic": "les-fonctions-liees-au-verbe-6"
-        },
-        {
-          "id": "les-fonctions-liees-au-verbe-7",
-          "prompt": "« On a élu Léa présidente. » Quelle fonction a Léa ?",
-          "answer": "COD de a élu",
-          "distractors": [
-            "COI de a élu",
-            "Attribut du sujet on",
-            "Attribut du COD présidente"
-          ],
-          "explanation": "La pronominalisation « On l’a élue présidente » identifie Léa comme COD. Le participe passé s’accorde avec ce COD placé avant l’auxiliaire avoir.",
-          "topic": "les-fonctions-liees-au-verbe-7"
-        },
-        {
-          "id": "les-fonctions-liees-au-verbe-8",
-          "prompt": "« On a élu Léa présidente. » Quelle fonction a présidente ?",
-          "answer": "Attribut du COD Léa",
-          "distractors": [
-            "COD de a élu",
-            "Attribut du sujet on",
-            "Épithète du nom Léa"
-          ],
-          "explanation": "Dans « On l’a élue présidente », présidente reste après la pronominalisation du COD. Il indique la fonction attribuée à Léa par l’élection.",
-          "topic": "les-fonctions-liees-au-verbe-8"
-        }
-      ],
-      "reportSections": [
-        {
-          "title": "Sujet et compléments",
-          "items": [
-            [
-              "Sujet",
-              "Commande l’accord ; encadrement c’est… qui : Ce sont les oiseaux qui traversent le ciel."
-            ],
-            [
-              "COD",
-              "Complète directement le verbe ; pronominalisation le/la/les ; devient sujet au passif si possible."
-            ],
-            [
-              "COI",
-              "Complète le verbe par une préposition, parfois non visible ; lui, leur, y, en : Elle leur répond."
-            ],
-            [
-              "Complément d’agent",
-              "Introduit généralement par par ou de ; devient sujet à l’actif : Une artiste illustre le roman."
-            ]
-          ]
-        },
-        {
-          "title": "Attributs",
-          "items": [
-            [
-              "Attribut du sujet",
-              "Caractérise le sujet par un verbe attributif : La mer semble agitée."
-            ],
-            [
-              "Attribut du COD",
-              "Caractérise le COD et subsiste après pronominalisation : Je trouve ce roman passionnant → Je le trouve passionnant."
-            ],
-            [
-              "Épithète ou attribut",
-              "Je lis un roman passionnant → Je le lis : épithète ; Je le trouve passionnant : attribut du COD."
-            ]
-          ]
-        },
-        {
-          "title": "Méthode",
-          "items": [
-            [
-              "Nature et fonction",
-              "La nature indique ce qu’est un mot ou un groupe de mots ; la fonction indique son rôle dans la phrase."
-            ],
-            [
-              "Sujet : encadrement et accord",
-              "Paul lit → C’est Paul qui lit. Paul et Lina lisent : le sujet commande l’accord du verbe."
-            ],
-            [
-              "COD : pronominalisation et transformation passive",
-              "Elle lit ce roman → Elle le lit → Ce roman est lu par elle. Le groupe est remplacé par le pronom COD le et devient sujet au passif lorsque la transformation est possible."
-            ],
-            [
-              "COI : pronominalisation",
-              "Elle parle à ses amis → Elle leur parle. Le pronom leur reprend le complément indirect du verbe parler."
-            ],
-            [
-              "Attribut du sujet : pronominalisation",
-              "Elles sont heureuses → Elles le sont. Le pronom le, invariable, reprend l’attribut qui caractérise le sujet par l’intermédiaire du verbe attributif."
-            ],
-            [
-              "Attribut du COD : pronominalisation du COD",
-              "Je trouve ce livre intéressant → Je le trouve intéressant. L’adjectif subsiste et caractérise le COD. À l’inverse, Je lis un livre intéressant → Je le lis : l’épithète disparaît avec le groupe nominal remplacé."
-            ],
-            [
-              "Complément d’agent : transformation active",
-              "Le roman est écrit par Zola → Zola écrit le roman. Le complément d’agent devient sujet de la phrase active."
-            ],
-            [
-              "Justifier son analyse",
-              "Identifier le mot auquel se rapporte le groupe, effectuer une manipulation adaptée et expliquer ce qu’elle démontre. Croiser les indices : une manipulation isolée ne suffit pas toujours."
-            ]
-          ]
-        }
-      ],
-      "memorySheet": [
-        [
-          "Quelle différence entre nature et fonction ?",
-          "Identité / rôle",
-          "La nature indique ce qu’est un mot ou groupe ; la fonction indique son rôle dans la phrase.\nEx. Paul dort : Paul est un nom propre (nature), sujet de dort (fonction)."
-        ],
-        [
-          "Comment identifier le sujet ?",
-          "Accord, encadrement",
-          "Il commande l’accord du verbe ; on peut souvent l’encadrer par c’est… qui.\nEx. Paul lit → C’est Paul qui lit."
-        ],
-        [
-          "Comment identifier le COD ?",
-          "Le/la/les, passif",
-          "Il complète directement le verbe.\nEx. Paul lit le livre → Paul le lit → Le livre est lu par Paul."
-        ],
-        [
-          "Comment identifier le COI ?",
-          "Préposition, pronoms",
-          "Il complète indirectement le verbe.\nEx. Elle parle à ses amis → Elle leur parle."
-        ],
-        [
-          "Comment identifier l’attribut du sujet ?",
-          "Verbe attributif",
-          "Il caractérise le sujet par un verbe attributif.\nEx. Elles sont heureuses → Elles le sont."
-        ],
-        [
-          "Comment identifier l’attribut du COD ?",
-          "Pronominaliser le COD",
-          "Il caractérise le COD et subsiste après sa pronominalisation.\nEx. Je trouve ce livre intéressant → Je le trouve intéressant."
-        ],
-        [
-          "Comment distinguer épithète et attribut du COD ?",
-          "Disparaît ou subsiste ?",
-          "Épithète : Je lis un livre intéressant → Je le lis.\nAttribut du COD : Je trouve ce livre intéressant → Je le trouve intéressant."
-        ],
-        [
-          "Comment identifier le complément d’agent ?",
-          "Passif → actif",
-          "Il devient sujet à l’actif.\nEx. Le roman est écrit par Zola → Zola écrit le roman."
-        ],
-        [
-          "Comment justifier une fonction ?",
-          "Manipuler et expliquer",
-          "Identifier le mot auquel se rapporte le groupe, effectuer une manipulation adaptée et expliquer ce qu’elle démontre."
         ]
       ]
     },
@@ -12472,1444 +13910,6 @@
           "Intrigue, dialogue",
           "Il peut rompre avec l’intrigue progressive, les dialogues cohérents et les personnages clairement définis."
         ]
-      ]
-    },
-    {
-      "id": "les-classes-grammaticales",
-      "title": "Les classes grammaticales",
-      "category": "Grammaire",
-      "group": "Nature et fonctions",
-      "status": "ready",
-      "levels": [
-        "Seconde",
-        "Première générale",
-        "Première technologique"
-      ],
-      "objective": "Identifier les classes grammaticales et justifier son analyse.",
-      "summary": "La nature grammaticale indique la catégorie d’un mot. On distingue cinq classes variables et cinq classes invariables.",
-      "example": "Un récit captivant : un est un déterminant, récit un nom et captivant un adjectif.",
-      "tasks": [
-        {
-          "id": "cours",
-          "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/la-nature-des-mots/"
-        },
-        {
-          "id": "exercices",
-          "title": "Je m’entraîne"
-        },
-        {
-          "id": "synthese",
-          "title": "De mémoire",
-          "recall": [
-            {
-              "prompt": "Qu’est-ce que la nature grammaticale ?",
-              "answer": "La catégorie à laquelle appartient un mot."
-            },
-            {
-              "prompt": "Quelles sont les classes variables ?",
-              "answer": "Nom, déterminant, adjectif, pronom, verbe."
-            },
-            {
-              "prompt": "Quelles sont les classes invariables ?",
-              "answer": "Adverbe, préposition, conjonction de coordination, conjonction de subordination, interjection."
-            },
-            {
-              "prompt": "Comment reconnaître un déterminant ?",
-              "answer": "Il accompagne un nom."
-            },
-            {
-              "prompt": "Comment reconnaître un pronom ?",
-              "answer": "Il reprend un élément du discours ou désigne un participant."
-            },
-            {
-              "prompt": "Comment reconnaître un adjectif ?",
-              "answer": "Il caractérise un nom ou un pronom et s’accorde généralement avec lui."
-            },
-            {
-              "prompt": "Comment reconnaître un groupe ?",
-              "answer": "Identifier son noyau : nom, verbe, adjectif, pronom ou adverbe ; un groupe prépositionnel est introduit par une préposition."
-            }
-          ]
-        }
-      ],
-      "differentiatedPractice": {
-        "guided": [
-          {
-            "id": "G01",
-            "text": "Une étrange inquiétude envahissait le village.",
-            "target": "inquiétude",
-            "answer": "Nom commun",
-            "explanation": "Ce mot désigne un sentiment et est accompagné de « une ».",
-            "hint": "Observe le déterminant.",
-            "prompt": "Identifie la classe ou la nature de « inquiétude ».",
-            "options": [
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif",
-              "Adjectif"
-            ]
-          },
-          {
-            "id": "G02",
-            "text": "Plusieurs voyageurs attendaient leur train.",
-            "target": "plusieurs",
-            "answer": "Déterminant indéfini",
-            "explanation": "Il accompagne voyageurs et indique une quantité imprécise.",
-            "hint": "La quantité est-elle précise ?",
-            "prompt": "Identifie la classe ou la nature de « plusieurs ».",
-            "options": [
-              "Déterminant indéfini",
-              "Nom commun",
-              "Déterminant interrogatif",
-              "Adjectif"
-            ]
-          },
-          {
-            "id": "G03",
-            "text": "Quels chemins emprunterons-nous demain ?",
-            "target": "quels",
-            "answer": "Déterminant interrogatif",
-            "explanation": "Il accompagne chemins et introduit une interrogation.",
-            "hint": "Quel nom accompagne-t-il ?",
-            "prompt": "Identifie la classe ou la nature de « quels ».",
-            "options": [
-              "Déterminant interrogatif",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Adjectif"
-            ]
-          },
-          {
-            "id": "G04",
-            "text": "Les fenêtres étroites laissaient passer une lumière pâle.",
-            "target": "étroites",
-            "answer": "Adjectif",
-            "explanation": "Il caractérise fenêtres et s’accorde au féminin pluriel.",
-            "hint": "Observe le nom fenêtres.",
-            "prompt": "Identifie la classe ou la nature de « étroites ».",
-            "options": [
-              "Adjectif",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif"
-            ]
-          },
-          {
-            "id": "G05",
-            "text": "Certains préfèrent attendre.",
-            "target": "certains",
-            "answer": "Pronom indéfini",
-            "explanation": "Il désigne des personnes sans accompagner de nom.",
-            "hint": "Cherche un nom accompagné.",
-            "prompt": "Identifie la classe ou la nature de « certains ».",
-            "options": [
-              "Pronom indéfini",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif"
-            ]
-          },
-          {
-            "id": "G06",
-            "text": "Cette écharpe ressemble à la mienne.",
-            "target": "la mienne",
-            "answer": "Pronom possessif",
-            "explanation": "Il reprend une écharpe en indiquant son possesseur.",
-            "hint": "Le groupe remplace-t-il un nom ?",
-            "prompt": "Identifie la classe ou la nature de « la mienne ».",
-            "options": [
-              "Pronom possessif",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif"
-            ]
-          },
-          {
-            "id": "G07",
-            "text": "Les spectateurs applaudissaient encore.",
-            "target": "applaudissaient",
-            "answer": "Verbe",
-            "explanation": "Au présent : applaudissent. La forme varie selon le temps.",
-            "hint": "Change le temps.",
-            "prompt": "Identifie la classe ou la nature de « applaudissaient ».",
-            "options": [
-              "Verbe",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif"
-            ]
-          },
-          {
-            "id": "G08",
-            "text": "Le jeune garçon semblait particulièrement inquiet.",
-            "target": "particulièrement",
-            "answer": "Adverbe",
-            "explanation": "Il modifie inquiet et reste inchangé dans particulièrement inquiètes.",
-            "hint": "Observe inquiet.",
-            "prompt": "Identifie la classe ou la nature de « particulièrement ».",
-            "options": [
-              "Adverbe",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif"
-            ]
-          },
-          {
-            "id": "G09",
-            "text": "Malgré le brouillard, les pêcheurs quittèrent le port.",
-            "target": "malgré",
-            "answer": "Préposition",
-            "explanation": "Elle introduit le groupe malgré le brouillard.",
-            "hint": "Délimite le groupe initial.",
-            "prompt": "Identifie la classe ou la nature de « malgré ».",
-            "options": [
-              "Préposition",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif"
-            ]
-          },
-          {
-            "id": "G10",
-            "text": "Le chemin était long mais agréable.",
-            "target": "mais",
-            "answer": "Conjonction de coordination",
-            "explanation": "Elle relie deux adjectifs de même fonction.",
-            "hint": "Quels mots sont reliés ?",
-            "prompt": "Identifie la classe ou la nature de « mais ».",
-            "options": [
-              "Conjonction de coordination",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif"
-            ]
-          },
-          {
-            "id": "G11",
-            "text": "Nous rentrerons lorsque la nuit tombera.",
-            "target": "lorsque",
-            "answer": "Conjonction de subordination",
-            "explanation": "Elle introduit la proposition lorsque la nuit tombera.",
-            "hint": "Repère les deux verbes conjugués.",
-            "prompt": "Identifie la classe ou la nature de « lorsque ».",
-            "options": [
-              "Conjonction de subordination",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif"
-            ]
-          },
-          {
-            "id": "G12",
-            "text": "Hélas ! Le dernier bateau avait quitté le quai.",
-            "target": "hélas",
-            "answer": "Interjection",
-            "explanation": "Elle exprime ici le regret.",
-            "hint": "Quel sentiment est exprimé ?",
-            "prompt": "Identifie la classe ou la nature de « hélas ».",
-            "options": [
-              "Interjection",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif"
-            ]
-          },
-          {
-            "id": "G13",
-            "text": "Cette étoffe coûte cher. Le marchand propose un tissu cher.",
-            "target": "cher (première phrase)",
-            "answer": "Adverbe",
-            "explanation": "Il modifie coûte ; dans un tissu cher, cher est adjectif : une étoffe chère.",
-            "hint": "Compare une étoffe chère et coûte cher.",
-            "prompt": "Identifie la classe ou la nature de « cher (première phrase) ».",
-            "options": [
-              "Adverbe",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif"
-            ]
-          },
-          {
-            "id": "G14",
-            "text": "Une immense forêt de sapins bordait la route.",
-            "target": "une immense forêt de sapins",
-            "answer": "Groupe nominal",
-            "explanation": "Son noyau est le nom forêt.",
-            "hint": "Quel nom commande les accords ?",
-            "prompt": "Identifie la classe ou la nature de « une immense forêt de sapins ».",
-            "options": [
-              "Groupe nominal",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif"
-            ]
-          },
-          {
-            "id": "G15",
-            "text": "Soudain, une silhouette apparut derrière lui.",
-            "target": "lui",
-            "answer": "Pronom personnel",
-            "explanation": "Il désigne une personne sans accompagner un nom.",
-            "hint": "Observe le groupe derrière lui.",
-            "prompt": "Identifie la classe ou la nature de « lui ».",
-            "options": [
-              "Pronom personnel",
-              "Nom commun",
-              "Déterminant indéfini",
-              "Déterminant interrogatif"
-            ]
-          }
-        ],
-        "intermediate": [
-          {
-            "id": "I01",
-            "text": "La patience de Nora impressionnait ses camarades.",
-            "prompt": "Indique si les noms patience et Nora sont des noms communs ou des noms propres. Justifie tes réponses.",
-            "hint": "L’un désigne une qualité, l’autre une personne particulière.",
-            "correction": "Patience : nom commun, précédé de la. Nora : nom propre désignant une personne particulière.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I02",
-            "text": "Il restait du pain sur cette table.",
-            "prompt": "Relève les déterminants et précise à quelle catégorie chacun appartient.",
-            "hint": "Observe la quantité de pain et la désignation de la table.",
-            "correction": "Du : article partitif, quantité non dénombrée. Cette : déterminant démonstratif, accompagne table.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I03",
-            "text": "Trois hirondelles survolaient les maisons.",
-            "prompt": "Précise la catégorie grammaticale des déterminants trois et les.",
-            "hint": "Distingue quantité et identification.",
-            "correction": "Trois : déterminant numéral cardinal. Les : article défini.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I04",
-            "text": "Une voix douce et rassurante résonna dans le couloir.",
-            "prompt": "Relève les adjectifs et remplace voix par discours au pluriel.",
-            "hint": "Accorde les adjectifs avec le nouveau nom.",
-            "correction": "Douce et rassurante caractérisent voix. Des discours doux et rassurants.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I05",
-            "text": "Lequel de ces tableaux préfères-tu ?",
-            "prompt": "Indique la nature précise de lequel et de ces. Justifie tes réponses.",
-            "hint": "Cherche lequel des deux accompagne un nom.",
-            "correction": "Lequel : pronom interrogatif, désigne un tableau à identifier. Ces : déterminant démonstratif, accompagne tableaux.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I06",
-            "text": "Le manteau que tu portes appartient à mon frère.",
-            "prompt": "Identifie que et justifie son emploi.",
-            "hint": "Reconstruis la phrase tu portes…",
-            "correction": "Que : pronom relatif, reprend manteau. Tu portes le manteau.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I07",
-            "text": "Les feuilles jaunissent et tombent.",
-            "prompt": "Relève les verbes et transpose à l’imparfait.",
-            "hint": "Change le temps de la phrase.",
-            "correction": "Jaunissent et tombent : verbes conjugués. Les feuilles jaunissaient et tombaient.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I08",
-            "text": "Heureusement, la pluie cessa rapidement.",
-            "prompt": "Identifie les adverbes et leur portée.",
-            "hint": "Distingue commentaire du locuteur et manière.",
-            "correction": "Heureusement porte sur la phrase entière ; rapidement modifie cessa.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I09",
-            "text": "Avant le départ, chacun vérifia son équipement.",
-            "prompt": "Délimite le groupe introduit par avant et remplace cette préposition.",
-            "hint": "Essaie après.",
-            "correction": "Avant le départ : groupe prépositionnel. Après le départ inverse le rapport temporel.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I10",
-            "text": "Il ne voulait ni parler ni écouter.",
-            "prompt": "Identifie les conjonctions et les éléments reliés.",
-            "hint": "Repère les infinitifs.",
-            "correction": "Ni… ni : coordination de parler et écouter, deux infinitifs.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I11",
-            "text": "Elle murmura parce que son frère dormait.",
-            "prompt": "Identifie la locution conjonctive et la proposition introduite.",
-            "hint": "Repère le second verbe conjugué.",
-            "correction": "Parce que : locution conjonctive de subordination ; parce que son frère dormait dépend de la principale.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I12",
-            "text": "Aïe ! Cette branche m’a griffé.",
-            "prompt": "Identifie Aïe et teste sa suppression.",
-            "hint": "Quel sentiment ou sensation exprime ce mot ?",
-            "correction": "Aïe : interjection exprimant la douleur. Cette branche m’a griffé reste grammaticalement complète.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I13",
-            "text": "Le calme revint. Le professeur calme les élèves.",
-            "prompt": "Indique la nature du mot calme dans chacune des deux phrases. Justifie tes réponses.",
-            "hint": "Remplace le premier mot et change le temps du second.",
-            "correction": "Le calme : nom commun, remplaçable par le silence. Calme : verbe, devient calmait.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I14",
-            "text": "Extrêmement fière de son résultat, Lina souriait.",
-            "prompt": "Délimite le groupe adjectival et trouve son noyau.",
-            "hint": "Quel adjectif caractérise Lina ?",
-            "correction": "Extrêmement fière de son résultat : groupe adjectival, noyau fière, modifié par extrêmement et complété par de son résultat.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "I15",
-            "text": "Personne ne connaissait vraiment cette histoire.",
-            "prompt": "Indique la nature grammaticale de chaque mot. Justifie tes réponses pour personne, vraiment et cette.",
-            "hint": "Cherche les mots qui accompagnent un nom.",
-            "correction": "Personne : pronom indéfini ; ne et vraiment : adverbes ; connaissait : verbe ; cette : déterminant démonstratif ; histoire : nom commun. Personne n’accompagne aucun nom, vraiment modifie le verbe, cette accompagne histoire.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          }
-        ],
-        "autonomous": [
-          {
-            "id": "A01",
-            "text": "Le courage d’Élise força l’admiration.",
-            "prompt": "Relève les noms, précise s’il s’agit de noms communs ou de noms propres et justifie tes réponses.",
-            "hint": null,
-            "correction": "Courage et admiration : noms communs désignant des notions abstraites, accompagnés d’articles. Élise : nom propre désignant une personne.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "A02",
-            "text": "Quelle surprise ! Tous mes amis sont venus.",
-            "prompt": "Relève les déterminants et précise à quelle catégorie chacun appartient.",
-            "hint": null,
-            "correction": "Quelle : déterminant exclamatif. Tous : déterminant indéfini associé à mes, déterminant possessif. Trois déterminants exprimés.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "A03",
-            "text": "Les longues journées hivernales semblaient interminables.",
-            "prompt": "Relève les adjectifs et justifie leurs accords.",
-            "hint": null,
-            "correction": "Longues, hivernales, interminables : adjectifs accordés avec journées. Au masculin singulier : Le long jour hivernal semblait interminable.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "A04",
-            "text": "Ceux qui hésitent peuvent rejoindre les nôtres.",
-            "prompt": "Relève les pronoms et précise à quelle catégorie chacun appartient.",
-            "hint": null,
-            "correction": "Ceux : démonstratif ; qui : relatif reprenant ceux ; les nôtres : possessif désignant des personnes appartenant à notre groupe.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "A05",
-            "text": "Elle avait promis de revenir avant midi.",
-            "prompt": "Analyse les formes verbales et justifie.",
-            "hint": null,
-            "correction": "Avait promis : verbe promettre au plus-que-parfait, auxiliaire conjugué et participe passé. Revenir : infinitif, sans marque de personne.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "A06",
-            "text": "Même les plus jeunes comprenaient parfaitement.",
-            "prompt": "Analyse les adverbes et leur portée.",
-            "hint": null,
-            "correction": "Même souligne le groupe les plus jeunes ; plus marque le degré de jeunes ; parfaitement modifie comprenaient.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "A07",
-            "text": "À travers les vitres, on distinguait une lueur près du mur.",
-            "prompt": "Identifie les prépositions et délimite les groupes introduits.",
-            "hint": null,
-            "correction": "À travers et près de : locutions prépositionnelles. Groupes : à travers les vitres, près du mur (du = de + le).",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "A08",
-            "text": "Puisqu’il connaissait la réponse, il leva la main.",
-            "prompt": "Analyse le mot puisque et justifie.",
-            "hint": null,
-            "correction": "Puisque : conjonction de subordination introduisant puisqu’il connaissait la réponse, proposition dépendante exprimant la cause.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "A09",
-            "text": "Tout le quartier dormait. Elle avançait tout doucement.",
-            "prompt": "Analyse les deux emplois de tout et justifie.",
-            "hint": null,
-            "correction": "Tout le quartier : déterminant indéfini associé à le, varie dans toute la ville. Tout doucement : adverbe modifiant doucement, remplaçable par très.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          },
-          {
-            "id": "A10",
-            "text": "Une petite barque aux voiles rouges glissait très lentement sur l’eau.",
-            "prompt": "Délimite les principaux groupes de mots, indique leur nature et précise leur noyau lorsqu’ils en possèdent un.",
-            "hint": null,
-            "correction": "GN une petite barque aux voiles rouges, noyau barque ; GV glissait très lentement sur l’eau, noyau glissait ; groupe adverbial très lentement, noyau lentement ; groupes prépositionnels aux voiles rouges et sur l’eau.",
-            "criteria": [
-              "J’ai identifié les classes ou groupes demandés.",
-              "J’ai justifié mon analyse par les indices ou manipulations pertinents."
-            ]
-          }
-        ]
-      },
-      "questions": [
-        {
-          "id": "classes-test-0",
-          "prompt": "Dans « Une décision difficile », quelle est la classe de difficile ?",
-          "answer": "Adjectif",
-          "distractors": [
-            "Nom",
-            "Adverbe",
-            "Verbe"
-          ],
-          "explanation": "Il caractérise décision.",
-          "topic": "classes-0"
-        },
-        {
-          "id": "classes-test-1",
-          "prompt": "Dans « Elles partiront bientôt », quelle est la classe de bientôt ?",
-          "answer": "Adverbe",
-          "distractors": [
-            "Préposition",
-            "Adjectif",
-            "Pronom"
-          ],
-          "explanation": "Il précise le moment du départ.",
-          "topic": "classes-1"
-        },
-        {
-          "id": "classes-test-2",
-          "prompt": "Dans « Chaque candidat répond », quelle est la classe de chaque ?",
-          "answer": "Déterminant indéfini",
-          "distractors": [
-            "Pronom indéfini",
-            "Article défini",
-            "Adverbe"
-          ],
-          "explanation": "Il accompagne candidat.",
-          "topic": "classes-2"
-        },
-        {
-          "id": "classes-test-3",
-          "prompt": "Dans « Il hésite car il doute », quelle est la classe de car ?",
-          "answer": "Conjonction de coordination",
-          "distractors": [
-            "Préposition",
-            "Adverbe",
-            "Conjonction de subordination"
-          ],
-          "explanation": "Elle relie deux propositions.",
-          "topic": "classes-3"
-        },
-        {
-          "id": "classes-test-4",
-          "prompt": "Dans « Nous avançons vers la sortie », quelle est la classe de vers ?",
-          "answer": "Préposition",
-          "distractors": [
-            "Adverbe",
-            "Nom",
-            "Pronom"
-          ],
-          "explanation": "Elle introduit vers la sortie.",
-          "topic": "classes-4"
-        },
-        {
-          "id": "classes-test-5",
-          "prompt": "Dans « Je sais que tu viens », quelle est la classe de que ?",
-          "answer": "Conjonction de subordination",
-          "distractors": [
-            "Pronom relatif",
-            "Préposition",
-            "Déterminant"
-          ],
-          "explanation": "Elle introduit une proposition dépendante sans reprendre d’antécédent.",
-          "topic": "classes-5"
-        },
-        {
-          "id": "classes-test-6",
-          "prompt": "Dans « Bravo ! », quelle est la classe de bravo ?",
-          "answer": "Interjection",
-          "distractors": [
-            "Verbe",
-            "Adjectif",
-            "Préposition"
-          ],
-          "explanation": "Elle exprime ici une réaction d’approbation.",
-          "topic": "classes-6"
-        }
-      ],
-      "reportSections": [
-        {
-          "title": "Classes grammaticales",
-          "items": [
-            [
-              "Qu’est-ce que la nature grammaticale ?",
-              "La catégorie à laquelle appartient un mot."
-            ],
-            [
-              "Quelles sont les classes variables ?",
-              "Nom, déterminant, adjectif, pronom, verbe."
-            ],
-            [
-              "Quelles sont les classes invariables ?",
-              "Adverbe, préposition, conjonction de coordination, conjonction de subordination, interjection."
-            ],
-            [
-              "Comment reconnaître un déterminant ?",
-              "Il accompagne un nom."
-            ],
-            [
-              "Comment reconnaître un pronom ?",
-              "Il reprend un élément du discours ou désigne un participant."
-            ],
-            [
-              "Comment reconnaître un adjectif ?",
-              "Il caractérise un nom ou un pronom et s’accorde généralement avec lui."
-            ],
-            [
-              "Comment reconnaître un groupe ?",
-              "Identifier son noyau : nom, verbe, adjectif, pronom ou adverbe ; un groupe prépositionnel est introduit par une préposition."
-            ]
-          ]
-        }
-      ],
-      "memorySheet": [
-        [
-          "Qu’est-ce que la nature grammaticale ?",
-          "Identité",
-          "La catégorie à laquelle appartient un mot."
-        ],
-        [
-          "Quelles sont les classes variables ?",
-          "Cinq",
-          "Nom, déterminant, adjectif, pronom, verbe."
-        ],
-        [
-          "Quelles sont les classes invariables ?",
-          "Cinq",
-          "Adverbe, préposition, conjonction de coordination, conjonction de subordination, interjection."
-        ],
-        [
-          "Comment reconnaître un déterminant ?",
-          "Nom",
-          "Il accompagne un nom."
-        ],
-        [
-          "Comment reconnaître un pronom ?",
-          "Remplacement",
-          "Il reprend un élément du discours ou désigne un participant."
-        ],
-        [
-          "Comment reconnaître un adjectif ?",
-          "Accord",
-          "Il caractérise un nom ou un pronom et s’accorde généralement avec lui."
-        ],
-        [
-          "Comment reconnaître un groupe ?",
-          "Noyau",
-          "Identifier son noyau : nom, verbe, adjectif, pronom ou adverbe ; un groupe prépositionnel est introduit par une préposition."
-        ]
-      ]
-    },
-    {
-      "id": "les-fonctions-liees-au-nom",
-      "title": "Les fonctions liées au nom",
-      "category": "Grammaire",
-      "group": "Nature et fonctions",
-      "status": "ready",
-      "levels": [
-        "Seconde",
-        "Première générale",
-        "Première technologique"
-      ],
-      "objective": "Identifier et justifier les fonctions des expansions du nom.",
-      "summary": "Épithète, complément du nom et apposition précisent un nom selon des constructions différentes.",
-      "example": "Un bateau rouge : rouge est épithète de bateau.",
-      "tasks": [
-        {
-          "id": "cours",
-          "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/les-fonctions-grammaticales/"
-        },
-        {
-          "id": "exercices",
-          "title": "Je m’entraîne"
-        },
-        {
-          "id": "synthese",
-          "title": "De mémoire",
-          "recall": [
-            {
-              "prompt": "Qu’est-ce qu’une fonction grammaticale ?",
-              "answer": "Le rôle d’un mot ou groupe dans la phrase."
-            },
-            {
-              "prompt": "Comment reconnaître une épithète ?",
-              "answer": "Elle précise un nom auquel elle est directement liée."
-            },
-            {
-              "prompt": "Quelles natures peut avoir une épithète ?",
-              "answer": "Adjectif, groupe adjectival, nom, relative."
-            },
-            {
-              "prompt": "Comment reconnaître un complément du nom ?",
-              "answer": "Il précise un nom par l’intermédiaire d’une préposition."
-            },
-            {
-              "prompt": "Quelles natures peut avoir un CDN ?",
-              "answer": "Groupe prépositionnel nominal ou infinitif."
-            },
-            {
-              "prompt": "Comment reconnaître une apposition ?",
-              "answer": "Elle précise un nom ou GN dont elle est détachée."
-            },
-            {
-              "prompt": "Comment distinguer CDN et COI ?",
-              "answer": "Le CDN complète un nom, le COI un verbe."
-            },
-            {
-              "prompt": "Comment distinguer épithète et attribut du sujet ?",
-              "answer": "L’épithète est liée directement au nom, l’attribut passe par un verbe attributif."
-            }
-          ]
-        }
-      ],
-      "differentiatedPractice": {
-        "guided": [
-          {
-            "id": "NG1",
-            "text": "Un sentier sinueux traversait la lande.",
-            "target": "sinueux",
-            "answer": "Épithète",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : sentier. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Adjectif directement lié à sentier ; on peut le supprimer."
-          },
-          {
-            "id": "NG2",
-            "text": "La boîte en cuivre brillait.",
-            "target": "en cuivre",
-            "answer": "Complément du nom",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : boîte. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Groupe prépositionnel introduit par en, qui précise la matière de la boîte."
-          },
-          {
-            "id": "NG3",
-            "text": "Le gardien, inquiet, ferma la grille.",
-            "target": "inquiet",
-            "answer": "Apposition",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : gardien. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Adjectif détaché par deux virgules."
-          },
-          {
-            "id": "NG4",
-            "text": "Une enfant fière de sa réussite souriait.",
-            "target": "fière de sa réussite",
-            "answer": "Épithète",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : enfant. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Groupe adjectival directement lié au nom enfant."
-          },
-          {
-            "id": "NG5",
-            "text": "Le besoin de comprendre grandissait.",
-            "target": "de comprendre",
-            "answer": "Complément du nom",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : besoin. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Groupe prépositionnel infinitif complétant besoin."
-          },
-          {
-            "id": "NG6",
-            "text": "Léa, une violoniste talentueuse, entra.",
-            "target": "une violoniste talentueuse",
-            "answer": "Apposition",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : Léa. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Groupe nominal détaché qui précise l’identité de Léa."
-          },
-          {
-            "id": "NG7",
-            "text": "Le village qui surplombe la rivière attire les visiteurs.",
-            "target": "qui surplombe la rivière",
-            "answer": "Épithète",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : village. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Relative directement liée à village, sans virgule."
-          },
-          {
-            "id": "NG8",
-            "text": "Les cyclistes, qui avaient soif, firent halte.",
-            "target": "qui avaient soif",
-            "answer": "Apposition",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : cyclistes. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Relative détachée par des virgules."
-          },
-          {
-            "id": "NG9",
-            "text": "Un garçon apprenti observait le menuisier.",
-            "target": "apprenti",
-            "answer": "Épithète",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : garçon. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Nom directement lié à garçon, selon la terminologie du cours."
-          },
-          {
-            "id": "NG10",
-            "text": "La porte du grenier grinçait.",
-            "target": "du grenier",
-            "answer": "Complément du nom",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : porte. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Groupe prépositionnel : du = de + le ; il complète porte."
-          },
-          {
-            "id": "NG11",
-            "text": "La candidate, satisfaite de son résultat, partit.",
-            "target": "satisfaite de son résultat",
-            "answer": "Apposition",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : candidate. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Groupe adjectival détaché."
-          },
-          {
-            "id": "NG12",
-            "text": "Le projet de restaurer le moulin enthousiasme les habitants.",
-            "target": "de restaurer le moulin",
-            "answer": "Complément du nom",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : projet. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Groupe prépositionnel infinitif lié à projet."
-          },
-          {
-            "id": "NG13",
-            "text": "Une faible lueur éclairait le quai.",
-            "target": "faible",
-            "answer": "Épithète",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : lueur. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Adjectif directement lié à lueur."
-          },
-          {
-            "id": "NG14",
-            "text": "Le capitaine, marin, connaissait les courants.",
-            "target": "marin",
-            "answer": "Apposition",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : capitaine. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Nom détaché qui précise capitaine."
-          },
-          {
-            "id": "NG15",
-            "text": "Les rideaux à rayures masquaient la fenêtre.",
-            "target": "à rayures",
-            "answer": "Complément du nom",
-            "prompt": "Quelle est la fonction du mot ou du groupe de mots en gras ?",
-            "options": [
-              "Épithète",
-              "Complément du nom",
-              "Apposition"
-            ],
-            "hint": "Repère le nom précisé : rideaux. Observe si l’expansion est détachée ou introduite par une préposition.",
-            "explanation": "Groupe prépositionnel qui précise rideaux."
-          }
-        ],
-        "intermediate": [
-          {
-            "id": "NI1",
-            "text": "Une brise fraîche agitait les branches.",
-            "prompt": "Relève l’épithète, indique sa nature et le nom qu’elle précise.",
-            "hint": "Cherche un adjectif lié directement au nom.",
-            "correction": "Fraîche : adjectif, épithète de brise.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI2",
-            "text": "La cabane de mon oncle domine le lac.",
-            "prompt": "Relève le complément du nom et indique le nom qu’il précise.",
-            "hint": "Repère la préposition de.",
-            "correction": "De mon oncle : groupe prépositionnel, complément du nom cabane.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI3",
-            "text": "Le chat, immobile, guettait une souris.",
-            "prompt": "Identifie la nature et la fonction de immobile. Justifie.",
-            "hint": "Observe les virgules.",
-            "correction": "Immobile : adjectif, apposition à chat, détaché par des virgules.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI4",
-            "text": "Un homme soucieux de son avenir consulta une conseillère.",
-            "prompt": "Délimite le groupe adjectival et indique sa fonction.",
-            "hint": "Pars de soucieux.",
-            "correction": "Soucieux de son avenir : groupe adjectival, épithète de homme.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI5",
-            "text": "La crainte de perdre son emploi le préoccupait.",
-            "prompt": "Délimite le complément du nom et précise sa nature.",
-            "hint": "Repère l’infinitif.",
-            "correction": "De perdre son emploi : groupe prépositionnel infinitif, complément de crainte.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI6",
-            "text": "Mina, architecte, dessina les plans.",
-            "prompt": "Indique la nature et la fonction de architecte.",
-            "hint": "Observe le détachement.",
-            "correction": "Architecte : nom commun, apposition à Mina.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI7",
-            "text": "Le chien qui aboie appartient à notre voisin.",
-            "prompt": "Délimite la relative et indique sa fonction.",
-            "hint": "Repère qui et le verbe.",
-            "correction": "Qui aboie : relative, épithète de chien selon le cours.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI8",
-            "text": "Les arbres, qui perdaient leurs feuilles, bordaient la route.",
-            "prompt": "Délimite la relative et justifie sa fonction.",
-            "hint": "Observe les virgules.",
-            "correction": "Qui perdaient leurs feuilles : relative, apposition à arbres.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI9",
-            "text": "Le sac en toile est lourd.",
-            "prompt": "Distingue le complément du nom et l’attribut du sujet.",
-            "hint": "Repère le verbe être.",
-            "correction": "En toile : CDN de sac ; lourd : attribut du sujet le sac en toile.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI10",
-            "text": "Elle parle de son voyage. Le récit de son voyage captive ses amis.",
-            "prompt": "Indique la fonction de de son voyage dans chaque phrase.",
-            "hint": "Quel mot le groupe complète-t-il ?",
-            "correction": "COI de parle dans la première ; CDN de récit dans la seconde.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI11",
-            "text": "Un manteau épais protégeait le pêcheur.",
-            "prompt": "Supprime l’épithète et explique ce que montre la manipulation.",
-            "hint": "Conserve le nom manteau.",
-            "correction": "Un manteau protégeait le pêcheur. Épais est une expansion supprimable, directement liée à manteau.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI12",
-            "text": "Le musicien fatigué rangea son instrument.",
-            "prompt": "Transforme l’épithète en apposition sans changer les mots.",
-            "hint": "Ajoute une ponctuation.",
-            "correction": "Le musicien, fatigué, rangea son instrument. L’adjectif est détaché.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI13",
-            "text": "La statue de marbre, imposante, dominait la place.",
-            "prompt": "Relève deux expansions de statue et indique leurs fonctions.",
-            "hint": "Observe de et les virgules.",
-            "correction": "De marbre : CDN ; imposante : apposition.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI14",
-            "text": "Une femme ingénieure dirigeait le chantier.",
-            "prompt": "Indique la nature et la fonction de ingénieure.",
-            "hint": "Ce mot désigne une profession.",
-            "correction": "Nom commun, épithète de femme selon le cours.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NI15",
-            "text": "Le souhait de partir semblait raisonnable.",
-            "prompt": "Identifie le complément du nom et justifie sa fonction.",
-            "hint": "Distingue souhait et semblait.",
-            "correction": "De partir : groupe prépositionnel infinitif, CDN de souhait ; il ne complète pas semblait.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          }
-        ],
-        "autonomous": [
-          {
-            "id": "NA1",
-            "text": "Le vieux phare de granit, abandonné depuis longtemps, résistait aux tempêtes.",
-            "prompt": "Relève trois expansions de phare, indique leur nature et leur fonction.",
-            "hint": null,
-            "correction": "Vieux : adjectif épithète ; de granit : groupe prépositionnel CDN ; abandonné depuis longtemps : groupe adjectival apposé.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NA2",
-            "text": "Le garçon qui portait un bonnet attendait. Le garçon, qui portait un bonnet, attendait.",
-            "prompt": "Compare la fonction des relatives et l’effet du détachement.",
-            "hint": null,
-            "correction": "Première : épithète, permet notamment d’identifier le garçon ; seconde : apposition, ajoute une information détachée.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NA3",
-            "text": "Le désir de réussir animait Zoé, une élève persévérante.",
-            "prompt": "Analyse les expansions de désir et de Zoé, puis celle de élève.",
-            "hint": null,
-            "correction": "De réussir : CDN de désir ; une élève persévérante : GN apposé à Zoé ; persévérante : adjectif épithète de élève.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NA4",
-            "text": "Il rêve de vacances. Les souvenirs de vacances le réjouissent.",
-            "prompt": "Compare les fonctions de de vacances et justifie par le mot complété.",
-            "hint": null,
-            "correction": "COI de rêve ; CDN de souvenirs.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NA5",
-            "text": "Les roses parfumées embellissent le jardin. Les roses semblent parfumées.",
-            "prompt": "Compare les fonctions de parfumées.",
-            "hint": null,
-            "correction": "Épithète de roses dans la première ; attribut du sujet les roses par semblent dans la seconde.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NA6",
-            "text": "Le train, bondé, quitta la gare de province.",
-            "prompt": "Analyse les expansions de train et gare, puis supprime-les.",
-            "hint": null,
-            "correction": "Bondé : adjectif apposé à train ; de province : groupe prépositionnel CDN de gare. Le train quitta la gare.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NA7",
-            "text": "Un homme fier de ses enfants, ancien instituteur, habitait ici.",
-            "prompt": "Analyse les deux expansions de homme.",
-            "hint": null,
-            "correction": "Fier de ses enfants : groupe adjectival épithète ; ancien instituteur : GN apposé.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NA8",
-            "text": "La promesse de revenir rassura les enfants qui attendaient.",
-            "prompt": "Analyse les expansions de promesse et enfants.",
-            "hint": null,
-            "correction": "De revenir : groupe prépositionnel infinitif CDN de promesse ; qui attendaient : relative épithète de enfants.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NA9",
-            "text": "Une veste de laine chaude pendait au crochet.",
-            "prompt": "Indique les fonctions de de laine chaude et de chaude, en retenant la lecture où la laine est chaude.",
-            "hint": null,
-            "correction": "De laine chaude : CDN de veste ; chaude : adjectif épithète de laine dans cette lecture.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          },
-          {
-            "id": "NA10",
-            "text": "Le jardinier, heureux de sa récolte, offrit des tomates mûres à sa voisine.",
-            "prompt": "Relève les expansions de jardinier et tomates, puis distingue le COI.",
-            "hint": null,
-            "correction": "Heureux de sa récolte : groupe adjectival apposé à jardinier ; mûres : adjectif épithète de tomates ; à sa voisine : COI de offrit.",
-            "criteria": [
-              "J’ai identifié les fonctions demandées.",
-              "J’ai justifié les réponses lorsque la consigne le demandait."
-            ]
-          }
-        ]
-      },
-      "questions": [
-        {
-          "id": "nom-test-0",
-          "prompt": "Dans « Un ciel limpide nous accueillit », fonction de limpide ?",
-          "answer": "Épithète",
-          "explanation": "Adjectif directement lié à ciel.",
-          "distractors": [
-            "Complément du nom",
-            "Apposition",
-            "Attribut du sujet"
-          ],
-          "topic": "fonctions-nom"
-        },
-        {
-          "id": "nom-test-1",
-          "prompt": "Dans « La clé du coffre a disparu », fonction de du coffre ?",
-          "answer": "Complément du nom",
-          "explanation": "Précise clé.",
-          "distractors": [
-            "Épithète",
-            "Apposition",
-            "Attribut du sujet"
-          ],
-          "topic": "fonctions-nom"
-        },
-        {
-          "id": "nom-test-2",
-          "prompt": "Dans « Paul, impatient, attend », fonction de impatient ?",
-          "answer": "Apposition",
-          "explanation": "Adjectif détaché.",
-          "distractors": [
-            "Épithète",
-            "Complément du nom",
-            "Attribut du sujet"
-          ],
-          "topic": "fonctions-nom"
-        },
-        {
-          "id": "nom-test-3",
-          "prompt": "Dans « L’envie de lire revient », fonction de de lire ?",
-          "answer": "Complément du nom",
-          "explanation": "Complète envie.",
-          "distractors": [
-            "Épithète",
-            "Apposition",
-            "Attribut du sujet"
-          ],
-          "topic": "fonctions-nom"
-        },
-        {
-          "id": "nom-test-4",
-          "prompt": "Dans « Les passants qui courent sont pressés », fonction de qui courent ?",
-          "answer": "Épithète",
-          "explanation": "Relative directement liée à passants.",
-          "distractors": [
-            "Complément du nom",
-            "Apposition",
-            "Attribut du sujet"
-          ],
-          "topic": "fonctions-nom"
-        },
-        {
-          "id": "nom-test-5",
-          "prompt": "Dans « La guide, une historienne, explique le tableau », fonction de une historienne ?",
-          "answer": "Apposition",
-          "explanation": "GN détaché.",
-          "distractors": [
-            "Épithète",
-            "Complément du nom",
-            "Attribut du sujet"
-          ],
-          "topic": "fonctions-nom"
-        }
-      ],
-      "memorySheet": [
-        [
-          "Qu’est-ce qu’une fonction grammaticale ?",
-          "Rôle",
-          "Le rôle d’un mot ou groupe dans la phrase."
-        ],
-        [
-          "Comment reconnaître une épithète ?",
-          "Lien direct",
-          "Elle précise un nom auquel elle est directement liée."
-        ],
-        [
-          "Quelles natures peut avoir une épithète ?",
-          "Quatre",
-          "Adjectif, groupe adjectival, nom, relative."
-        ],
-        [
-          "Comment reconnaître un complément du nom ?",
-          "Préposition",
-          "Il précise un nom par l’intermédiaire d’une préposition."
-        ],
-        [
-          "Quelles natures peut avoir un CDN ?",
-          "Deux",
-          "Groupe prépositionnel nominal ou infinitif."
-        ],
-        [
-          "Comment reconnaître une apposition ?",
-          "Détachement",
-          "Elle précise un nom ou GN dont elle est détachée."
-        ],
-        [
-          "Comment distinguer CDN et COI ?",
-          "Mot complété",
-          "Le CDN complète un nom, le COI un verbe."
-        ],
-        [
-          "Comment distinguer épithète et attribut du sujet ?",
-          "Verbe",
-          "L’épithète est liée directement au nom, l’attribut passe par un verbe attributif."
-        ]
-      ],
-      "reportSections": [
-        {
-          "title": "Fonctions liées au nom",
-          "items": [
-            [
-              "Qu’est-ce qu’une fonction grammaticale ?",
-              "Le rôle d’un mot ou groupe dans la phrase."
-            ],
-            [
-              "Comment reconnaître une épithète ?",
-              "Elle précise un nom auquel elle est directement liée."
-            ],
-            [
-              "Quelles natures peut avoir une épithète ?",
-              "Adjectif, groupe adjectival, nom, relative."
-            ],
-            [
-              "Comment reconnaître un complément du nom ?",
-              "Il précise un nom par l’intermédiaire d’une préposition."
-            ],
-            [
-              "Quelles natures peut avoir un CDN ?",
-              "Groupe prépositionnel nominal ou infinitif."
-            ],
-            [
-              "Comment reconnaître une apposition ?",
-              "Elle précise un nom ou GN dont elle est détachée."
-            ],
-            [
-              "Comment distinguer CDN et COI ?",
-              "Le CDN complète un nom, le COI un verbe."
-            ],
-            [
-              "Comment distinguer épithète et attribut du sujet ?",
-              "L’épithète est liée directement au nom, l’attribut passe par un verbe attributif."
-            ]
-          ]
-        }
       ]
     }
   ]
