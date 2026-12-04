@@ -9,7 +9,7 @@ const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLo
 let client;
 function glossaireCentral(){
   if(!client) client=import("./glossaire/acces.mjs").then(({creerGlossaire})=>creerGlossaire({
-    base:"https://raw.githubusercontent.com/fanegger-max/mission-bac-francais-ressources/714fa05c63a72fa0a5f01d8ac959aac84318f47f/glossaire/",
+    base:"https://raw.githubusercontent.com/fanegger-max/mission-bac-francais-ressources/66e0abf6acabefbf09381e6632f56fc8291528f9/glossaire/",
     secours:data.entrees.map(e=>({...e,statut:"valide"}))
   })).catch(()=>{client=null;return null});
   return client;
