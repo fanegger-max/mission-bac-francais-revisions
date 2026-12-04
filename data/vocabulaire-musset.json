@@ -5089,7 +5089,7 @@
         {
           "id": "musset-0-0",
           "type": "comprehension-en-contexte",
-          "objectif": "Comprendre les mots : dépit",
+          "objectif": "Comprendre un mot en contexte",
           "entrees": [
             "depit-01"
           ],
@@ -5149,7 +5149,7 @@
         {
           "id": "musset-0-1",
           "type": "comprehension-en-contexte",
-          "objectif": "Comprendre les mots : orgueil",
+          "objectif": "Comprendre un mot en contexte",
           "entrees": [
             "orgueil-01"
           ],
@@ -5209,7 +5209,7 @@
         {
           "id": "musset-0-2",
           "type": "comprehension-en-contexte",
-          "objectif": "Comprendre les mots : aigreur",
+          "objectif": "Comprendre un mot en contexte",
           "entrees": [
             "aigreur-01"
           ],
@@ -5269,7 +5269,7 @@
         {
           "id": "musset-0-3",
           "type": "comprehension-en-contexte",
-          "objectif": "Comprendre les mots : duper",
+          "objectif": "Comprendre un mot en contexte",
           "entrees": [
             "duper-01"
           ],
@@ -5336,7 +5336,7 @@
         {
           "id": "musset-1-0",
           "type": "comprehension-en-contexte",
-          "objectif": "Mémoriser : aveu",
+          "objectif": "Retrouver un mot à partir de sa définition",
           "entrees": [
             "aveu-01"
           ],
@@ -5396,7 +5396,7 @@
         {
           "id": "musset-1-1",
           "type": "comprehension-en-contexte",
-          "objectif": "Mémoriser : inconstance",
+          "objectif": "Retrouver un mot à partir de sa définition",
           "entrees": [
             "inconstance-01"
           ],
@@ -5456,7 +5456,7 @@
         {
           "id": "musset-1-2",
           "type": "comprehension-en-contexte",
-          "objectif": "Mémoriser : perfide",
+          "objectif": "Retrouver un mot à partir de sa définition",
           "entrees": [
             "perfide-01"
           ],
@@ -5516,7 +5516,7 @@
         {
           "id": "musset-1-3",
           "type": "comprehension-en-contexte",
-          "objectif": "Mémoriser : funeste",
+          "objectif": "Retrouver un mot à partir de sa définition",
           "entrees": [
             "funeste-01"
           ],
@@ -5583,7 +5583,7 @@
         {
           "id": "musset-2-0",
           "type": "precision-redaction",
-          "objectif": "Préciser ma rédaction : instrumentaliser",
+          "objectif": "Choisir un terme précis pour analyser",
           "entrees": [
             "instrumentaliser-01"
           ],
@@ -5646,7 +5646,7 @@
         {
           "id": "musset-2-1",
           "type": "precision-redaction",
-          "objectif": "Préciser ma rédaction : dissimuler",
+          "objectif": "Choisir un terme précis pour analyser",
           "entrees": [
             "dissimuler-01"
           ],
@@ -5709,7 +5709,7 @@
         {
           "id": "musset-2-2",
           "type": "precision-redaction",
-          "objectif": "Préciser ma rédaction : feindre",
+          "objectif": "Choisir un terme précis pour analyser",
           "entrees": [
             "feindre-01"
           ],
@@ -5772,7 +5772,7 @@
         {
           "id": "musset-2-3",
           "type": "precision-redaction",
-          "objectif": "Préciser ma rédaction : revirement",
+          "objectif": "Choisir un terme précis pour analyser",
           "entrees": [
             "revirement-01"
           ],
@@ -5842,7 +5842,7 @@
         {
           "id": "musset-3-0",
           "type": "comprehension-en-contexte",
-          "objectif": "Comprendre les sujets : nuancer",
+          "objectif": "Comprendre les attentes d’un sujet",
           "entrees": [
             "nuancer-01"
           ],
@@ -5902,7 +5902,7 @@
         {
           "id": "musset-3-1",
           "type": "comprehension-en-contexte",
-          "objectif": "Comprendre les sujets : révéler",
+          "objectif": "Comprendre les attentes d’un sujet",
           "entrees": [
             "reveler-01"
           ],
@@ -5962,7 +5962,7 @@
         {
           "id": "musset-3-2",
           "type": "comprehension-en-contexte",
-          "objectif": "Comprendre les sujets : dans quelle mesure",
+          "objectif": "Comprendre les attentes d’un sujet",
           "entrees": [
             "dans-quelle-mesure-01"
           ],
@@ -6022,7 +6022,7 @@
         {
           "id": "musset-3-3",
           "type": "comprehension-en-contexte",
-          "objectif": "Comprendre les sujets : contribuer à",
+          "objectif": "Comprendre les attentes d’un sujet",
           "entrees": [
             "contribuer-a-01"
           ],
@@ -6089,7 +6089,7 @@
         {
           "id": "musset-4-0",
           "type": "comprehension-en-contexte",
-          "objectif": "Comprendre la pièce : dévotion",
+          "objectif": "Comprendre le vocabulaire de la pièce",
           "entrees": [
             "devotion-01"
           ],
@@ -6149,7 +6149,7 @@
         {
           "id": "musset-4-1",
           "type": "comprehension-en-contexte",
-          "objectif": "Comprendre la pièce : prendre le voile",
+          "objectif": "Comprendre le vocabulaire de la pièce",
           "entrees": [
             "prendre-le-voile-01"
           ],
@@ -6209,7 +6209,7 @@
         {
           "id": "musset-4-2",
           "type": "comprehension-en-contexte",
-          "objectif": "Comprendre la pièce : stichomythie",
+          "objectif": "Comprendre le vocabulaire de la pièce",
           "entrees": [
             "stichomythie-01"
           ],
@@ -6269,7 +6269,7 @@
         {
           "id": "musset-4-3",
           "type": "comprehension-en-contexte",
-          "objectif": "Comprendre la pièce : aparté",
+          "objectif": "Comprendre le vocabulaire de la pièce",
           "entrees": [
             "aparte-01"
           ],
