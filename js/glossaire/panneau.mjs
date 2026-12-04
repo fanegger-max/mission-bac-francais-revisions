@@ -1,5 +1,5 @@
 import { creerGlossaire } from "./acces.mjs";
-const api = creerGlossaire({base:"https://raw.githubusercontent.com/fanegger-max/mission-bac-francais-ressources/714fa05c63a72fa0a5f01d8ac959aac84318f47f/glossaire/"});
+const api = creerGlossaire({base:"https://raw.githubusercontent.com/fanegger-max/mission-bac-francais-ressources/66e0abf6acabefbf09381e6632f56fc8291528f9/glossaire/"});
 export function installerGlossaire(parent) {
   if (!parent || parent.querySelector("[data-glossaire-commun]")) return;
   const lecture = /lecture-guidee-/.test(location.pathname);
@@ -40,8 +40,8 @@ export function installerGlossaire(parent) {
 }
 
 const aidesParOeuvre = {
- "la-versification-v2": {12:["egrener-01","auberge-01"],13:["astre-01"]},
- "les-figures-de-style": {4:["auberge-01"]},
+ "la-versification-v2": {3:["langueur-01"],6:["demeure-01"],12:["egrener-01","auberge-01"],13:["astre-01","lactescent-01"],18:["declore-01","pourpre-01","vespree-01"],22:["schako-01"],24:["lierre-01"],26:["luire-01"]},
+ "les-figures-de-style": {3:["rosee-01","vigueur-01"],4:["auberge-01"]},
 "fontenelle-auteur":{"1":["accessible-01"],"3":["nuancer-01"]},
 "fontenelle-connaissances":{"2":["mobiliser-01","astronomie-01"],"3":["divertir-01"]},
 "fontenelle-construction":{"2":["decentrement-01"],"3":["rigueur-01","nuancer-01"]},
