@@ -63,11 +63,11 @@ export function installerAideContextuelle(parent, questionId, onAide=()=>{}, niv
  const ids=n&&aidesParOeuvre[n[1]]?.[n[2]];
  if(niveau==="autonome"||!ids?.length||!parent||parent.querySelector("[data-aide-contextuelle]"))return;
  const d=document.createElement("details"), titre=document.createElement("summary"), contenu=document.createElement("div");
- d.dataset.aideContextuelle="true";titre.textContent="Comprendre les mots de la consigne";d.append(titre,contenu);parent.append(d);
+ d.dataset.aideContextuelle="true";titre.textContent="Comprendre les mots difficiles";d.append(titre,contenu);parent.append(d);
  contenu.setAttribute("aria-live","polite");let charge=false;
- d.ontoggle=async()=>{if(!d.open)return;if(niveau==="guide")onAide();if(charge)return;charge=true;contenu.textContent="Chargement…";
- const fiches=await Promise.all(ids.map(id=>api.aide(id)));contenu.replaceChildren();
- for(const r of fiches){if(!r.fiche)continue;const mot=document.createElement("strong"),def=document.createElement("p");mot.textContent=r.fiche.mot;def.textContent=r.fiche.definition_simple;if(niveau==="intermediaire"){const detail=document.createElement("details"),summary=document.createElement("summary");summary.textContent=r.fiche.mot;detail.append(summary,def);detail.ontoggle=()=>{if(detail.open)onAide()};contenu.append(detail)}else contenu.append(mot,def)}
+ d.ontoggle=async()=>{if(!d.open)return;if(charge)return;charge=true;contenu.textContent="Chargement…";
+ const fiches=await Promise.all(ids.map(id=>api.aide(id)));if(!d.isConnected)return;contenu.replaceChildren();if(niveau==="guide"&&fiches.some(r=>r.fiche))onAide();
+ for(const r of fiches){if(!r.fiche)continue;const mot=document.createElement("strong"),def=document.createElement("p");mot.textContent=r.fiche.mot;def.textContent=r.fiche.definition_simple;if(niveau==="intermediaire"){const detail=document.createElement("details"),summary=document.createElement("summary");summary.textContent=r.fiche.mot;detail.append(summary,def);let consultee=false;detail.ontoggle=()=>{if(detail.open&&!consultee){consultee=true;onAide()}};contenu.append(detail)}else contenu.append(mot,def)}
  if(fiches.some(r=>!r.fiche)){const p=document.createElement("p");p.textContent="Certaines définitions sont indisponibles. Tu peux poursuivre ton travail.";contenu.append(p);charge=false}
  };
 }
