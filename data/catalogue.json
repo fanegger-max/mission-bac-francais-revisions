@@ -7088,6 +7088,771 @@
       ]
     },
     {
+      "id": "les-accords-grammaticaux",
+      "title": "Les accords grammaticaux",
+      "category": "Grammaire",
+      "group": "Notions grammaticales",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Maîtriser et justifier les accords du verbe, du participe passé et du groupe nominal.",
+      "summary": "Repérer le mot qui commande l’accord, puis appliquer la règle et ses exceptions.",
+      "example": "Les lettres que j’ai écrites : le COD précède le participe passé.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/les-accords-seconde/"
+        },
+        {
+          "id": "exercices",
+          "title": "Je m’entraîne"
+        },
+        {
+          "id": "synthese",
+          "title": "De mémoire",
+          "recall": [
+            {
+              "prompt": "Avec quoi le verbe conjugué s’accorde-t-il ?",
+              "answer": "Avec son sujet en personne et en nombre."
+            },
+            {
+              "prompt": "Comment accorder avec qui sujet ?",
+              "answer": "Avec l’antécédent du relatif qui."
+            },
+            {
+              "prompt": "Comment accorder le participe adjectival ?",
+              "answer": "Avec le nom auquel il se rapporte."
+            },
+            {
+              "prompt": "Avec être hors verbes pronominaux ?",
+              "answer": "Accord en genre et nombre avec le sujet."
+            },
+            {
+              "prompt": "Avec avoir ?",
+              "answer": "Accord avec le COD placé avant ; sinon invariabilité."
+            },
+            {
+              "prompt": "Avec un verbe pronominal ?",
+              "answer": "Identifier le type de verbe et la fonction de se ; vérifier la place du COD."
+            },
+            {
+              "prompt": "Fait suivi d’un infinitif ?",
+              "answer": "Toujours invariable."
+            },
+            {
+              "prompt": "Laissé suivi d’un infinitif ?",
+              "answer": "Invariable selon les rectifications de 1990."
+            },
+            {
+              "prompt": "Comment accorder les adjectifs dans le GN ?",
+              "answer": "Avec le nom qualifié ; masculin pluriel pour plusieurs noms de genres différents."
+            },
+            {
+              "prompt": "Les couleurs composées ?",
+              "answer": "Elles restent invariables."
+            },
+            {
+              "prompt": "Quand cent et vingt prennent-ils s ?",
+              "answer": "Quand ils sont multipliés et non suivis d’un autre nombre dans un cardinal."
+            }
+          ]
+        }
+      ],
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "AG1",
+            "text": "Au fond du jardin pousse deux cyprès.",
+            "target": "pousse",
+            "prompt": "Quelle forme du verbe convient au présent ?",
+            "answer": "poussent",
+            "options": [
+              "poussent",
+              "pousse",
+              "pousses",
+              "poussait"
+            ],
+            "explanation": "Le sujet inversé deux cyprès est pluriel.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG2",
+            "text": "Le parfum des roses attirent les abeilles.",
+            "target": "attirent",
+            "prompt": "Quelle forme convient au présent ?",
+            "answer": "attire",
+            "options": [
+              "attire",
+              "attirent",
+              "attires",
+              "attirons"
+            ],
+            "explanation": "Le noyau du sujet est parfum, singulier.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG3",
+            "text": "C’est vous qui décide.",
+            "target": "décide",
+            "prompt": "Quelle forme convient au présent ?",
+            "answer": "décidez",
+            "options": [
+              "décidez",
+              "décident",
+              "décide",
+              "décidons"
+            ],
+            "explanation": "Qui reprend vous, deuxième personne du pluriel.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG4",
+            "text": "Chacun choisissent son itinéraire.",
+            "target": "choisissent",
+            "prompt": "Quelle forme convient au présent ?",
+            "answer": "choisit",
+            "options": [
+              "choisit",
+              "choisissent",
+              "choisis",
+              "choisissons"
+            ],
+            "explanation": "Chacun est singulier.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG5",
+            "text": "Ma cousine et moi préparons le dîner.",
+            "target": "préparons",
+            "prompt": "Quel pronom peut remplacer le sujet ?",
+            "answer": "nous",
+            "options": [
+              "nous",
+              "vous",
+              "elles",
+              "elle"
+            ],
+            "explanation": "La première personne l’emporte.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG6",
+            "text": "Les nageuses sont arrivé au bassin.",
+            "target": "arrivé",
+            "prompt": "Quelle forme du participe passé convient ?",
+            "answer": "arrivées",
+            "options": [
+              "arrivées",
+              "arrivés",
+              "arrivée",
+              "arrivé"
+            ],
+            "explanation": "Avec être, accord avec les nageuses, féminin pluriel.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG7",
+            "text": "Les invitations que j’ai reçu sont sur la table.",
+            "target": "reçu",
+            "prompt": "Quelle forme du participe passé convient ?",
+            "answer": "reçues",
+            "options": [
+              "reçues",
+              "reçus",
+              "reçue",
+              "reçu"
+            ],
+            "explanation": "Avec avoir, le COD que reprend invitations et précède le participe.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG8",
+            "text": "Elles ont préparées des affiches.",
+            "target": "préparées",
+            "prompt": "Quelle forme du participe passé convient ?",
+            "answer": "préparé",
+            "options": [
+              "préparé",
+              "préparées",
+              "préparés",
+              "préparée"
+            ],
+            "explanation": "Le COD des affiches suit le participe.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG9",
+            "text": "Les deux sœurs se sont téléphonées.",
+            "target": "téléphonées",
+            "prompt": "Quelle forme du participe passé convient ?",
+            "answer": "téléphoné",
+            "options": [
+              "téléphoné",
+              "téléphonées",
+              "téléphonés",
+              "téléphonée"
+            ],
+            "explanation": "Se est COI : téléphoner à quelqu’un.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG10",
+            "text": "Les danseuses se sont blessé.",
+            "target": "blessé",
+            "prompt": "Quelle forme du participe passé convient ?",
+            "answer": "blessées",
+            "options": [
+              "blessées",
+              "blessés",
+              "blessée",
+              "blessé"
+            ],
+            "explanation": "Se est COD placé avant le participe.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG11",
+            "text": "Les élèves que nous avons faits venir attendent.",
+            "target": "faits",
+            "prompt": "Quelle forme du participe passé convient ?",
+            "answer": "fait",
+            "options": [
+              "fait",
+              "faits",
+              "faite",
+              "faites"
+            ],
+            "explanation": "Fait suivi d’un infinitif reste invariable.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG12",
+            "text": "Ce immense bâtiment domine la place.",
+            "target": "Ce",
+            "prompt": "Quel déterminant convient ?",
+            "answer": "Cet",
+            "options": [
+              "Cet",
+              "Ce",
+              "Cette",
+              "Ces"
+            ],
+            "explanation": "Cet devant un nom masculin singulier avec adjectif commençant par une voyelle.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG13",
+            "text": "Les enfants rangent leurs unique ballon.",
+            "target": "leurs",
+            "prompt": "Quel déterminant convient ?",
+            "answer": "leur",
+            "options": [
+              "leur",
+              "leurs",
+              "son",
+              "sa"
+            ],
+            "explanation": "Ballon est singulier ; leur indique les possesseurs.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG14",
+            "text": "Elle a acheté quatre-vingt cahiers.",
+            "target": "quatre-vingt",
+            "prompt": "Quelle graphie convient ?",
+            "answer": "quatre-vingts",
+            "options": [
+              "quatre-vingts",
+              "quatre-vingt",
+              "quatre-vingtes",
+              "quatres-vingts"
+            ],
+            "explanation": "Vingt multiplié et non suivi d’un nombre prend s.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          },
+          {
+            "id": "AG15",
+            "text": "Des rideaux verts clair décorent la salle.",
+            "target": "verts clair",
+            "prompt": "Quelle graphie convient ?",
+            "answer": "vert clair",
+            "options": [
+              "vert clair",
+              "verts clairs",
+              "verts clair",
+              "vert clairs"
+            ],
+            "explanation": "La couleur composée reste invariable.",
+            "hint": "Repère le mot qui commande l’accord et vérifie la règle applicable."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "ACI1",
+            "text": "Près du portail (attendre) trois visiteurs.",
+            "prompt": "Conjugue le verbe au présent et justifie son accord.",
+            "hint": "Repère le sujet après le verbe.",
+            "correction": "Près du portail attendent trois visiteurs. Sujet inversé pluriel.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI2",
+            "text": "La collection de timbres (appartenir) à mon grand-père.",
+            "prompt": "Conjugue au présent et justifie.",
+            "hint": "Cherche le noyau du sujet.",
+            "correction": "La collection de timbres appartient à mon grand-père. Collection est singulier.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI3",
+            "text": "C’est moi qui (prendre) les notes.",
+            "prompt": "Conjugue au présent et justifie.",
+            "hint": "Cherche l’antécédent de qui.",
+            "correction": "C’est moi qui prends les notes. Qui reprend moi, première personne du singulier.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI4",
+            "text": "Ta sœur et toi (choisir) le menu.",
+            "prompt": "Conjugue au présent et justifie.",
+            "hint": "Remplace le sujet par un pronom.",
+            "correction": "Ta sœur et toi choisissez le menu. Sujet équivalent à vous.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI5",
+            "text": "La plupart (accepter) cette proposition.",
+            "prompt": "Conjugue au présent et justifie.",
+            "hint": "Le pronom désigne plusieurs personnes.",
+            "correction": "La plupart acceptent cette proposition. Accord au pluriel.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI6",
+            "text": "Les feuilles (sécher) recouvrent le chemin.",
+            "prompt": "Écris le participe passé employé comme adjectif et justifie.",
+            "hint": "Accorde avec feuilles.",
+            "correction": "Les feuilles séchées recouvrent le chemin. Féminin pluriel.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI7",
+            "text": "Les lettres furent (distribuer) ce matin.",
+            "prompt": "Accorde le participe passé et justifie.",
+            "hint": "Repère le sujet de la voix passive.",
+            "correction": "Les lettres furent distribuées ce matin. Accord avec le sujet féminin pluriel.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI8",
+            "text": "Nous avons (photographier) les falaises.",
+            "prompt": "Écris le participe passé et justifie.",
+            "hint": "Où se trouve le COD ?",
+            "correction": "Nous avons photographié les falaises. COD après le participe : pas d’accord.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI9",
+            "text": "Les falaises que nous avons (photographier) sont impressionnantes.",
+            "prompt": "Écris le participe passé et justifie.",
+            "hint": "Que reprend falaises.",
+            "correction": "Photographiées : COD que, féminin pluriel, placé avant.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI10",
+            "text": "Des cerises, elles en ont (manger).",
+            "prompt": "Écris le participe passé et justifie.",
+            "hint": "Observe le pronom en.",
+            "correction": "Mangé : avec en COD, le participe reste généralement invariable.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI11",
+            "text": "Les voyageuses se sont (souvenir) de leur séjour.",
+            "prompt": "Accorde le participe passé et justifie.",
+            "hint": "Verbe essentiellement pronominal.",
+            "correction": "Souvenues : accord avec le sujet féminin pluriel.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI12",
+            "text": "Elle s’est (laver) les mains.",
+            "prompt": "Écris le participe passé et justifie.",
+            "hint": "Cherche le COD.",
+            "correction": "Lavé : COD les mains placé après ; se est COI.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI13",
+            "text": "(ce) ancien immeuble sera rénové.",
+            "prompt": "Choisis la forme du déterminant démonstratif.",
+            "hint": "Ancien commence par une voyelle.",
+            "correction": "Cet ancien immeuble : cet devant une voyelle.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI14",
+            "text": "Des vestes (orange) et des pantalons (gris).",
+            "prompt": "Accorde les adjectifs de couleur et justifie.",
+            "hint": "Orange est issu d’un nom.",
+            "correction": "Des vestes orange et des pantalons gris. Orange invariable ; gris s’accorde au masculin pluriel.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACI15",
+            "text": "Une (nouveau) élève et un (nouveau) élève.",
+            "prompt": "Accorde les adjectifs et justifie les deux formes.",
+            "hint": "Observe le genre et le début du nom.",
+            "correction": "Une nouvelle élève et un nouvel élève. Nouvel devant voyelle au masculin singulier.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "ACA1",
+            "text": "Au milieu des ruines (se dresser) une tour et deux arches.",
+            "prompt": "Conjugue au présent et justifie l’accord.",
+            "hint": null,
+            "correction": "Au milieu des ruines se dressent une tour et deux arches. Sujets coordonnés pluriels.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACA2",
+            "text": "Les livres, les cahiers, les stylos : tout (être) prêt.",
+            "prompt": "Conjugue au présent et justifie.",
+            "hint": null,
+            "correction": "Tout est prêt : accord avec le pronom de reprise singulier.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACA3",
+            "text": "Les deux candidates se sont (rencontrer), puis se sont (parler).",
+            "prompt": "Écris les participes passés et explique la différence.",
+            "hint": null,
+            "correction": "Rencontrées : se COD placé avant. Parlé : se COI, aucun COD.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACA4",
+            "text": "Les robes qu’elle a (choisir), elle les a (faire) retoucher.",
+            "prompt": "Écris les participes passés et justifie.",
+            "hint": null,
+            "correction": "Choisies : COD que reprenant robes placé avant. Fait : suivi d’un infinitif, invariable.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACA5",
+            "text": "Les portes se sont (ouvrir) à neuf heures.",
+            "prompt": "Accorde le participe passé et justifie.",
+            "hint": null,
+            "correction": "Ouvertes : emploi pronominal de sens passif, accord avec portes.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACA6",
+            "text": "Les fortes chaleurs qu’il a (faire) ont (abîmer) les récoltes.",
+            "prompt": "Écris les participes passés et justifie.",
+            "hint": null,
+            "correction": "Fait : emploi impersonnel, invariable. Abîmé : COD les récoltes placé après.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACA7",
+            "text": "Deux (cent) pages et quatre-(vingt)-trois illustrations.",
+            "prompt": "Écris les nombres en lettres avec les accords nécessaires.",
+            "hint": null,
+            "correction": "Deux cents pages et quatre-vingt-trois illustrations. Cent multiplié sans nombre suivant prend s ; vingt suivi de trois reste invariable.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACA8",
+            "text": "Une écharpe et un bonnet (neuf), des gants (bleu marine).",
+            "prompt": "Accorde les adjectifs et justifie.",
+            "hint": null,
+            "correction": "Une écharpe et un bonnet neufs : masculin pluriel. Des gants bleu marine : couleur composée invariable.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACA9",
+            "text": "(Émerveiller) par le spectacle, les fillettes sont (rester) silencieuses.",
+            "prompt": "Écris les participes passés et justifie.",
+            "hint": null,
+            "correction": "Émerveillées : participe adjectival apposé à fillettes. Restées : auxiliaire être, accord avec le sujet.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          },
+          {
+            "id": "ACA10",
+            "text": "Les enfants, nous les avons (laisser) jouer pendant deux (demi)-journées.",
+            "prompt": "Écris les formes correctes et justifie selon les règles du cours.",
+            "hint": null,
+            "correction": "Laissé : invariable devant infinitif selon les rectifications de 1990. Demi-journées : demi invariable avant le nom.",
+            "criteria": [
+              "J’ai écrit les formes correctes.",
+              "J’ai justifié les accords demandés."
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "accord-test-0",
+          "prompt": "Les portes sont (fermer).",
+          "answer": "fermées",
+          "distractors": [
+            "fermé",
+            "fermés",
+            "fermée"
+          ],
+          "explanation": "Accord avec portes.",
+          "topic": "accords"
+        },
+        {
+          "id": "accord-test-1",
+          "prompt": "Les pommes que tu as (cueillir).",
+          "answer": "cueillies",
+          "distractors": [
+            "cueilli",
+            "cueillis",
+            "cueillie"
+          ],
+          "explanation": "COD placé avant.",
+          "topic": "accords"
+        },
+        {
+          "id": "accord-test-2",
+          "prompt": "Ils se sont (écrire).",
+          "answer": "écrit",
+          "distractors": [
+            "écrits",
+            "écrites",
+            "écrite"
+          ],
+          "explanation": "Se est COI.",
+          "topic": "accords"
+        },
+        {
+          "id": "accord-test-3",
+          "prompt": "Le bruit des moteurs (cesser) au présent.",
+          "answer": "cesse",
+          "distractors": [
+            "cessent",
+            "cesses",
+            "cessons"
+          ],
+          "explanation": "Noyau bruit singulier.",
+          "topic": "accords"
+        },
+        {
+          "id": "accord-test-4",
+          "prompt": "Des foulards (bleu clair).",
+          "answer": "bleu clair",
+          "distractors": [
+            "bleus clairs",
+            "bleus clair",
+            "bleu clairs"
+          ],
+          "explanation": "Couleur composée invariable.",
+          "topic": "accords"
+        },
+        {
+          "id": "accord-test-5",
+          "prompt": "Trois (cent) euros.",
+          "answer": "cents",
+          "distractors": [
+            "cent",
+            "centes"
+          ],
+          "explanation": "Cent multiplié sans nombre suivant.",
+          "topic": "accords"
+        }
+      ],
+      "memorySheet": [
+        [
+          "Avec quoi le verbe conjugué s’accorde-t-il ?",
+          "Sujet",
+          "Avec son sujet en personne et en nombre."
+        ],
+        [
+          "Comment accorder avec qui sujet ?",
+          "Antécédent",
+          "Avec l’antécédent du relatif qui."
+        ],
+        [
+          "Comment accorder le participe adjectival ?",
+          "Nom",
+          "Avec le nom auquel il se rapporte."
+        ],
+        [
+          "Avec être hors verbes pronominaux ?",
+          "Sujet",
+          "Accord en genre et nombre avec le sujet."
+        ],
+        [
+          "Avec avoir ?",
+          "COD avant",
+          "Accord avec le COD placé avant ; sinon invariabilité."
+        ],
+        [
+          "Avec un verbe pronominal ?",
+          "Sens et fonction de se",
+          "Identifier le type de verbe et la fonction de se ; vérifier la place du COD."
+        ],
+        [
+          "Fait suivi d’un infinitif ?",
+          "Invariable",
+          "Toujours invariable."
+        ],
+        [
+          "Laissé suivi d’un infinitif ?",
+          "1990",
+          "Invariable selon les rectifications de 1990."
+        ],
+        [
+          "Comment accorder les adjectifs dans le GN ?",
+          "Noyau",
+          "Avec le nom qualifié ; masculin pluriel pour plusieurs noms de genres différents."
+        ],
+        [
+          "Les couleurs composées ?",
+          "Invariables",
+          "Elles restent invariables."
+        ],
+        [
+          "Quand cent et vingt prennent-ils s ?",
+          "Multipliés",
+          "Quand ils sont multipliés et non suivis d’un autre nombre dans un cardinal."
+        ]
+      ],
+      "reportSections": [
+        {
+          "title": "Accords grammaticaux",
+          "items": [
+            [
+              "Avec quoi le verbe conjugué s’accorde-t-il ?",
+              "Avec son sujet en personne et en nombre."
+            ],
+            [
+              "Comment accorder avec qui sujet ?",
+              "Avec l’antécédent du relatif qui."
+            ],
+            [
+              "Comment accorder le participe adjectival ?",
+              "Avec le nom auquel il se rapporte."
+            ],
+            [
+              "Avec être hors verbes pronominaux ?",
+              "Accord en genre et nombre avec le sujet."
+            ],
+            [
+              "Avec avoir ?",
+              "Accord avec le COD placé avant ; sinon invariabilité."
+            ],
+            [
+              "Avec un verbe pronominal ?",
+              "Identifier le type de verbe et la fonction de se ; vérifier la place du COD."
+            ],
+            [
+              "Fait suivi d’un infinitif ?",
+              "Toujours invariable."
+            ],
+            [
+              "Laissé suivi d’un infinitif ?",
+              "Invariable selon les rectifications de 1990."
+            ],
+            [
+              "Comment accorder les adjectifs dans le GN ?",
+              "Avec le nom qualifié ; masculin pluriel pour plusieurs noms de genres différents."
+            ],
+            [
+              "Les couleurs composées ?",
+              "Elles restent invariables."
+            ],
+            [
+              "Quand cent et vingt prennent-ils s ?",
+              "Quand ils sont multipliés et non suivis d’un autre nombre dans un cardinal."
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "les-types-et-formes-de-phrase",
       "title": "Les types et formes de phrase",
       "category": "Grammaire",
