@@ -91,7 +91,7 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       prompt.style.cssText="font-size:1.15rem;font-weight:700;color:#2b2d42;margin:12px 0;";
       const sentence=el("p","",body,"differentiated-sentence");
       if(at>=0){sentence.append(document.createTextNode(q.text.slice(0,at)));el("strong",q.text.slice(at,at+target.length),sentence);sentence.append(document.createTextNode(q.text.slice(at+target.length)));}else sentence.textContent=q.text;
-      el("small","Phrase construite",body);
+      if(q.source && !/^phrase construite$/i.test(q.source.trim())) el("small",q.source,body);
       if(q.hint && state.level!=="autonomous"){
         const details=el("details","",body);el("summary","Besoin d’un indice ?",details);el("p",q.hint,details);
       }
