@@ -251,6 +251,8 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       const card = el("fieldset", "", box, "quiz-options practice-question");
       el("legend", `Question ${index + 1}`, card);
       el("p", question.prompt, card, "quiz-prompt");
+      // Aide réservée à l’entraînement, jamais au mini-test.
+      void import("./glossaire/panneau.mjs").then(m=>{if(card.isConnected)m.installerAideContextuelle(card,question.id)}).catch(()=>{});
       const options = [question.answer, ...question.distractors];
       for (let i = options.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [options[i], options[j]] = [options[j], options[i]]; }
       let choice = null;
