@@ -5618,17 +5618,19 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase en utilisant un terme précis pour exprimer la même idée. Rédige une phrase complète, puis compare-la avec la correction. Consulte le glossaire si nécessaire.",
               "items": [
                 {
-                  "phrase": "Perdican utilise Rosette comme un moyen de blesser Camille. Quel verbe précise cette analyse ?",
+                  "phrase": "Perdican utilise Rosette comme un moyen de blesser Camille.",
                   "aides": [
                     "instrumentaliser-01"
                   ],
-                  "correction": "Instrumentaliser — Utiliser une personne ou une chose pour atteindre son propre objectif, sans tenir compte de sa valeur ou de ses intérêts.",
+                  "correction": "Perdican instrumentalise Rosette pour blesser Camille.\n\nInstrumentaliser — Utiliser une personne ou une chose pour atteindre son propre objectif, sans tenir compte de sa valeur ou de ses intérêts.",
                   "criteres": [
-                    "Ma réponse exprime le sens précis du terme."
-                  ]
+                    "J’ai rédigé une phrase complète.",
+                    "Le terme est correctement employé et le sens initial est conservé."
+                  ],
+                  "consigne": "Utilise un verbe précis dans ta reformulation."
                 }
               ]
             },
@@ -5681,17 +5683,19 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase en utilisant un terme précis pour exprimer la même idée. Rédige une phrase complète, puis compare-la avec la correction. Consulte le glossaire si nécessaire.",
               "items": [
                 {
-                  "phrase": "Camille cherche à cacher ses sentiments. Quel verbe convient ?",
+                  "phrase": "Camille cherche à cacher ses sentiments.",
                   "aides": [
                     "dissimuler-01"
                   ],
-                  "correction": "Dissimuler — Cacher quelque chose pour empêcher les autres de le découvrir.",
+                  "correction": "Camille cherche à dissimuler ses sentiments.\n\nDissimuler — Cacher quelque chose pour empêcher les autres de le découvrir.",
                   "criteres": [
-                    "Ma réponse exprime le sens précis du terme."
-                  ]
+                    "J’ai rédigé une phrase complète.",
+                    "Le terme est correctement employé et le sens initial est conservé."
+                  ],
+                  "consigne": "Utilise un verbe précis dans ta reformulation."
                 }
               ]
             },
@@ -5744,17 +5748,19 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase en utilisant un terme précis pour exprimer la même idée. Rédige une phrase complète, puis compare-la avec la correction. Consulte le glossaire si nécessaire.",
               "items": [
                 {
-                  "phrase": "Un personnage affiche un sentiment qu’il n’éprouve pas. Quel verbe convient ?",
+                  "phrase": "Un personnage affiche un sentiment qu’il n’éprouve pas.",
                   "aides": [
                     "feindre-01"
                   ],
-                  "correction": "Feindre — Faire semblant d'éprouver un sentiment ou de se trouver dans une situation.",
+                  "correction": "Un personnage feint un sentiment qu’il n’éprouve pas.\n\nFeindre — Faire semblant d'éprouver un sentiment ou de se trouver dans une situation.",
                   "criteres": [
-                    "Ma réponse exprime le sens précis du terme."
-                  ]
+                    "J’ai rédigé une phrase complète.",
+                    "Le terme est correctement employé et le sens initial est conservé."
+                  ],
+                  "consigne": "Utilise un verbe précis dans ta reformulation."
                 }
               ]
             },
@@ -5807,17 +5813,19 @@
               ]
             },
             "intermediaire": {
-              "consigne": "Réponds avec tes propres mots, puis compare avec la correction.",
+              "consigne": "Reformule chaque phrase en utilisant un terme précis pour exprimer la même idée. Rédige une phrase complète, puis compare-la avec la correction. Consulte le glossaire si nécessaire.",
               "items": [
                 {
-                  "phrase": "Un personnage change brusquement d’attitude. Quel nom convient ?",
+                  "phrase": "Un personnage change brusquement d’attitude.",
                   "aides": [
                     "revirement-01"
                   ],
-                  "correction": "Revirement — Changement important de décision, d'opinion ou d'attitude, souvent dans un sens opposé au précédent.",
+                  "correction": "Le personnage opère un revirement.\n\nRevirement — Changement important de décision, d'opinion ou d'attitude, souvent dans un sens opposé au précédent.",
                   "criteres": [
-                    "Ma réponse exprime le sens précis du terme."
-                  ]
+                    "J’ai rédigé une phrase complète.",
+                    "Le terme est correctement employé et le sens initial est conservé."
+                  ],
+                  "consigne": "Utilise un nom précis dans ta reformulation."
                 }
               ]
             },
