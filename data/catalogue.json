@@ -5653,6 +5653,733 @@
       }
     },
     {
+      "id": "les-fonctions-liees-a-la-phrase",
+      "title": "Les fonctions liées à la phrase",
+      "category": "Grammaire",
+      "group": "Notions grammaticales",
+      "status": "ready",
+      "levels": [
+        "Seconde",
+        "Première générale",
+        "Première technologique"
+      ],
+      "objective": "Identifier les compléments circonstanciels, leur nature et leur valeur, et justifier leur fonction.",
+      "summary": "Les compléments circonstanciels de phrase sont généralement supprimables et déplaçables.",
+      "example": "Après le repas, nous lisons : après le repas est un CC de temps.",
+      "tasks": [
+        {
+          "id": "cours",
+          "title": "Revoir le cours",
+          "url": "https://missionbacfrancais.fr/les-fonctions-grammaticales/"
+        },
+        {
+          "id": "exercices",
+          "title": "Je m’entraîne"
+        },
+        {
+          "id": "synthese",
+          "title": "De mémoire",
+          "recall": [
+            {
+              "prompt": "Quel rôle joue un CC ?",
+              "answer": "Il précise les circonstances d’un événement."
+            },
+            {
+              "prompt": "Quels tests permettent de reconnaître un CC de phrase ?",
+              "answer": "Suppression et déplacement, généralement possibles."
+            },
+            {
+              "prompt": "Quelles sont les neuf valeurs du cours ?",
+              "answer": "Temps, lieu, manière, moyen, cause, but, conséquence, condition, concession."
+            },
+            {
+              "prompt": "Comment distinguer manière et moyen ?",
+              "answer": "La manière décrit comment ; le moyen indique par quel procédé ou instrument."
+            },
+            {
+              "prompt": "Comment distinguer cause et conséquence ?",
+              "answer": "La cause explique l’événement ; la conséquence en résulte."
+            },
+            {
+              "prompt": "Comment reconnaître le but ?",
+              "answer": "Il exprime le résultat recherché."
+            },
+            {
+              "prompt": "Comment reconnaître la concession ?",
+              "answer": "Un obstacle qui n’empêche pas le fait principal."
+            },
+            {
+              "prompt": "Comment distinguer CC et complément essentiel ?",
+              "answer": "Le complément essentiel est étroitement lié à la construction du verbe."
+            }
+          ]
+        }
+      ],
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "CG1",
+            "text": "À l’aube, les pêcheurs levèrent l’ancre.",
+            "target": "À l’aube",
+            "answer": "Temps",
+            "explanation": "Le groupe précise quand ils levèrent l’ancre.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "Temps",
+              "Lieu",
+              "Condition",
+              "Cause"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG2",
+            "text": "Les enfants construisent une cabane derrière le hangar.",
+            "target": "derrière le hangar",
+            "answer": "Lieu",
+            "explanation": "Le groupe précise où ils construisent.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "Lieu",
+              "Temps",
+              "Moyen",
+              "Manière"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG3",
+            "text": "Le serveur posa les verres avec précaution.",
+            "target": "avec précaution",
+            "answer": "Manière",
+            "explanation": "Le groupe précise comment il les posa.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "Manière",
+              "Moyen",
+              "Cause",
+              "But"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG4",
+            "text": "Elle découpa le carton avec des ciseaux.",
+            "target": "avec des ciseaux",
+            "answer": "Moyen",
+            "explanation": "Les ciseaux sont l’instrument utilisé.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "Moyen",
+              "Manière",
+              "Cause",
+              "Lieu"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG5",
+            "text": "À cause du gel, les routes étaient glissantes.",
+            "target": "À cause du gel",
+            "answer": "Cause",
+            "explanation": "Le gel explique l’état des routes.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "Cause",
+              "Conséquence",
+              "But",
+              "Condition"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG6",
+            "text": "Il ferma la porte pour éviter les courants d’air.",
+            "target": "pour éviter les courants d’air",
+            "answer": "But",
+            "explanation": "Le groupe indique l’objectif poursuivi.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "But",
+              "Cause",
+              "Conséquence",
+              "Moyen"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG7",
+            "text": "Elle riait au point d’en pleurer.",
+            "target": "au point d’en pleurer",
+            "answer": "Conséquence",
+            "explanation": "Les pleurs résultent du rire.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "Conséquence",
+              "Cause",
+              "But",
+              "Concession"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG8",
+            "text": "En cas de panne, appelle le gardien.",
+            "target": "En cas de panne",
+            "answer": "Condition",
+            "explanation": "La panne est la condition de l’appel.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "Condition",
+              "Cause",
+              "Concession",
+              "Temps"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG9",
+            "text": "Malgré le vent, les promeneurs poursuivirent leur marche.",
+            "target": "Malgré le vent",
+            "answer": "Concession",
+            "explanation": "Le vent constitue un obstacle qui n’empêche pas la marche.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "Concession",
+              "Condition",
+              "Cause",
+              "Conséquence"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG10",
+            "text": "Les ouvriers reprendront le chantier lundi prochain.",
+            "target": "lundi prochain",
+            "answer": "Temps",
+            "explanation": "Ce GN précise quand le chantier reprendra.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "Temps",
+              "Lieu",
+              "Condition",
+              "Cause"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG11",
+            "text": "Le conférencier répondit posément.",
+            "target": "posément",
+            "answer": "Manière",
+            "explanation": "Cet adverbe précise comment il répondit.",
+            "prompt": "Quelle circonstance le mot en gras exprime-t-il ?",
+            "options": [
+              "Manière",
+              "Moyen",
+              "Cause",
+              "But"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG12",
+            "text": "Les voisins discutent sous le porche.",
+            "target": "sous le porche",
+            "answer": "Lieu",
+            "explanation": "Le groupe situe la discussion.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "Lieu",
+              "Temps",
+              "Moyen",
+              "Manière"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG13",
+            "text": "Faute de lumière, nous interrompîmes la lecture.",
+            "target": "Faute de lumière",
+            "answer": "Cause",
+            "explanation": "Le manque de lumière explique l’interruption.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "Cause",
+              "Conséquence",
+              "But",
+              "Condition"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG14",
+            "text": "Elle note les dates afin de ne rien oublier.",
+            "target": "afin de ne rien oublier",
+            "answer": "But",
+            "explanation": "Le groupe exprime l’objectif de la prise de notes.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "But",
+              "Cause",
+              "Conséquence",
+              "Moyen"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          },
+          {
+            "id": "CG15",
+            "text": "Si le ciel se dégage, nous observerons les étoiles.",
+            "target": "Si le ciel se dégage",
+            "answer": "Condition",
+            "explanation": "La subordonnée indique à quelle condition l’observation aura lieu.",
+            "prompt": "Quelle circonstance le groupe de mots en gras exprime-t-il ?",
+            "options": [
+              "Condition",
+              "Cause",
+              "Concession",
+              "Temps"
+            ],
+            "hint": "Cherche quelle information ce groupe apporte à l’action ou à la situation."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "CI1",
+            "text": "Au coucher du soleil, les hirondelles regagnèrent leur nid.",
+            "prompt": "Relève le complément circonstanciel, indique sa nature et sa valeur.",
+            "hint": "Repère le groupe initial.",
+            "correction": "« Au coucher du soleil » : groupe prépositionnel nominal, CC de temps.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI2",
+            "text": "Les enfants dessinent dans la cour.",
+            "prompt": "Déplace puis supprime le complément circonstanciel de lieu.",
+            "hint": "Commence par le groupe introduit par dans.",
+            "correction": "Dans la cour, les enfants dessinent. Les enfants dessinent. « Dans la cour » est un CC de lieu.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI3",
+            "text": "Le menuisier assemble les planches avec une perceuse.",
+            "prompt": "Indique la nature et la valeur de « avec une perceuse ».",
+            "hint": "Distingue instrument et façon d’agir.",
+            "correction": "Groupe prépositionnel nominal, CC de moyen : la perceuse est l’instrument.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI4",
+            "text": "Le témoin s’exprima avec assurance.",
+            "prompt": "Indique la nature et la valeur de « avec assurance ».",
+            "hint": "Comment s’exprime-t-il ?",
+            "correction": "Groupe prépositionnel nominal, CC de manière.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI5",
+            "text": "En raison des travaux, la bibliothèque fermera demain.",
+            "prompt": "Relève les deux compléments circonstanciels et indique leurs valeurs.",
+            "hint": "Distingue raison et moment.",
+            "correction": "« En raison des travaux » : cause ; « demain » : temps.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI6",
+            "text": "Elle s’entraîne pour améliorer son endurance.",
+            "prompt": "Indique la nature et la valeur du groupe « pour améliorer son endurance ».",
+            "hint": "Cherche l’objectif.",
+            "correction": "Groupe prépositionnel infinitif, CC de but.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI7",
+            "text": "Le soleil brillait au point de nous éblouir.",
+            "prompt": "Indique la valeur de « au point de nous éblouir » et justifie.",
+            "hint": "Cherche le résultat.",
+            "correction": "CC de conséquence : l’éblouissement résulte de l’intensité du soleil.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI8",
+            "text": "Sans autorisation, vous ne pourrez pas entrer.",
+            "prompt": "Indique la valeur de « Sans autorisation » et reformule avec si.",
+            "hint": "Imagine la condition nécessaire.",
+            "correction": "CC de condition. Si vous n’avez pas d’autorisation, vous ne pourrez pas entrer.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI9",
+            "text": "En dépit de sa blessure, le joueur termina le match.",
+            "prompt": "Indique la valeur du groupe initial et justifie.",
+            "hint": "Quel obstacle n’empêche pas l’action ?",
+            "correction": "CC de concession : la blessure n’empêche pas le joueur de terminer.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI10",
+            "text": "Nous avons déjeuné hier.",
+            "prompt": "Indique la nature et la fonction de « hier », puis déplace-le.",
+            "hint": "Commence la phrase par hier.",
+            "correction": "Adverbe, CC de temps. Hier, nous avons déjeuné.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI11",
+            "text": "Les musiciens répéteront toute la matinée.",
+            "prompt": "Indique la nature et la fonction de « toute la matinée ».",
+            "hint": "Cherche le noyau du groupe.",
+            "correction": "GN, CC de temps exprimant une durée.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI12",
+            "text": "Lorsque le rideau se leva, le public se tut.",
+            "prompt": "Délimite le CC, indique sa nature et sa valeur.",
+            "hint": "Repère le verbe de la subordonnée.",
+            "correction": "« Lorsque le rideau se leva » : proposition subordonnée circonstancielle de temps.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI13",
+            "text": "Le chat dort sur le canapé. Le chat se rend sur le balcon.",
+            "prompt": "Compare la fonction des groupes introduits par sur.",
+            "hint": "Observe la construction de chaque verbe.",
+            "correction": "« Sur le canapé » : CC de lieu, supprimable et déplaçable. « Sur le balcon » : complément essentiel de lieu de se rendre, indiquant la destination.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI14",
+            "text": "La couverture du livre se déchira pendant le transport.",
+            "prompt": "Distingue le complément du nom et le complément circonstanciel.",
+            "hint": "Quel groupe précise un nom ?",
+            "correction": "« Du livre » : CDN de couverture ; « pendant le transport » : CC de temps.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CI15",
+            "text": "Le technicien répond à son collègue avec patience.",
+            "prompt": "Distingue le COI et le complément circonstanciel.",
+            "hint": "Essaie lui et la suppression.",
+            "correction": "« À son collègue » : COI (lui répond) ; « avec patience » : CC de manière, supprimable.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "CA1",
+            "text": "Chaque soir, les voisins se retrouvent devant la fontaine pour discuter.",
+            "prompt": "Relève les trois CC, indique leur nature et leur valeur.",
+            "hint": null,
+            "correction": "« Chaque soir » : GN, temps ; « devant la fontaine » : groupe prépositionnel nominal, lieu ; « pour discuter » : groupe prépositionnel infinitif, but.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CA2",
+            "text": "Grâce à une lampe frontale, le randonneur avançait prudemment dans le tunnel.",
+            "prompt": "Relève les CC et distingue le moyen, la manière et le lieu.",
+            "hint": null,
+            "correction": "« Grâce à une lampe frontale » : moyen (instrument permettant d’avancer) ; « prudemment » : manière ; « dans le tunnel » : lieu.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CA3",
+            "text": "Parce que le moteur surchauffait, le conducteur s’arrêta pour le laisser refroidir.",
+            "prompt": "Délimite les CC, indique leur nature et leur valeur.",
+            "hint": null,
+            "correction": "« Parce que le moteur surchauffait » : subordonnée circonstancielle de cause ; « pour le laisser refroidir » : groupe prépositionnel infinitif de but.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CA4",
+            "text": "Malgré les avertissements, les visiteurs avancèrent jusqu’à la grille.",
+            "prompt": "Analyse le groupe initial et justifie sa fonction par deux manipulations.",
+            "hint": null,
+            "correction": "« Malgré les avertissements » : groupe prépositionnel, CC de concession. Suppression : Les visiteurs avancèrent jusqu’à la grille. Déplacement : Les visiteurs avancèrent jusqu’à la grille malgré les avertissements.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CA5",
+            "text": "Si la neige fond, les sentiers rouvriront au printemps.",
+            "prompt": "Identifie les CC et précise leur nature et leur valeur.",
+            "hint": null,
+            "correction": "« Si la neige fond » : subordonnée circonstancielle de condition ; « au printemps » : groupe prépositionnel nominal, CC de temps.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CA6",
+            "text": "Le bébé criait au point de réveiller ses parents.",
+            "prompt": "Identifie le CC et explique pourquoi il ne s’agit pas d’un but.",
+            "hint": null,
+            "correction": "« Au point de réveiller ses parents » : groupe prépositionnel infinitif, CC de conséquence ; le réveil est un résultat, non un objectif.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CA7",
+            "text": "Le bateau navigue près des côtes. Le bateau se dirige vers le port.",
+            "prompt": "Compare les compléments de lieu en t’appuyant sur la construction des verbes.",
+            "hint": null,
+            "correction": "« Près des côtes » : CC de lieu, supprimable. « Vers le port » : complément essentiel de direction de se diriger.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CA8",
+            "text": "Le bruit des machines gênait les employés pendant la réunion.",
+            "prompt": "Distingue CDN, COD et CC ; justifie chaque fonction.",
+            "hint": null,
+            "correction": "« Des machines » : CDN de bruit ; « les employés » : COD de gênait (les gênait) ; « pendant la réunion » : CC de temps, supprimable et déplaçable.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CA9",
+            "text": "La chorale chante avec enthousiasme. La chorale enregistre le concert avec un microphone.",
+            "prompt": "Compare les valeurs des groupes introduits par avec.",
+            "hint": null,
+            "correction": "« Avec enthousiasme » : manière ; « avec un microphone » : moyen. Le premier décrit la façon de chanter, le second l’instrument.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          },
+          {
+            "id": "CA10",
+            "text": "Avant le départ, les guides vérifièrent le matériel avec soin afin de garantir la sécurité.",
+            "prompt": "Relève les CC, indique leurs valeurs et supprime-les pour retrouver la phrase minimale.",
+            "hint": null,
+            "correction": "« Avant le départ » : temps ; « avec soin » : manière ; « afin de garantir la sécurité » : but. Les guides vérifièrent le matériel.",
+            "criteria": [
+              "J’ai identifié les compléments et leurs valeurs.",
+              "J’ai effectué les manipulations demandées."
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "cc-test-0",
+          "prompt": "Le chien aboie bruyamment. Quelle valeur circonstancielle exprime « bruyamment » ?",
+          "answer": "Manière",
+          "distractors": [
+            "Moyen",
+            "Cause",
+            "But"
+          ],
+          "explanation": "Ce groupe exprime la façon d’aboyer.",
+          "topic": "cc-Manière"
+        },
+        {
+          "id": "cc-test-1",
+          "prompt": "Le train arrivera à midi. Quelle valeur circonstancielle exprime « à midi » ?",
+          "answer": "Temps",
+          "distractors": [
+            "Lieu",
+            "Condition",
+            "Cause"
+          ],
+          "explanation": "Ce groupe exprime le moment de l’arrivée.",
+          "topic": "cc-Temps"
+        },
+        {
+          "id": "cc-test-2",
+          "prompt": "Elle peint avec un pinceau. Quelle valeur circonstancielle exprime « avec un pinceau » ?",
+          "answer": "Moyen",
+          "distractors": [
+            "Manière",
+            "Cause",
+            "Lieu"
+          ],
+          "explanation": "Ce groupe exprime l’instrument utilisé.",
+          "topic": "cc-Moyen"
+        },
+        {
+          "id": "cc-test-3",
+          "prompt": "Il tremble à cause du froid. Quelle valeur circonstancielle exprime « à cause du froid » ?",
+          "answer": "Cause",
+          "distractors": [
+            "Conséquence",
+            "But",
+            "Condition"
+          ],
+          "explanation": "Ce groupe exprime la raison du tremblement.",
+          "topic": "cc-Cause"
+        },
+        {
+          "id": "cc-test-4",
+          "prompt": "Elle économise pour acheter un vélo. Quelle valeur circonstancielle exprime « pour acheter un vélo » ?",
+          "answer": "But",
+          "distractors": [
+            "Cause",
+            "Conséquence",
+            "Moyen"
+          ],
+          "explanation": "Ce groupe exprime l’objectif de l’économie.",
+          "topic": "cc-But"
+        },
+        {
+          "id": "cc-test-5",
+          "prompt": "Malgré la chaleur, il court. Quelle valeur circonstancielle exprime « Malgré la chaleur » ?",
+          "answer": "Concession",
+          "distractors": [
+            "Condition",
+            "Cause",
+            "Conséquence"
+          ],
+          "explanation": "Ce groupe exprime un obstacle qui n’empêche pas la course.",
+          "topic": "cc-Concession"
+        }
+      ],
+      "memorySheet": [
+        [
+          "Quel rôle joue un CC ?",
+          "Circonstances",
+          "Il précise les circonstances d’un événement."
+        ],
+        [
+          "Quels tests permettent de reconnaître un CC de phrase ?",
+          "Deux tests",
+          "Suppression et déplacement, généralement possibles."
+        ],
+        [
+          "Quelles sont les neuf valeurs du cours ?",
+          "Temps, lieu…",
+          "Temps, lieu, manière, moyen, cause, but, conséquence, condition, concession."
+        ],
+        [
+          "Comment distinguer manière et moyen ?",
+          "Façon / instrument",
+          "La manière décrit comment ; le moyen indique par quel procédé ou instrument."
+        ],
+        [
+          "Comment distinguer cause et conséquence ?",
+          "Origine / résultat",
+          "La cause explique l’événement ; la conséquence en résulte."
+        ],
+        [
+          "Comment reconnaître le but ?",
+          "Objectif",
+          "Il exprime le résultat recherché."
+        ],
+        [
+          "Comment reconnaître la concession ?",
+          "Obstacle",
+          "Un obstacle qui n’empêche pas le fait principal."
+        ],
+        [
+          "Comment distinguer CC et complément essentiel ?",
+          "Construction du verbe",
+          "Le complément essentiel est étroitement lié à la construction du verbe."
+        ]
+      ],
+      "reportSections": [
+        {
+          "title": "Compléments circonstanciels",
+          "items": [
+            [
+              "Quel rôle joue un CC ?",
+              "Il précise les circonstances d’un événement."
+            ],
+            [
+              "Quels tests permettent de reconnaître un CC de phrase ?",
+              "Suppression et déplacement, généralement possibles."
+            ],
+            [
+              "Quelles sont les neuf valeurs du cours ?",
+              "Temps, lieu, manière, moyen, cause, but, conséquence, condition, concession."
+            ],
+            [
+              "Comment distinguer manière et moyen ?",
+              "La manière décrit comment ; le moyen indique par quel procédé ou instrument."
+            ],
+            [
+              "Comment distinguer cause et conséquence ?",
+              "La cause explique l’événement ; la conséquence en résulte."
+            ],
+            [
+              "Comment reconnaître le but ?",
+              "Il exprime le résultat recherché."
+            ],
+            [
+              "Comment reconnaître la concession ?",
+              "Un obstacle qui n’empêche pas le fait principal."
+            ],
+            [
+              "Comment distinguer CC et complément essentiel ?",
+              "Le complément essentiel est étroitement lié à la construction du verbe."
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "les-types-et-formes-de-phrase",
       "title": "Les types et formes de phrase",
       "category": "Grammaire",
