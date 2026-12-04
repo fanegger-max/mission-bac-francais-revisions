@@ -38,6 +38,17 @@ export function installerGlossaire(parent) {
 }
 
 const aidesParOeuvre = {
+"fontenelle-auteur":{"1":["accessible-01"],"3":["nuancer-01"]},
+"fontenelle-connaissances":{"2":["mobiliser-01","astronomie-01"],"3":["divertir-01"]},
+"fontenelle-construction":{"2":["decentrement-01"],"3":["rigueur-01","nuancer-01"]},
+"fontenelle-demarche":{"3":["incertitude-01"]},
+"fontenelle-dialogue":{"1":["dialogue-01"],"2":["transmission-01"]},
+"fontenelle-gout-science":{"1":["mobiliser-01"],"3":["nuancer-01"]},
+"fontenelle-imagination":{"1":["phenomene-01"],"2":["divertir-01"]},
+"fontenelle-personnage-feminin":{"1":["interlocuteur-01"],"3":["accessible-01"]},
+"fontenelle-plaisir":{"2":["se-substituer-01","seduction-01"],"3":["immensite-01"]},
+"fontenelle-presentation":{"3":["marquise-01"]},
+
  "on-ne-badine-pas-avec-l-amour": {2:["couvent-01"],5:["denouement-01","reveler-01"],8:["reveler-01"]},
  "therese-raquin": {3:["durable-01"],6:["paralyse-01"],7:["anatomie-01","passion-01"],8:["denouement-01","reveler-01"]},
  "entretiens-sur-la-pluralite-des-mondes": {2:["interlocuteur-01","marquise-01","philosophe-01"],3:["astronomie-01"],7:["comparaison-01"]}
@@ -54,4 +65,10 @@ export function installerAideContextuelle(parent, questionId, onAide=()=>{}, niv
  for(const r of fiches){if(!r.fiche)continue;const mot=document.createElement("strong"),def=document.createElement("p");mot.textContent=r.fiche.mot;def.textContent=r.fiche.definition_simple;if(niveau==="intermediaire"){const detail=document.createElement("details"),summary=document.createElement("summary");summary.textContent=r.fiche.mot;detail.append(summary,def);detail.ontoggle=()=>{if(detail.open)onAide()};contenu.append(detail)}else contenu.append(mot,def)}
  if(fiches.some(r=>!r.fiche)){const p=document.createElement("p");p.textContent="Certaines définitions sont indisponibles. Tu peux poursuivre ton travail.";contenu.append(p);charge=false}
  };
+}
+
+export function installerAidesFontenelle() {
+ const page=location.pathname.match(/lecture-guidee-(fontenelle-[a-z-]+)\.html$/);
+ if(!page)return;
+ document.querySelectorAll("#fields .question").forEach((card,i)=>installerAideContextuelle(card,page[1]+"-"+(i+1)));
 }
