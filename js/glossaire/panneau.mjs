@@ -2,6 +2,7 @@ import { creerGlossaire } from "./acces.mjs";
 const api = creerGlossaire({base:"https://raw.githubusercontent.com/fanegger-max/mission-bac-francais-ressources/714fa05c63a72fa0a5f01d8ac959aac84318f47f/glossaire/"});
 export function installerGlossaire(parent) {
   if (!parent || parent.querySelector("[data-glossaire-commun]")) return;
+  installerAidesFontenelle();
   const el=(tag,texte,p)=>{const n=document.createElement(tag);if(texte)n.textContent=texte;p.append(n);return n};
   const panel=el("details","",parent);panel.dataset.glossaireCommun="true";
   el("summary","Consulter le glossaire",panel);
@@ -56,9 +57,9 @@ const aidesParOeuvre = {
 export function installerAideContextuelle(parent, questionId, onAide=()=>{}, niveau="guide") {
  const n=String(questionId).match(/^(.*)-(\d+)$/);
  const ids=n&&aidesParOeuvre[n[1]]?.[n[2]];
- if(niveau==="autonome"||!ids?.length||!parent)return;
+ if(niveau==="autonome"||!ids?.length||!parent||parent.querySelector("[data-aide-contextuelle]"))return;
  const d=document.createElement("details"), titre=document.createElement("summary"), contenu=document.createElement("div");
- titre.textContent="Comprendre les mots de la consigne";d.append(titre,contenu);parent.append(d);
+ d.dataset.aideContextuelle="true";titre.textContent="Comprendre les mots de la consigne";d.append(titre,contenu);parent.append(d);
  contenu.setAttribute("aria-live","polite");let charge=false;
  d.ontoggle=async()=>{if(!d.open)return;if(niveau==="guide")onAide();if(charge)return;charge=true;contenu.textContent="Chargement…";
  const fiches=await Promise.all(ids.map(id=>api.aide(id)));contenu.replaceChildren();
