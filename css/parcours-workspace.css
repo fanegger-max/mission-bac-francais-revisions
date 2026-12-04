@@ -161,3 +161,6 @@
 }
 
 .revision-workspace .differentiated-sentence { display:block; box-sizing:border-box; width:100%; min-width:0; max-width:100%; padding:16px 20px; margin:12px 0; background:#f4f6fa; border:1px solid #b9c9d8; border-radius:12px; color:#2b2d42; font-size:1.1rem; line-height:1.6; white-space:normal; word-break:normal; overflow-wrap:break-word; }
+
+.revision-workspace .differentiated-choices { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:12px; margin:16px 0 24px; }
+.revision-workspace .differentiated-choices button { width:100%; min-width:0; margin:0; padding:14px 16px; white-space:normal; line-height:1.4; }
