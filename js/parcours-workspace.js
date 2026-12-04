@@ -99,8 +99,10 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       if(state.level==="guided"){
         s.order ||= shuffle(q.options);persist();
         const choices=el("div","",body,"differentiated-choices");
+        choices.style.cssText="display:grid !important;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)) !important;gap:16px !important;margin:20px 0 !important;";
         for(const opt of s.order){
           const b=button(opt,choices,()=>{s.choice=opt;s.checked=true;persist();draw();},"resource-button");
+          b.style.cssText="width:100% !important;margin:0 !important;white-space:normal !important;padding:14px 18px !important;";
           b.disabled=s.checked;
         }
         if(s.checked){
@@ -116,6 +118,7 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           el("p","Compare ta réponse aux critères suivants.",body);
           for(const criterion of q.criteria)el("p","• "+criterion,body);
           const ratings=el("div","",body,"differentiated-choices");
+          ratings.style.cssText="display:flex !important;flex-wrap:wrap !important;gap:16px !important;margin:20px 0 !important;";
           for(const [label,score] of [["À revoir",0],["Partiellement réussi",1],["Réussi",2]])button(label,ratings,()=>record(score),"resource-button");
         }
       }
