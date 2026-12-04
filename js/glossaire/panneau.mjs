@@ -36,3 +36,22 @@ export function installerGlossaire(parent) {
   input.oninput=()=>{generation++;resultats.replaceChildren()};
   input.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();chercher()}};
 }
+
+const aidesParOeuvre = {
+ "on-ne-badine-pas-avec-l-amour": {2:["couvent-01"],5:["denouement-01","reveler-01"],8:["reveler-01"]},
+ "therese-raquin": {3:["durable-01"],6:["paralyse-01"],7:["anatomie-01","passion-01"],8:["denouement-01","reveler-01"]},
+ "entretiens-sur-la-pluralite-des-mondes": {2:["interlocuteur-01","marquise-01","philosophe-01"],3:["astronomie-01"],7:["comparaison-01"]}
+};
+export function installerAideContextuelle(parent, questionId, onAide=()=>{}) {
+ const n=String(questionId).match(/^(.*)-(\d+)$/);
+ const ids=n&&aidesParOeuvre[n[1]]?.[n[2]];
+ if(!ids?.length||!parent)return;
+ const d=document.createElement("details"), titre=document.createElement("summary"), contenu=document.createElement("div");
+ titre.textContent="Comprendre les mots de la consigne";d.append(titre,contenu);parent.append(d);
+ contenu.setAttribute("aria-live","polite");let charge=false;
+ d.ontoggle=async()=>{if(!d.open)return;onAide();if(charge)return;charge=true;contenu.textContent="Chargement…";
+ const fiches=await Promise.all(ids.map(id=>api.aide(id)));contenu.replaceChildren();
+ for(const r of fiches){if(!r.fiche)continue;const mot=document.createElement("strong"),def=document.createElement("p");mot.textContent=r.fiche.mot;def.textContent=r.fiche.definition_simple;contenu.append(mot,def)}
+ if(fiches.some(r=>!r.fiche)){const p=document.createElement("p");p.textContent="Certaines définitions sont indisponibles. Tu peux poursuivre ton travail.";contenu.append(p);charge=false}
+ };
+}
