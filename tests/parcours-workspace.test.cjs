@@ -89,7 +89,7 @@ test('every catalogue module mounts including dedicated Rimbaud navigation', () 
   assert.equal(all(root, node => node.className?.split(' ').includes('notion-workspace') && !node.hidden).length, 1);
 });
 
-test('all 44 notions use activity steps; the seven works retain their specific presentation', () => {
+test('all 45 notions use activity steps; the seven works retain their specific presentation', () => {
   const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/catalogue.json')));
   const { root } = mount({ chosen: catalogue.modules });
   let notions = 0, works = 0;
@@ -113,7 +113,7 @@ test('all 44 notions use activity steps; the seven works retain their specific p
       assert.equal(all(card, node => node.className === 'stage-panel').length, activities + Number(module.questions.length >= 5), module.id);
     }
   }
-  assert.equal(notions, 44);
+  assert.equal(notions, 45);
   assert.equal(works, 7);
   assert.ok(all(getModule(root, 'la-presentation-de-l-uvre'), node => node.className === 'stage-navigation').length, 'The method about presenting a work is still a notion');
 });

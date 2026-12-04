@@ -117,11 +117,18 @@ $('bank-search').oninput=showBank;
 $('bank-load').onclick=()=>{const t=bank.find(t=>t.id===$('bank-text').value);if(!t)return;const source=editors.find(e=>e.dataset.key==='source');if(source.textContent.trim()||editors.some(e=>['oeuvre','extrait','problematique','m1','m2','m3','bilan','ouverture'].includes(e.dataset.key)&&e.textContent.trim())){if(!confirm('Créer une nouvelle fiche pour ce texte ? Ta fiche actuelle sera conservée.'))return;const previous=library.active;$('library-new').click();if(library.active===previous)return}source.replaceChildren();
 const add=(text,role,line)=>{const n=document.createElement('div');n.textContent=text;if(role)n.dataset.textRole=role;if(line)n.dataset.line=String(line);source.append(n)};
 const decodeText=value=>{const box=document.createElement('textarea');box.innerHTML=String(value||'');const once=box.value;box.innerHTML=once;return box.value};
-const author=decodeText(t.author),reference=decodeText(t.reference),original=decodeText(t.paratext);
-const tokens=[author,...reference.split(/[—·,]/),...original.split(/[—·,]/)].map(x=>x.trim()).filter(Boolean);
-const seen=new Set(),details=tokens.filter(x=>{const normal=x.toLocaleLowerCase('fr').replace(/[’']/g,"'").replace(/\s+/g,' ');if(seen.has(normal))return false;seen.add(normal);return true});
-const paratext=details.join(' · ');if(paratext)add(paratext,'paratext');
-const presentation=editors.find(e=>e.dataset.key==='oeuvre');const locationParts=details.filter(x=>/\b(?:premier|deuxième|troisième|quatrième|cinquième|sixième|second|dernier)\s+soir\b|\b(?:acte|scène|chapitre|chant|partie|livre)\s+(?:[IVXLCDM]+|\d+)\b/i.test(x));const workParts=details.filter(x=>!locationParts.includes(x)&&!/^littérature\s+d[’']idées$/i.test(x));presentation.textContent=workParts.map((x,index)=>(index===0?'Auteur : ':index===1?'Œuvre : ':'')+x+' → ').join('\n');if(locationParts.length){const excerpt=editors.find(e=>e.dataset.key==='extrait');const locationLine='Situation du passage : '+locationParts.join(' · ')+' → ';if(!excerpt.textContent.includes(locationParts.join(' · '))){const line=document.createElement('div');line.textContent=locationLine;excerpt.prepend(line)}}
+const m=t.metadata,author=decodeText(m?.author||t.author),reference=decodeText(m?.workTitle||t.reference);
+const paratext=decodeText(t.paratext||[author,reference].filter(Boolean).join(' · '));if(paratext)add(paratext,'paratext');
+const details=[author,reference];
+const presentation=editors.find(e=>e.dataset.key==='oeuvre');
+const workParts=['Auteur : '+author,'Œuvre : '+reference];
+if(m?.publicationYear)workParts.push('Publication : '+m.publicationYear+(m.publicationScope?' ('+m.publicationScope+')':''));
+if(m?.writingYear)workParts.push('Rédaction : '+m.writingYear);
+if(m?.firstPerformanceYear)workParts.push('Première représentation : '+m.firstPerformanceYear);
+presentation.textContent=workParts.map(x=>x+' → ').join('\n');
+const excerpt=editors.find(e=>e.dataset.key==='extrait');
+const excerptParts=[m?.excerptTitle&&m.excerptTitle!==reference?m.excerptTitle:'',m?.location].filter(Boolean);
+if(excerptParts.length){const locationLine='Situation du passage : '+excerptParts.join(' · ')+' → ';if(!excerpt.textContent.includes(excerptParts.join(' · '))){const line=document.createElement('div');line.textContent=locationLine;excerpt.prepend(line)}}
 const poetry=t.genre==='poesie';if($('text-genre'))$('text-genre').value=['prose','poesie','theatre'].includes(t.genre)?t.genre:'prose';
 let verse=0;
 for(const part of t.parts||[{text:t.text}]){if(poetry&&t.id==='dormeur-du-val'&&part.number===3)verse=13;if(poetry&&t.id==='les-deux-coqs'&&part.number===2)verse=9;const rows=part.text.split('\n');for(const row of rows){const speaker=/^(FIGARO|TRIVELIN|IPHICRATE|ARLEQUIN|ARGAN|TOINETTE|BÉLINE|BÉRALDE|PERDICAN|CAMILLE|ROSETTE|WINNIE|WILLIE)\s*[.:—-]?$/i.test(row.trim());const stage=/^\s*\(.*\)\s*$/.test(row)||row==='RIDEAU';add(row||'\u00a0',speaker?'speaker':stage?'stage':!row.trim()?'stanza':null,poetry&&row.trim()?++verse:null)}if(poetry)add('\u00a0','stanza')}
