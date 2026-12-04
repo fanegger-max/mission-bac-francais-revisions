@@ -328,6 +328,8 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       const custom = addRimbaudLink(card);
       custom.textContent = "Choisir mes thèmes";
       custom.href = "./parcours-rimbaud.html?mode=personnalise";
+      const vocab = el("a", "Travailler le vocabulaire", card, "resource-button");
+      vocab.href = "./vocabulaire-rimbaud.html";
       continue;
     }
 
