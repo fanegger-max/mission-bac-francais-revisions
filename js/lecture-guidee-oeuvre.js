@@ -28,6 +28,7 @@
     for (const [index, question] of theme.questions.entries()) {
       const card = el("div", "", byId("fields")); card.className = "question";
       const label = el("label", (index + 1) + ". " + question.prompt, card);
+      if (["on-ne-badine-pas-avec-l-amour","therese-raquin"].includes(id)) void import("./glossaire/panneau.mjs").then(m=>m.installerAideContextuelle(label.parentElement,question.id)).catch(()=>{});
       const input = el("textarea", "", card); input.id = "answer-" + index; label.htmlFor = input.id;
       input.placeholder = "J’explique avec mes propres mots et je m’appuie sur le cours…";
       input.value = typeof drafts[question.id] === "string" ? drafts[question.id] : "";
