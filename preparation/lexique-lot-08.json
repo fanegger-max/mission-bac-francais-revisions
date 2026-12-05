@@ -1,0 +1,220 @@
+{
+  "modules": [
+    {
+      "id": "lexique-synthese-reperage",
+      "title": "Identifier les procédés lexicaux",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-lexique-synthese-reperage-1",
+          "text": "« Je vis, je meurs ; je me brûle et me noie » — Louise Labé, Sonnet VIII, Œuvres (1555), orthographe modernisée.",
+          "prompt": "Quelle relation lexicale unit vis et meurs ?",
+          "answer": "L’antonymie",
+          "options": [
+            "L’antonymie",
+            "La synonymie",
+            "La paronymie"
+          ],
+          "explanation": "Les verbes vivre et mourir expriment des états ou processus opposés ; leur rapprochement construit une antithèse.",
+          "hint": "Compare les sens des deux verbes."
+        },
+        {
+          "id": "LEX-lexique-synthese-reperage-2",
+          "text": "« Ma jeunesse ne fut qu’un ténébreux orage » — Charles Baudelaire, L’Ennemi, Les Fleurs du mal (1857).",
+          "prompt": "Quel sens prend orage dans ce vers ?",
+          "answer": "Une période de troubles et d’épreuves",
+          "options": [
+            "Un phénomène météorologique uniquement",
+            "Une période de troubles et d’épreuves",
+            "Une période de tranquillité"
+          ],
+          "explanation": "La métaphore transpose le vocabulaire météorologique à l’expérience de la jeunesse.",
+          "hint": "Observe ce que le poète assimile à un orage."
+        },
+        {
+          "id": "LEX-lexique-synthese-reperage-3",
+          "text": "« Rien n’était si beau, si leste, si brillant, si bien ordonné que les deux armées. » — Voltaire, Candide, chapitre III (1759).",
+          "prompt": "Quelle valeur appréciative domine dans cette phrase prise isolément ?",
+          "answer": "Méliorative",
+          "options": [
+            "Péjorative",
+            "Strictement neutre",
+            "Méliorative"
+          ],
+          "explanation": "Beau, leste, brillant et bien ordonné construisent un éloge apparent. Le contexte du chapitre permet ensuite d’en comprendre l’ironie.",
+          "hint": "Distingue l’éloge apparent de son interprétation dans le chapitre."
+        },
+        {
+          "id": "LEX-lexique-synthese-reperage-4",
+          "text": "« Les sanglots longs / Des violons / De l’automne » — Paul Verlaine, Chanson d’automne, Poèmes saturniens (1866).",
+          "prompt": "Quel domaine de sens le mot sanglots introduit-il dans la description sonore ?",
+          "answer": "Les pleurs et la souffrance",
+          "options": [
+            "Les pleurs et la souffrance",
+            "La joie",
+            "La navigation"
+          ],
+          "explanation": "Sanglots associe le son des violons à l’expression des pleurs.",
+          "hint": "Pense au sens habituel de sanglot."
+        },
+        {
+          "id": "LEX-lexique-synthese-reperage-5",
+          "text": "« Homme libre, toujours tu chériras la mer ! » — Charles Baudelaire, L’Homme et la Mer, Les Fleurs du mal (1857).",
+          "prompt": "Quel synonyme de chériras conserve le mieux l’intensité affective du verbe ?",
+          "answer": "aimeras profondément",
+          "options": [
+            "observeras",
+            "aimeras profondément",
+            "toléreras"
+          ],
+          "explanation": "Chérir exprime un attachement affectif intense, que le simple fait d’observer ne restitue pas.",
+          "hint": "Cherche un verbe exprimant l’attachement."
+        }
+      ]
+    },
+    {
+      "id": "lexique-synthese-interpretation",
+      "title": "Combiner plusieurs procédés lexicaux",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-lexique-synthese-interpretation-1",
+          "text": "« Ô rage ! ô désespoir ! ô vieillesse ennemie ! » — Pierre Corneille, Le Cid, acte I, scène 4 (1637).",
+          "prompt": "Quelle analyse associe correctement lexique et effet ?",
+          "answer": "Les noms de sentiments violents et l’adjectif dévalorisant expriment la détresse du personnage.",
+          "options": [
+            "Les noms de sentiments violents et l’adjectif dévalorisant expriment la détresse du personnage.",
+            "Les noms sont tous synonymes de vieillesse.",
+            "Le vocabulaire traduit une joie sereine."
+          ],
+          "explanation": "Rage et désespoir expriment des émotions douloureuses ; ennemie personnifie et dévalorise la vieillesse.",
+          "hint": "Associe les noms d’émotions et l’adjectif."
+        },
+        {
+          "id": "LEX-lexique-synthese-interpretation-2",
+          "text": "« La rue assourdissante autour de moi hurlait. » — Charles Baudelaire, À une passante, Les Fleurs du mal (édition de 1861).",
+          "prompt": "Quel effet produit l’association de assourdissante et hurlait ?",
+          "answer": "Elle représente la ville comme un environnement sonore agressif.",
+          "options": [
+            "Elle insiste sur le silence de la ville.",
+            "Elle représente la ville comme un environnement sonore agressif.",
+            "Elle décrit uniquement l’architecture."
+          ],
+          "explanation": "Les deux mots évoquent un bruit intense ; le verbe hurler attribué à la rue anime et rend agressif le cadre urbain.",
+          "hint": "Observe l’intensité des sons et le sujet du verbe."
+        },
+        {
+          "id": "LEX-lexique-synthese-interpretation-3",
+          "text": "« Je ne regarderai ni l’or du soir qui tombe, / Ni les voiles au loin descendant vers Harfleur » — Victor Hugo, Demain, dès l’aube, Les Contemplations (1856).",
+          "prompt": "Quel contraste construit le passage ?",
+          "answer": "La beauté lumineuse du paysage contraste avec le refus du locuteur de le contempler.",
+          "options": [
+            "Le locuteur célèbre explicitement le commerce de l’or.",
+            "Le paysage est entièrement dépourvu de lumière.",
+            "La beauté lumineuse du paysage contraste avec le refus du locuteur de le contempler."
+          ],
+          "explanation": "L’or du soir est une image valorisante de la lumière ; la négation ni… ni marque le refus de regarder ce paysage.",
+          "hint": "Relie le sens figuré de or à la négation."
+        },
+        {
+          "id": "LEX-lexique-synthese-interpretation-4",
+          "text": "« Le monde est un théâtre »",
+          "prompt": "Si cette formule est employée pour critiquer l’hypocrisie sociale, quelle interprétation est pertinente ?",
+          "answer": "Le sens figuré de théâtre suggère que les individus jouent des rôles.",
+          "options": [
+            "Le sens figuré de théâtre suggère que les individus jouent des rôles.",
+            "Le monde est littéralement un bâtiment.",
+            "Théâtre est un antonyme de monde."
+          ],
+          "explanation": "Dans ce contexte explicitement donné, la métaphore associe la vie sociale à la représentation et à la dissimulation.",
+          "hint": "Pense au rôle joué par un acteur."
+        },
+        {
+          "id": "LEX-lexique-synthese-interpretation-5",
+          "text": "« J’ai chaud extrême en endurant froidure. » — Louise Labé, Sonnet VIII, Œuvres (1555), orthographe modernisée.",
+          "prompt": "Comment l’antonymie contribue-t-elle à l’expression lyrique ?",
+          "answer": "Elle rend sensibles les contradictions éprouvées par le sujet amoureux.",
+          "options": [
+            "Elle fournit une mesure objective de température.",
+            "Elle rend sensibles les contradictions éprouvées par le sujet amoureux.",
+            "Elle efface toute tension."
+          ],
+          "explanation": "Chaud et froidure s’opposent ; leur coexistence exprime paradoxalement les contradictions de l’expérience amoureuse.",
+          "hint": "Observe la simultanéité des sensations opposées."
+        }
+      ]
+    },
+    {
+      "id": "lexique-synthese-redaction",
+      "title": "Rédiger une analyse lexicale",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-lexique-synthese-redaction-1",
+          "text": "« Ma jeunesse ne fut qu’un ténébreux orage » — Charles Baudelaire, L’Ennemi, Les Fleurs du mal (1857).",
+          "prompt": "Quelle rédaction articule citation, procédé et interprétation ?",
+          "answer": "La métaphore du « ténébreux orage » représente la jeunesse comme une période sombre et tourmentée.",
+          "options": [
+            "La métaphore du « ténébreux orage » représente la jeunesse comme une période sombre et tourmentée.",
+            "Il y a un champ lexical.",
+            "L’auteur utilise le mot orage pour faire joli."
+          ],
+          "explanation": "La réponse cite précisément le texte, identifie la métaphore et explique son effet sur la représentation de la jeunesse.",
+          "hint": "Cherche une réponse qui explique le sens de l’image."
+        },
+        {
+          "id": "LEX-lexique-synthese-redaction-2",
+          "text": "« La rue assourdissante autour de moi hurlait. » — Charles Baudelaire, À une passante, Les Fleurs du mal (1861).",
+          "prompt": "Quelle analyse justifie le mieux l’impression d’agression sonore ?",
+          "answer": "L’adjectif « assourdissante » et le verbe « hurlait » soulignent la violence du bruit urbain.",
+          "options": [
+            "Le champ lexical est intéressant.",
+            "L’adjectif « assourdissante » et le verbe « hurlait » soulignent la violence du bruit urbain.",
+            "La rue est une rue."
+          ],
+          "explanation": "Les citations précises et leur interprétation expliquent l’effet sonore ; la classe grammaticale est correctement identifiée.",
+          "hint": "Vérifie que la réponse cite et interprète les mots."
+        },
+        {
+          "id": "LEX-lexique-synthese-redaction-3",
+          "text": "« Vous êtes le phénix des hôtes de ces bois. » — Jean de La Fontaine, Le Corbeau et le Renard, Fables, I, 2 (1668).",
+          "prompt": "Quelle rédaction distingue le locuteur de l’auteur ?",
+          "answer": "Le Renard valorise le Corbeau par le terme « phénix » afin de le flatter.",
+          "options": [
+            "La Fontaine dit directement au lecteur qu’il est un phénix.",
+            "Le Corbeau insulte le Renard.",
+            "Le Renard valorise le Corbeau par le terme « phénix » afin de le flatter."
+          ],
+          "explanation": "Le Renard est le locuteur de ces paroles ; la valorisation sert sa stratégie de flatterie.",
+          "hint": "Identifie qui prononce les paroles."
+        },
+        {
+          "id": "LEX-lexique-synthese-redaction-4",
+          "text": "« Je vis, je meurs » — Louise Labé, Sonnet VIII, Œuvres (1555), orthographe modernisée.",
+          "prompt": "Quelle analyse évite de confondre relation lexicale et figure de style ?",
+          "answer": "L’antonymie entre « vis » et « meurs » construit une antithèse qui traduit une expérience contradictoire.",
+          "options": [
+            "L’antonymie entre « vis » et « meurs » construit une antithèse qui traduit une expérience contradictoire.",
+            "Vis et meurs sont deux synonymes qui forment une comparaison.",
+            "Antonymie et antithèse désignent toujours exactement la même notion."
+          ],
+          "explanation": "L’antonymie est une relation de sens ; l’antithèse est une figure construite par le rapprochement d’éléments opposés.",
+          "hint": "Distingue la relation entre les mots et leur mise en relation dans le texte."
+        },
+        {
+          "id": "LEX-lexique-synthese-redaction-5",
+          "text": "« Homme libre, toujours tu chériras la mer ! » — Charles Baudelaire, L’Homme et la Mer, Les Fleurs du mal (1857).",
+          "prompt": "Quelle formulation respecte les indices du vers sans extrapoler ?",
+          "answer": "Le verbe « chériras », renforcé par « toujours », exprime un attachement durable et intense à la mer.",
+          "options": [
+            "Le vers prouve que le poète a vécu toute sa vie sur un bateau.",
+            "Le verbe « chériras », renforcé par « toujours », exprime un attachement durable et intense à la mer.",
+            "Le mot mer signifie nécessairement la mort."
+          ],
+          "explanation": "La réponse s’appuie sur le sens affectif du verbe et sur l’adverbe de durée, sans inventer de données biographiques ni de symbolisme non justifié.",
+          "hint": "Appuie-toi sur le verbe et l’adverbe."
+        }
+      ]
+    }
+  ]
+}
