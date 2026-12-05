@@ -19,8 +19,8 @@
       "prompt": "Quel est le type de cette phrase ?",
       "answer": "Interrogatif",
       "options": [
-        "Interrogatif",
         "Déclaratif",
+        "Interrogatif",
         "Injonctif"
       ],
       "explanation": "Le mot interrogatif et le point d’interrogation marquent une question.",
@@ -32,9 +32,9 @@
       "prompt": "Quel est le type de cette phrase ?",
       "answer": "Injonctif",
       "options": [
-        "Injonctif",
         "Déclaratif",
-        "Interrogatif"
+        "Interrogatif",
+        "Injonctif"
       ],
       "explanation": "L’impératif sans sujet exprimé formule un ordre.",
       "hint": "Observe le mode verbal."
@@ -58,8 +58,8 @@
       "prompt": "Quel est le type de cette phrase ?",
       "answer": "Injonctif",
       "options": [
-        "Injonctif",
         "Déclaratif",
+        "Injonctif",
         "Interrogatif"
       ],
       "explanation": "L’infinitif exprime une interdiction.",
@@ -67,15 +67,15 @@
     },
     {
       "id": "TFG6",
-      "text": "Quelle belle journée !",
+      "text": "Comme cette journée est belle !",
       "prompt": "Quel est le type de cette phrase ?",
       "answer": "Déclaratif",
       "options": [
-        "Déclaratif",
         "Interrogatif",
-        "Injonctif"
+        "Injonctif",
+        "Déclaratif"
       ],
-      "explanation": "La phrase exprime une appréciation, sous forme exclamative.",
+      "explanation": "La phrase exprime une appréciation : elle est de type déclaratif et de forme exclamative.",
       "hint": "Le locuteur questionne-t-il ou donne-t-il un ordre ?"
     },
     {
@@ -84,9 +84,9 @@
       "prompt": "Quelle forme particulière reconnais-tu ?",
       "answer": "Négative",
       "options": [
-        "Négative",
         "Passive",
         "Emphatique",
+        "Négative",
         "Impersonnelle"
       ],
       "explanation": "Ne… aucune marque la négation.",
@@ -98,10 +98,10 @@
       "prompt": "Quelle forme particulière reconnais-tu ?",
       "answer": "Passive",
       "options": [
-        "Passive",
         "Négative",
         "Emphatique",
-        "Impersonnelle"
+        "Impersonnelle",
+        "Passive"
       ],
       "explanation": "Être au futur et participe passé ; la maire est complément d’agent.",
       "hint": "Qui accomplit l’action ?"
@@ -126,8 +126,8 @@
       "prompt": "Quelle forme particulière reconnais-tu ?",
       "answer": "Emphatique",
       "options": [
-        "Emphatique",
         "Passive",
+        "Emphatique",
         "Impersonnelle",
         "Négative"
       ],
@@ -140,9 +140,9 @@
       "prompt": "Quel procédé de mise en relief est utilisé ?",
       "answer": "Détachement avec reprise pronominale",
       "options": [
-        "Détachement avec reprise pronominale",
         "Présentatif c’est… que",
         "Voix passive",
+        "Détachement avec reprise pronominale",
         "Construction impersonnelle"
       ],
       "explanation": "Ce gâteau est détaché et repris par l’.",
@@ -154,10 +154,10 @@
       "prompt": "Quelle forme particulière reconnais-tu ?",
       "answer": "Exclamative",
       "options": [
-        "Exclamative",
         "Emphatique",
         "Passive",
-        "Impersonnelle"
+        "Impersonnelle",
+        "Exclamative"
       ],
       "explanation": "Comme exclamatif et point d’exclamation.",
       "hint": "Observe comme et la ponctuation."
@@ -173,7 +173,7 @@
         "Passive et emphatique",
         "Exclamative et passive"
       ],
-      "explanation": "Ne… pas marque la négation ; être et livré forment le passif.",
+      "explanation": "Ne… pas marque la négation ; ont été livrés est le passé composé passif du verbe livrer.",
       "hint": "Repère la négation et la construction du verbe."
     },
     {
@@ -182,8 +182,8 @@
       "prompt": "Quel est le type de cette phrase ?",
       "answer": "Interrogatif",
       "options": [
-        "Interrogatif",
         "Déclaratif",
+        "Interrogatif",
         "Injonctif"
       ],
       "explanation": "La phrase pose une question, malgré les formes négative et emphatique.",
@@ -195,9 +195,9 @@
       "prompt": "Quelles formes particulières se combinent ?",
       "answer": "Négative et impersonnelle",
       "options": [
-        "Négative et impersonnelle",
         "Négative et passive",
         "Emphatique et impersonnelle",
+        "Négative et impersonnelle",
         "Passive et exclamative"
       ],
       "explanation": "Il est impersonnel ; ne… aucun marque la négation.",
@@ -212,8 +212,11 @@
       "hint": "Supprime le sujet exprimé.",
       "correction": "Fermez le portail.",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Supprimer le sujet vous.",
+        "Employer fermer à l’impératif présent, deuxième personne du pluriel.",
+        "Supprimer devez pour exprimer directement l’ordre."
+      ],
+      "explanation": "Supprimer le sujet vous. Employer fermer à l’impératif présent, deuxième personne du pluriel. Supprimer devez pour exprimer directement l’ordre."
     },
     {
       "id": "TFI2",
@@ -222,8 +225,11 @@
       "hint": "Inverse le sujet pronominal de reprise.",
       "correction": "Le train dessert-il cette gare ?",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Conserver le sujet nominal Le train.",
+        "Ajouter le pronom de reprise il après dessert, avec un trait d’union.",
+        "Terminer par un point d’interrogation."
+      ],
+      "explanation": "Conserver le sujet nominal Le train. Ajouter le pronom de reprise il après dessert, avec un trait d’union. Terminer par un point d’interrogation."
     },
     {
       "id": "TFI3",
@@ -232,8 +238,11 @@
       "hint": "Utilise est-ce que.",
       "correction": "Est-ce que tu as terminé ton exposé ?",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Introduire la phrase par Est-ce que.",
+        "Conserver l’ordre sujet-verbe et le passé composé.",
+        "Terminer par un point d’interrogation."
+      ],
+      "explanation": "Introduire la phrase par Est-ce que. Conserver l’ordre sujet-verbe et le passé composé. Terminer par un point d’interrogation."
     },
     {
       "id": "TFI4",
@@ -242,8 +251,11 @@
       "hint": "Observe que et prenne.",
       "correction": "Type injonctif : que suivi du subjonctif présent exprime un conseil.",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Identifier le type injonctif.",
+        "Identifier prenne comme subjonctif présent.",
+        "Expliquer que que suivi du subjonctif exprime ici un conseil."
+      ],
+      "explanation": "Identifier le type injonctif. Identifier prenne comme subjonctif présent. Expliquer que que suivi du subjonctif exprime ici un conseil."
     },
     {
       "id": "TFI5",
@@ -252,8 +264,11 @@
       "hint": "Le COD devient sujet.",
       "correction": "La chaudière est réparée par les techniciens.",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Faire du COD la chaudière le sujet.",
+        "Employer être au présent et le participe passé réparée accordé au féminin singulier.",
+        "Introduire les techniciens comme complément d’agent avec par."
+      ],
+      "explanation": "Faire du COD la chaudière le sujet. Employer être au présent et le participe passé réparée accordé au féminin singulier. Introduire les techniciens comme complément d’agent avec par."
     },
     {
       "id": "TFI6",
@@ -262,18 +277,24 @@
       "hint": "Le complément d’agent devient sujet.",
       "correction": "Une spécialiste a restauré la fresque.",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Faire du complément d’agent une spécialiste le sujet.",
+        "Employer restaurer au passé composé actif.",
+        "Faire de la fresque le COD."
+      ],
+      "explanation": "Faire du complément d’agent une spécialiste le sujet. Employer restaurer au passé composé actif. Faire de la fresque le COD."
     },
     {
       "id": "TFI7",
-      "text": "Il reste quelques biscuits.",
+      "text": "Il reste quelques difficultés.",
       "prompt": "Transforme à la forme personnelle.",
       "hint": "Quel groupe peut devenir sujet ?",
-      "correction": "Quelques biscuits restent.",
+      "correction": "Quelques difficultés restent.",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Faire de quelques difficultés le sujet.",
+        "Supprimer le il impersonnel.",
+        "Accorder restent avec le sujet pluriel."
+      ],
+      "explanation": "Faire de quelques difficultés le sujet. Supprimer le il impersonnel. Accorder restent avec le sujet pluriel."
     },
     {
       "id": "TFI8",
@@ -282,8 +303,11 @@
       "hint": "Introduis le sujet il.",
       "correction": "Il apparaît régulièrement des problèmes.",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Introduire le sujet impersonnel il, sans référent.",
+        "Employer apparaît au singulier.",
+        "Conserver des problèmes après le verbe et régulièrement."
+      ],
+      "explanation": "Introduire le sujet impersonnel il, sans référent. Employer apparaît au singulier. Conserver des problèmes après le verbe et régulièrement."
     },
     {
       "id": "TFI9",
@@ -292,8 +316,11 @@
       "hint": "Remplace encore.",
       "correction": "Elle ne lit plus ce journal.",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Remplacer encore par plus.",
+        "Placer ne avant lit et plus après lit.",
+        "Conserver le reste de la phrase."
+      ],
+      "explanation": "Remplacer encore par plus. Placer ne avant lit et plus après lit. Conserver le reste de la phrase."
     },
     {
       "id": "TFI10",
@@ -302,8 +329,11 @@
       "hint": "Utilise comme.",
       "correction": "Comme ce spectacle est étonnant !",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Introduire le mot exclamatif comme.",
+        "Conserver le sujet et le verbe.",
+        "Terminer par un point d’exclamation."
+      ],
+      "explanation": "Introduire le mot exclamatif comme. Conserver le sujet et le verbe. Terminer par un point d’exclamation."
     },
     {
       "id": "TFI11",
@@ -312,8 +342,10 @@
       "hint": "C’est… qui.",
       "correction": "C’est Nora qui a retrouvé les clés.",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Encadrer Nora par c’est… qui.",
+        "Conserver le passé composé et le COD."
+      ],
+      "explanation": "Encadrer Nora par c’est… qui. Conserver le passé composé et le COD."
     },
     {
       "id": "TFI12",
@@ -322,8 +354,10 @@
       "hint": "Quel pronom reprend le résultat ?",
       "correction": "Le résultat, nous l’attendons.",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Détacher le résultat en tête de phrase avec une virgule.",
+        "Reprendre ce COD par l’ devant attendons."
+      ],
+      "explanation": "Détacher le résultat en tête de phrase avec une virgule. Reprendre ce COD par l’ devant attendons."
     },
     {
       "id": "TFI13",
@@ -332,8 +366,11 @@
       "hint": "Conserve la préposition de.",
       "correction": "C’est de son voyage qu’elle parle.",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Encadrer de son voyage par c’est… que.",
+        "Conserver la préposition de.",
+        "Conserver le sujet elle et le verbe parle."
+      ],
+      "explanation": "Encadrer de son voyage par c’est… que. Conserver la préposition de. Conserver le sujet elle et le verbe parle."
     },
     {
       "id": "TFI14",
@@ -342,8 +379,11 @@
       "hint": "Supprime la négation et le présentatif.",
       "correction": "Hugo a gagné.",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Supprimer le présentatif et la négation.",
+        "Faire de Hugo le sujet de a gagné.",
+        "Conserver le passé composé."
+      ],
+      "explanation": "Supprimer le présentatif et la négation. Faire de Hugo le sujet de a gagné. Conserver le passé composé."
     },
     {
       "id": "TFI15",
@@ -352,8 +392,11 @@
       "hint": "Le complément d’agent devient sujet.",
       "correction": "Le secrétariat enverra les invitations.",
       "criteria": [
-        "J’ai respecté la consigne et les indices grammaticaux."
-      ]
+        "Faire du secrétariat le sujet et des invitations le COD.",
+        "Employer envoyer au futur simple actif.",
+        "Supprimer ne… pas."
+      ],
+      "explanation": "Faire du secrétariat le sujet et des invitations le COD. Employer envoyer au futur simple actif. Supprimer ne… pas."
     }
   ],
   "autonomous": [
@@ -364,8 +407,12 @@
       "hint": null,
       "correction": "Cette proposition n’a pas été retenue par le comité.",
       "criteria": [
-        "J’ai identifié ou construit toutes les formes demandées."
-      ]
+        "Faire de cette proposition le sujet.",
+        "Employer le passé composé passif : a été retenue.",
+        "Encadrer a par n’… pas et accorder retenue.",
+        "Introduire le comité par par."
+      ],
+      "explanation": "Faire de cette proposition le sujet. Employer le passé composé passif : a été retenue. Encadrer a par n’… pas et accorder retenue. Introduire le comité par par."
     },
     {
       "id": "TFA2",
@@ -374,8 +421,11 @@
       "hint": null,
       "correction": "Il ne survient aucun incident pendant les travaux.",
       "criteria": [
-        "J’ai identifié ou construit toutes les formes demandées."
-      ]
+        "Introduire il impersonnel et employer survient au singulier.",
+        "Employer ne… aucun incident.",
+        "Conserver pendant les travaux."
+      ],
+      "explanation": "Introduire il impersonnel et employer survient au singulier. Employer ne… aucun incident. Conserver pendant les travaux."
     },
     {
       "id": "TFA3",
@@ -384,18 +434,25 @@
       "hint": null,
       "correction": "Ce sont ces sculptures que j’admire. / Ces sculptures, je les admire.",
       "criteria": [
-        "J’ai identifié ou construit toutes les formes demandées."
-      ]
+        "Construire le présentatif ce sont… que autour du COD.",
+        "Détacher ces sculptures avec une virgule dans la seconde phrase.",
+        "Reprendre le COD par les devant admire."
+      ],
+      "explanation": "Construire le présentatif ce sont… que autour du COD. Détacher ces sculptures avec une virgule dans la seconde phrase. Reprendre le COD par les devant admire."
     },
     {
       "id": "TFA4",
       "text": "Ce n’est pas par les élèves que le décor a été peint.",
       "prompt": "Identifie le type et les formes particulières. Justifie chaque réponse.",
       "hint": null,
-      "correction": "Déclaratif : affirmation négative ; négative : ne… pas ; emphatique : c’est… que ; passive : a été peint.",
+      "correction": "Déclaratif : la phrase énonce une information ; négative : ne… pas ; emphatique : c’est… que ; passive : a été peint.",
       "criteria": [
-        "J’ai identifié ou construit toutes les formes demandées."
-      ]
+        "Identifier le type déclaratif : la phrase énonce une information.",
+        "Justifier la négation par ne… pas.",
+        "Justifier l’emphase par c’est… que, qui met en relief le complément d’agent.",
+        "Justifier le passif par a été peint."
+      ],
+      "explanation": "Identifier le type déclaratif : la phrase énonce une information. Justifier la négation par ne… pas. Justifier l’emphase par c’est… que, qui met en relief le complément d’agent. Justifier le passif par a été peint."
     },
     {
       "id": "TFA5",
@@ -404,8 +461,11 @@
       "hint": null,
       "correction": "Injonctif : impératif présent ; négative : ne… pas ; exclamative : point d’exclamation.",
       "criteria": [
-        "J’ai identifié ou construit toutes les formes demandées."
-      ]
+        "Identifier le type injonctif et l’impératif présent laissez.",
+        "Justifier la forme négative par ne… pas.",
+        "Justifier la forme exclamative par le point d’exclamation."
+      ],
+      "explanation": "Identifier le type injonctif et l’impératif présent laissez. Justifier la forme négative par ne… pas. Justifier la forme exclamative par le point d’exclamation."
     },
     {
       "id": "TFA6",
@@ -414,8 +474,11 @@
       "hint": null,
       "correction": "Un incident s’est produit. (D’autres formulations affirmatives sont possibles.)",
       "criteria": [
-        "J’ai identifié ou construit toutes les formes demandées."
-      ]
+        "Supprimer le sujet impersonnel il.",
+        "Employer un incident comme sujet.",
+        "Supprimer la négation et conserver le passé composé."
+      ],
+      "explanation": "Supprimer le sujet impersonnel il. Employer un incident comme sujet. Supprimer la négation et conserver le passé composé."
     },
     {
       "id": "TFA7",
@@ -424,8 +487,11 @@
       "hint": null,
       "correction": "Cette statue a-t-elle été présentée par le guide ?",
       "criteria": [
-        "J’ai identifié ou construit toutes les formes demandées."
-      ]
+        "Faire de cette statue le sujet et du guide le complément d’agent.",
+        "Employer le passé composé passif et accorder présentée.",
+        "Réaliser l’inversion a-t-elle et ajouter le point d’interrogation."
+      ],
+      "explanation": "Faire de cette statue le sujet et du guide le complément d’agent. Employer le passé composé passif et accorder présentée. Réaliser l’inversion a-t-elle et ajouter le point d’interrogation."
     },
     {
       "id": "TFA8",
@@ -434,8 +500,11 @@
       "hint": null,
       "correction": "Cette lecture, nous ne l’avons pas appréciée.",
       "criteria": [
-        "J’ai identifié ou construit toutes les formes demandées."
-      ]
+        "Détacher cette lecture avec une virgule et reprendre le COD par l’.",
+        "Encadrer avons par ne… pas.",
+        "Accorder appréciée avec le COD féminin singulier placé avant l’auxiliaire avoir."
+      ],
+      "explanation": "Détacher cette lecture avec une virgule et reprendre le COD par l’. Encadrer avons par ne… pas. Accorder appréciée avec le COD féminin singulier placé avant l’auxiliaire avoir."
     },
     {
       "id": "TFA9",
@@ -444,8 +513,11 @@
       "hint": null,
       "correction": "Déclaratif, exclamative (comme, !), impersonnelle (il sans référent). Se promener ici est agréable.",
       "criteria": [
-        "J’ai identifié ou construit toutes les formes demandées."
-      ]
+        "Identifier le type déclaratif et la forme exclamative (comme et !).",
+        "Justifier la forme impersonnelle par il sans référent.",
+        "Faire de se promener ici le sujet de est agréable et supprimer les marques exclamatives."
+      ],
+      "explanation": "Identifier le type déclaratif et la forme exclamative (comme et !). Justifier la forme impersonnelle par il sans référent. Faire de se promener ici le sujet de est agréable et supprimer les marques exclamatives."
     },
     {
       "id": "TFA10",
@@ -454,8 +526,11 @@
       "hint": null,
       "correction": "Déclaratif, emphatique par c’est… que. Son frère, Léon lui a confié le secret.",
       "criteria": [
-        "J’ai identifié ou construit toutes les formes demandées."
-      ]
+        "Identifier le type déclaratif et l’emphase par c’est… que.",
+        "Détacher à son frère ou son frère avec une virgule.",
+        "Reprendre le COI par lui et conserver le reste de la phrase."
+      ],
+      "explanation": "Identifier le type déclaratif et l’emphase par c’est… que. Détacher à son frère ou son frère avec une virgule. Reprendre le COI par lui et conserver le reste de la phrase."
     }
   ]
 }
