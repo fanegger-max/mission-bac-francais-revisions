@@ -8984,12 +8984,12 @@
       ],
       "objective": "Identifier les types et les formes et justifier leur identification.",
       "summary": "Le type d’une phrase correspond à l’intention du locuteur : donner une information, poser une question ou formuler une injonction. Une phrase appartient à un seul type (déclaratif, interrogatif ou injonctif). Les formes de phrases sont des caractéristiques qui peuvent s’ajouter au type et se combiner entre elles.",
-      "example": "« Ne ferme pas la porte ! » : type injonctif (verbe à l’impératif, sujet non exprimé), forme négative (ne… pas).",
+      "example": "« Ne ferme pas la porte ! » : type injonctif (impératif sans sujet exprimé), formes négative (ne… pas) et exclamative (point d’exclamation).",
       "tasks": [
         {
           "id": "cours",
           "title": "Revoir le cours",
-          "url": "https://missionbacfrancais.fr/2024/08/23/types-et-formes-de-phrase/"
+          "url": "https://missionbacfrancais.fr/2024/08/23/types-et-formes-de-phrase/#etape-1"
         },
         {
           "id": "exercices",
@@ -9094,7 +9094,7 @@
         },
         {
           "id": "les-types-et-formes-de-phrase-7",
-          "prompt": "« Comme il fait beau ! » Quelles formes se combinent ?",
+          "prompt": "« Comme il fait beau ! » Quelles formes particulières se combinent ?",
           "answer": "Exclamative et impersonnelle",
           "distractors": [
             "Exclamative et emphatique",
@@ -9106,14 +9106,14 @@
         },
         {
           "id": "les-types-et-formes-de-phrase-8",
-          "prompt": "« Ne partez pas ! » Quel est le type de cette phrase ? Est-elle à la forme affirmative ou négative ?",
-          "answer": "Type injonctif, forme négative",
+          "prompt": "« Ne partez pas ! » Quel est le type et quelles formes particulières se combinent ?",
+          "answer": "Type injonctif, formes négative et exclamative",
           "distractors": [
-            "Type déclaratif, forme négative",
-            "Type interrogatif, forme négative",
-            "Type injonctif, forme passive"
+            "Type déclaratif, formes négative et exclamative",
+            "Type injonctif, formes négative et passive",
+            "Type interrogatif, formes négative et exclamative"
           ],
-          "explanation": "Partez est à l’impératif sans sujet exprimé. Ne… pas marque la négation ; le point d’exclamation ne transforme pas le type injonctif en un autre type.",
+          "explanation": "Partez est à l’impératif sans sujet exprimé. Ne… pas marque la négation ; le point d’exclamation marque la forme exclamative, sans changer le type injonctif.",
           "topic": "les-types-et-formes-de-phrase-theme-0"
         }
       ],
@@ -9207,7 +9207,7 @@
         [
           "Comment reconnaître la forme exclamative ?",
           "Ponctuation, intensité",
-          "Point d’exclamation et éventuellement un mot exclamatif.\nEx. Quel beau paysage !"
+          "Point d’exclamation et éventuellement un mot exclamatif.\nEx. Quel beau paysage ! L’exclamation est une forme, jamais un quatrième type."
         ],
         [
           "Comment reconnaître la forme emphatique ?",
