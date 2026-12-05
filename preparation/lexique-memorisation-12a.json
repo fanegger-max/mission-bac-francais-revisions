@@ -1,0 +1,319 @@
+{
+  "modules": [
+    {
+      "id": "prefixes",
+      "title": "Identifier et interpréter les préfixes",
+      "courseAnchor": "formation",
+      "memorySheet": {
+        "definition": "Un préfixe est un élément ajouté devant une base pour former un mot dérivé.",
+        "items": [
+          {
+            "prompt": "Où place-t-on un préfixe ?",
+            "hint": "AVANT / APRÈS",
+            "answer": "Avant la base : re- + lire → relire."
+          },
+          {
+            "prompt": "Quel effet un préfixe a-t-il généralement sur la classe grammaticale ?",
+            "hint": "CLASSE",
+            "answer": "Il la conserve généralement : lire → relire (verbes)."
+          },
+          {
+            "prompt": "Que peut exprimer re- ?",
+            "hint": "À NOUVEAU",
+            "answer": "La répétition : refaire."
+          },
+          {
+            "prompt": "Que peut exprimer in- et ses variantes ?",
+            "hint": "CONTRAIRE",
+            "answer": "La négation : invisible, impossible, illogique, irrégulier."
+          },
+          {
+            "prompt": "Que peuvent exprimer sur- et sous- ?",
+            "hint": "EXCÈS / INSUFFISANCE",
+            "answer": "Surévaluer / sous-évaluer."
+          },
+          {
+            "prompt": "Que signifie pré- dans préchauffer ?",
+            "hint": "AVANT",
+            "answer": "Chauffer au préalable."
+          },
+          {
+            "prompt": "Que peut exprimer dé- ?",
+            "hint": "INVERSION / OPPOSITION",
+            "answer": "Défaire : inverser une action ; déloyal : contraire de loyal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "suffixes",
+      "title": "Identifier et interpréter les suffixes",
+      "courseAnchor": "formation",
+      "memorySheet": {
+        "definition": "Un suffixe est un élément ajouté après une base pour former un mot dérivé.",
+        "items": [
+          {
+            "prompt": "Où place-t-on un suffixe ?",
+            "hint": "AVANT / APRÈS",
+            "answer": "Après la base : jardin + -ier → jardinier."
+          },
+          {
+            "prompt": "Un suffixe peut-il changer la classe grammaticale ?",
+            "hint": "NOM / ADJECTIF",
+            "answer": "Oui : laver (verbe) → lavable (adjectif)."
+          },
+          {
+            "prompt": "Que signifie -able dans lavable ?",
+            "hint": "POSSIBILITÉ",
+            "answer": "Qui peut être lavé."
+          },
+          {
+            "prompt": "Que signifie -eur dans laveur ?",
+            "hint": "AGENT",
+            "answer": "Personne qui lave."
+          },
+          {
+            "prompt": "Que signifie -ette dans maisonnette ?",
+            "hint": "TAILLE",
+            "answer": "Valeur diminutive : petite maison."
+          },
+          {
+            "prompt": "Comment forme-t-on lentement ?",
+            "hint": "FÉMININ + SUFFIXE",
+            "answer": "Lente + -ment."
+          },
+          {
+            "prompt": "Que forme -ité dans rapidité ?",
+            "hint": "QUALITÉ",
+            "answer": "Un nom désignant une qualité, à partir de rapide."
+          }
+        ]
+      }
+    },
+    {
+      "id": "derivation",
+      "title": "Analyser les étapes de la dérivation",
+      "courseAnchor": "formation",
+      "memorySheet": {
+        "definition": "La dérivation forme un mot à partir d’une base par ajout d’un ou plusieurs affixes.",
+        "items": [
+          {
+            "prompt": "Quels sont les deux principaux procédés de dérivation ?",
+            "hint": "AVANT / APRÈS",
+            "answer": "Préfixation et suffixation."
+          },
+          {
+            "prompt": "Quelle est la base immédiate de relecture ?",
+            "hint": "MOT EXISTANT",
+            "answer": "Lecture : re- + lecture."
+          },
+          {
+            "prompt": "Comment décomposer injustement en étapes ?",
+            "hint": "ADJECTIF → ADJECTIF → ADVERBE",
+            "answer": "Juste → injuste → injustement."
+          },
+          {
+            "prompt": "La base garde-t-elle toujours la même forme ?",
+            "hint": "DOUX",
+            "answer": "Non : doux → douceur."
+          },
+          {
+            "prompt": "Comment analyser illégalement ?",
+            "hint": "IL- / -MENT",
+            "answer": "Légal → illégal → illégalement (sur illégale)."
+          },
+          {
+            "prompt": "Pourquoi distinguer base immédiate et famille ?",
+            "hint": "JOURNALISTE",
+            "answer": "Journaliste dérive de journal ; journal est apparenté à jour."
+          }
+        ]
+      }
+    },
+    {
+      "id": "familles",
+      "title": "Reconnaître les familles de mots",
+      "courseAnchor": "formation",
+      "memorySheet": {
+        "definition": "Une famille de mots réunit des mots apparentés par leur formation et leur sens.",
+        "items": [
+          {
+            "prompt": "Quels indices permettent de reconnaître une famille ?",
+            "hint": "FORME + SENS",
+            "answer": "Une base commune ou apparentée et un lien de sens : chant, chanter, chanteur."
+          },
+          {
+            "prompt": "Le radical est-il toujours identique ?",
+            "hint": "LIRE",
+            "answer": "Non : lire, lecteur, lecture présentent des formes apparentées."
+          },
+          {
+            "prompt": "Une ressemblance graphique suffit-elle ?",
+            "hint": "LAIT / LAID",
+            "answer": "Non : laid n’appartient pas à la famille de lait."
+          },
+          {
+            "prompt": "Un lien de sens suffit-il ?",
+            "hint": "MER / OCÉAN",
+            "answer": "Non : océan et mer appartiennent au même domaine, mais pas à la même famille."
+          },
+          {
+            "prompt": "Comment distinguer famille et champ lexical ?",
+            "hint": "FORMATION / THÈME",
+            "answer": "Famille : mer, marin, maritime ; champ lexical : mer, vague, bateau."
+          }
+        ]
+      }
+    },
+    {
+      "id": "composition-populaire",
+      "title": "La composition populaire",
+      "courseAnchor": "formation",
+      "memorySheet": {
+        "definition": "La composition populaire associe des mots ou des bases lexicales courantes pour former une unité lexicale.",
+        "items": [
+          {
+            "prompt": "Quels éléments composent porte-monnaie ?",
+            "hint": "VERBE + NOM",
+            "answer": "Porte (forme verbale) et monnaie (nom)."
+          },
+          {
+            "prompt": "Un composé comporte-t-il toujours des traits d’union ?",
+            "hint": "POMME DE TERRE",
+            "answer": "Non : pomme de terre ; tournesol."
+          },
+          {
+            "prompt": "Tout groupe de mots est-il un composé ?",
+            "hint": "UNITÉ LEXICALE",
+            "answer": "Non : coffre-fort désigne une unité lexicalisée ; coffre solide est un groupe libre."
+          },
+          {
+            "prompt": "Comment distinguer composition et dérivation ?",
+            "hint": "MOTS / AFFIXES",
+            "answer": "Ouvre-boîte : composition ; ouverture : dérivation."
+          },
+          {
+            "prompt": "Le sens d’un composé est-il toujours littéral ?",
+            "hint": "PORTE-PAROLE",
+            "answer": "Non : un porte-parole exprime les positions d’autrui."
+          }
+        ]
+      }
+    },
+    {
+      "id": "composition-savante",
+      "title": "La composition savante",
+      "courseAnchor": "formation",
+      "memorySheet": {
+        "definition": "La composition savante associe des éléments de formation souvent issus du grec ou du latin.",
+        "items": [
+          {
+            "prompt": "Quelle est l’origine fréquente des éléments savants ?",
+            "hint": "LANGUES ANCIENNES",
+            "answer": "Le grec et le latin."
+          },
+          {
+            "prompt": "Que signifient bio- et -logie dans biologie ?",
+            "hint": "VIE / ÉTUDE",
+            "answer": "Bio- : vie ; -logie : étude."
+          },
+          {
+            "prompt": "Que signifie -phile ?",
+            "hint": "AFFINITÉ",
+            "answer": "Qui aime ou apprécie : bibliophile."
+          },
+          {
+            "prompt": "Que signifient chrono- et -mètre ?",
+            "hint": "TEMPS / MESURE",
+            "answer": "Chronomètre : instrument qui mesure une durée."
+          },
+          {
+            "prompt": "Comment distinguer composition populaire et savante ?",
+            "hint": "ÉLÉMENTS",
+            "answer": "Porte-clés : éléments courants ; géologie : éléments savants."
+          },
+          {
+            "prompt": "Tout mot d’origine latine est-il composé en français ?",
+            "hint": "EMPRUNT",
+            "answer": "Non : aqueduc est emprunté au latin ; ses éléments éclairent son origine."
+          }
+        ]
+      }
+    },
+    {
+      "id": "emprunts",
+      "title": "Les emprunts",
+      "courseAnchor": "formation",
+      "memorySheet": {
+        "definition": "Un emprunt est un mot ou un élément lexical adopté à partir d’une autre langue.",
+        "items": [
+          {
+            "prompt": "Qu’est-ce qu’un emprunt lexical ?",
+            "hint": "AUTRE LANGUE",
+            "answer": "Un mot adopté d’une autre langue : football (anglais)."
+          },
+          {
+            "prompt": "Un emprunt conserve-t-il toujours sa graphie d’origine ?",
+            "hint": "PAQUEBOT",
+            "answer": "Non : paquebot adapte l’anglais packet-boat."
+          },
+          {
+            "prompt": "Un emprunt peut-il recevoir les marques grammaticales françaises ?",
+            "hint": "PLURIEL",
+            "answer": "Oui : une pizza, des pizzas."
+          },
+          {
+            "prompt": "Un emprunt peut-il servir de base à une dérivation française ?",
+            "hint": "FOOTBALL",
+            "answer": "Oui : football → footballeur."
+          },
+          {
+            "prompt": "Quelle différence entre emprunt et dérivation ?",
+            "hint": "ORIGINE / FORMATION",
+            "answer": "Football est emprunté ; footballeur est formé en français par suffixation."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sigles-abreviations",
+      "title": "Les sigles et les abréviations",
+      "courseAnchor": "formation",
+      "memorySheet": {
+        "definition": "Un sigle est formé d’initiales ; une abréviation réduit la forme d’un mot ou d’une expression.",
+        "items": [
+          {
+            "prompt": "Comment forme-t-on un sigle ?",
+            "hint": "INITIALES",
+            "answer": "Avec des initiales : SNCF."
+          },
+          {
+            "prompt": "Qu’est-ce qu’un acronyme ?",
+            "hint": "PRONONCIATION",
+            "answer": "Un sigle prononcé comme un mot : ONU."
+          },
+          {
+            "prompt": "Qu’est-ce qu’une troncation ?",
+            "hint": "MOT RACCOURCI",
+            "answer": "Suppression d’une partie du mot : photographie → photo."
+          },
+          {
+            "prompt": "Une troncation est-elle toujours familière ?",
+            "hint": "PHOTO / PROF",
+            "answer": "Non : photo est courant ; prof est généralement familier."
+          },
+          {
+            "prompt": "Un acronyme peut-il devenir un nom commun ?",
+            "hint": "RADAR",
+            "answer": "Oui : un radar, des radars."
+          },
+          {
+            "prompt": "Comment distinguer abréviation graphique et troncation ?",
+            "hint": "ÉCRIT / ORAL",
+            "answer": "M. pour monsieur est graphique ; labo pour laboratoire se prononce sous sa forme raccourcie."
+          }
+        ]
+      }
+    }
+  ]
+}
