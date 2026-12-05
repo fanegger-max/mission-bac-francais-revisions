@@ -1,0 +1,204 @@
+{
+  "modules": [
+    {
+      "id": "homophonie",
+      "title": "Les homophones",
+      "courseAnchor": "relations-forme",
+      "intermediate": [
+        {
+          "id": "LEX-I-homophonie-1",
+          "text": "Le marchand vend du pain. / Le peintre représente un pin.",
+          "prompt": "Identifiez les homophones et expliquez leur différence de sens.",
+          "hint": "Comparez les deux noms qui désignent les objets.",
+          "correction": "Pain désigne un aliment ; pin désigne un arbre. Les deux noms ont la même prononciation mais des graphies et des sens différents.",
+          "criteria": [
+            "J’ai relevé pain et pin.",
+            "J’ai distingué leurs sens.",
+            "J’ai nommé l’homophonie."
+          ]
+        },
+        {
+          "id": "LEX-I-homophonie-2",
+          "text": "Le cours du fleuve. / La cour du château. / Un discours court.",
+          "prompt": "Identifiez les homophones et précisez leur classe grammaticale.",
+          "hint": "Observez les déterminants et le nom qualifié.",
+          "correction": "Cours et cour sont des noms ; court est un adjectif qualifiant discours. Ces trois mots sont homophones.",
+          "criteria": [
+            "J’ai relevé les trois homophones.",
+            "J’ai identifié les deux noms.",
+            "J’ai identifié court comme adjectif."
+          ]
+        },
+        {
+          "id": "LEX-I-homophonie-3",
+          "text": "Il faut davantage de temps pour achever ce travail. / Ce contrat présente beaucoup d’avantages.",
+          "prompt": "Expliquez la différence de sens et de construction entre davantage et d’avantages.",
+          "hint": "Repérez le nom précédé de la préposition.",
+          "correction": "Davantage est un adverbe signifiant plus ; d’avantages associe la préposition de et le nom pluriel avantages. Les formes sont homophones.",
+          "criteria": [
+            "J’ai identifié l’adverbe.",
+            "J’ai identifié la préposition et le nom.",
+            "J’ai distingué les sens."
+          ]
+        },
+        {
+          "id": "LEX-I-homophonie-4",
+          "text": "Le pêcheur a pris un bar. / Ils se retrouvent dans un bar.",
+          "prompt": "Ces deux noms sont-ils seulement homophones ? Justifiez.",
+          "hint": "Comparez aussi leur graphie.",
+          "correction": "Les deux noms bar, désignant un poisson et un établissement, ont la même prononciation et la même graphie : ils sont homophones et homographes.",
+          "criteria": [
+            "J’ai distingué les deux sens.",
+            "J’ai identifié l’homophonie.",
+            "J’ai identifié l’homographie."
+          ]
+        },
+        {
+          "id": "LEX-I-homophonie-5",
+          "text": "Le jardinier cultive des pensées. / Ses pensées reviennent sans cesse à son enfance.",
+          "prompt": "Expliquez les deux sens de pensées et la relation de forme.",
+          "hint": "Comparez les domaines du jardinage et de la réflexion.",
+          "correction": "Pensées désigne des fleurs ou des contenus de la réflexion. Les formes ont la même graphie et la même prononciation.",
+          "criteria": [
+            "J’ai distingué les deux sens.",
+            "J’ai identifié l’homographie.",
+            "J’ai identifié l’homophonie."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homographie",
+      "title": "Les homographes",
+      "courseAnchor": "relations-forme",
+      "intermediate": [
+        {
+          "id": "LEX-I-homographie-1",
+          "text": "Nous portions des cartons. / Les portions sont généreuses.",
+          "prompt": "Identifiez la classe grammaticale des deux formes portions et expliquez leur relation.",
+          "hint": "Repérez le sujet et le déterminant.",
+          "correction": "Le premier portions est une forme du verbe porter à l’imparfait ; le second est un nom pluriel. Ils sont homographes mais leur prononciation diffère.",
+          "criteria": [
+            "J’ai identifié le verbe à l’imparfait.",
+            "J’ai identifié le nom pluriel.",
+            "J’ai distingué homographie et homophonie."
+          ]
+        },
+        {
+          "id": "LEX-I-homographie-2",
+          "text": "Il est content de son résultat. / Les élèves content une histoire.",
+          "prompt": "Identifiez les deux classes grammaticales et expliquez la différence de prononciation.",
+          "hint": "Repérez le verbe attributif et le sujet pluriel.",
+          "correction": "Le premier content est un adjectif attribut du sujet ; le second est le verbe conter au présent. Les deux formes ont la même graphie mais se prononcent différemment.",
+          "criteria": [
+            "J’ai identifié l’adjectif.",
+            "J’ai identifié le verbe conter.",
+            "J’ai expliqué la relation d’homographie."
+          ]
+        },
+        {
+          "id": "LEX-I-homographie-3",
+          "text": "Un voile dissimule le visage. / Une voile propulse le bateau.",
+          "prompt": "Expliquez quel indice grammatical distingue les deux noms.",
+          "hint": "Observez les déterminants.",
+          "correction": "Le voile est masculin et désigne un tissu qui couvre ; la voile est féminine et désigne notamment la pièce de tissu qui propulse un bateau.",
+          "criteria": [
+            "J’ai identifié les deux genres.",
+            "J’ai distingué les sens.",
+            "J’ai relevé les déterminants."
+          ]
+        },
+        {
+          "id": "LEX-I-homographie-4",
+          "text": "Le mousse nettoie le pont. / La mousse recouvre les pierres.",
+          "prompt": "Expliquez les sens et le rôle du déterminant.",
+          "hint": "Comparez le et la.",
+          "correction": "Le mousse désigne un jeune marin ; la mousse désigne ici un végétal. Les noms sont homographes et homophones ; le genre et le contexte permettent de les distinguer.",
+          "criteria": [
+            "J’ai défini les deux noms.",
+            "J’ai identifié les genres.",
+            "J’ai nommé les deux relations de forme."
+          ]
+        },
+        {
+          "id": "LEX-I-homographie-5",
+          "text": "Les poules couvent. / Le couvent ferme ses portes.",
+          "prompt": "Expliquez comment la syntaxe permet de distinguer les deux emplois.",
+          "hint": "Cherchez le sujet du verbe et le déterminant du nom.",
+          "correction": "Dans la première phrase, couvent est le verbe dont les poules est sujet ; dans la seconde, couvent est un nom précédé de le, sujet de ferme. La graphie est identique, la prononciation diffère.",
+          "criteria": [
+            "J’ai identifié le verbe et son sujet.",
+            "J’ai identifié le nom et son déterminant.",
+            "J’ai expliqué l’homographie."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paronymie",
+      "title": "Les paronymes et la précision lexicale",
+      "courseAnchor": "relations-forme",
+      "intermediate": [
+        {
+          "id": "LEX-I-paronymie-1",
+          "text": "Le personnage éprouve de l’affection pour son ami. / Le médecin diagnostique une affection respiratoire.",
+          "prompt": "Expliquez les deux sens d’affection. Pourquoi ne s’agit-il pas d’un couple de paronymes ?",
+          "hint": "Comparez la graphie avant de comparer les sens.",
+          "correction": "Affection désigne un attachement affectif ou une maladie. La forme est identique ; des paronymes sont des mots distincts dont les formes sont proches, non identiques.",
+          "criteria": [
+            "J’ai distingué les deux sens.",
+            "J’ai expliqué pourquoi ce ne sont pas des paronymes."
+          ]
+        },
+        {
+          "id": "LEX-I-paronymie-2",
+          "text": "Le narrateur évoque son enfance sans la raconter en détail.",
+          "prompt": "Choisissez entre allusion et illusion pour caractériser cette évocation indirecte et justifiez.",
+          "hint": "Distinguez référence indirecte et perception trompeuse.",
+          "correction": "Allusion convient : une référence indirecte. Illusion désigne une perception ou une croyance trompeuse.",
+          "criteria": [
+            "J’ai choisi allusion.",
+            "J’ai défini allusion.",
+            "J’ai distingué illusion."
+          ]
+        },
+        {
+          "id": "LEX-I-paronymie-3",
+          "text": "Le témoin apporte des éléments qui permettent d’éclaircir le mystère.",
+          "prompt": "Reformulez avec élucider ou éluder et justifiez.",
+          "hint": "Distinguez résoudre et esquiver.",
+          "correction": "Élucider le mystère signifie l’éclaircir ; éluder une question signifie éviter de la traiter.",
+          "criteria": [
+            "J’ai choisi élucider.",
+            "J’ai expliqué son sens.",
+            "J’ai distingué éluder."
+          ]
+        },
+        {
+          "id": "LEX-I-paronymie-4",
+          "text": "Le chercheur présente les résultats d’une expérience. / Le juge ordonne une expertise.",
+          "prompt": "Expliquez la différence entre expérience et expertise dans ces contextes.",
+          "hint": "Distinguez expérimentation et examen spécialisé.",
+          "correction": "Une expérience est ici une expérimentation ; une expertise est un examen réalisé par une personne compétente pour établir un avis spécialisé.",
+          "criteria": [
+            "J’ai défini expérience dans le contexte.",
+            "J’ai défini expertise.",
+            "J’ai distingué les deux démarches."
+          ]
+        },
+        {
+          "id": "LEX-I-paronymie-5",
+          "text": "Le discours du candidat a suscité l’adhésion du public. / Le ruban adhésif assure l’adhérence des deux surfaces.",
+          "prompt": "Distinguez adhésion et adhérence dans ces contextes et proposez une phrase pour chacun.",
+          "hint": "Distinguez accord avec une idée et contact physique.",
+          "correction": "Adhésion désigne ici l’accord avec une idée ; adhérence désigne ici la propriété de surfaces qui restent attachées. Exemple : Son projet recueille l’adhésion du groupe. Les pneus assurent une bonne adhérence à la route.",
+          "criteria": [
+            "J’ai expliqué adhésion.",
+            "J’ai expliqué adhérence.",
+            "J’ai proposé deux emplois adaptés."
+          ]
+        }
+      ]
+    }
+  ]
+}
