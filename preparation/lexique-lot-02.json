@@ -1,0 +1,292 @@
+{
+  "modules": [
+    {
+      "id": "composition-populaire",
+      "title": "La composition populaire",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-composition-populaire-1",
+          "text": "porte-monnaie",
+          "prompt": "Quels mots composent ce nom ?",
+          "answer": "porte et monnaie",
+          "options": [
+            "porte et monnaie",
+            "port et monnaie",
+            "porte et mon"
+          ],
+          "explanation": "Le nom associe une forme du verbe porter et le nom monnaie.",
+          "hint": "Repère les deux mots."
+        },
+        {
+          "id": "LEX-composition-populaire-2",
+          "text": "tournesol",
+          "prompt": "Quel procédé explique la formation de ce mot ?",
+          "answer": "Composition populaire",
+          "options": [
+            "Préfixation",
+            "Composition populaire",
+            "Suffixation"
+          ],
+          "explanation": "Tournesol associe tourne et sol (soleil).",
+          "hint": "Cherche deux éléments lexicaux."
+        },
+        {
+          "id": "LEX-composition-populaire-3",
+          "text": "pomme de terre",
+          "prompt": "Pourquoi est-ce un nom composé ?",
+          "answer": "Plusieurs mots désignent ensemble une seule réalité.",
+          "options": [
+            "Il contient un préfixe.",
+            "Il est emprunté à l’anglais.",
+            "Plusieurs mots désignent ensemble une seule réalité."
+          ],
+          "explanation": "Un composé peut comporter des espaces : le trait d’union n’est pas obligatoire.",
+          "hint": "Observe ce que désigne l’ensemble."
+        },
+        {
+          "id": "LEX-composition-populaire-4",
+          "text": "ouvre-boîte / ouverture",
+          "prompt": "Quel mot est formé par composition ?",
+          "answer": "ouvre-boîte",
+          "options": [
+            "ouvre-boîte",
+            "ouverture",
+            "Les deux"
+          ],
+          "explanation": "Ouvre-boîte associe ouvre et boîte ; ouverture relève de la dérivation.",
+          "hint": "Distingue association de mots et ajout d’un suffixe."
+        },
+        {
+          "id": "LEX-composition-populaire-5",
+          "text": "gratte-ciel",
+          "prompt": "Quel sens peut-on déduire de sa formation ?",
+          "answer": "Un bâtiment très élevé",
+          "options": [
+            "Un outil de jardinage",
+            "Un bâtiment très élevé",
+            "Un phénomène météorologique"
+          ],
+          "explanation": "Le composé évoque figurément un bâtiment si haut qu’il semble gratter le ciel.",
+          "hint": "Interprète les deux éléments ensemble."
+        }
+      ]
+    },
+    {
+      "id": "composition-savante",
+      "title": "La composition savante",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-composition-savante-1",
+          "text": "biologie : bio- (vie), -logie (étude)",
+          "prompt": "Quel est le sens du mot ?",
+          "answer": "Étude du vivant",
+          "options": [
+            "Étude du vivant",
+            "Étude des pierres",
+            "Étude des sons"
+          ],
+          "explanation": "Les éléments grecs bio- et -logie permettent de déduire le sens.",
+          "hint": "Associe les deux définitions."
+        },
+        {
+          "id": "LEX-composition-savante-2",
+          "text": "chronologie : chrono- (temps), -logie (étude, discours)",
+          "prompt": "Quel sens correspond au mot dans un récit ?",
+          "answer": "Organisation des événements dans le temps",
+          "options": [
+            "Description des lieux",
+            "Organisation des événements dans le temps",
+            "Étude des personnages"
+          ],
+          "explanation": "La chronologie concerne l’ordre temporel des événements.",
+          "hint": "Repère l’élément lié au temps."
+        },
+        {
+          "id": "LEX-composition-savante-3",
+          "text": "bibliophile : biblio- (livre), -phile (qui aime)",
+          "prompt": "Que désigne un bibliophile ?",
+          "answer": "Une personne qui aime les livres",
+          "options": [
+            "Une personne qui écrit des dictionnaires",
+            "Une personne qui craint les livres",
+            "Une personne qui aime les livres"
+          ],
+          "explanation": "Les deux éléments grecs désignent les livres et l’attachement à ceux-ci.",
+          "hint": "Associe livre et aimer."
+        },
+        {
+          "id": "LEX-composition-savante-4",
+          "text": "aqueduc : aqua (eau), duc- (conduire)",
+          "prompt": "Quelle est la fonction d’un aqueduc ?",
+          "answer": "Acheminer de l’eau",
+          "options": [
+            "Acheminer de l’eau",
+            "Mesurer la pluie",
+            "Produire de l’électricité"
+          ],
+          "explanation": "Les éléments latins éclairent la fonction de cet ouvrage.",
+          "hint": "Associe eau et conduire."
+        },
+        {
+          "id": "LEX-composition-savante-5",
+          "text": "géographie / porte-clés",
+          "prompt": "Quel mot relève de la composition savante ?",
+          "answer": "géographie",
+          "options": [
+            "porte-clés",
+            "géographie",
+            "Les deux"
+          ],
+          "explanation": "Géographie associe des éléments grecs liés à la terre et à sa description ; porte-clés associe des mots français.",
+          "hint": "Observe l’origine des éléments."
+        }
+      ]
+    },
+    {
+      "id": "emprunts",
+      "title": "Les emprunts",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-emprunts-1",
+          "text": "football, emprunté à l’anglais",
+          "prompt": "Quel procédé a enrichi le lexique français ?",
+          "answer": "L’emprunt",
+          "options": [
+            "L’emprunt",
+            "La suffixation",
+            "La siglaison"
+          ],
+          "explanation": "Le français a intégré un mot d’une autre langue.",
+          "hint": "Observe l’origine indiquée."
+        },
+        {
+          "id": "LEX-emprunts-2",
+          "text": "balcon, emprunté à l’italien balcone",
+          "prompt": "Que montre cet exemple ?",
+          "answer": "Un emprunt peut être adapté à la forme du français.",
+          "options": [
+            "Un emprunt conserve toujours sa graphie.",
+            "Un emprunt peut être adapté à la forme du français.",
+            "Un emprunt est nécessairement récent."
+          ],
+          "explanation": "Balcone a été adapté en balcon.",
+          "hint": "Compare les deux formes."
+        },
+        {
+          "id": "LEX-emprunts-3",
+          "text": "pizza, emprunté à l’italien",
+          "prompt": "Quel énoncé est correct ?",
+          "answer": "Un mot emprunté peut devenir courant en français.",
+          "options": [
+            "Un mot emprunté reste toujours étranger au lexique français.",
+            "Un emprunt est un suffixe.",
+            "Un mot emprunté peut devenir courant en français."
+          ],
+          "explanation": "Pizza est intégré au vocabulaire courant français.",
+          "hint": "Pense à l’usage quotidien."
+        },
+        {
+          "id": "LEX-emprunts-4",
+          "text": "football / footballeur",
+          "prompt": "Quel procédé forme footballeur à partir de football ?",
+          "answer": "Suffixation",
+          "options": [
+            "Suffixation",
+            "Emprunt direct du mot footballeur à l’anglais",
+            "Composition savante"
+          ],
+          "explanation": "La base empruntée football reçoit le suffixe français -eur.",
+          "hint": "Repère l’élément ajouté."
+        },
+        {
+          "id": "LEX-emprunts-5",
+          "text": "week-end (anglais) / maisonnette",
+          "prompt": "Quel mot illustre un emprunt ?",
+          "answer": "week-end",
+          "options": [
+            "maisonnette",
+            "week-end",
+            "Les deux"
+          ],
+          "explanation": "Week-end est emprunté à l’anglais ; maisonnette est dérivé de maison.",
+          "hint": "Distingue origine étrangère et dérivation."
+        }
+      ]
+    },
+    {
+      "id": "sigles-abreviations",
+      "title": "Les sigles et les abréviations",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-sigles-abreviations-1",
+          "text": "SNCF : Société nationale des chemins de fer français",
+          "prompt": "Quel procédé a formé SNCF ?",
+          "answer": "La siglaison",
+          "options": [
+            "La siglaison",
+            "La suffixation",
+            "La troncation"
+          ],
+          "explanation": "Le sigle est constitué des initiales des mots principaux de l’expression.",
+          "hint": "Observe les majuscules."
+        },
+        {
+          "id": "LEX-sigles-abreviations-2",
+          "text": "photo (photographie)",
+          "prompt": "Quel procédé a formé photo ?",
+          "answer": "La troncation",
+          "options": [
+            "La siglaison",
+            "La troncation",
+            "La préfixation"
+          ],
+          "explanation": "Photo est une forme abrégée obtenue en supprimant la fin de photographie.",
+          "hint": "Compare la longueur des mots."
+        },
+        {
+          "id": "LEX-sigles-abreviations-3",
+          "text": "ONU : Organisation des Nations unies",
+          "prompt": "Pourquoi ONU est-il un acronyme ?",
+          "answer": "C’est un sigle prononcé comme un mot.",
+          "options": [
+            "C’est un mot emprunté.",
+            "C’est un mot formé par suffixation.",
+            "C’est un sigle prononcé comme un mot."
+          ],
+          "explanation": "Un acronyme est un sigle que l’on prononce comme un mot, ici onu.",
+          "hint": "Compare la prononciation de ONU et SNCF."
+        },
+        {
+          "id": "LEX-sigles-abreviations-4",
+          "text": "prof / professeur",
+          "prompt": "Quelle différence de registre observe-t-on généralement ?",
+          "answer": "Prof est plus familier que professeur.",
+          "options": [
+            "Prof est plus familier que professeur.",
+            "Prof est plus soutenu.",
+            "Les deux sont toujours interchangeables."
+          ],
+          "explanation": "La troncation prof est courante à l’oral et dans les échanges familiers.",
+          "hint": "Imagine une lettre administrative."
+        },
+        {
+          "id": "LEX-sigles-abreviations-5",
+          "text": "BD / cinéma / ciné",
+          "prompt": "Quel couple illustre une troncation ?",
+          "answer": "cinéma / ciné",
+          "options": [
+            "BD / cinéma",
+            "cinéma / ciné",
+            "BD / ciné"
+          ],
+          "explanation": "Ciné est la forme raccourcie de cinéma ; BD est un sigle de bande dessinée.",
+          "hint": "Cherche un mot dont la fin a été supprimée."
+        }
+      ]
+    }
+  ]
+}
