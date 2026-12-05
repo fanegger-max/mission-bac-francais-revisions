@@ -3,7 +3,7 @@
 const app=document.getElementById("app");
 const el=(tag,text,parent)=>{const n=document.createElement(tag);if(text)n.textContent=text;if(parent)parent.append(n);return n};
 try{
-const r=await fetch("./data/catalogue.json",{cache:"no-cache"});if(!r.ok)throw Error("Catalogue indisponible");
+const r=await fetch("./data/catalogue.json?v=20261205-lexique",{cache:"no-cache"});if(!r.ok)throw Error("Catalogue indisponible");
 const data=await r.json();if(data.schemaVersion!==1||!Array.isArray(data.modules))throw Error("Catalogue incompatible");
 const modules=data.modules, selected=new Set();let category="Toutes", query="", level="Tous les niveaux"; const completed=new Set(); const assessments=new Map(); const history=new Map();
 const storageKey="mission-bac-francais-revisions-v1";
@@ -21,7 +21,7 @@ for(const entry of saved.assessments){
 if(!Array.isArray(entry)||entry.length!==2)throw Error("Test invalide.");
 const [id,state]=entry,m=byId.get(id);
 if(assessmentIds.has(id)||!m?.questions||!state||!Array.isArray(state.items)||state.items.length!==5||!Number.isInteger(state.index)||state.index<0||state.index>5||!Array.isArray(state.answers)||state.answers.length<state.index||state.answers.length>Math.min(5,state.index+1))throw Error("Test incompatible.");
-assessmentIds.add(id);const seen=new Set();let changed=false;const items=state.items.map(q=>{if(!q||typeof q.id!=="string"||seen.has(q.id)||!Array.isArray(q.options)||q.options.length!==4||new Set(q.options).size!==4||q.options.some(o=>typeof o!=="string")||!q.options.includes(q.answer))throw Error("Questions invalides.");seen.add(q.id);const current=m.questions.find(x=>x.id===q.id);if(!current||q.answer!==current.answer||q.prompt!==current.prompt||q.options.some(o=>![current.answer,...current.distractors].includes(o)))changed=true;return current?{...current,options:[...q.options]}:q});
+assessmentIds.add(id);const seen=new Set();let changed=false;const items=state.items.map(q=>{if(!q||typeof q.id!=="string"||seen.has(q.id)||!Array.isArray(q.options)||![3,4].includes(q.options.length)||new Set(q.options).size!==q.options.length||q.options.some(o=>typeof o!=="string")||!q.options.includes(q.answer))throw Error("Questions invalides.");seen.add(q.id);const current=m.questions.find(x=>x.id===q.id);if(!current||q.answer!==current.answer||q.prompt!==current.prompt||q.options.length!==1+current.distractors.length||q.options.some(o=>![current.answer,...current.distractors].includes(o)))changed=true;return current?{...current,options:[...q.options]}:q});
 if(changed){outdated.push(m.title);continue;}
 const answers=state.answers.map((answer,i)=>{const q=items[i];if(!answer||answer.id!==q.id||!q.options.includes(answer.choice))throw Error("Réponse invalide.");return {id:q.id,prompt:q.prompt,choice:answer.choice,correct:answer.choice===q.answer,explanation:q.explanation}});
 states.set(id,{index:state.index,items,answers});
