@@ -10036,7 +10036,510 @@
           "Délimiter, relier, nommer",
           "Délimiter les propositions, identifier leur liaison, leur nature et leur fonction ; justifier par des tests adaptés."
         ]
-      ]
+      ],
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "PCG1",
+            "text": "Le train est arrivé à l’heure.",
+            "prompt": "Cette phrase est-elle simple ou complexe ?",
+            "answer": "Simple",
+            "options": [
+              "Simple",
+              "Complexe",
+              "Sans verbe conjugué"
+            ],
+            "explanation": "Est arrivé est un seul verbe au passé composé : la phrase comporte une seule proposition.",
+            "hint": "Repère l’auxiliaire et le participe passé."
+          },
+          {
+            "id": "PCG2",
+            "text": "Le vent souffle et les volets claquent.",
+            "prompt": "Combien de propositions cette phrase comporte-t-elle ?",
+            "answer": "Deux",
+            "options": [
+              "Une",
+              "Deux",
+              "Trois"
+            ],
+            "explanation": "Souffle et claquent sont deux verbes conjugués, chacun noyau d’une proposition.",
+            "hint": "Repère les verbes conjugués."
+          },
+          {
+            "id": "PCG3",
+            "text": "Lina aime lire et dessiner.",
+            "prompt": "Cette phrase est-elle simple ou complexe ?",
+            "answer": "Simple",
+            "options": [
+              "Complexe",
+              "Sans verbe conjugué",
+              "Simple"
+            ],
+            "explanation": "Aime est le seul verbe conjugué ; lire et dessiner sont des infinitifs coordonnés.",
+            "hint": "Distingue les infinitifs du verbe conjugué."
+          },
+          {
+            "id": "PCG4",
+            "text": "Le ciel s’assombrit, les oiseaux se taisent.",
+            "prompt": "Quelle est la première proposition ?",
+            "answer": "Le ciel s’assombrit",
+            "options": [
+              "Le ciel s’assombrit",
+              "Le ciel",
+              "Les oiseaux se taisent"
+            ],
+            "explanation": "Le sujet le ciel et le verbe s’assombrit constituent la première proposition.",
+            "hint": "Repère le premier verbe conjugué et son sujet."
+          },
+          {
+            "id": "PCG5",
+            "text": "Nous partirons lorsque la pluie cessera.",
+            "prompt": "Quelle est la proposition subordonnée ?",
+            "answer": "lorsque la pluie cessera",
+            "options": [
+              "la pluie cessera",
+              "lorsque la pluie cessera",
+              "Nous partirons lorsque"
+            ],
+            "explanation": "Lorsque introduit la subordonnée et appartient à celle-ci.",
+            "hint": "N’oublie pas le mot subordonnant."
+          },
+          {
+            "id": "PCG6",
+            "text": "Le chien aboie ; le chat se cache.",
+            "prompt": "Quelle est la seconde proposition ?",
+            "answer": "le chat se cache",
+            "options": [
+              "le chat",
+              "aboie ; le chat se cache",
+              "le chat se cache"
+            ],
+            "explanation": "La seconde proposition a pour sujet le chat et pour verbe se cache.",
+            "hint": "Observe le point-virgule."
+          },
+          {
+            "id": "PCG7",
+            "text": "Je pense que tu as raison.",
+            "prompt": "Combien de propositions cette phrase comporte-t-elle ?",
+            "answer": "Deux",
+            "options": [
+              "Deux",
+              "Une",
+              "Trois"
+            ],
+            "explanation": "Je pense est la principale ; que tu as raison est la subordonnée.",
+            "hint": "Repère pense et as."
+          },
+          {
+            "id": "PCG8",
+            "text": "La porte s’ouvre, un homme entre.",
+            "prompt": "Comment les deux propositions sont-elles reliées ?",
+            "answer": "Juxtaposition",
+            "options": [
+              "Coordination",
+              "Juxtaposition",
+              "Subordination"
+            ],
+            "explanation": "La virgule sépare les propositions sans mot de liaison.",
+            "hint": "Observe ce qui sépare les deux propositions."
+          },
+          {
+            "id": "PCG9",
+            "text": "Le jour baisse : les rues se vident.",
+            "prompt": "Comment les deux propositions sont-elles reliées ?",
+            "answer": "Juxtaposition",
+            "options": [
+              "Coordination",
+              "Subordination",
+              "Juxtaposition"
+            ],
+            "explanation": "Les deux-points relient ici deux propositions indépendantes sans conjonction.",
+            "hint": "Observe la ponctuation."
+          },
+          {
+            "id": "PCG10",
+            "text": "Elle voulait sortir mais la pluie tombait.",
+            "prompt": "Comment les deux propositions sont-elles reliées ?",
+            "answer": "Coordination",
+            "options": [
+              "Coordination",
+              "Juxtaposition",
+              "Subordination"
+            ],
+            "explanation": "Mais est une conjonction de coordination qui relie deux propositions.",
+            "hint": "Repère le mot de liaison."
+          },
+          {
+            "id": "PCG11",
+            "text": "Paul et Léa préparent le repas.",
+            "prompt": "Que relie la conjonction et ?",
+            "answer": "Deux noms propres",
+            "options": [
+              "Deux propositions",
+              "Deux noms propres",
+              "Deux verbes conjugués"
+            ],
+            "explanation": "Et coordonne Paul et Léa, qui forment ensemble le sujet de préparent.",
+            "hint": "Compte les verbes conjugués."
+          },
+          {
+            "id": "PCG12",
+            "text": "Je rentrerai parce que je suis fatigué.",
+            "prompt": "Comment les deux propositions sont-elles reliées ?",
+            "answer": "Subordination",
+            "options": [
+              "Coordination",
+              "Juxtaposition",
+              "Subordination"
+            ],
+            "explanation": "Parce que introduit une proposition qui dépend de la principale Je rentrerai.",
+            "hint": "Repère le mot qui introduit la seconde proposition."
+          },
+          {
+            "id": "PCG13",
+            "text": "Le livre que tu lis appartient à ma sœur.",
+            "prompt": "Quel mot introduit la proposition subordonnée ?",
+            "answer": "que",
+            "options": [
+              "que",
+              "tu",
+              "à"
+            ],
+            "explanation": "Que est un pronom relatif qui introduit que tu lis.",
+            "hint": "Repère le mot placé juste après livre."
+          },
+          {
+            "id": "PCG14",
+            "text": "Si tu viens, nous préparerons le dîner.",
+            "prompt": "Quelle est la proposition principale ?",
+            "answer": "nous préparerons le dîner",
+            "options": [
+              "Si tu viens",
+              "nous préparerons le dîner",
+              "tu viens"
+            ],
+            "explanation": "La proposition introduite par si dépend de nous préparerons le dîner, même si elle la précède.",
+            "hint": "La principale n’est pas toujours placée en premier."
+          },
+          {
+            "id": "PCG15",
+            "text": "Le soleil se couche et nous rentrons parce qu’il fait froid.",
+            "prompt": "Quelles relations syntaxiques trouve-t-on dans cette phrase ?",
+            "answer": "Coordination et subordination",
+            "options": [
+              "Juxtaposition et coordination",
+              "Juxtaposition et subordination",
+              "Coordination et subordination"
+            ],
+            "explanation": "Et coordonne « Le soleil se couche » et l’ensemble « nous rentrons parce qu’il fait froid ». Parce que introduit une subordonnée de cause dépendant de « nous rentrons ».",
+            "hint": "Repère et puis parce que."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "PCI1",
+            "text": "Les voyageurs ont attendu longtemps avant de monter dans le train.",
+            "prompt": "Identifie le verbe conjugué, puis indique si la phrase est simple ou complexe. Justifie.",
+            "hint": "Distingue le passé composé et l’infinitif.",
+            "correction": "Phrase simple : « ont attendu » est un seul verbe conjugué au passé composé. « Monter » est un infinitif qui ne constitue pas ici le noyau d’une proposition infinitive.",
+            "criteria": [
+              "Identifier ont attendu comme un seul verbe conjugué.",
+              "Distinguer monter, à l’infinitif.",
+              "Conclure que la phrase est simple."
+            ]
+          },
+          {
+            "id": "PCI2",
+            "text": "Le jardinier taille les rosiers et les arbustes.",
+            "prompt": "Explique pourquoi cette phrase est simple malgré la présence de et.",
+            "hint": "Quels éléments et relie-t-il ?",
+            "correction": "Le seul verbe conjugué est « taille ». Et coordonne les deux groupes nominaux « les rosiers » et « les arbustes », COD de taille.",
+            "criteria": [
+              "Repérer taille comme seul verbe conjugué.",
+              "Identifier les deux groupes nominaux coordonnés.",
+              "Ne pas confondre coordination de groupes et coordination de propositions."
+            ]
+          },
+          {
+            "id": "PCI3",
+            "text": "Lorsque le brouillard se dissipe, les montagnes apparaissent.",
+            "prompt": "Délimite les propositions et identifie la principale et la subordonnée.",
+            "hint": "Le mot subordonnant appartient à la subordonnée.",
+            "correction": "[Lorsque le brouillard se dissipe] : subordonnée. [Les montagnes apparaissent] : principale.",
+            "criteria": [
+              "Repérer se dissipe et apparaissent.",
+              "Inclure lorsque dans la subordonnée.",
+              "Identifier correctement la principale."
+            ]
+          },
+          {
+            "id": "PCI4",
+            "text": "Le voisin qui habite au troisième étage joue du piano.",
+            "prompt": "Délimite la proposition subordonnée, puis reconstitue la principale sans cette subordonnée.",
+            "hint": "La subordonnée est insérée dans la principale.",
+            "correction": "Subordonnée : [qui habite au troisième étage]. Principale, sans la subordonnée insérée : [Le voisin joue du piano].",
+            "criteria": [
+              "Repérer habite et joue.",
+              "Inclure qui dans la subordonnée.",
+              "Reconstituer la principale sans perdre son sujet."
+            ]
+          },
+          {
+            "id": "PCI5",
+            "text": "Elle affirme que son frère a retrouvé les clés.",
+            "prompt": "Délimite les deux propositions et indique leur relation syntaxique.",
+            "hint": "A retrouvé est un temps composé.",
+            "correction": "[Elle affirme] : principale. [Que son frère a retrouvé les clés] : subordonnée introduite par que.",
+            "criteria": [
+              "Compter a retrouvé comme un seul verbe conjugué.",
+              "Délimiter les deux propositions.",
+              "Identifier la subordination et son mot introducteur."
+            ]
+          },
+          {
+            "id": "PCI6",
+            "text": "La nuit tombe. Les lampadaires s’allument.",
+            "prompt": "Réunis les deux phrases en une phrase complexe par juxtaposition.",
+            "hint": "Utilise un signe de ponctuation adapté, sans conjonction.",
+            "correction": "La nuit tombe ; les lampadaires s’allument. La virgule est également possible.",
+            "criteria": [
+              "Conserver les deux propositions.",
+              "Employer une virgule ou un point-virgule.",
+              "Ne pas ajouter de mot de liaison."
+            ]
+          },
+          {
+            "id": "PCI7",
+            "text": "Le chemin était glissant ; nous avancions lentement.",
+            "prompt": "Délimite les propositions et justifie la relation qui les unit.",
+            "hint": "Observe le signe entre les deux propositions.",
+            "correction": "[Le chemin était glissant] ; [nous avancions lentement]. Les propositions indépendantes sont juxtaposées par un point-virgule.",
+            "criteria": [
+              "Délimiter les deux propositions.",
+              "Identifier leur indépendance syntaxique.",
+              "Justifier la juxtaposition par le point-virgule sans conjonction."
+            ]
+          },
+          {
+            "id": "PCI8",
+            "text": "Le spectacle est terminé. Les spectateurs restent dans la salle.",
+            "prompt": "Réunis les phrases par coordination en exprimant une opposition.",
+            "hint": "Quelle conjonction marque l’opposition ?",
+            "correction": "Le spectacle est terminé, mais les spectateurs restent dans la salle.",
+            "criteria": [
+              "Conserver les deux propositions.",
+              "Employer la conjonction mais.",
+              "Exprimer une opposition cohérente."
+            ]
+          },
+          {
+            "id": "PCI9",
+            "text": "Le vent se lève et les vagues grossissent.",
+            "prompt": "Délimite les propositions, identifie le mot de liaison et précise sa nature.",
+            "hint": "Et relie ici deux ensembles sujet-verbe.",
+            "correction": "[Le vent se lève] et [les vagues grossissent]. Et est une conjonction de coordination reliant deux propositions indépendantes.",
+            "criteria": [
+              "Délimiter les deux propositions.",
+              "Identifier et comme conjonction de coordination.",
+              "Préciser que les propositions sont coordonnées."
+            ]
+          },
+          {
+            "id": "PCI10",
+            "text": "Nous sommes rentrés car la pluie tombait.",
+            "prompt": "Remplace la coordination par une subordination en conservant le lien de cause.",
+            "hint": "Utilise une locution conjonctive de subordination exprimant la cause.",
+            "correction": "Nous sommes rentrés parce que la pluie tombait. Car est une conjonction de coordination ; parce que est une locution conjonctive de subordination.",
+            "criteria": [
+              "Remplacer car par parce que.",
+              "Conserver le lien de cause.",
+              "Distinguer la nature des deux mots de liaison."
+            ]
+          },
+          {
+            "id": "PCI11",
+            "text": "Tu termineras ton travail. Tu pourras ensuite sortir.",
+            "prompt": "Réunis les phrases par subordination en employant quand. Adapte les temps si nécessaire.",
+            "hint": "Quelle action doit être terminée avant l’autre ?",
+            "correction": "Quand tu auras terminé ton travail, tu pourras sortir. On peut aussi placer la subordonnée après la principale.",
+            "criteria": [
+              "Introduire la subordonnée par quand.",
+              "Conserver l’ordre chronologique des actions.",
+              "Employer des temps cohérents avec la succession des actions."
+            ]
+          },
+          {
+            "id": "PCI12",
+            "text": "Je sais que vous avez compris la consigne.",
+            "prompt": "Identifie la principale et la subordonnée, puis remplace la subordonnée par un pronom.",
+            "hint": "Quel groupe répond à la question « je sais quoi ? » ?",
+            "correction": "Principale : Je sais. Subordonnée : que vous avez compris la consigne. Remplacement : Je le sais.",
+            "criteria": [
+              "Délimiter la principale et la subordonnée.",
+              "Inclure que dans la subordonnée.",
+              "Remplacer l’ensemble de la subordonnée par le."
+            ]
+          },
+          {
+            "id": "PCI13",
+            "text": "Le téléphone sonne, je décroche et mon frère me répond.",
+            "prompt": "Délimite les trois propositions et identifie les deux relations syntaxiques.",
+            "hint": "Observe successivement la virgule et et.",
+            "correction": "[Le téléphone sonne], [je décroche] et [mon frère me répond]. Les deux premières propositions sont juxtaposées ; et marque la coordination entre la deuxième et la troisième.",
+            "criteria": [
+              "Délimiter les trois propositions.",
+              "Identifier la juxtaposition.",
+              "Identifier la coordination."
+            ]
+          },
+          {
+            "id": "PCI14",
+            "text": "Comme il faisait froid, nous avons fermé les fenêtres et nous avons allumé le chauffage.",
+            "prompt": "Délimite les trois propositions et identifie les relations syntaxiques.",
+            "hint": "Repère comme et et, puis les trois verbes conjugués.",
+            "correction": "[Comme il faisait froid] : subordonnée de cause. [Nous avons fermé les fenêtres] et [nous avons allumé le chauffage] : propositions coordonnées. La cause peut porter sur les deux actions.",
+            "criteria": [
+              "Inclure comme dans la subordonnée.",
+              "Repérer les deux propositions coordonnées.",
+              "Distinguer subordination et coordination."
+            ]
+          },
+          {
+            "id": "PCI15",
+            "text": "Le musée ferme, les visiteurs sortent.",
+            "prompt": "Propose deux transformations : une phrase avec coordination, puis une phrase avec subordination exprimant la cause.",
+            "hint": "Utilise car puis parce que, en adaptant l’ordre des propositions.",
+            "correction": "Les visiteurs sortent car le musée ferme. Les visiteurs sortent parce que le musée ferme.",
+            "criteria": [
+              "Construire une coordination avec car.",
+              "Construire une subordination avec parce que.",
+              "Conserver le rapport de cause entre la fermeture et la sortie."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "PCA1",
+            "text": "Les élèves ont relu le texte et les consignes avant de commencer leur rédaction.",
+            "prompt": "Explique pourquoi cette phrase est simple malgré les différentes formes verbales et la conjonction et.",
+            "hint": null,
+            "correction": "« Ont relu » est un seul verbe conjugué au passé composé. « Commencer » est à l’infinitif et ne constitue pas ici une proposition infinitive. Et coordonne les deux GN COD « le texte » et « les consignes ». La phrase est simple.",
+            "criteria": [
+              "Identifier le passé composé comme une seule forme conjuguée.",
+              "Distinguer l’infinitif du verbe conjugué.",
+              "Identifier les deux GN coordonnés et conclure."
+            ]
+          },
+          {
+            "id": "PCA2",
+            "text": "Le livre que tu m’as prêté raconte une histoire qui se déroule en Italie.",
+            "prompt": "Délimite les deux subordonnées et reconstitue la principale sans elles.",
+            "hint": null,
+            "correction": "Subordonnées : [que tu m’as prêté] et [qui se déroule en Italie]. Principale sans les relatives insérées : [Le livre raconte une histoire]. Les relatives complètent respectivement livre et histoire.",
+            "criteria": [
+              "Repérer les trois verbes conjugués.",
+              "Inclure les pronoms relatifs dans les subordonnées.",
+              "Reconstituer la principale et identifier les deux antécédents."
+            ]
+          },
+          {
+            "id": "PCA3",
+            "text": "Je crois que le train partira quand tous les voyageurs seront montés.",
+            "prompt": "Délimite les propositions et précise de quelle proposition dépend chaque subordonnée.",
+            "hint": null,
+            "correction": "[Je crois] : principale. [Que le train partira quand tous les voyageurs seront montés] : complétive dépendant de crois. À l’intérieur de cette complétive, [quand tous les voyageurs seront montés] : temporelle qui précise le moment du départ.",
+            "criteria": [
+              "Repérer les trois verbes conjugués.",
+              "Délimiter la complétive entière, y compris la temporelle enchâssée.",
+              "Identifier la dépendance de chaque subordonnée."
+            ]
+          },
+          {
+            "id": "PCA4",
+            "text": "Le vent redouble ; les branches plient, les feuilles s’envolent.",
+            "prompt": "Délimite les propositions et justifie les relations syntaxiques. Propose ensuite une version avec une coordination.",
+            "hint": null,
+            "correction": "[Le vent redouble] ; [les branches plient], [les feuilles s’envolent]. Les trois propositions indépendantes sont juxtaposées. Exemple : Le vent redouble ; les branches plient et les feuilles s’envolent.",
+            "criteria": [
+              "Délimiter les trois propositions.",
+              "Justifier la juxtaposition par les signes de ponctuation.",
+              "Introduire une coordination sans supprimer de proposition."
+            ]
+          },
+          {
+            "id": "PCA5",
+            "text": "Le public applaudit mais les acteurs restent immobiles et le rideau ne tombe pas.",
+            "prompt": "Délimite les propositions et identifie les mots de liaison, leur nature et le rapport logique qu’ils expriment.",
+            "hint": null,
+            "correction": "[Le public applaudit] mais [les acteurs restent immobiles] et [le rideau ne tombe pas]. Mais et et sont des conjonctions de coordination. Mais marque une opposition entre les applaudissements et la situation sur scène ; et associe les deux derniers faits.",
+            "criteria": [
+              "Délimiter les trois propositions.",
+              "Identifier les deux conjonctions de coordination.",
+              "Distinguer opposition et addition."
+            ]
+          },
+          {
+            "id": "PCA6",
+            "text": "Lorsque la cloche sonne, les élèves rangent leurs affaires, le professeur efface le tableau.",
+            "prompt": "Délimite les propositions et distingue les relations de subordination et de juxtaposition.",
+            "hint": null,
+            "correction": "[Lorsque la cloche sonne] est une subordonnée temporelle. [Les élèves rangent leurs affaires] et [le professeur efface le tableau] sont juxtaposées par une virgule. La subordonnée initiale peut situer dans le temps les deux actions.",
+            "criteria": [
+              "Inclure lorsque dans la subordonnée.",
+              "Délimiter les deux autres propositions.",
+              "Justifier la juxtaposition et expliquer la portée possible de la subordonnée."
+            ]
+          },
+          {
+            "id": "PCA7",
+            "text": "Je sais que tu apprécies les romans qui racontent des voyages.",
+            "prompt": "Délimite les subordonnées en montrant leur enchâssement, puis remplace la complétive entière par un pronom.",
+            "hint": null,
+            "correction": "[Je sais [que tu apprécies les romans [qui racontent des voyages]]]. La relative complète romans à l’intérieur de la complétive, laquelle dépend de sais. Remplacement de la complétive entière : Je le sais.",
+            "criteria": [
+              "Délimiter la relative et identifier son antécédent.",
+              "Inclure la relative dans la complétive.",
+              "Remplacer la complétive entière par le."
+            ]
+          },
+          {
+            "id": "PCA8",
+            "text": "Le chemin est fermé car un arbre est tombé.",
+            "prompt": "Exprime le même rapport de cause dans deux nouvelles phrases : l’une par juxtaposition, l’autre par subordination. Justifie les différences.",
+            "hint": null,
+            "correction": "Juxtaposition : Le chemin est fermé : un arbre est tombé. Subordination : Le chemin est fermé parce qu’un arbre est tombé. Le rapport de cause reste le même ; les deux-points marquent la juxtaposition, parce que introduit une subordonnée, tandis que car marque la coordination.",
+            "criteria": [
+              "Construire une juxtaposition sans conjonction.",
+              "Construire une subordination causale.",
+              "Distinguer rapport logique et relation syntaxique."
+            ]
+          },
+          {
+            "id": "PCA9",
+            "text": "Il pleut mais nous sortirons.",
+            "prompt": "Transforme la phrase en une phrase complexe comportant une subordonnée de concession. Justifie le changement de mode verbal.",
+            "hint": null,
+            "correction": "Bien qu’il pleuve, nous sortirons. Mais est remplacé par la locution conjonctive bien que, qui impose le subjonctif présent pleuve. La concession est conservée.",
+            "criteria": [
+              "Employer bien que.",
+              "Employer pleuve au subjonctif présent.",
+              "Conserver le rapport de concession et identifier la subordination."
+            ]
+          },
+          {
+            "id": "PCA10",
+            "text": "Le soleil disparaît. La température baisse. Nous rentrons.",
+            "prompt": "Construis une seule phrase complexe qui combine coordination et subordination en présentant la disparition du soleil et la baisse de température comme causes du retour.",
+            "hint": null,
+            "correction": "Exemple : Nous rentrons parce que le soleil disparaît et que la température baisse. Les deux subordonnées causales sont coordonnées par et ; que reprend parce que. Elles dépendent toutes deux de nous rentrons.",
+            "criteria": [
+              "Conserver les trois propositions.",
+              "Construire deux subordonnées causales coordonnées.",
+              "Expliquer leur dépendance commune à la principale."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "la-subordonnee-relative",
