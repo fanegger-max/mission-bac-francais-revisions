@@ -1,0 +1,220 @@
+{
+  "modules": [
+    {
+      "id": "champ-lexical-identification",
+      "title": "Identifier un champ lexical",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-champ-lexical-identification-1",
+          "text": "La houle soulevait le navire ; l’écume jaillissait sur le pont.",
+          "prompt": "Quel champ lexical domine ?",
+          "answer": "La navigation et la mer",
+          "options": [
+            "La navigation et la mer",
+            "La montagne",
+            "La lumière"
+          ],
+          "explanation": "Houle, navire, écume et pont (du navire) renvoient au domaine maritime.",
+          "hint": "Cherche le thème commun aux noms."
+        },
+        {
+          "id": "LEX-champ-lexical-identification-2",
+          "text": "Il tremblait, inquiet, saisi d’effroi.",
+          "prompt": "Quels mots appartiennent au champ lexical de la peur ?",
+          "answer": "tremblait, inquiet, effroi",
+          "options": [
+            "il, saisi, de",
+            "tremblait, inquiet, effroi",
+            "inquiet, il, de"
+          ],
+          "explanation": "Le verbe trembler, l’adjectif inquiet et le nom effroi évoquent ici la peur. Un champ lexical peut réunir plusieurs classes grammaticales.",
+          "hint": "Repère les manifestations et les noms de l’émotion."
+        },
+        {
+          "id": "LEX-champ-lexical-identification-3",
+          "text": "forêt, feuillage, chêne, feuille",
+          "prompt": "Quel mot appartient au champ lexical des arbres sans appartenir à la famille de feuille ?",
+          "answer": "chêne",
+          "options": [
+            "feuillage",
+            "feuille",
+            "chêne"
+          ],
+          "explanation": "Chêne évoque le même domaine mais ne partage pas le radical de feuille. Feuillage appartient à sa famille.",
+          "hint": "Distingue lien thématique et lien morphologique."
+        },
+        {
+          "id": "LEX-champ-lexical-identification-4",
+          "text": "Le jardin était silencieux. Les roses embaumaient, les jasmins fleurissaient.",
+          "prompt": "Quels mots évoquent spécifiquement le monde végétal ?",
+          "answer": "jardin, roses, jasmins, fleurissaient",
+          "options": [
+            "jardin, roses, jasmins, fleurissaient",
+            "silencieux, embaumaient",
+            "était, les, jardin"
+          ],
+          "explanation": "Ces quatre mots renvoient au domaine des plantes ; embaumaient évoque ici leur parfum, mais n’est pas spécifiquement végétal.",
+          "hint": "Cherche les lieux, plantes et actions liés à la végétation."
+        },
+        {
+          "id": "LEX-champ-lexical-identification-5",
+          "text": "Il dévora le roman en une soirée.",
+          "prompt": "À quel domaine le verbe dévorer emprunte-t-il son sens figuré ?",
+          "answer": "L’alimentation",
+          "options": [
+            "La navigation",
+            "L’alimentation",
+            "La justice"
+          ],
+          "explanation": "Dévorer signifie au sens propre manger avidement. Ici, il évoque une lecture passionnée et rapide.",
+          "hint": "Imagine le sens concret du verbe."
+        }
+      ]
+    },
+    {
+      "id": "champs-lexicaux-relations",
+      "title": "Mettre en relation plusieurs champs lexicaux",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-champs-lexicaux-relations-1",
+          "text": "Les rires et les chants emplissaient la salle, tandis que dehors les sanglots et les plaintes retentissaient.",
+          "prompt": "Quels champs lexicaux s’opposent ?",
+          "answer": "La joie et la souffrance",
+          "options": [
+            "La joie et la souffrance",
+            "La mer et la terre",
+            "Le travail et le repos"
+          ],
+          "explanation": "Rires et chants évoquent ici la joie ; sanglots et plaintes évoquent la souffrance. Leur opposition construit un contraste.",
+          "hint": "Observe les deux groupes séparés par tandis que."
+        },
+        {
+          "id": "LEX-champs-lexicaux-relations-2",
+          "text": "La nuit enveloppait la ville ; une lampe brillait encore à la fenêtre.",
+          "prompt": "Quels domaines sont mis en contraste ?",
+          "answer": "L’obscurité et la lumière",
+          "options": [
+            "Le bruit et le silence",
+            "L’obscurité et la lumière",
+            "La richesse et la pauvreté"
+          ],
+          "explanation": "Nuit évoque l’obscurité, tandis que lampe et brillait évoquent la lumière. Encore souligne la persistance de cette lumière.",
+          "hint": "Repère ce qui éclaire et ce qui obscurcit."
+        },
+        {
+          "id": "LEX-champs-lexicaux-relations-3",
+          "text": "Le soldat avançait sous les tirs, le cœur serré, tremblant d’effroi.",
+          "prompt": "Quels champs lexicaux se combinent ?",
+          "answer": "La guerre et la peur",
+          "options": [
+            "La guerre et la fête",
+            "La peur et la gourmandise",
+            "La guerre et la peur"
+          ],
+          "explanation": "Soldat et tirs situent la scène dans un contexte guerrier ; cœur serré, tremblant et effroi traduisent l’angoisse du personnage.",
+          "hint": "Distingue la situation extérieure et l’émotion."
+        },
+        {
+          "id": "LEX-champs-lexicaux-relations-4",
+          "text": "Les branches ployaient, le vent hurlait, la pluie fouettait les vitres.",
+          "prompt": "Quel domaine se superpose à celui des intempéries ?",
+          "answer": "La violence",
+          "options": [
+            "La violence",
+            "La musique paisible",
+            "La cuisine"
+          ],
+          "explanation": "Hurlait et fouettait prêtent aux éléments naturels des actions violentes. Le paysage devient menaçant.",
+          "hint": "Observe les verbes employés pour le vent et la pluie."
+        },
+        {
+          "id": "LEX-champs-lexicaux-relations-5",
+          "text": "Des chaînes, des verrous et des barreaux l’entouraient ; il rêvait d’évasion, de liberté et de grands espaces.",
+          "prompt": "Quelle relation unit les deux ensembles lexicaux ?",
+          "answer": "Ils opposent l’enfermement à la liberté.",
+          "options": [
+            "Ils décrivent uniquement la prison.",
+            "Ils opposent l’enfermement à la liberté.",
+            "Ils appartiennent tous à une même famille de mots."
+          ],
+          "explanation": "Le premier ensemble décrit les obstacles matériels ; le second exprime le désir de s’en libérer.",
+          "hint": "Distingue la réalité vécue et le rêve."
+        }
+      ]
+    },
+    {
+      "id": "champs-lexicaux-interpretation",
+      "title": "Interpréter les champs lexicaux dans un texte",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-champs-lexicaux-interpretation-1",
+          "text": "« Les sanglots longs / Des violons / De l’automne / Blessent mon cœur / D’une langueur / Monotone. » — Paul Verlaine, Chanson d’automne, Poèmes saturniens (1866).",
+          "prompt": "Quelle interprétation s’appuie le mieux sur les mots sanglots, blessent et langueur ?",
+          "answer": "Le paysage sonore est associé à une souffrance intime.",
+          "options": [
+            "Le paysage sonore est associé à une souffrance intime.",
+            "Le poète célèbre une fête musicale.",
+            "Le poète décrit une blessure physique avec précision."
+          ],
+          "explanation": "Sanglots évoque les pleurs, blessent une douleur et langueur un abattement. Associés au cœur, ces mots suggèrent une souffrance affective.",
+          "hint": "Relie les mots de la souffrance au cœur du locuteur."
+        },
+        {
+          "id": "LEX-champs-lexicaux-interpretation-2",
+          "text": "« Là, tout n’est qu’ordre et beauté, / Luxe, calme et volupté. » — Charles Baudelaire, L’Invitation au voyage, Les Fleurs du mal (1857).",
+          "prompt": "Quelle vision du lieu les mots beauté, luxe, calme et volupté construisent-ils ?",
+          "answer": "Un lieu idéal associant harmonie, bien-être et plaisir.",
+          "options": [
+            "Un lieu dangereux et chaotique.",
+            "Un lieu idéal associant harmonie, bien-être et plaisir.",
+            "Un lieu décrit sans jugement de valeur."
+          ],
+          "explanation": "Les termes valorisants associent beauté, confort, tranquillité et plaisir sensible. Ils construisent une représentation idéalisée du lieu.",
+          "hint": "Observe la valeur positive des termes."
+        },
+        {
+          "id": "LEX-champs-lexicaux-interpretation-3",
+          "text": "« Demain, dès l’aube, à l’heure où blanchit la campagne, / Je partirai. Vois-tu, je sais que tu m’attends. / J’irai par la forêt, j’irai par la montagne. » — Victor Hugo, Les Contemplations (1856).",
+          "prompt": "Que suggère l’association des verbes partirai, irai et des lieux traversés ?",
+          "answer": "La détermination du locuteur à accomplir un déplacement.",
+          "options": [
+            "L’immobilité du locuteur.",
+            "Une description exclusivement botanique.",
+            "La détermination du locuteur à accomplir un déplacement."
+          ],
+          "explanation": "Les verbes de déplacement au futur, associés à forêt et montagne, annoncent un trajet. La répétition de j’irai souligne la détermination.",
+          "hint": "Observe les verbes de mouvement et leur répétition."
+        },
+        {
+          "id": "LEX-champs-lexicaux-interpretation-4",
+          "text": "« C’est un trou de verdure où chante une rivière, / Accrochant follement aux herbes des haillons / D’argent ; où le soleil, de la montagne fière, / Luit : c’est un petit val qui mousse de rayons. » — Arthur Rimbaud, Le Dormeur du val, Cahiers de Douai (1870).",
+          "prompt": "Quel effet produit l’association du lexique de la nature et de la lumière ?",
+          "answer": "Elle construit un paysage vivant et lumineux.",
+          "options": [
+            "Elle construit un paysage vivant et lumineux.",
+            "Elle décrit un paysage nocturne et stérile.",
+            "Elle annonce explicitement la mort du soldat dès le premier vers."
+          ],
+          "explanation": "Verdure, rivière, herbes et val évoquent la nature ; argent, soleil, luit et rayons évoquent la lumière. Chante et mousse animent ce cadre.",
+          "hint": "Relève les éléments naturels et lumineux."
+        },
+        {
+          "id": "LEX-champs-lexicaux-interpretation-5",
+          "text": "« Je vis, je meurs ; je me brûle et me noie ; / J’ai chaud extrême en endurant froidure. » — Louise Labé, Sonnet VIII, Œuvres (1555), orthographe modernisée.",
+          "prompt": "Quelle interprétation rend compte des oppositions lexicales ?",
+          "answer": "Le sujet lyrique exprime des sensations contradictoires.",
+          "options": [
+            "Le sujet décrit une température stable.",
+            "Le sujet lyrique exprime des sensations contradictoires.",
+            "Le sujet énumère des synonymes sans opposition."
+          ],
+          "explanation": "Vis et meurs, chaud et froidure s’opposent ; brûle et noie associent des images contraires. Ces antithèses expriment les contradictions de l’expérience amoureuse.",
+          "hint": "Repère les termes opposés et explique leur coexistence."
+        }
+      ]
+    }
+  ]
+}
