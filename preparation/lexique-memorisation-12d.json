@@ -95,7 +95,7 @@
           {
             "prompt": "Quelle différence entre homophonie et paronymie ?",
             "hint": "IDENTIQUE / PROCHE",
-            "answer": "Homophonie : même prononciation ; paronymie : formes proches, non nécessairement identiques."
+            "answer": "Homophonie : même prononciation ; paronymie : formes proches mais distinctes, comme allusion et illusion."
           },
           {
             "prompt": "Quelle différence entre allusion et illusion ?",
