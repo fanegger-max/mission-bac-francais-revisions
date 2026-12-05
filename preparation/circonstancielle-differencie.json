@@ -196,6 +196,194 @@
       "hint": "Identifie le rapport chronologique et le mot introducteur."
     }
   ],
-  "intermediate": [],
+  "intermediate": [
+    {
+      "id": "CIRC-I1",
+      "text": "Le public applaudit lorsque les acteurs reviennent sur scène, mais le rideau reste ouvert.",
+      "prompt": "Délimite la subordonnée et identifie la proposition dont elle dépend.",
+      "hint": "Repère les trois verbes conjugués et la conjonction mais.",
+      "correction": "Lorsque les acteurs reviennent sur scène est une temporelle qui précise le moment des applaudissements. Mais coordonne l’ensemble formé par la première principale et sa subordonnée avec le rideau reste ouvert.",
+      "criteria": [
+        "Délimiter la temporelle entière.",
+        "Identifier le public applaudit comme proposition dont elle dépend.",
+        "Identifier la coordination introduite par mais."
+      ]
+    },
+    {
+      "id": "CIRC-I2",
+      "text": "Comme la route était verglacée, nous avons annulé notre sortie.",
+      "prompt": "Identifie la valeur de la subordonnée et justifie par une reformulation.",
+      "hint": "Remplace comme par une autre conjonction.",
+      "correction": "Comme la route était verglacée exprime la cause. Reformulation : Nous avons annulé notre sortie parce que la route était verglacée.",
+      "criteria": [
+        "Délimiter la subordonnée.",
+        "Identifier la cause.",
+        "Proposer une reformulation causale."
+      ]
+    },
+    {
+      "id": "CIRC-I3",
+      "text": "Il court comme son frère courait à son âge.",
+      "prompt": "Identifie la valeur de comme et compare-la à celle de comme dans « Comme il pleuvait, nous sommes rentrés ».",
+      "hint": "Observe si la subordonnée indique une raison ou une ressemblance.",
+      "correction": "Dans la première phrase, comme introduit une comparaison entre deux manières de courir. Dans la seconde, comme introduit la cause du retour. Le contexte détermine la valeur du subordonnant.",
+      "criteria": [
+        "Identifier la comparaison.",
+        "Identifier la cause dans la seconde phrase.",
+        "Justifier par le sens des deux constructions."
+      ]
+    },
+    {
+      "id": "CIRC-I4",
+      "text": "Même si le trajet est long, nous irons à pied.",
+      "prompt": "Identifie la valeur de la subordonnée et explique le rapport logique.",
+      "hint": "Le trajet long devrait-il décourager la marche ?",
+      "correction": "Même si le trajet est long exprime une concession : la longueur du trajet constitue un obstacle qui n’empêche pas la décision d’aller à pied.",
+      "criteria": [
+        "Délimiter la subordonnée.",
+        "Identifier la concession.",
+        "Expliquer la conséquence attendue qui ne se réalise pas."
+      ]
+    },
+    {
+      "id": "CIRC-I5",
+      "text": "Nous avons reporté le match parce que le terrain était inondé.",
+      "prompt": "Effectue les trois tests : suppression, déplacement et remplacement par un complément circonstanciel de même valeur. Conclus.",
+      "hint": "Pour le remplacement, utilise le nom inondation.",
+      "correction": "Suppression : Nous avons reporté le match. Déplacement : Parce que le terrain était inondé, nous avons reporté le match. Remplacement : Nous avons reporté le match en raison de l’inondation du terrain. Les trois tests fonctionnent ; véritable circonstancielle de cause.",
+      "criteria": [
+        "Réaliser la suppression.",
+        "Réaliser le déplacement.",
+        "Proposer un CC de cause équivalent.",
+        "Conclure sur le groupe."
+      ]
+    },
+    {
+      "id": "CIRC-I6",
+      "text": "Nous fermerons les volets quand la nuit tombera, mais la rue est déjà éclairée.",
+      "prompt": "Effectue les trois tests sur la temporelle. Précise par rapport à quelle proposition tu la déplaces.",
+      "hint": "La temporelle indique le moment de la fermeture des volets, non celui de l’éclairage déjà présent.",
+      "correction": "Suppression : Nous fermerons les volets, mais la rue est déjà éclairée. Déplacement : Quand la nuit tombera, nous fermerons les volets, mais la rue est déjà éclairée. La temporelle se déplace par rapport à nous fermerons les volets, et non par rapport à la proposition coordonnée la rue est déjà éclairée. Remplacement : Nous fermerons les volets à la tombée de la nuit, mais la rue est déjà éclairée. Véritable circonstancielle de temps.",
+      "criteria": [
+        "Effectuer la suppression.",
+        "Déplacer par rapport à nous fermerons les volets.",
+        "Expliquer pourquoi la proposition coordonnée n’est pas concernée.",
+        "Remplacer par un CC de temps et conclure."
+      ]
+    },
+    {
+      "id": "CIRC-I7",
+      "text": "Il a plu toute la nuit, si bien que le jardin est inondé.",
+      "prompt": "Effectue les trois tests et classe la subordonnée.",
+      "hint": "Distingue cause et conséquence.",
+      "correction": "Suppression : Il a plu toute la nuit. Déplacement : *Si bien que le jardin est inondé, il a plu toute la nuit. Incorrect dans cette construction. Remplacement : aucun CC de même valeur ne conserve ici le rapport de conséquence et la construction. Conséquence non corrélative, groupe 2.",
+      "criteria": [
+        "Montrer la suppression possible.",
+        "Présenter le déplacement impossible.",
+        "Expliquer l’absence de remplacement équivalent.",
+        "Identifier le groupe 2."
+      ]
+    },
+    {
+      "id": "CIRC-I8",
+      "text": "Il ment comme il respire.",
+      "prompt": "Effectue les trois tests sur la comparative et explique les limites des manipulations.",
+      "hint": "La comparaison exprime ici le caractère naturel et habituel du mensonge.",
+      "correction": "Suppression : Il ment. Déplacement : Comme il respire, il ment. La phrase obtenue est ambiguë et ne restitue pas naturellement la comparaison initiale. Remplacement : Il ment naturellement ou Il ment sans effort expriment une manière mais effacent la comparaison explicite avec la respiration. Aucun CC proposé ne conserve exactement le rapport comparatif initial. Groupe 2 dans cette construction.",
+      "criteria": [
+        "Effectuer la suppression.",
+        "Tester le déplacement et expliquer le changement de lecture.",
+        "Distinguer reformulation de manière et conservation de la comparaison.",
+        "Conclure sur le groupe 2."
+      ]
+    },
+    {
+      "id": "CIRC-I9",
+      "text": "Le sac est si lourd que je ne peux pas le soulever.",
+      "prompt": "Repère le système corrélatif et réalise les trois tests.",
+      "hint": "Cherche l’adverbe d’intensité dans la principale.",
+      "correction": "Si, adverbe d’intensité modifiant lourd, est en corrélation avec que. Suppression : Le sac est si lourd. Grammaticale dans un contexte exclamatif ou intensif, mais la conséquence disparaît. Déplacement : *Que je ne peux pas le soulever, le sac est si lourd. Incorrect. Aucun CC équivalent ne conserve la corrélation et la conséquence. Groupe 3.",
+      "criteria": [
+        "Identifier si et que.",
+        "Distinguer suppression grammaticale et perte du système.",
+        "Montrer l’impossibilité du déplacement.",
+        "Justifier l’absence de remplacement équivalent."
+      ]
+    },
+    {
+      "id": "CIRC-I10",
+      "text": "Le texte est trop difficile pour que les élèves le comprennent seuls.",
+      "prompt": "Identifie la valeur de la subordonnée et explique pourquoi les trois manipulations ne conservent pas le système.",
+      "hint": "Observe trop dans la principale.",
+      "correction": "Trop, adverbe d’intensité, est en corrélation avec pour que. La subordonnée exprime une conséquence empêchée par l’excès, non un but. Suppression : Le texte est trop difficile ; phrase grammaticale mais conséquence non exprimée. Déplacement : *Pour que les élèves le comprennent seuls, le texte est trop difficile ; la lecture consécutive est perdue. Aucun CC équivalent ne conserve le système trop… pour que.",
+      "criteria": [
+        "Identifier trop et pour que.",
+        "Identifier la conséquence empêchée.",
+        "Distinguer suppression et conservation de la corrélation.",
+        "Justifier les limites du déplacement et du remplacement."
+      ]
+    },
+    {
+      "id": "CIRC-I11",
+      "text": "Il a tellement travaillé qu’il a réussi son examen.",
+      "prompt": "Identifie les éléments corrélatifs et transforme la phrase en conséquence non corrélative. Explique la différence.",
+      "hint": "Utilise si bien que.",
+      "correction": "Tellement, adverbe d’intensité, est en corrélation avec que. Transformation : Il a beaucoup travaillé, si bien qu’il a réussi son examen. La conséquence est conservée mais le système corrélatif disparaît ; la seconde subordonnée peut être supprimée sans rompre une corrélation.",
+      "criteria": [
+        "Identifier tellement et que.",
+        "Construire une conséquence avec si bien que.",
+        "Expliquer la disparition du système corrélatif."
+      ]
+    },
+    {
+      "id": "CIRC-I12",
+      "text": "Nous attendrons jusqu’à ce que le médecin revienne.",
+      "prompt": "Identifie le mode et le temps de revienne, puis justifie.",
+      "hint": "Observe la locution jusqu’à ce que.",
+      "correction": "Revienne est au présent du subjonctif. Jusqu’à ce que impose le subjonctif : le retour constitue la limite temporelle envisagée de l’attente.",
+      "criteria": [
+        "Identifier le subjonctif.",
+        "Identifier le présent.",
+        "Justifier par la locution et la valeur temporelle."
+      ]
+    },
+    {
+      "id": "CIRC-I13",
+      "text": "Bien qu’elle connaisse le chemin, elle consulte le plan.",
+      "prompt": "Identifie le mode et justifie son emploi sans affirmer que le fait est irréel.",
+      "hint": "Observe bien que.",
+      "correction": "Connaisse est au présent du subjonctif. Bien que impose ce mode dans une concessive. La connaissance du chemin peut être un fait réel ; elle est présentée comme un obstacle qui n’empêche pas la consultation du plan.",
+      "criteria": [
+        "Identifier le présent du subjonctif.",
+        "Identifier bien que et la concession.",
+        "Ne pas assimiler subjonctif et irréalité."
+      ]
+    },
+    {
+      "id": "CIRC-I14",
+      "text": "Si tu avais écouté, tu aurais compris.",
+      "prompt": "Identifie le mode et le temps des deux verbes et explique le rapport hypothétique.",
+      "hint": "Distingue la subordonnée introduite par si et la principale.",
+      "correction": "Avais écouté : plus-que-parfait de l’indicatif dans la subordonnée conditionnelle. Aurais compris : conditionnel passé dans la principale. Le système exprime ici une hypothèse non réalisée dans le passé et sa conséquence non réalisée.",
+      "criteria": [
+        "Identifier le plus-que-parfait de l’indicatif.",
+        "Identifier le conditionnel passé.",
+        "Expliquer l’hypothèse passée non réalisée."
+      ]
+    },
+    {
+      "id": "CIRC-I15",
+      "text": "Nous avons pris un parapluie pour que nos affaires restent sèches.",
+      "prompt": "Analyse la subordonnée : nature, valeur, fonction, mode et temps du verbe ; réalise les trois tests.",
+      "hint": "Cherche un groupe exprimant l’objectif recherché.",
+      "correction": "Pour que nos affaires restent sèches : proposition subordonnée conjonctive circonstancielle, CC de but. Restent : présent du subjonctif imposé par pour que. Suppression : Nous avons pris un parapluie. Déplacement : Pour que nos affaires restent sèches, nous avons pris un parapluie. Remplacement : Nous avons pris un parapluie en vue de la protection de nos affaires contre la pluie. Les trois tests fonctionnent, groupe 1.",
+      "criteria": [
+        "Délimiter et identifier nature, valeur et fonction.",
+        "Justifier le présent du subjonctif.",
+        "Effectuer suppression et déplacement.",
+        "Proposer un CC de but équivalent et conclure."
+      ]
+    }
+  ],
   "autonomous": []
 }
