@@ -414,10 +414,10 @@
     },
     {
       "id": "CIRC-A3",
-      "text": "Il a oublié son réveil, si bien qu’il est arrivé en retard.",
+      "text": "Il n’a pas entendu son réveil, si bien qu’il est arrivé en retard.",
       "prompt": "Analyse la subordonnée et réalise les trois tests. Justifie son classement.",
       "hint": null,
-      "correction": "Si bien qu’il est arrivé en retard : conjonctive de conséquence non corrélative, groupe 2 ; passé composé de l’indicatif. Suppression : Il a oublié son réveil. Déplacement : *Si bien qu’il est arrivé en retard, il a oublié son réveil. Aucun remplacement par un CC de même valeur ne conserve ici la construction et le rapport consécutif. Un groupe comme à cause de son retard inverserait le rapport logique.",
+      "correction": "Si bien qu’il est arrivé en retard : conjonctive de conséquence non corrélative, groupe 2 ; passé composé de l’indicatif. Suppression : Il n’a pas entendu son réveil. Déplacement : *Si bien qu’il est arrivé en retard, il n’a pas entendu son réveil. Aucun remplacement par un CC de même valeur ne conserve ici la construction et le rapport consécutif. Un groupe comme à cause de son retard inverserait le rapport logique.",
       "criteria": [
         "Identifier la conséquence non corrélative et le mode.",
         "Réaliser la suppression.",
@@ -453,10 +453,10 @@
     },
     {
       "id": "CIRC-A6",
-      "text": "Lina lit plus vite que son frère ne lit.",
+      "text": "Lina lit plus de romans que son frère n’en lit.",
       "prompt": "Identifie le système comparatif, explique la valeur de ne et teste les trois manipulations.",
       "hint": null,
-      "correction": "Plus, adverbe de degré modifiant vite, est corrélé à que. La subordonnée que son frère ne lit exprime une comparaison de supériorité ; lit est au présent de l’indicatif. Ne est explétif, sans valeur négative. Suppression : Lina lit plus vite ; grammaticale si le terme de comparaison est implicite, mais la comparaison explicite disparaît. Déplacement : *Que son frère ne lit, Lina lit plus vite. Un remplacement par un CC ne conserve pas le système ; plus vite que son frère est une réduction de la comparative, non un CC autonome de même valeur.",
+      "correction": "Plus, adverbe de quantité dans plus de romans, est corrélé à que. La subordonnée que son frère n’en lit exprime une comparaison de supériorité ; lit est au présent de l’indicatif. Ne est explétif, sans valeur négative. Suppression : Lina lit plus de romans ; grammaticale si le terme de comparaison est implicite, mais la comparaison explicite disparaît. Déplacement : *Que son frère n’en lit, Lina lit plus de romans. Un remplacement par un CC ne conserve pas le système ; Lina lit plus de romans que son frère est une réduction de la comparative, non un CC autonome de même valeur.",
       "criteria": [
         "Identifier plus… que et la comparaison de supériorité.",
         "Expliquer le ne explétif.",
