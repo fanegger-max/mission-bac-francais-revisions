@@ -1,0 +1,220 @@
+{
+  "modules": [
+    {
+      "id": "homophonie",
+      "title": "Les homophones",
+      "courseAnchor": "relations-forme",
+      "guided": [
+        {
+          "id": "LEX-homophonie-1",
+          "text": "Le comte entra dans la salle. / Elle lut un conte.",
+          "prompt": "Quelle relation unit comte et conte ?",
+          "answer": "L’homophonie",
+          "options": [
+            "L’homophonie",
+            "La synonymie",
+            "La polysémie"
+          ],
+          "explanation": "Ces noms se prononcent de la même manière mais ont des graphies et des sens différents.",
+          "hint": "Prononce les deux mots."
+        },
+        {
+          "id": "LEX-homophonie-2",
+          "text": "Le cheval galope dans le pré. / Le prêteur accorde un prêt.",
+          "prompt": "Quelle relation unit pré et prêt ?",
+          "answer": "L’homophonie",
+          "options": [
+            "La synonymie",
+            "L’homophonie",
+            "La dérivation"
+          ],
+          "explanation": "Pré et prêt se prononcent de la même manière mais désignent des réalités différentes.",
+          "hint": "Compare leur prononciation."
+        },
+        {
+          "id": "LEX-homophonie-3",
+          "text": "Le héros poursuit une quête. / Le poète cherche à conquérir les cœurs.",
+          "prompt": "Quel mot est homophone de cœur ?",
+          "answer": "chœur",
+          "options": [
+            "cour",
+            "cure",
+            "chœur"
+          ],
+          "explanation": "Cœur et chœur ont la même prononciation mais des sens et des graphies distincts.",
+          "hint": "Pense à un ensemble de chanteurs."
+        },
+        {
+          "id": "LEX-homophonie-4",
+          "text": "Le cygne nage sur le lac. / Ce geste est un signe de reconnaissance.",
+          "prompt": "Quelle relation unit cygne et signe ?",
+          "answer": "L’homophonie",
+          "options": [
+            "L’homophonie",
+            "La paronymie sans identité sonore",
+            "La synonymie"
+          ],
+          "explanation": "Cygne et signe se prononcent de la même manière mais ont des graphies et des sens différents.",
+          "hint": "Prononce les deux noms."
+        },
+        {
+          "id": "LEX-homophonie-5",
+          "text": "Le maire préside la cérémonie. / La mer est agitée. / Sa mère arrive.",
+          "prompt": "Quelle propriété ces trois noms partagent-ils ?",
+          "answer": "La même prononciation",
+          "options": [
+            "La même graphie",
+            "La même prononciation",
+            "Le même sens"
+          ],
+          "explanation": "Maire, mer et mère sont des homophones de graphies et de sens différents.",
+          "hint": "Lis les trois noms à voix haute."
+        }
+      ]
+    },
+    {
+      "id": "homographie",
+      "title": "Les homographes",
+      "courseAnchor": "relations-forme",
+      "guided": [
+        {
+          "id": "LEX-homographie-1",
+          "text": "Les poules du couvent couvent leurs œufs.",
+          "prompt": "Comment se distinguent les deux emplois de couvent ?",
+          "answer": "Même graphie, prononciations et sens différents",
+          "options": [
+            "Même graphie, prononciations et sens différents",
+            "Même prononciation uniquement",
+            "Même sens"
+          ],
+          "explanation": "Le premier couvent est un nom ; le second est une forme du verbe couver. Ils sont homographes non homophones.",
+          "hint": "Identifie les classes grammaticales."
+        },
+        {
+          "id": "LEX-homographie-2",
+          "text": "Il est fier de son travail. / Elle peut se fier à lui.",
+          "prompt": "Quelle relation unit les deux emplois de fier ?",
+          "answer": "L’homographie",
+          "options": [
+            "L’antonymie",
+            "L’homographie",
+            "La synonymie"
+          ],
+          "explanation": "L’adjectif fier et l’infinitif fier ont la même graphie mais des prononciations et des sens différents.",
+          "hint": "Lis les deux phrases à voix haute."
+        },
+        {
+          "id": "LEX-homographie-3",
+          "text": "Le fils du roi. / Les fils de laine.",
+          "prompt": "Quel indice permet de distinguer les deux noms ?",
+          "answer": "Le contexte et la prononciation",
+          "options": [
+            "La graphie seule",
+            "Le nombre de lettres",
+            "Le contexte et la prononciation"
+          ],
+          "explanation": "Fils au sens de descendant se prononce avec le s final ; fils de laine est le pluriel de fil et se prononce sans s.",
+          "hint": "Observe les compléments du nom."
+        },
+        {
+          "id": "LEX-homographie-4",
+          "text": "Une livre de farine. / Un livre de poésie.",
+          "prompt": "Quel indice grammatical permet de distinguer ces homographes ?",
+          "answer": "Le genre du nom",
+          "options": [
+            "Le genre du nom",
+            "Le temps verbal",
+            "La personne grammaticale"
+          ],
+          "explanation": "Le nom féminin livre désigne ici une unité de masse ; le nom masculin livre désigne un ouvrage.",
+          "hint": "Compare les déterminants."
+        },
+        {
+          "id": "LEX-homographie-5",
+          "text": "Un avocat plaide. / Un avocat mûrit.",
+          "prompt": "Quelle relation unit ces deux noms ?",
+          "answer": "L’homonymie avec identité de graphie et de prononciation",
+          "options": [
+            "La synonymie",
+            "L’homonymie avec identité de graphie et de prononciation",
+            "L’antonymie"
+          ],
+          "explanation": "Les deux noms ont des origines et des sens distincts ; ils sont à la fois homographes et homophones.",
+          "hint": "Distingue le fruit et la profession."
+        }
+      ]
+    },
+    {
+      "id": "paronymie",
+      "title": "Les paronymes et la précision lexicale",
+      "courseAnchor": "relations-forme",
+      "guided": [
+        {
+          "id": "LEX-paronymie-1",
+          "text": "Le personnage fait une ... à son passé sans le raconter explicitement.",
+          "prompt": "Quel mot convient ?",
+          "answer": "allusion",
+          "options": [
+            "allusion",
+            "illusion",
+            "élusion"
+          ],
+          "explanation": "Une allusion est une référence indirecte ; une illusion est une perception ou une croyance trompeuse.",
+          "hint": "Observe sans le raconter explicitement."
+        },
+        {
+          "id": "LEX-paronymie-2",
+          "text": "L’... soudaine du personnage interrompt la conversation.",
+          "prompt": "Quel mot convient ?",
+          "answer": "irruption",
+          "options": [
+            "éruption",
+            "irruption",
+            "corruption"
+          ],
+          "explanation": "Une irruption est une entrée soudaine ; une éruption désigne notamment un phénomène volcanique.",
+          "hint": "Cherche le nom qui désigne une entrée brusque."
+        },
+        {
+          "id": "LEX-paronymie-3",
+          "text": "Le danger est ... : il risque de se produire à tout moment.",
+          "prompt": "Quel adjectif convient ?",
+          "answer": "imminent",
+          "options": [
+            "éminent",
+            "immanent",
+            "imminent"
+          ],
+          "explanation": "Imminent signifie sur le point de se produire ; éminent signifie remarquable par sa qualité ou son rang.",
+          "hint": "Observe à tout moment."
+        },
+        {
+          "id": "LEX-paronymie-4",
+          "text": "Le candidat doit obtenir l’accord officiel de la commission avant de commencer.",
+          "prompt": "Quel nom désigne cet accord officiel ?",
+          "answer": "autorisation",
+          "options": [
+            "autorisation",
+            "automatisation",
+            "autonomisation"
+          ],
+          "explanation": "Une autorisation est une permission ; l’automatisation rend un processus automatique ; l’autonomisation rend plus autonome.",
+          "hint": "Cherche un synonyme de permission."
+        },
+        {
+          "id": "LEX-paronymie-5",
+          "text": "Le personnage éprouve de la compassion pour les victimes. / Il fait preuve de complaisance envers les coupables.",
+          "prompt": "Quelle différence distingue compassion et complaisance ?",
+          "answer": "La compassion est une sensibilité à la souffrance ; la complaisance est une disposition à satisfaire ou à ménager autrui, parfois excessive.",
+          "options": [
+            "Les deux mots désignent nécessairement la même attitude.",
+            "La compassion est une sensibilité à la souffrance ; la complaisance est une disposition à satisfaire ou à ménager autrui, parfois excessive.",
+            "La compassion signifie une condamnation sévère."
+          ],
+          "explanation": "La proximité formelle des mots ne doit pas masquer leurs différences de sens. La complaisance peut suggérer une indulgence excessive.",
+          "hint": "Observe envers qui s’exerce chaque attitude."
+        }
+      ]
+    }
+  ]
+}
