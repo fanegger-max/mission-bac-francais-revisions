@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "lexique-hyperonymie",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-hyperonymie-1",
+            "text": "Tragédie, comédie, drame",
+            "prompt": "Quel terme générique englobe ces genres ?",
+            "answer": "Genre théâtral",
+            "options": [
+              "Genre théâtral",
+              "Personnage",
+              "Scène"
+            ],
+            "explanation": "Ces trois termes désignent des genres théâtraux.",
+            "hint": "Cherche une catégorie commune."
+          },
+          {
+            "id": "LEX-R-G-hyperonymie-2",
+            "text": "Tulipe, iris, jonquille",
+            "prompt": "Quel terme générique convient ?",
+            "answer": "Fleur",
+            "options": [
+              "Jardin",
+              "Bouquet",
+              "Fleur"
+            ],
+            "explanation": "Ces mots désignent des types de fleurs.",
+            "hint": "Cherche ce que chaque élément est."
+          },
+          {
+            "id": "LEX-R-G-hyperonymie-3",
+            "text": "Émotion",
+            "prompt": "Quel terme est plus spécifique ?",
+            "answer": "Indignation",
+            "options": [
+              "Sentiment et émotion",
+              "Indignation",
+              "Réaction"
+            ],
+            "explanation": "L’indignation est une émotion particulière.",
+            "hint": "Cherche un exemple précis."
+          },
+          {
+            "id": "LEX-R-G-hyperonymie-4",
+            "text": "Roman, nouvelle, conte",
+            "prompt": "Quel terme les englobe le mieux ?",
+            "answer": "Récit littéraire",
+            "options": [
+              "Récit littéraire",
+              "Chapitre",
+              "Narrateur"
+            ],
+            "explanation": "Ces genres relèvent du récit littéraire.",
+            "hint": "Distingue le texte de ses éléments."
+          },
+          {
+            "id": "LEX-R-G-hyperonymie-5",
+            "text": "Violoncelle, instrument, archet",
+            "prompt": "Quel terme englobe violoncelle ?",
+            "answer": "Instrument",
+            "options": [
+              "Archet",
+              "Musicien",
+              "Instrument"
+            ],
+            "explanation": "Un violoncelle est un instrument ; un archet est un accessoire.",
+            "hint": "Utilise la formule est un."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-hyperonymie-1",
+            "text": "Un corbeau se posa. L’oiseau observait la cour.",
+            "prompt": "Identifiez le terme générique et son rôle.",
+            "hint": "Repérez les deux désignations du même animal.",
+            "correction": "Oiseau englobe corbeau et permet une reprise nominale sans répétition.",
+            "criteria": [
+              "Je relève les deux noms.",
+              "J’explique la reprise."
+            ]
+          },
+          {
+            "id": "LEX-R-I-hyperonymie-2",
+            "text": "Fruit, agrume, citron",
+            "prompt": "Classez du plus général au plus spécifique.",
+            "hint": "Un citron est un type de quoi ?",
+            "correction": "Fruit → agrume → citron.",
+            "criteria": [
+              "Je respecte les relations d’inclusion."
+            ]
+          },
+          {
+            "id": "LEX-R-I-hyperonymie-3",
+            "text": "Métaphore, comparaison, personnification",
+            "prompt": "Proposez un terme générique.",
+            "hint": "Pensez aux outils d’analyse littéraire.",
+            "correction": "Figures de style, ou plus précisément figures d’analogie dans cette série.",
+            "criteria": [
+              "Je propose une catégorie pertinente."
+            ]
+          },
+          {
+            "id": "LEX-R-I-hyperonymie-4",
+            "text": "Bibliothèque, étagère, meuble",
+            "prompt": "Expliquez pourquoi étagère peut relever de meuble mais pas nécessairement de bibliothèque.",
+            "hint": "Distinguez catégorie et partie d’un ensemble.",
+            "correction": "Une étagère indépendante peut être un meuble ; une étagère peut aussi constituer une partie d’une bibliothèque, sans être un type de bibliothèque.",
+            "criteria": [
+              "Je distingue inclusion et relation partie-tout."
+            ]
+          },
+          {
+            "id": "LEX-R-I-hyperonymie-5",
+            "text": "Il acheta une écharpe et des gants.",
+            "prompt": "Reprenez les deux objets par un terme générique.",
+            "hint": "Pensez à ce que l’on porte.",
+            "correction": "Il rangea ces accessoires vestimentaires.",
+            "criteria": [
+              "Je propose un terme englobant les deux objets."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-hyperonymie-1",
+            "text": "Un épagneul aboyait. Le chien semblait inquiet. L’animal reculait.",
+            "prompt": "Analysez la progression des désignations.",
+            "hint": null,
+            "correction": "Épagneul → chien → animal : les reprises deviennent de plus en plus générales tout en désignant le même individu.",
+            "criteria": [
+              "Je classe les termes.",
+              "J’explique la cohésion du texte."
+            ]
+          },
+          {
+            "id": "LEX-R-A-hyperonymie-2",
+            "text": "Colère, joie, tristesse, peur",
+            "prompt": "Proposez un terme générique puis deux termes plus spécifiques de peur.",
+            "hint": null,
+            "correction": "Émotions ; appréhension et terreur peuvent désigner des formes de peur d’intensité différente.",
+            "criteria": [
+              "Je propose une catégorie.",
+              "Je précise deux formes de peur."
+            ]
+          },
+          {
+            "id": "LEX-R-A-hyperonymie-3",
+            "text": "Le fauteuil, la commode et la table encombraient la pièce.",
+            "prompt": "Rédigez une reprise nominale collective et expliquez son intérêt.",
+            "hint": null,
+            "correction": "Ces meubles gênaient le passage. Le terme générique regroupe les objets et évite leur répétition.",
+            "criteria": [
+              "Je propose meubles.",
+              "J’explique l’intérêt de la reprise."
+            ]
+          },
+          {
+            "id": "LEX-R-A-hyperonymie-4",
+            "text": "Poème, sonnet, quatrain",
+            "prompt": "Distinguez relation d’inclusion et relation partie-tout.",
+            "hint": null,
+            "correction": "Un sonnet est un type de poème ; un quatrain peut être une partie d’un sonnet, sans être un type de sonnet.",
+            "criteria": [
+              "Je distingue les deux relations."
+            ]
+          },
+          {
+            "id": "LEX-R-A-hyperonymie-5",
+            "text": "Une créature surgit. C’était un loup.",
+            "prompt": "Expliquez l’effet du passage du terme général au terme précis.",
+            "hint": null,
+            "correction": "Créature laisse l’identité indéterminée ; loup précise progressivement ce qui apparaît et peut entretenir le suspense.",
+            "criteria": [
+              "Je relève les deux désignations.",
+              "J’interprète leur ordre."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-champ-lexical-identification",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-champ-lexical-identification-1",
+            "text": "Les chaînes tintaient derrière les barreaux ; le détenu attendait.",
+            "prompt": "Quel champ lexical domine ?",
+            "answer": "Emprisonnement",
+            "options": [
+              "Emprisonnement",
+              "Voyage",
+              "Commerce"
+            ],
+            "explanation": "Chaînes, barreaux et détenu évoquent la captivité.",
+            "hint": "Repère les mots liés à une même réalité."
+          },
+          {
+            "id": "LEX-R-G-champ-lexical-identification-2",
+            "text": "Le juge interrogea le témoin avant de rendre son verdict.",
+            "prompt": "Quel domaine réunit ces mots ?",
+            "answer": "Justice",
+            "options": [
+              "Médecine",
+              "Éducation",
+              "Justice"
+            ],
+            "explanation": "Juge, témoin et verdict renvoient à la justice.",
+            "hint": "Pense au lieu de cette scène."
+          },
+          {
+            "id": "LEX-R-G-champ-lexical-identification-3",
+            "text": "Brume, brouillard, nuage, brumeux",
+            "prompt": "Quel mot est de la même famille que brume ?",
+            "answer": "Brumeux",
+            "options": [
+              "Nuage",
+              "Brumeux",
+              "Brouillard"
+            ],
+            "explanation": "Brumeux est dérivé de brume ; les autres peuvent partager un champ lexical.",
+            "hint": "Cherche une base commune."
+          },
+          {
+            "id": "LEX-R-G-champ-lexical-identification-4",
+            "text": "La foule grondait, les manifestants brandissaient leurs pancartes.",
+            "prompt": "Quel champ lexical domine ?",
+            "answer": "Protestation collective",
+            "options": [
+              "Protestation collective",
+              "Repos",
+              "Navigation"
+            ],
+            "explanation": "Manifestants, pancartes et grondait évoquent une mobilisation.",
+            "hint": "Observe les actions collectives."
+          },
+          {
+            "id": "LEX-R-G-champ-lexical-identification-5",
+            "text": "Il tremblait, pâlissait et reculait devant la menace.",
+            "prompt": "Quel sentiment est suggéré ?",
+            "answer": "Peur",
+            "options": [
+              "Fierté",
+              "Ennui",
+              "Peur"
+            ],
+            "explanation": "Les réactions physiques et la menace évoquent la peur.",
+            "hint": "Observe les réactions du personnage."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-champ-lexical-identification-1",
+            "text": "La plume glissait sur le papier ; l’encre tachait les marges.",
+            "prompt": "Relevez trois mots du champ lexical de l’écriture.",
+            "hint": "Cherchez les objets liés à cette activité.",
+            "correction": "Plume, papier, encre, marges : quatre réponses possibles.",
+            "criteria": [
+              "Je relève au moins trois mots pertinents."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champ-lexical-identification-2",
+            "text": "Le navire quittait le quai ; les marins hissaient les voiles.",
+            "prompt": "Nommez le champ lexical et relevez quatre indices.",
+            "hint": "Pensez au déplacement en mer.",
+            "correction": "Navigation : navire, quai, marins, voiles.",
+            "criteria": [
+              "Je nomme le domaine.",
+              "Je relève quatre indices."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champ-lexical-identification-3",
+            "text": "La jalousie le rongeait ; il enviait son rival et supportait mal son succès.",
+            "prompt": "Identifiez le champ lexical et justifiez.",
+            "hint": "Repérez le sentiment et ses manifestations.",
+            "correction": "Jalousie : jalousie, enviait, rival, supportait mal son succès.",
+            "criteria": [
+              "Je nomme le sentiment.",
+              "Je cite des indices précis."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champ-lexical-identification-4",
+            "text": "Rire, sourire, hilarité, rieur",
+            "prompt": "Distinguez champ lexical et famille de mots.",
+            "hint": "Cherchez les mots apparentés à rire.",
+            "correction": "Tous évoquent le rire ; rire, sourire et rieur sont apparentés, contrairement à hilarité.",
+            "criteria": [
+              "Je distingue proximité de sens et parenté lexicale."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champ-lexical-identification-5",
+            "text": "Le marteau frappait l’enclume ; le métal rougissait dans la forge.",
+            "prompt": "Relevez les termes liés au travail du métal.",
+            "hint": "Cherchez outils, matière et lieu.",
+            "correction": "Marteau, enclume, métal, forge ; frappait et rougissait complètent cette évocation.",
+            "criteria": [
+              "Je relève au moins quatre indices."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-champ-lexical-identification-1",
+            "text": "Les dossiers s’empilaient ; les formulaires attendaient une signature et un cachet.",
+            "prompt": "Identifiez le champ lexical et justifiez avec des éléments précis.",
+            "hint": null,
+            "correction": "Administration : dossiers, formulaires, signature, cachet. Ces mots évoquent les formalités administratives.",
+            "criteria": [
+              "Je nomme le domaine.",
+              "Je cite au moins trois indices."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champ-lexical-identification-2",
+            "text": "La salle s’assombrit ; les silhouettes disparurent dans la pénombre.",
+            "prompt": "Identifiez le champ lexical dominant sans vous limiter aux noms.",
+            "hint": null,
+            "correction": "Obscurité : s’assombrit, disparurent, pénombre ; silhouettes contribue à cette évocation.",
+            "criteria": [
+              "Je relève plusieurs classes grammaticales.",
+              "Je nomme le domaine."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champ-lexical-identification-3",
+            "text": "Le médecin auscultait le malade ; son diagnostic précédait la prescription.",
+            "prompt": "Constituez le champ lexical dominant et distinguez-le d’une famille de mots.",
+            "hint": null,
+            "correction": "Médecine : médecin, auscultait, malade, diagnostic, prescription. Ces mots ne partagent pas tous une même origine lexicale.",
+            "criteria": [
+              "Je relève les indices.",
+              "Je distingue les deux notions."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champ-lexical-identification-4",
+            "text": "Les créanciers réclamaient leur dû ; les dettes absorbaient ses revenus.",
+            "prompt": "Identifiez le domaine lexical et expliquez le sens des mots dans ce contexte.",
+            "hint": null,
+            "correction": "Argent et endettement : créanciers, dû, dettes, revenus. Le personnage doit de l’argent à ceux qui le réclament.",
+            "criteria": [
+              "Je nomme le domaine.",
+              "Je précise le sens des indices."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champ-lexical-identification-5",
+            "text": "Le tribunal de l’opinion condamna ses paroles sans entendre sa défense.",
+            "prompt": "Relevez le champ lexical et expliquez pourquoi il ne désigne pas nécessairement une scène judiciaire réelle.",
+            "hint": null,
+            "correction": "Justice : tribunal, condamna, défense. Le vocabulaire judiciaire est employé figurativement pour évoquer le jugement collectif.",
+            "criteria": [
+              "Je relève trois indices.",
+              "Je reconnais l’emploi figuré."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
