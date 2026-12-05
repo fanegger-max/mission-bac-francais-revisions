@@ -1,0 +1,527 @@
+{
+  "modules": [
+    {
+      "id": "prefixes",
+      "title": "Identifier et interpréter les préfixes",
+      "courseAnchor": "formation",
+      "autonomous": [
+        {
+          "id": "LEX-A-prefixes-1",
+          "text": "relire, refaire, repousser",
+          "prompt": "Comparez la valeur du préfixe dans relire et refaire avec celle de re- dans repousser au sens de pousser en arrière.",
+          "hint": null,
+          "correction": "Relire et refaire expriment la répétition ; repousser, dans ce sens, exprime un mouvement en arrière ou un éloignement.",
+          "criteria": [
+            "Je distingue répétition et éloignement.",
+            "Je justifie chaque emploi."
+          ]
+        },
+        {
+          "id": "LEX-A-prefixes-2",
+          "text": "illogique, irrégulier, impossible",
+          "prompt": "Analysez les préfixes et expliquez leurs variations.",
+          "hint": null,
+          "correction": "il-, ir- et im- sont des variantes du préfixe négatif in-, adaptées à la consonne suivante.",
+          "criteria": [
+            "Je relève les trois variantes.",
+            "J’explique leur valeur négative.",
+            "Je relie leur forme à la consonne suivante."
+          ]
+        },
+        {
+          "id": "LEX-A-prefixes-3",
+          "text": "surévaluer, sous-évaluer",
+          "prompt": "Analysez la formation et la relation de sens.",
+          "hint": null,
+          "correction": "Les préfixes sur- et sous- indiquent respectivement une évaluation excessive et insuffisante ; les verbes sont antonymes dans ce contexte.",
+          "criteria": [
+            "Je relève les préfixes.",
+            "Je précise leurs valeurs.",
+            "Je nomme l’antonymie."
+          ]
+        },
+        {
+          "id": "LEX-A-prefixes-4",
+          "text": "préchauffer, réchauffer",
+          "prompt": "Expliquez la différence de sens à partir de la formation.",
+          "hint": null,
+          "correction": "Pré- indique une action préalable ; ré- indique ici le fait de chauffer de nouveau ou de rendre plus chaud.",
+          "criteria": [
+            "Je distingue les préfixes.",
+            "Je définis les deux verbes."
+          ]
+        },
+        {
+          "id": "LEX-A-prefixes-5",
+          "text": "défaire, déloyal",
+          "prompt": "Comparez les valeurs de dé- dans ces deux mots.",
+          "hint": null,
+          "correction": "Défaire inverse l’action de faire ; déloyal exprime le contraire de loyal. Le préfixe marque ici deux formes d’opposition.",
+          "criteria": [
+            "Je distingue inversion d’action et négation d’une qualité.",
+            "Je justifie avec les bases."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suffixes",
+      "title": "Identifier et interpréter les suffixes",
+      "courseAnchor": "formation",
+      "autonomous": [
+        {
+          "id": "LEX-A-suffixes-1",
+          "text": "lavable, lavage, laveur",
+          "prompt": "Analysez les suffixes, les classes et les sens.",
+          "hint": null,
+          "correction": "-able forme un adjectif de possibilité ; -age un nom d’action ; -eur un nom d’agent, sur la base de laver.",
+          "criteria": [
+            "Je relève les trois suffixes.",
+            "Je distingue les classes.",
+            "Je précise les trois valeurs."
+          ]
+        },
+        {
+          "id": "LEX-A-suffixes-2",
+          "text": "rapidement, rapidité",
+          "prompt": "Comparez les formations à partir de rapide.",
+          "hint": null,
+          "correction": "-ment forme un adverbe ; -ité forme un nom de qualité.",
+          "criteria": [
+            "Je relève les suffixes.",
+            "Je distingue adverbe et nom.",
+            "Je précise leurs fonctions sémantiques."
+          ]
+        },
+        {
+          "id": "LEX-A-suffixes-3",
+          "text": "jardinet, jardinage",
+          "prompt": "Analysez les suffixes et leurs valeurs.",
+          "hint": null,
+          "correction": "-et est diminutif ; -age désigne ici l’activité liée au jardin.",
+          "criteria": [
+            "Je relève les suffixes.",
+            "Je distingue diminution et activité."
+          ]
+        },
+        {
+          "id": "LEX-A-suffixes-4",
+          "text": "lisible, lisibilité",
+          "prompt": "Expliquez la formation de lisibilité à partir de lisible.",
+          "hint": null,
+          "correction": "Le suffixe -ité forme un nom de propriété sur la base lisible, avec adaptation de la forme en lisibil-.",
+          "criteria": [
+            "Je repère la base immédiate.",
+            "Je relève -ité.",
+            "Je précise le changement de classe."
+          ]
+        },
+        {
+          "id": "LEX-A-suffixes-5",
+          "text": "heureuse, heureusement",
+          "prompt": "Analysez le passage de l’adjectif à l’adverbe.",
+          "hint": null,
+          "correction": "Le suffixe -ment s’ajoute à la forme féminine heureuse ; l’adverbe peut exprimer une appréciation favorable ou la manière selon le contexte.",
+          "criteria": [
+            "Je relève -ment.",
+            "Je repère la forme féminine.",
+            "Je distingue les classes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derivation",
+      "title": "Analyser les étapes de la dérivation",
+      "courseAnchor": "formation",
+      "autonomous": [
+        {
+          "id": "LEX-A-derivation-1",
+          "text": "désorganisation",
+          "prompt": "Reconstituez une chaîne de formation possible à partir de organiser.",
+          "hint": null,
+          "correction": "Organiser → désorganiser → désorganisation : préfixation négative ou inversive, puis suffixation nominale en -ation. Une analyse par dés- + organisation est également possible.",
+          "criteria": [
+            "Je propose une chaîne cohérente.",
+            "Je distingue les procédés.",
+            "Je reconnais la base immédiate retenue."
+          ]
+        },
+        {
+          "id": "LEX-A-derivation-2",
+          "text": "inaccessibilité",
+          "prompt": "Analysez deux étapes possibles à partir de accessible.",
+          "hint": null,
+          "correction": "Accessible → inaccessible → inaccessibilité : préfixation négative puis suffixation en -ité avec adaptation de la base.",
+          "criteria": [
+            "Je relève in-.",
+            "Je relève -ité.",
+            "Je donne les étapes."
+          ]
+        },
+        {
+          "id": "LEX-A-derivation-3",
+          "text": "reboisement",
+          "prompt": "Reconstituez la formation à partir de bois.",
+          "hint": null,
+          "correction": "Bois → boiser → reboiser → reboisement : formation verbale, préfixation en re-, suffixation nominale en -ment.",
+          "criteria": [
+            "Je propose les formes intermédiaires.",
+            "Je distingue les trois étapes.",
+            "Je précise le sens de re-."
+          ]
+        },
+        {
+          "id": "LEX-A-derivation-4",
+          "text": "déraisonnable",
+          "prompt": "Analysez la formation à partir de raisonnable et expliquez le sens.",
+          "hint": null,
+          "correction": "Dé- ajouté à raisonnable forme un adjectif de sens contraire : qui manque de raison ou de mesure.",
+          "criteria": [
+            "Je repère la base immédiate.",
+            "Je relève dé-.",
+            "Je justifie le sens."
+          ]
+        },
+        {
+          "id": "LEX-A-derivation-5",
+          "text": "illégalement",
+          "prompt": "Reconstituez la formation à partir de légal.",
+          "hint": null,
+          "correction": "Légal → illégal → illégalement : préfixation en il- puis suffixation en -ment sur la forme féminine illégale.",
+          "criteria": [
+            "Je donne les étapes.",
+            "Je relève les affixes.",
+            "Je précise la formation de l’adverbe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "familles",
+      "title": "Reconnaître les familles de mots",
+      "courseAnchor": "formation",
+      "autonomous": [
+        {
+          "id": "LEX-A-familles-1",
+          "text": "lait, laitage, laitier, allaiter, laid",
+          "prompt": "Identifiez l’intrus et expliquez les liens de formation.",
+          "hint": null,
+          "correction": "Laid est étranger à la famille de lait ; laitage, laitier et allaiter partagent une base apparentée à lait.",
+          "criteria": [
+            "Je relève laid.",
+            "Je justifie par la forme et le sens."
+          ]
+        },
+        {
+          "id": "LEX-A-familles-2",
+          "text": "chant, chanter, chanteur, chantier",
+          "prompt": "Identifiez l’intrus et justifiez sans vous fier à la seule ressemblance graphique.",
+          "hint": null,
+          "correction": "Chant, chanter et chanteur sont apparentés par la forme et le sens ; chantier n’appartient pas à cette famille.",
+          "criteria": [
+            "Je relève chantier.",
+            "Je justifie la parenté des trois autres mots.",
+            "Je distingue ressemblance et parenté."
+          ]
+        },
+        {
+          "id": "LEX-A-familles-3",
+          "text": "mer, marin, maritime, océan",
+          "prompt": "Distinguez famille et champ lexical.",
+          "hint": null,
+          "correction": "Mer, marin et maritime sont apparentés ; océan appartient au même domaine sans partager cette famille.",
+          "criteria": [
+            "Je relève les mots apparentés.",
+            "Je distingue océan.",
+            "Je nomme les deux notions."
+          ]
+        },
+        {
+          "id": "LEX-A-familles-4",
+          "text": "jour, journée, journal, journaliste",
+          "prompt": "Proposez des liens de formation sans prétendre que tous les mots dérivent directement de jour.",
+          "hint": null,
+          "correction": "Journée et journal sont apparentés à jour ; journaliste est formé sur journal avec -iste. Les relations ne sont pas toutes directes.",
+          "criteria": [
+            "Je reconnais la famille.",
+            "Je repère journal comme base de journaliste.",
+            "Je distingue parenté et dérivation directe."
+          ]
+        },
+        {
+          "id": "LEX-A-familles-5",
+          "text": "froid, froideur, refroidir, glace",
+          "prompt": "Analysez les relations entre ces mots.",
+          "hint": null,
+          "correction": "Froid, froideur et refroidir sont apparentés ; glace appartient au champ lexical du froid. Froideur est un nom dérivé et refroidir un verbe dérivé.",
+          "criteria": [
+            "Je distingue famille et champ lexical.",
+            "Je précise les classes des dérivés."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "composition-populaire",
+      "title": "La composition populaire",
+      "courseAnchor": "formation",
+      "autonomous": [
+        {
+          "id": "LEX-A-composition-populaire-1",
+          "text": "porte-documents, porteur",
+          "prompt": "Comparez les procédés de formation.",
+          "hint": null,
+          "correction": "Porte-documents associe une forme verbale et un nom ; porteur est dérivé de porter par suffixation en -eur.",
+          "criteria": [
+            "Je distingue composition et dérivation.",
+            "Je précise les éléments."
+          ]
+        },
+        {
+          "id": "LEX-A-composition-populaire-2",
+          "text": "arc-en-ciel, ciel bleu",
+          "prompt": "Expliquez pourquoi les deux groupes n’ont pas le même statut lexical.",
+          "hint": null,
+          "correction": "Arc-en-ciel est une unité lexicale conventionnelle désignant un phénomène ; ciel bleu est un groupe nominal libre associant un nom et un adjectif.",
+          "criteria": [
+            "Je reconnais le composé.",
+            "Je distingue le groupe libre.",
+            "Je justifie par le sens."
+          ]
+        },
+        {
+          "id": "LEX-A-composition-populaire-3",
+          "text": "grille-pain, tire-bouchon",
+          "prompt": "Analysez les éléments et leur relation sémantique.",
+          "hint": null,
+          "correction": "Chaque composé associe une forme verbale et un nom désignant l’objet de l’action ; l’ensemble désigne un instrument.",
+          "criteria": [
+            "Je précise les classes.",
+            "Je relie action et objet.",
+            "Je définis les composés."
+          ]
+        },
+        {
+          "id": "LEX-A-composition-populaire-4",
+          "text": "coffre-fort, coffre solide",
+          "prompt": "Comparez les deux expressions.",
+          "hint": null,
+          "correction": "Coffre-fort est un composé lexicalisé désignant un coffre sécurisé ; coffre solide est un groupe libre décrivant une propriété.",
+          "criteria": [
+            "Je distingue unité lexicalisée et groupe libre.",
+            "Je justifie la différence de sens."
+          ]
+        },
+        {
+          "id": "LEX-A-composition-populaire-5",
+          "text": "porte-clés, porte-parole",
+          "prompt": "Expliquez pourquoi le sens du second composé ne se réduit pas au transport matériel.",
+          "hint": null,
+          "correction": "Porte-clés désigne un objet qui porte des clés ; porte-parole désigne une personne qui exprime les positions d’autrui. Porter a ici une valeur figurée.",
+          "criteria": [
+            "Je décompose les deux mots.",
+            "Je définis leurs sens.",
+            "Je relève la valeur figurée."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "composition-savante",
+      "title": "La composition savante",
+      "courseAnchor": "formation",
+      "autonomous": [
+        {
+          "id": "LEX-A-composition-savante-1",
+          "text": "hydrophile, hydrophobe (hydro- : eau ; -phile : affinité ; -phobe : répulsion)",
+          "prompt": "Analysez la formation et la relation de sens.",
+          "hint": null,
+          "correction": "Les deux mots associent hydro- à un élément savant opposé ; ils désignent une affinité pour l’eau ou une tendance à la repousser.",
+          "criteria": [
+            "Je relève les éléments.",
+            "Je définis les deux mots.",
+            "Je précise l’opposition."
+          ]
+        },
+        {
+          "id": "LEX-A-composition-savante-2",
+          "text": "biologie, zoologie (bio- : vie ; zoo- : animal ; -logie : étude)",
+          "prompt": "Comparez les formations et les domaines.",
+          "hint": null,
+          "correction": "Les deux mots comportent -logie ; la biologie étudie le vivant, la zoologie les animaux.",
+          "criteria": [
+            "Je repère l’élément commun.",
+            "Je distingue les domaines."
+          ]
+        },
+        {
+          "id": "LEX-A-composition-savante-3",
+          "text": "microscope, télescope (micro- : petit ; télé- : loin ; -scope : observation)",
+          "prompt": "Déduisez les fonctions des instruments.",
+          "hint": null,
+          "correction": "Le microscope permet d’observer des objets très petits ; le télescope des objets éloignés. Les deux reposent sur des éléments savants.",
+          "criteria": [
+            "Je décompose les mots.",
+            "Je distingue les fonctions.",
+            "Je nomme la composition savante."
+          ]
+        },
+        {
+          "id": "LEX-A-composition-savante-4",
+          "text": "géographie, cartographie (géo- : terre ; carto- : carte ; -graphie : représentation ou description)",
+          "prompt": "Expliquez la différence de sens.",
+          "hint": null,
+          "correction": "La géographie étudie les espaces terrestres et leurs organisations ; la cartographie concerne la réalisation et l’étude des cartes. Les éléments éclairent les sens sans les épuiser.",
+          "criteria": [
+            "Je relève les éléments.",
+            "Je distingue les disciplines.",
+            "Je ne réduis pas les définitions à une traduction littérale."
+          ]
+        },
+        {
+          "id": "LEX-A-composition-savante-5",
+          "text": "chronologie, chronomètre (chrono- : temps ; -logie : étude ; -mètre : mesure)",
+          "prompt": "Comparez les sens à partir des éléments.",
+          "hint": null,
+          "correction": "La chronologie concerne l’ordre temporel des événements ; le chronomètre mesure une durée. L’élément chrono- est commun.",
+          "criteria": [
+            "Je relève chrono-.",
+            "Je distingue les seconds éléments.",
+            "Je définis les deux mots."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emprunts",
+      "title": "Les emprunts",
+      "courseAnchor": "formation",
+      "autonomous": [
+        {
+          "id": "LEX-A-emprunts-1",
+          "text": "week-end (anglais), week-ends",
+          "prompt": "Expliquez ce que montre la marque du pluriel.",
+          "hint": null,
+          "correction": "Le nom est emprunté à l’anglais et peut recevoir la marque française du pluriel -s ; l’emprunt s’intègre au système grammatical.",
+          "criteria": [
+            "Je nomme l’emprunt.",
+            "Je relève le pluriel.",
+            "J’explique l’intégration."
+          ]
+        },
+        {
+          "id": "LEX-A-emprunts-2",
+          "text": "football (anglais), foot, footballeur",
+          "prompt": "Distinguez les trois procédés.",
+          "hint": null,
+          "correction": "Football est emprunté ; foot est une troncation ; footballeur est une dérivation française en -eur.",
+          "criteria": [
+            "Je distingue emprunt, troncation et dérivation.",
+            "Je justifie les trois analyses."
+          ]
+        },
+        {
+          "id": "LEX-A-emprunts-3",
+          "text": "balcon (italien balcone), football (anglais), footballeuse",
+          "prompt": "Distinguez les emprunts et la dérivation française.",
+          "hint": null,
+          "correction": "Balcon et football sont empruntés ; footballeuse est un dérivé français de la famille de football.",
+          "criteria": [
+            "Je relève les deux emprunts.",
+            "Je reconnais la dérivation."
+          ]
+        },
+        {
+          "id": "LEX-A-emprunts-4",
+          "text": "paquebot (anglais packet-boat), parking (anglais)",
+          "prompt": "Comparez leur intégration graphique.",
+          "hint": null,
+          "correction": "Paquebot présente une adaptation graphique importante ; parking conserve une graphie proche de l’anglais. Les emprunts ne suivent pas tous le même modèle.",
+          "criteria": [
+            "Je relève les différences graphiques.",
+            "Je nomme l’emprunt.",
+            "Je nuance la généralisation."
+          ]
+        },
+        {
+          "id": "LEX-A-emprunts-5",
+          "text": "pizza (italien), pizzas",
+          "prompt": "Expliquez pourquoi un mot emprunté peut appartenir au lexique français.",
+          "hint": null,
+          "correction": "Pizza est employé en français avec des déterminants et un pluriel français. L’origine étrangère n’empêche pas l’intégration lexicale.",
+          "criteria": [
+            "Je distingue origine et usage.",
+            "Je relève un indice grammatical."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sigles-abreviations",
+      "title": "Les sigles et les abréviations",
+      "courseAnchor": "formation",
+      "autonomous": [
+        {
+          "id": "LEX-A-sigles-abreviations-1",
+          "text": "SNCF, ONU, cinéma",
+          "prompt": "Classez les formes selon leur procédé et justifiez.",
+          "hint": null,
+          "correction": "SNCF est un sigle épelé ; ONU est un acronyme prononcé comme un mot ; cinéma est une troncation historique de cinématographe.",
+          "criteria": [
+            "Je distingue les trois procédés.",
+            "Je justifie par la formation ou la prononciation."
+          ]
+        },
+        {
+          "id": "LEX-A-sigles-abreviations-2",
+          "text": "prof, professeur, CDI",
+          "prompt": "Comparez les formes abrégées et leurs usages.",
+          "hint": null,
+          "correction": "Prof est une troncation familière de professeur ; CDI est un sigle de centre de documentation et d’information.",
+          "criteria": [
+            "Je nomme la troncation.",
+            "Je nomme le sigle.",
+            "Je précise le registre de prof."
+          ]
+        },
+        {
+          "id": "LEX-A-sigles-abreviations-3",
+          "text": "radar (radio detection and ranging), radars",
+          "prompt": "Expliquez la formation et l’intégration du mot.",
+          "hint": null,
+          "correction": "Radar est un acronyme d’origine anglaise devenu un nom commun français ; il reçoit notamment la marque du pluriel.",
+          "criteria": [
+            "Je nomme l’acronyme.",
+            "Je précise l’origine anglaise.",
+            "Je relève l’intégration grammaticale."
+          ]
+        },
+        {
+          "id": "LEX-A-sigles-abreviations-4",
+          "text": "photo, photographie, photographe",
+          "prompt": "Distinguez la formation de photo et la parenté des deux autres mots.",
+          "hint": null,
+          "correction": "Photo est une troncation de photographie ; photographie et photographe partagent des éléments savants apparentés à la lumière et à l’écriture ou représentation.",
+          "criteria": [
+            "Je nomme la troncation.",
+            "Je distingue la parenté morphologique.",
+            "Je ne confonds pas les procédés."
+          ]
+        },
+        {
+          "id": "LEX-A-sigles-abreviations-5",
+          "text": "« Le prof a réservé le labo. »",
+          "prompt": "Reformulez dans un registre courant adapté à un courrier administratif et analysez les modifications.",
+          "hint": null,
+          "correction": "Le professeur a réservé le laboratoire. Prof et labo sont des troncations familières ; leur développement convient mieux au contexte administratif.",
+          "criteria": [
+            "Je développe les deux formes.",
+            "Je nomme la troncation.",
+            "Je justifie le changement de registre."
+          ]
+        }
+      ]
+    }
+  ]
+}
