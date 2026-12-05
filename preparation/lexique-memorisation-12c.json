@@ -1,0 +1,239 @@
+{
+  "modules": [
+    {
+      "id": "polysemie",
+      "title": "Identifier les différents sens d’un mot",
+      "courseAnchor": "sens-mot",
+      "memorySheet": {
+        "definition": "La polysémie est le fait qu’un même mot possède plusieurs sens liés entre eux.",
+        "items": [
+          {
+            "prompt": "Qu’est-ce que la polysémie ?",
+            "hint": "UN MOT / PLUSIEURS SENS",
+            "answer": "Un même mot possède plusieurs sens liés : pied d’une personne, pied d’une table."
+          },
+          {
+            "prompt": "Comment identifier le sens d’un mot polysémique ?",
+            "hint": "CONTEXTE",
+            "answer": "Observer les mots qui l’entourent : feuille de papier / feuille de chêne."
+          },
+          {
+            "prompt": "Quelle différence entre sens propre et sens figuré ?",
+            "hint": "CONCRET / IMAGE",
+            "answer": "Le sens figuré repose sur un transfert de sens : le poids du colis / le poids des responsabilités."
+          },
+          {
+            "prompt": "Quelle différence entre polysémie et homonymie ?",
+            "hint": "LIEN DE SENS",
+            "answer": "Polysémie : sens liés d’un même mot ; homonymie : mots distincts de forme identique, comme ver et verre."
+          },
+          {
+            "prompt": "Un mot polysémique a-t-il toujours les mêmes synonymes ?",
+            "hint": "EMPLOI",
+            "answer": "Non : une voix claire (distincte), une eau claire (limpide)."
+          },
+          {
+            "prompt": "Comment vérifier si deux emplois relèvent du même mot ?",
+            "hint": "DICTIONNAIRE",
+            "answer": "Comparer les définitions et les entrées du dictionnaire ; la forme seule ne suffit pas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "champ-semantique",
+      "title": "Champ sémantique, sens propre et sens figuré",
+      "courseAnchor": "sens-mot",
+      "memorySheet": {
+        "definition": "Le champ sémantique rassemble les différents sens d’un même mot.",
+        "items": [
+          {
+            "prompt": "Qu’est-ce qu’un champ sémantique ?",
+            "hint": "UN SEUL MOT",
+            "answer": "Les différents sens d’un mot : racine d’une plante, d’un mot, d’un problème."
+          },
+          {
+            "prompt": "Quelle différence entre champ lexical et champ sémantique ?",
+            "hint": "PLUSIEURS MOTS / UN MOT",
+            "answer": "Champ lexical : arbre, feuille, branche ; champ sémantique : feuille de papier, feuille d’arbre."
+          },
+          {
+            "prompt": "Un champ sémantique peut-il comprendre un sens spécialisé ?",
+            "hint": "SCIENCES",
+            "answer": "Oui : noyau d’un fruit, noyau d’un atome."
+          },
+          {
+            "prompt": "Comment expliquer un lien entre deux sens ?",
+            "hint": "POINT COMMUN",
+            "answer": "Dégager une idée commune : noyau évoque une partie centrale."
+          },
+          {
+            "prompt": "Comment un sens figuré peut-il enrichir un champ sémantique ?",
+            "hint": "TRANSFERT",
+            "answer": "Une fracture du poignet / une fracture sociale : l’idée de rupture est transférée à la société."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sens-contexte",
+      "title": "Déduire le sens d’un mot en contexte",
+      "courseAnchor": "sens-mot",
+      "memorySheet": {
+        "definition": "Le contexte permet de sélectionner ou de déduire le sens d’un mot dans un énoncé.",
+        "items": [
+          {
+            "prompt": "Que faut-il observer lorsqu’un mot est inconnu ?",
+            "hint": "AUTOUR DU MOT",
+            "answer": "Les mots voisins, la phrase et la situation."
+          },
+          {
+            "prompt": "Comment utiliser une reformulation ?",
+            "hint": "EXPLICATION",
+            "answer": "Repérer une explication du mot : un discours sibyllin, difficile à comprendre."
+          },
+          {
+            "prompt": "Comment exploiter une opposition ?",
+            "hint": "MAIS",
+            "answer": "Comparer les éléments opposés : il était prolixe, mais elle parlait peu."
+          },
+          {
+            "prompt": "Comment vérifier une hypothèse de sens ?",
+            "hint": "REMPLACER",
+            "answer": "Remplacer le mot par une expression équivalente et vérifier la cohérence."
+          },
+          {
+            "prompt": "Quelle différence entre contester et réfuter ?",
+            "hint": "PREUVES",
+            "answer": "Contester : mettre en cause ; réfuter : démontrer la fausseté."
+          },
+          {
+            "prompt": "Que faire si le contexte ne suffit pas ?",
+            "hint": "DICTIONNAIRE",
+            "answer": "Consulter les définitions et choisir celle qui correspond à l’emploi."
+          }
+        ]
+      }
+    },
+    {
+      "id": "denotation-connotation",
+      "title": "Distinguer dénotation et connotation",
+      "courseAnchor": "sens-mot",
+      "memorySheet": {
+        "definition": "La dénotation correspond au sens descriptif d’un mot dans un emploi donné ; les connotations sont les associations supplémentaires qu’il peut susciter.",
+        "items": [
+          {
+            "prompt": "Qu’est-ce que la dénotation ?",
+            "hint": "SENS DESCRIPTIF",
+            "answer": "Le sens qui permet de désigner : noir désigne une couleur."
+          },
+          {
+            "prompt": "Qu’est-ce qu’une connotation ?",
+            "hint": "ASSOCIATION",
+            "answer": "Une valeur ou association supplémentaire : noir peut évoquer le deuil."
+          },
+          {
+            "prompt": "Une connotation est-elle universelle ?",
+            "hint": "CULTURE / CONTEXTE",
+            "answer": "Non : les associations varient selon les cultures et les situations."
+          },
+          {
+            "prompt": "Quelle différence entre sens figuré et connotation ?",
+            "hint": "TRANSFERT / ASSOCIATION",
+            "answer": "Dans « ce chevalier est un lion », lion est figuré ; courage et force sont des associations valorisantes."
+          },
+          {
+            "prompt": "Deux mots désignant une même réalité ont-ils toujours les mêmes connotations ?",
+            "hint": "JUGEMENT",
+            "answer": "Non : maison / baraque peuvent désigner le même logement mais susciter des appréciations différentes."
+          },
+          {
+            "prompt": "Comment justifier une connotation ?",
+            "hint": "INDICES",
+            "answer": "Relier l’association au contexte : noir et cérémonie funéraire peuvent évoquer le deuil."
+          }
+        ]
+      }
+    },
+    {
+      "id": "connotations-jugement",
+      "title": "Identifier les connotations mélioratives et péjoratives",
+      "courseAnchor": "sens-mot",
+      "memorySheet": {
+        "definition": "Le vocabulaire mélioratif valorise ce qu’il désigne ; le vocabulaire péjoratif le dévalorise.",
+        "items": [
+          {
+            "prompt": "Qu’est-ce qu’un mot mélioratif ?",
+            "hint": "POSITIF",
+            "answer": "Un mot qui valorise : admirable."
+          },
+          {
+            "prompt": "Qu’est-ce qu’un mot péjoratif ?",
+            "hint": "NÉGATIF",
+            "answer": "Un mot qui dévalorise : méprisable."
+          },
+          {
+            "prompt": "Un mot a-t-il toujours la même valeur évaluative ?",
+            "hint": "CONTEXTE",
+            "answer": "Non : tenace peut valoriser la persévérance ou critiquer l’obstination."
+          },
+          {
+            "prompt": "Comment distinguer deux appréciations d’une même attitude ?",
+            "hint": "POINT DE VUE",
+            "answer": "Prudent valorise la précaution ; timoré critique un manque d’audace."
+          },
+          {
+            "prompt": "Un éloge apparent est-il toujours sincère ?",
+            "hint": "IRONIE",
+            "answer": "Non : « Quelle ponctualité ! » adressé à une personne très en retard peut exprimer un reproche."
+          },
+          {
+            "prompt": "Comment identifier celui qui exprime un jugement ?",
+            "hint": "QUI PARLE ?",
+            "answer": "Repérer le locuteur ou le personnage dont les paroles ou pensées sont rapportées."
+          }
+        ]
+      }
+    },
+    {
+      "id": "connotations-litterature",
+      "title": "Interpréter le jugement dans les textes littéraires",
+      "courseAnchor": "sens-mot",
+      "memorySheet": {
+        "definition": "Analyser les connotations dans un texte consiste à expliquer les valeurs associées aux mots, leur origine et leur effet en contexte.",
+        "items": [
+          {
+            "prompt": "Quelles étapes suivre pour analyser un jugement lexical ?",
+            "hint": "CITER / QUALIFIER / INTERPRÉTER",
+            "answer": "Citer le mot, préciser sa valeur, expliquer son effet dans la situation."
+          },
+          {
+            "prompt": "Pourquoi identifier celui qui exprime le jugement ?",
+            "hint": "PERSONNAGE / NARRATEUR",
+            "answer": "Le jugement d’un personnage n’est pas nécessairement celui du narrateur ou de l’auteur."
+          },
+          {
+            "prompt": "Comment reconnaître une flatterie intéressée ?",
+            "hint": "ÉLOGE + BUT",
+            "answer": "Repérer un éloge et l’objectif du locuteur : valoriser quelqu’un pour obtenir une faveur."
+          },
+          {
+            "prompt": "Comment justifier une interprétation ironique ?",
+            "hint": "DÉCALAGE",
+            "answer": "Montrer la contradiction entre les mots valorisants et la situation décrite."
+          },
+          {
+            "prompt": "Pourquoi éviter de qualifier automatiquement un mot de péjoratif ?",
+            "hint": "NUANCE",
+            "answer": "Un mot comme étrange peut exprimer la surprise sans jugement négatif."
+          },
+          {
+            "prompt": "Comment rédiger une analyse des connotations ?",
+            "hint": "CITATION + EFFET",
+            "answer": "L’adjectif « admirable » valorise le personnage et traduit l’enthousiasme du locuteur."
+          }
+        ]
+      }
+    }
+  ]
+}
