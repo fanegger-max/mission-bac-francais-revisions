@@ -1,0 +1,201 @@
+{
+  "guided": [
+    {
+      "id": "REL-G1",
+      "text": "La maison qui domine la vallée est ancienne.",
+      "prompt": "Quelle est la proposition subordonnée relative ?",
+      "answer": "qui domine la vallée",
+      "options": [
+        "qui domine la vallée",
+        "domine la vallée",
+        "La maison qui domine la vallée"
+      ],
+      "explanation": "La relative commence au pronom qui et se termine avant le verbe principal est.",
+      "hint": "Repère les deux verbes conjugués."
+    },
+    {
+      "id": "REL-G2",
+      "text": "J’ai retrouvé le cahier que tu cherchais.",
+      "prompt": "Délimite la relative.",
+      "answer": "que tu cherchais",
+      "options": [
+        "tu cherchais",
+        "que tu cherchais",
+        "le cahier que tu cherchais"
+      ],
+      "explanation": "Que introduit la relative et en fait partie.",
+      "hint": "Inclus le pronom relatif."
+    },
+    {
+      "id": "REL-G3",
+      "text": "Le village où nous passons nos vacances attire les touristes.",
+      "prompt": "Délimite la relative.",
+      "answer": "où nous passons nos vacances",
+      "options": [
+        "où nous passons",
+        "nous passons nos vacances attire les touristes",
+        "où nous passons nos vacances"
+      ],
+      "explanation": "La relative comprend le verbe passons et son COD nos vacances ; attire appartient à la principale.",
+      "hint": "Repère le verbe principal."
+    },
+    {
+      "id": "REL-G4",
+      "text": "La robe que Léa porte est bleue.",
+      "prompt": "Quel est l’antécédent de que ?",
+      "answer": "robe",
+      "options": [
+        "robe",
+        "Léa",
+        "bleue"
+      ],
+      "explanation": "On reconstitue : Léa porte la robe. Que reprend robe.",
+      "hint": "Que porte Léa ?"
+    },
+    {
+      "id": "REL-G5",
+      "text": "Les enfants regardent les oiseaux qui survolent le lac.",
+      "prompt": "Quel est l’antécédent de qui ?",
+      "answer": "oiseaux",
+      "options": [
+        "enfants",
+        "oiseaux",
+        "lac"
+      ],
+      "explanation": "On reconstitue : Les oiseaux survolent le lac. Qui reprend oiseaux.",
+      "hint": "Qui survole le lac ?"
+    },
+    {
+      "id": "REL-G6",
+      "text": "Voici la bibliothèque dont je t’ai parlé.",
+      "prompt": "Quel est l’antécédent de dont ?",
+      "answer": "bibliothèque",
+      "options": [
+        "je",
+        "t’",
+        "bibliothèque"
+      ],
+      "explanation": "On reconstitue : Je t’ai parlé de la bibliothèque. Dont reprend bibliothèque.",
+      "hint": "De quoi ai-je parlé ?"
+    },
+    {
+      "id": "REL-G7",
+      "text": "Le banc sur lequel nous sommes assis est humide.",
+      "prompt": "Quelle est la nature grammaticale de lequel ?",
+      "answer": "Pronom relatif",
+      "options": [
+        "Pronom relatif",
+        "Pronom interrogatif",
+        "Déterminant"
+      ],
+      "explanation": "Lequel reprend banc et introduit une relative ; il est précédé de la préposition sur.",
+      "hint": "Observe le lien avec banc."
+    },
+    {
+      "id": "REL-G8",
+      "text": "La ville où elle réside est proche de la mer.",
+      "prompt": "Quelle est la nature de où ?",
+      "answer": "Pronom relatif",
+      "options": [
+        "Adverbe interrogatif",
+        "Pronom relatif",
+        "Conjonction de subordination"
+      ],
+      "explanation": "Où reprend ville et introduit la relative où elle réside.",
+      "hint": "Le mot reprend-il un antécédent ?"
+    },
+    {
+      "id": "REL-G9",
+      "text": "Le chien qui aboie appartient à mon voisin.",
+      "prompt": "Quelle est la fonction de qui ?",
+      "answer": "Sujet de aboie",
+      "options": [
+        "Sujet de appartient",
+        "COD de aboie",
+        "Sujet de aboie"
+      ],
+      "explanation": "On reconstitue : Le chien aboie. Qui est sujet de aboie. Le GN Le chien qui aboie est sujet de appartient.",
+      "hint": "Reconstruis la relative avec le chien."
+    },
+    {
+      "id": "REL-G10",
+      "text": "Le film que nous regardons est drôle.",
+      "prompt": "Quelle est la fonction de que ?",
+      "answer": "COD de regardons",
+      "options": [
+        "COD de regardons",
+        "Sujet de regardons",
+        "Attribut du sujet"
+      ],
+      "explanation": "On reconstitue : Nous regardons le film. Le film est COD de regardons ; que a donc cette fonction.",
+      "hint": "Nous regardons quoi ?"
+    },
+    {
+      "id": "REL-G11",
+      "text": "La personne à laquelle je téléphone est absente.",
+      "prompt": "Quelle est la fonction de à laquelle ?",
+      "answer": "COI de téléphone",
+      "options": [
+        "COD de téléphone",
+        "COI de téléphone",
+        "Sujet de téléphone"
+      ],
+      "explanation": "On reconstitue : Je téléphone à la personne. Le groupe relatif à laquelle est COI de téléphone.",
+      "hint": "Observe la préposition exigée par téléphoner."
+    },
+    {
+      "id": "REL-G12",
+      "text": "Les élèves qui ont terminé peuvent sortir.",
+      "prompt": "Quelle est la fonction de la relative qui ont terminé ?",
+      "answer": "Épithète du nom élèves",
+      "options": [
+        "Sujet de ont terminé",
+        "COD de peuvent",
+        "Épithète du nom élèves"
+      ],
+      "explanation": "La relative adjective déterminative restreint le groupe des élèves concernés. Elle est épithète de élèves ; qui est sujet de ont terminé.",
+      "hint": "Distingue le pronom et la proposition entière."
+    },
+    {
+      "id": "REL-G13",
+      "text": "Ma sœur, qui vit à Lille, viendra demain.",
+      "prompt": "Quelle est la fonction de la relative qui vit à Lille ?",
+      "answer": "Apposition au nom sœur",
+      "options": [
+        "Apposition au nom sœur",
+        "Sujet de viendra",
+        "COD de vit"
+      ],
+      "explanation": "La relative explicative, détachée par des virgules, apporte une information supplémentaire sur sœur. Elle est en apposition à ce nom.",
+      "hint": "Observe les virgules."
+    },
+    {
+      "id": "REL-G14",
+      "text": "Je pense que le spectacle commence.",
+      "prompt": "Quelle est la nature de que ?",
+      "answer": "Conjonction de subordination",
+      "options": [
+        "Pronom relatif",
+        "Conjonction de subordination",
+        "Pronom interrogatif"
+      ],
+      "explanation": "Que ne reprend aucun antécédent et n’a pas de fonction dans le spectacle commence. Il introduit une complétive.",
+      "hint": "Cherche un éventuel antécédent."
+    },
+    {
+      "id": "REL-G15",
+      "text": "Le spectacle que tu proposes me plaît.",
+      "prompt": "Quelle est la nature de que ?",
+      "answer": "Pronom relatif",
+      "options": [
+        "Conjonction de subordination",
+        "Adverbe",
+        "Pronom relatif"
+      ],
+      "explanation": "Que reprend spectacle et a une fonction dans la relative : Tu proposes le spectacle. Il est COD de proposes.",
+      "hint": "Reconstruis la relative avec spectacle."
+    }
+  ],
+  "intermediate": [],
+  "autonomous": []
+}
