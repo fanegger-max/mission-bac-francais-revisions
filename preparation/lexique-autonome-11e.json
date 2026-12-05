@@ -31,14 +31,14 @@
         },
         {
           "id": "LEX-A-lexique-synthese-reperage-3",
-          "text": "« Ma jeunesse ne fut qu’un ténébreux orage » — Baudelaire, L’Ennemi, Les Fleurs du mal (1857).",
-          "prompt": "Analysez les emplois lexicaux qui permettent de caractériser la jeunesse.",
+          "text": "Ses souvenirs formaient un labyrinthe obscur dont il cherchait la sortie.",
+          "prompt": "Identifiez l’emploi figuré et expliquez comment il caractérise les souvenirs.",
           "hint": null,
-          "correction": "Orage est employé métaphoriquement pour désigner une période troublée ; ténébreux renforce l’image sombre. Le domaine météorologique sert à représenter une expérience personnelle.",
+          "correction": "Le nom « labyrinthe » est employé métaphoriquement : les souvenirs sont difficiles à ordonner et à comprendre. « Obscur » et « sortie » prolongent l’image d’un espace où le personnage peine à s’orienter.",
           "criteria": [
-            "Je cite orage et ténébreux.",
-            "Je distingue domaine concret et emploi figuré.",
-            "Je nomme la métaphore."
+            "Je cite labyrinthe.",
+            "Je nomme la métaphore.",
+            "J’explique le lien entre la désorientation spatiale et la confusion des souvenirs."
           ]
         },
         {
@@ -74,62 +74,62 @@
       "autonomous": [
         {
           "id": "LEX-A-lexique-synthese-interpretation-1",
-          "text": "« Ô rage ! ô désespoir ! ô vieillesse ennemie ! » — Corneille, Le Cid, I, 4 (1637). Don Diègue vient de subir un affront.",
-          "prompt": "Interprétez le choix du vocabulaire en tenant compte de la situation d’énonciation.",
+          "text": "Quelle honte ! Cette lâcheté me poursuit depuis des années, se reproche le personnage après avoir abandonné son ami.",
+          "prompt": "Interprétez le vocabulaire du jugement en tenant compte de celui qui parle.",
           "hint": null,
-          "correction": "Rage et désespoir expriment la souffrance de Don Diègue. Ennemie personnifie la vieillesse et la présente comme un obstacle hostile. Le jugement est celui du personnage humilié.",
+          "correction": "« Honte » exprime un sentiment douloureux ; « lâcheté » porte un jugement péjoratif sur sa propre conduite. Le verbe « poursuit » présente figurément ce souvenir comme une présence obsédante. Le jugement appartient au personnage.",
           "criteria": [
-            "Je cite les émotions.",
-            "J’interprète ennemie.",
+            "Je distingue sentiment et jugement.",
+            "J’explique l’emploi figuré de poursuit.",
             "J’attribue le jugement au personnage."
           ]
         },
         {
           "id": "LEX-A-lexique-synthese-interpretation-2",
-          "text": "« Là, tout n’est qu’ordre et beauté, / Luxe, calme et volupté. » — Baudelaire, L’Invitation au voyage, Les Fleurs du mal (1857).",
-          "prompt": "Expliquez comment l’association des mots construit un idéal.",
+          "text": "Dans ce refuge rêvé, les jardins embaumaient, les fontaines murmuraient et chacun vivait sans crainte.",
+          "prompt": "Expliquez comment les choix lexicaux construisent un lieu idéal.",
           "hint": null,
-          "correction": "Ordre et calme évoquent l’harmonie ; beauté, luxe et volupté associent plaisir esthétique, richesse et plaisir sensible. Leur accumulation construit un espace idéalisé.",
+          "correction": "« Jardins » et « fontaines » évoquent la nature aménagée ; « embaumaient » et « murmuraient » sollicitent l’odorat et l’ouïe. « Sans crainte » suggère la sécurité. Leur association construit un lieu agréable et rassurant.",
           "criteria": [
-            "Je distingue les domaines.",
-            "Je cite les mots pertinents.",
-            "J’interprète leur association."
+            "Je cite les indices sensoriels.",
+            "Je relève sans crainte et explique sa valeur.",
+            "Je relie ces éléments à l’idéal du refuge."
           ]
         },
         {
           "id": "LEX-A-lexique-synthese-interpretation-3",
-          "text": "« Vous êtes le phénix des hôtes de ces bois. » — La Fontaine, Le Corbeau et le Renard, Fables I, 2 (1668). Le renard veut obtenir le fromage.",
+          "text": "Vous êtes un véritable génie, le seul capable de résoudre cette affaire, affirme un personnage qui cherche à obtenir un service.",
           "prompt": "Analysez le rapport entre le choix lexical et l’intention du locuteur.",
           "hint": null,
-          "correction": "Phénix désigne un être exceptionnel dans cet emploi métaphorique. Le renard valorise le corbeau pour le flatter et obtenir son fromage.",
+          "correction": "« Génie » valorise fortement le destinataire ; « le seul capable » renforce cet éloge en lui attribuant une compétence exclusive. Le contexte permet d’interpréter ces paroles comme une flatterie intéressée.",
           "criteria": [
-            "Je cite phénix.",
-            "J’explique la métaphore valorisante.",
-            "Je relie l’éloge à l’intention du renard."
+            "Je cite génie et le seul capable.",
+            "J’explique l’intensification de l’éloge.",
+            "Je relie la flatterie à la demande de service."
           ]
         },
         {
           "id": "LEX-A-lexique-synthese-interpretation-4",
-          "text": "« Les sanglots longs / Des violons / De l’automne / Blessent mon cœur / D’une langueur / Monotone. » — Verlaine, Chanson d’automne, Poèmes saturniens (1866).",
+          "text": "Les notes du piano tombaient une à une dans le silence, et chacune réveillait en elle une douleur ancienne.",
           "prompt": "Interprétez le rapprochement des domaines lexicaux.",
           "hint": null,
-          "correction": "Violons évoque la musique ; sanglots, blessent et langueur la souffrance. Leur association fait de la musique automnale l’expression d’une mélancolie intime.",
+          "correction": "« Notes » et « piano » évoquent la musique ; « douleur ancienne » renvoie à la souffrance. Le verbe « réveillait », employé figurément, suggère que la musique fait resurgir une souffrance passée.",
           "criteria": [
-            "Je cite le lexique musical.",
-            "Je cite les indices de souffrance.",
-            "J’explique leur rapprochement."
+            "Je cite les mots du domaine musical.",
+            "Je relève douleur ancienne.",
+            "J’explique le sens figuré de réveillait et le lien entre musique et souvenir douloureux."
           ]
         },
         {
           "id": "LEX-A-lexique-synthese-interpretation-5",
-          "text": "« La raison du plus fort est toujours la meilleure » — La Fontaine, Le Loup et l’Agneau, Fables I, 10 (1668). Le loup dévore l’agneau malgré ses arguments.",
-          "prompt": "Interprétez le jugement apparent en tenant compte de l’issue de la fable.",
+          "text": "Quelle admirable justice ! Le riche coupable fut acquitté tandis que son innocent serviteur fut condamné.",
+          "prompt": "Interprétez le jugement apparent en tenant compte de la seconde phrase.",
           "hint": null,
-          "correction": "Meilleure semble valoriser la raison du plus fort. L’issue montre pourtant que la force impose sa prétendue raison malgré les arguments de l’agneau. La maxime met en évidence la domination plutôt qu’une supériorité morale.",
+          "correction": "« Admirable » exprime en apparence un jugement mélioratif. L’opposition entre « coupable » et « innocent », associée aux verdicts contraires, contredit cet éloge. Le contexte invite à lire la première phrase comme une antiphrase dénonçant l’injustice.",
           "criteria": [
-            "Je cite meilleure.",
-            "J’exploite l’issue.",
-            "Je distingue domination et légitimité morale."
+            "Je relève admirable et sa valeur apparente.",
+            "Je cite coupable et innocent et explique le contraste des verdicts.",
+            "J’identifie l’antiphrase et sa portée critique."
           ]
         }
       ]
@@ -153,26 +153,26 @@
         },
         {
           "id": "LEX-A-lexique-synthese-redaction-2",
-          "text": "« Je fais souvent ce rêve étrange et pénétrant / D’une femme inconnue, et que j’aime, et qui m’aime » — Verlaine, Mon rêve familier, Poèmes saturniens (1866).",
-          "prompt": "Rédigez une analyse nuancée du vocabulaire qui caractérise le rêve.",
+          "text": "Cette rencontre inattendue et troublante lui laissait pourtant une douce impression.",
+          "prompt": "Rédigez une analyse nuancée du vocabulaire qui caractérise la rencontre.",
           "hint": null,
-          "correction": "Les adjectifs « étrange » et « pénétrant » soulignent le caractère inhabituel et l’intensité intime du rêve. La répétition du verbe « aimer », dans des constructions réciproques, lui confère une dimension affective qui empêche de réduire « étrange » à une valeur péjorative.",
+          "correction": "Les adjectifs « inattendue » et « troublante » suggèrent une expérience inhabituelle qui bouleverse le personnage, sans nécessairement être désagréable. L’adjectif « douce », associé à « pourtant », nuance cette impression en introduisant une appréciation positive.",
           "criteria": [
-            "J’intègre les adjectifs.",
-            "J’analyse la réciprocité affective.",
-            "Je nuance le jugement."
+            "J’intègre les adjectifs dans mon analyse.",
+            "J’explique la nuance de troublante.",
+            "Je montre le rôle de pourtant et de douce dans la nuance du jugement."
           ]
         },
         {
           "id": "LEX-A-lexique-synthese-redaction-3",
-          "text": "« Heureux qui, comme Ulysse, a fait un beau voyage » — Du Bellay, Les Regrets, XXXI (1558), orthographe modernisée.",
-          "prompt": "Rédigez une analyse du jugement exprimé dans ce vers sans extrapoler à tout le sonnet.",
+          "text": "Le jeune voyageur contemplait avec émerveillement les magnifiques paysages qui s’offraient à lui.",
+          "prompt": "Rédigez une analyse du jugement exprimé dans cette phrase sans extrapoler à la suite du récit.",
           "hint": null,
-          "correction": "Les adjectifs « heureux » et « beau » valorisent respectivement le voyageur et son voyage. La comparaison avec Ulysse associe cette expérience à une référence héroïque. Ce vers seul ne permet toutefois pas de conclure à un éloge inconditionnel du voyage dans tout le sonnet.",
+          "correction": "Le nom « émerveillement » exprime l’admiration du voyageur, tandis que l’adjectif « magnifiques » valorise les paysages. Ces choix lexicaux présentent positivement ce moment du voyage, sans permettre de conclure que toute l’expérience sera heureuse.",
           "criteria": [
-            "J’intègre les deux adjectifs.",
-            "J’analyse la comparaison.",
-            "Je limite la portée de mon interprétation."
+            "J’intègre émerveillement et magnifiques.",
+            "Je distingue le sentiment du voyageur et la valorisation du paysage.",
+            "Je limite mon interprétation à ce moment du récit."
           ]
         },
         {
