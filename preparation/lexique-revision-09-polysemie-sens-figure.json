@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "lexique-polysemie",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-polysemie-1",
+            "text": "La feuille du cahier / la feuille du platane",
+            "prompt": "Quel trait rapproche les deux sens ?",
+            "answer": "Une forme mince et généralement plate",
+            "options": [
+              "Une forme mince et généralement plate",
+              "Une matière toujours végétale",
+              "Une couleur toujours verte"
+            ],
+            "explanation": "Les deux emplois désignent une surface mince ; leur matière peut différer.",
+            "hint": "Compare la forme."
+          },
+          {
+            "id": "LEX-R-G-polysemie-2",
+            "text": "Il dirige une entreprise. / Il dirige son regard vers la fenêtre.",
+            "prompt": "Que signifie dirige dans la seconde phrase ?",
+            "answer": "Oriente",
+            "options": [
+              "Administre",
+              "Surveille",
+              "Oriente"
+            ],
+            "explanation": "Diriger peut signifier conduire une organisation ou orienter quelque chose.",
+            "hint": "Observe le complément."
+          },
+          {
+            "id": "LEX-R-G-polysemie-3",
+            "text": "Le pied du marcheur / le pied de la lampe",
+            "prompt": "Quel trait commun rapproche les emplois ?",
+            "answer": "La position inférieure et le soutien",
+            "options": [
+              "La matière utilisée",
+              "La position inférieure et le soutien",
+              "La capacité de marcher"
+            ],
+            "explanation": "Le pied de la lampe constitue sa partie inférieure de soutien.",
+            "hint": "Observe la position."
+          },
+          {
+            "id": "LEX-R-G-polysemie-4",
+            "text": "Une source d’eau / une source d’information",
+            "prompt": "Quelle idée commune retrouve-t-on ?",
+            "answer": "L’origine de quelque chose",
+            "options": [
+              "L’origine de quelque chose",
+              "La quantité de quelque chose",
+              "La disparition de quelque chose"
+            ],
+            "explanation": "Une source est notamment un point d’origine, matériel ou non.",
+            "hint": "Cherche ce dont quelque chose provient."
+          },
+          {
+            "id": "LEX-R-G-polysemie-5",
+            "text": "Il suit un cours de philosophie. / Le cours du fleuve est sinueux.",
+            "prompt": "Quel sens prend cours dans la seconde phrase ?",
+            "answer": "Trajet du fleuve",
+            "options": [
+              "Enseignement",
+              "Prix d’une marchandise",
+              "Trajet du fleuve"
+            ],
+            "explanation": "Le cours d’un fleuve désigne notamment son trajet.",
+            "hint": "Observe le complément du nom."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-polysemie-1",
+            "text": "Une aiguille à coudre / une aiguille de montre",
+            "prompt": "Expliquez les deux sens et leur ressemblance.",
+            "hint": "Comparez la forme des objets.",
+            "correction": "Une aiguille à coudre sert à faire passer un fil ; une aiguille de montre indique l’heure. Les deux objets sont fins et allongés.",
+            "criteria": [
+              "Je définis les deux emplois.",
+              "Je relève un trait commun."
+            ]
+          },
+          {
+            "id": "LEX-R-I-polysemie-2",
+            "text": "Le personnage prend la parole. / Il prend son manteau.",
+            "prompt": "Reformulez le verbe prendre dans chaque phrase.",
+            "hint": "Observez les compléments.",
+            "correction": "Il commence à parler ; il saisit ou emporte son manteau.",
+            "criteria": [
+              "Je propose deux reformulations adaptées."
+            ]
+          },
+          {
+            "id": "LEX-R-I-polysemie-3",
+            "text": "Le sommet de la montagne / le sommet de sa carrière",
+            "prompt": "Expliquez le lien entre les deux emplois.",
+            "hint": "Comparez hauteur et réussite.",
+            "correction": "Le premier désigne le point le plus élevé d’un relief ; le second le moment de réussite maximale. L’idée de hauteur est transposée.",
+            "criteria": [
+              "Je distingue les sens.",
+              "J’explique le lien."
+            ]
+          },
+          {
+            "id": "LEX-R-I-polysemie-4",
+            "text": "Le peintre travaille sur une toile. / L’araignée tisse sa toile.",
+            "prompt": "Expliquez le sens du nom dans chaque contexte.",
+            "hint": "Identifiez les deux activités.",
+            "correction": "La toile du peintre est un support textile ; celle de l’araignée est un réseau de fils qu’elle produit. Les emplois évoquent une structure de fils.",
+            "criteria": [
+              "Je précise les deux sens.",
+              "Je relève un rapprochement."
+            ]
+          },
+          {
+            "id": "LEX-R-I-polysemie-5",
+            "text": "Une voix grave / une erreur grave",
+            "prompt": "Reformulez chaque adjectif.",
+            "hint": "Distinguez sonorité et importance.",
+            "correction": "Une voix basse dans les fréquences ; une erreur sérieuse ou lourde de conséquences.",
+            "criteria": [
+              "Je distingue les deux sens.",
+              "Je propose des reformulations."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-polysemie-1",
+            "text": "Le personnage cherche sa place dans la société. / Il réserve une place au théâtre.",
+            "prompt": "Analysez les deux sens du nom place.",
+            "hint": null,
+            "correction": "Dans la première phrase, place désigne une position ou un rôle social ; dans la seconde, un emplacement réservé. Les deux emplois évoquent une position occupée.",
+            "criteria": [
+              "Je précise les sens.",
+              "J’explique le lien."
+            ]
+          },
+          {
+            "id": "LEX-R-A-polysemie-2",
+            "text": "Il défend son ami. / Il défend une idée. / Il défend l’entrée de la salle.",
+            "prompt": "Expliquez les trois emplois du verbe.",
+            "hint": null,
+            "correction": "Il protège son ami, soutient une idée et interdit l’entrée de la salle. Le contexte et le complément déterminent le sens.",
+            "criteria": [
+              "Je distingue trois emplois.",
+              "Je m’appuie sur les compléments."
+            ]
+          },
+          {
+            "id": "LEX-R-A-polysemie-3",
+            "text": "Une clé de porte / la clé d’une énigme",
+            "prompt": "Expliquez le passage d’un sens à l’autre.",
+            "hint": null,
+            "correction": "La clé ouvre une serrure ; au figuré, elle désigne ce qui permet de résoudre une énigme. L’idée d’accès est commune.",
+            "criteria": [
+              "Je distingue les sens.",
+              "J’explique le rapprochement."
+            ]
+          },
+          {
+            "id": "LEX-R-A-polysemie-4",
+            "text": "Le personnage nourrit un enfant. / Il nourrit des soupçons.",
+            "prompt": "Analysez le lien entre les deux emplois.",
+            "hint": null,
+            "correction": "Nourrir signifie donner des aliments dans le premier emploi et entretenir ou développer des soupçons dans le second. L’idée d’entretien ou de développement est transposée.",
+            "criteria": [
+              "Je reformule les deux emplois.",
+              "J’explique le lien."
+            ]
+          },
+          {
+            "id": "LEX-R-A-polysemie-5",
+            "text": "Le banc du jardin / le banc de poissons",
+            "prompt": "Expliquez pourquoi la simple identité de graphie ne suffit pas à établir une relation de polysémie.",
+            "hint": null,
+            "correction": "Le premier désigne un siège, le second un groupe de poissons. Pour établir une polysémie plutôt qu’une homonymie, il faut rechercher un lien entre les sens et consulter au besoin un dictionnaire ; la graphie seule ne suffit pas.",
+            "criteria": [
+              "Je distingue les sens.",
+              "Je justifie la nécessité d’examiner leur relation."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-champ-semantique",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-champ-semantique-1",
+            "text": "La neige recouvre le jardin. / Une neige de confettis tombe sur la foule.",
+            "prompt": "Dans quel emploi neige est-il figuré ?",
+            "answer": "Dans le second",
+            "options": [
+              "Dans le second",
+              "Dans le premier",
+              "Dans les deux"
+            ],
+            "explanation": "Les confettis sont rapprochés de flocons par leur chute.",
+            "hint": "Observe ce qui tombe."
+          },
+          {
+            "id": "LEX-R-G-champ-semantique-2",
+            "text": "Le personnage a le cœur lourd.",
+            "prompt": "Que signifie cette expression ?",
+            "answer": "Il éprouve de la tristesse",
+            "options": [
+              "Il souffre nécessairement du cœur",
+              "Il porte un objet lourd",
+              "Il éprouve de la tristesse"
+            ],
+            "explanation": "Le poids évoque figurativement la peine.",
+            "hint": "Pense au sentiment."
+          },
+          {
+            "id": "LEX-R-G-champ-semantique-3",
+            "text": "Le vent balaie les feuilles. / Il balaie les objections.",
+            "prompt": "Que signifie balaie dans le second emploi ?",
+            "answer": "Écarte",
+            "options": [
+              "Accumule",
+              "Écarte",
+              "Nettoie avec un balai"
+            ],
+            "explanation": "Balayer des objections signifie les écarter, souvent rapidement.",
+            "hint": "Observe le complément."
+          },
+          {
+            "id": "LEX-R-G-champ-semantique-4",
+            "text": "Une lumière éclaire la pièce. / Cette explication éclaire le passage.",
+            "prompt": "Quel sens prend éclaire dans le second emploi ?",
+            "answer": "Rend compréhensible",
+            "options": [
+              "Rend compréhensible",
+              "Rend plus chaud",
+              "Rend plus long"
+            ],
+            "explanation": "La lumière est associée figurativement à la compréhension.",
+            "hint": "Pense à ce que permet une explication."
+          },
+          {
+            "id": "LEX-R-G-champ-semantique-5",
+            "text": "Un mur de silence sépare les personnages.",
+            "prompt": "Que suggère le mot mur ?",
+            "answer": "Un obstacle à la communication",
+            "options": [
+              "Une construction en pierre",
+              "Un espace de rencontre",
+              "Un obstacle à la communication"
+            ],
+            "explanation": "Le mur représente figurativement un obstacle entre les personnages.",
+            "hint": "Observe le rôle du silence."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-champ-semantique-1",
+            "text": "Il dévore son repas. / Il dévore un roman.",
+            "prompt": "Distinguez les emplois et expliquez le second.",
+            "hint": "Comparez la manière de manger et de lire.",
+            "correction": "Dévorer signifie manger avidement puis lire avec avidité. L’intensité du désir est commune.",
+            "criteria": [
+              "Je distingue les emplois.",
+              "J’explique le sens figuré."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champ-semantique-2",
+            "text": "Les reproches pleuvaient sur lui.",
+            "prompt": "Reformulez l’expression et expliquez l’image.",
+            "hint": "Pensez à la quantité et à la succession.",
+            "correction": "Il recevait de nombreux reproches successifs. Le verbe pleuvoir transpose l’image d’une pluie abondante.",
+            "criteria": [
+              "Je reformule.",
+              "J’explique l’image."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champ-semantique-3",
+            "text": "Une blessure au bras / une blessure d’amour-propre",
+            "prompt": "Distinguez les deux sens.",
+            "hint": "Comparez souffrance physique et morale.",
+            "correction": "La première est une lésion physique ; la seconde une souffrance morale liée à une atteinte à l’estime de soi.",
+            "criteria": [
+              "Je distingue les deux emplois."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champ-semantique-4",
+            "text": "Il a semé le doute parmi ses adversaires.",
+            "prompt": "Expliquez le sens figuré du verbe.",
+            "hint": "Pensez à ce qui se développe après avoir été semé.",
+            "correction": "Semer le doute signifie faire naître une incertitude susceptible de se développer.",
+            "criteria": [
+              "Je reformule le verbe.",
+              "J’explique le rapprochement."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champ-semantique-5",
+            "text": "La conversation s’enlise.",
+            "prompt": "Expliquez l’image et son effet.",
+            "hint": "Pensez à un véhicule qui ne peut plus avancer.",
+            "correction": "S’enliser évoque au sens propre un blocage dans un terrain meuble ; ici la conversation ne progresse plus.",
+            "criteria": [
+              "Je précise le sens propre.",
+              "Je précise le sens figuré."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-champ-semantique-1",
+            "text": "Ses arguments fissuraient les certitudes de son adversaire.",
+            "prompt": "Analysez le sens figuré et l’effet produit.",
+            "hint": null,
+            "correction": "Fissurer signifie au sens propre produire des fentes ; ici les arguments fragilisent les convictions adverses. L’image présente les certitudes comme une structure qui perd sa solidité.",
+            "criteria": [
+              "Je relève le verbe.",
+              "J’explique le transfert et son effet."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champ-semantique-2",
+            "text": "Le souvenir de cette injustice empoisonnait ses journées.",
+            "prompt": "Interprétez l’emploi figuré du verbe.",
+            "hint": null,
+            "correction": "Empoisonner signifie au sens propre intoxiquer ; ici le souvenir altère durablement le bien-être du personnage. L’image souligne son influence nuisible.",
+            "criteria": [
+              "Je distingue les sens.",
+              "J’interprète l’effet."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champ-semantique-3",
+            "text": "La nouvelle se propagea comme une traînée de poudre.",
+            "prompt": "Expliquez le sens de l’expression et le rôle de la comparaison.",
+            "hint": null,
+            "correction": "La nouvelle circule très rapidement. La comparaison avec une traînée de poudre qui s’enflamme souligne la rapidité de sa diffusion.",
+            "criteria": [
+              "Je reformule le sens.",
+              "J’explique la comparaison."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champ-semantique-4",
+            "text": "Il cherchait à arracher un aveu à son interlocuteur.",
+            "prompt": "Analysez la valeur du verbe arracher.",
+            "hint": null,
+            "correction": "Arracher évoque au sens propre le retrait par la force ; au figuré, obtenir un aveu avec difficulté ou pression. Le verbe suggère la résistance de l’interlocuteur.",
+            "criteria": [
+              "Je distingue les emplois.",
+              "J’interprète la nuance."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champ-semantique-5",
+            "text": "La ville avalait chaque matin des milliers de travailleurs.",
+            "prompt": "Analysez l’image et proposez une interprétation justifiée.",
+            "hint": null,
+            "correction": "Avaler désigne normalement l’action de faire passer quelque chose dans la gorge ; ici la ville absorbe un grand nombre de travailleurs. Cette personnification peut suggérer une ville immense et absorbante, voire déshumanisante.",
+            "criteria": [
+              "Je relève le verbe.",
+              "J’explique l’image.",
+              "Je nuance l’interprétation."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
