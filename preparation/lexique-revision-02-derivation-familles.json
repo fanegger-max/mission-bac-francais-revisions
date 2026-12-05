@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "lexique-derivation",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-derivation-1",
+            "text": "décollage",
+            "prompt": "Quelle est la base immédiate ?",
+            "answer": "décoller",
+            "options": [
+              "décoller",
+              "colle",
+              "collage"
+            ],
+            "explanation": "Le suffixe -age forme le nom d’action à partir de décoller.",
+            "hint": "Cherche le verbe qui désigne l’action."
+          },
+          {
+            "id": "LEX-R-G-derivation-2",
+            "text": "inexactitude",
+            "prompt": "Si l’on part de l’adjectif inexact, quelle opération forme inexactitude ?",
+            "answer": "Suffixation en -itude",
+            "options": [
+              "Suffixation en -itude",
+              "Préfixation en in-",
+              "Composition"
+            ],
+            "explanation": "Le suffixe -itude forme un nom de propriété sur l’adjectif inexact.",
+            "hint": "Compare les deux mots."
+          },
+          {
+            "id": "LEX-R-G-derivation-3",
+            "text": "ensoleillement",
+            "prompt": "Quelle est la base verbale immédiate ?",
+            "answer": "ensoleiller",
+            "options": [
+              "ensoleiller",
+              "soleil",
+              "solaire"
+            ],
+            "explanation": "-ment forme un nom à partir du verbe ensoleiller.",
+            "hint": "Cherche le verbe de la même famille."
+          },
+          {
+            "id": "LEX-R-G-derivation-4",
+            "text": "modernisation",
+            "prompt": "Quel procédé forme modernisation à partir de moderniser ?",
+            "answer": "Suffixation",
+            "options": [
+              "Suffixation",
+              "Préfixation",
+              "Composition"
+            ],
+            "explanation": "Le suffixe -ation forme un nom d’action sur la base verbale.",
+            "hint": "Compare les terminaisons."
+          },
+          {
+            "id": "LEX-R-G-derivation-5",
+            "text": "repeupler",
+            "prompt": "Quel procédé forme ce verbe à partir de peupler ?",
+            "answer": "Préfixation",
+            "options": [
+              "Préfixation",
+              "Suffixation",
+              "Troncation"
+            ],
+            "explanation": "Re- indique ici un nouveau peuplement.",
+            "hint": "Observe le début du mot."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-derivation-1",
+            "text": "désactivation",
+            "prompt": "Décomposez le nom à partir du verbe désactiver.",
+            "hint": "Comparez le verbe et le nom d’action.",
+            "correction": "Désactivation est formé par suffixation en -ation sur désactiver.",
+            "criteria": [
+              "Je relève désactiver.",
+              "Je relève -ation.",
+              "Je nomme la suffixation."
+            ]
+          },
+          {
+            "id": "LEX-R-I-derivation-2",
+            "text": "élargissement",
+            "prompt": "Identifiez la base verbale immédiate et le suffixe.",
+            "hint": "Cherchez le verbe qui signifie rendre plus large.",
+            "correction": "Élargissement est formé sur élargir avec le suffixe -issement.",
+            "criteria": [
+              "Je relève élargir.",
+              "Je relève -issement."
+            ]
+          },
+          {
+            "id": "LEX-R-I-derivation-3",
+            "text": "déménagement",
+            "prompt": "Expliquez la formation à partir de déménager.",
+            "hint": "Repérez ce qui transforme le verbe en nom.",
+            "correction": "Le suffixe -ment forme le nom déménagement sur déménager.",
+            "criteria": [
+              "Je relève -ment.",
+              "Je distingue verbe et nom."
+            ]
+          },
+          {
+            "id": "LEX-R-I-derivation-4",
+            "text": "humaniser",
+            "prompt": "Expliquez la formation à partir de humain.",
+            "hint": "Repérez la terminaison verbale.",
+            "correction": "Le suffixe -iser forme humaniser sur le radical human- de humain : rendre plus humain.",
+            "criteria": [
+              "Je relève -iser.",
+              "J’explique l’adaptation du radical.",
+              "Je précise le sens."
+            ]
+          },
+          {
+            "id": "LEX-R-I-derivation-5",
+            "text": "désherbage",
+            "prompt": "Reconstituez la chaîne à partir de herbe en passant par désherber.",
+            "hint": "Le nom désigne l’action du verbe.",
+            "correction": "herbe → désherber → désherbage. Le suffixe -age forme le nom d’action à partir de désherber.",
+            "criteria": [
+              "Je respecte les étapes.",
+              "Je relève -age.",
+              "J’identifie le nom d’action."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-derivation-1",
+            "text": "stable, stabiliser, stabilisation",
+            "prompt": "Reconstituez la chaîne et expliquez les changements de classe.",
+            "hint": null,
+            "correction": "stable (adjectif) → stabiliser (verbe, -iser sur stabil-) → stabilisation (nom, -ation).",
+            "criteria": [
+              "Je respecte l’ordre.",
+              "Je relève les suffixes.",
+              "Je précise les trois classes."
+            ]
+          },
+          {
+            "id": "LEX-R-A-derivation-2",
+            "text": "doux, adoucir, adoucissement",
+            "prompt": "Reconstituez la chaîne en expliquant les modifications.",
+            "hint": null,
+            "correction": "doux → adoucir → adoucissement. Adoucir est formé avec a- et une terminaison verbale sur douc- ; -issement forme le nom sur adoucir.",
+            "criteria": [
+              "Je respecte l’ordre.",
+              "Je relève a- et -issement.",
+              "Je distingue adjectif, verbe et nom."
+            ]
+          },
+          {
+            "id": "LEX-R-A-derivation-3",
+            "text": "régulier, régulariser, régularisation",
+            "prompt": "Identifiez les deux étapes de dérivation.",
+            "hint": null,
+            "correction": "Régulariser est formé avec -iser sur régular- ; régularisation est formé avec -ation sur régulariser.",
+            "criteria": [
+              "Je relève les bases immédiates.",
+              "Je relève les deux suffixes."
+            ]
+          },
+          {
+            "id": "LEX-R-A-derivation-4",
+            "text": "actif, activer, réactiver",
+            "prompt": "Expliquez les étapes de formation et leur effet sur le sens.",
+            "hint": null,
+            "correction": "Activer est formé sur actif avec adaptation du radical activ- et terminaison verbale ; ré- forme réactiver, remettre en activité.",
+            "criteria": [
+              "Je distingue les deux étapes.",
+              "Je relève ré-.",
+              "J’explique la remise en activité."
+            ]
+          },
+          {
+            "id": "LEX-R-A-derivation-5",
+            "text": "frais, rafraîchir, rafraîchissement",
+            "prompt": "Reconstituez la chaîne et identifiez la dernière opération.",
+            "hint": null,
+            "correction": "frais → rafraîchir → rafraîchissement. La dernière étape est une suffixation en -issement sur rafraîchir.",
+            "criteria": [
+              "Je respecte la chaîne.",
+              "Je relève -issement.",
+              "Je nomme la suffixation."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-familles",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-familles-1",
+            "text": "bois, boisé, boiserie, boire",
+            "prompt": "Quel mot est étranger à la famille de bois ?",
+            "answer": "boire",
+            "options": [
+              "boire",
+              "boisé",
+              "boiserie"
+            ],
+            "explanation": "Boire n’est pas apparenté au nom bois malgré la ressemblance graphique.",
+            "hint": "Compare le sens des mots."
+          },
+          {
+            "id": "LEX-R-G-familles-2",
+            "text": "sel, saler, salière",
+            "prompt": "Quel élément explique leur appartenance à une même famille ?",
+            "answer": "Une parenté de formation et de sens",
+            "options": [
+              "Une parenté de formation et de sens",
+              "Une prononciation identique",
+              "Une classe grammaticale identique"
+            ],
+            "explanation": "Les mots sont apparentés et renvoient au sel, malgré la variation sel/sal-.",
+            "hint": "Observe le sens de saler."
+          },
+          {
+            "id": "LEX-R-G-familles-3",
+            "text": "pierre, pierreux, pierrier, pied",
+            "prompt": "Quel est l’intrus ?",
+            "answer": "pied",
+            "options": [
+              "pied",
+              "pierreux",
+              "pierrier"
+            ],
+            "explanation": "Pied n’est pas apparenté à pierre.",
+            "hint": "Cherche les mots qui renvoient à la pierre."
+          },
+          {
+            "id": "LEX-R-G-familles-4",
+            "text": "plume",
+            "prompt": "Quel mot appartient à sa famille ?",
+            "answer": "plumier",
+            "options": [
+              "plumier",
+              "oiseau",
+              "aile"
+            ],
+            "explanation": "Plumier est apparenté à plume ; aile et oiseau relèvent d’un domaine de sens voisin.",
+            "hint": "Distingue formation et thème."
+          },
+          {
+            "id": "LEX-R-G-familles-5",
+            "text": "dentelle, dentelure, denteler",
+            "prompt": "Quelle relation unit ces mots ?",
+            "answer": "Une famille de mots",
+            "options": [
+              "Une famille de mots",
+              "Une homophonie",
+              "Une antonymie"
+            ],
+            "explanation": "Ils sont apparentés par leur formation et évoquent des motifs ou des découpes en dents.",
+            "hint": "Observe la partie dentel-."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-familles-1",
+            "text": "sucre, sucrer, sucrerie, bonbon",
+            "prompt": "Identifiez l’intrus et justifiez.",
+            "hint": "Distinguez le radical commun et le thème.",
+            "correction": "Bonbon appartient au domaine des aliments sucrés, mais n’est pas formé sur sucre.",
+            "criteria": [
+              "Je relève bonbon.",
+              "Je distingue famille et champ lexical."
+            ]
+          },
+          {
+            "id": "LEX-R-I-familles-2",
+            "text": "œil, oculaire, oculiste",
+            "prompt": "Expliquez leur parenté malgré les différences de forme.",
+            "hint": "Ocul- renvoie à l’œil.",
+            "correction": "Ces mots sont apparentés historiquement au latin oculus ; ils renvoient à l’œil.",
+            "criteria": [
+              "Je relève la parenté historique.",
+              "Je précise le sens commun."
+            ]
+          },
+          {
+            "id": "LEX-R-I-familles-3",
+            "text": "poussière, poussiéreux, dépoussiérer",
+            "prompt": "Identifiez la base commune et expliquez le sens des dérivés.",
+            "hint": "Cherchez le nom qui désigne les petites particules.",
+            "correction": "Poussière est la base commune ; poussiéreux signifie couvert de poussière et dépoussiérer signifie enlever la poussière.",
+            "criteria": [
+              "Je relève poussière.",
+              "J’explique les deux dérivés."
+            ]
+          },
+          {
+            "id": "LEX-R-I-familles-4",
+            "text": "bruit, bruyant, bruitage, vacarme",
+            "prompt": "Identifiez l’intrus et justifiez.",
+            "hint": "Un synonyme n’est pas nécessairement apparenté.",
+            "correction": "Vacarme appartient au champ lexical du bruit, mais n’est pas de la famille de bruit.",
+            "criteria": [
+              "Je relève vacarme.",
+              "Je justifie par l’absence de parenté morphologique."
+            ]
+          },
+          {
+            "id": "LEX-R-I-familles-5",
+            "text": "cendre, cendré, cendrier",
+            "prompt": "Expliquez la relation de sens et de formation.",
+            "hint": "Comparez les dérivés avec cendre.",
+            "correction": "Cendré évoque la couleur de la cendre ; cendrier désigne un récipient destiné aux cendres.",
+            "criteria": [
+              "Je relève cendre.",
+              "J’explique le sens des deux dérivés."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-familles-1",
+            "text": "lune, lunaire, lunette, étoile",
+            "prompt": "Identifiez l’intrus et expliquez la parenté des autres mots.",
+            "hint": null,
+            "correction": "Étoile appartient au domaine astronomique mais n’est pas apparenté à lune. Lunaire et lunette sont historiquement apparentés à lune ; lunette est un ancien diminutif dont le sens a évolué.",
+            "criteria": [
+              "Je relève étoile.",
+              "Je distingue champ lexical et famille.",
+              "Je reconnais la parenté historique de lunette."
+            ]
+          },
+          {
+            "id": "LEX-R-A-familles-2",
+            "text": "mur, mural, muraille, clôture",
+            "prompt": "Identifiez le mot qui relève seulement du même domaine et justifiez.",
+            "hint": null,
+            "correction": "Mur, mural et muraille sont apparentés historiquement ; clôture peut désigner une séparation comparable mais n’est pas apparenté à mur.",
+            "criteria": [
+              "Je relève clôture.",
+              "Je reconnais la parenté des trois autres mots.",
+              "Je distingue parenté et proximité de sens."
+            ]
+          },
+          {
+            "id": "LEX-R-A-familles-3",
+            "text": "main, manuel, manucure",
+            "prompt": "Expliquez pourquoi ces mots peuvent être rapprochés dans une famille historique.",
+            "hint": null,
+            "correction": "Ils sont apparentés au latin manus, la main. Manuel renvoie notamment à ce qui se fait à la main ; manucure désigne les soins des mains et des ongles.",
+            "criteria": [
+              "Je précise la parenté historique.",
+              "J’explique les sens."
+            ]
+          },
+          {
+            "id": "LEX-R-A-familles-4",
+            "text": "pain, panification, panifiable, farine",
+            "prompt": "Distinguez les mots apparentés et le mot relevant seulement du même domaine.",
+            "hint": null,
+            "correction": "Pain, panification et panifiable sont apparentés historiquement au latin panis. Farine est liée à la fabrication du pain mais n’appartient pas à cette famille.",
+            "criteria": [
+              "Je relève les trois mots apparentés.",
+              "Je distingue farine.",
+              "Je justifie la variation pain/pan-."
+            ]
+          },
+          {
+            "id": "LEX-R-A-familles-5",
+            "text": "pluie, pluvieux, pluviomètre, parapluie",
+            "prompt": "Expliquez les liens de formation et de sens.",
+            "hint": null,
+            "correction": "Pluvieux et pluviomètre comportent des éléments apparentés à pluie (latin pluvia) ; parapluie est un composé qui contient pluie. Tous sont liés à la pluie par leur formation et leur sens.",
+            "criteria": [
+              "Je reconnais la variation pluie/pluvi-.",
+              "Je distingue composition et dérivation.",
+              "Je précise le lien de sens."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
