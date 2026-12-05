@@ -196,6 +196,187 @@
       "hint": "Reconstruis la relative avec spectacle."
     }
   ],
-  "intermediate": [],
+  "intermediate": [
+    {
+      "id": "REL-I1",
+      "text": "Le tableau que le musée vient d’acquérir sera exposé demain.",
+      "prompt": "Délimite la relative, identifie son antécédent et reconstitue la principale sans la relative.",
+      "hint": "Repère vient et sera exposé.",
+      "correction": "Relative : que le musée vient d’acquérir. Antécédent : tableau. Principale sans la relative : Le tableau sera exposé demain.",
+      "criteria": [
+        "Inclure que dans la relative.",
+        "Identifier tableau comme antécédent.",
+        "Reconstituer la principale."
+      ]
+    },
+    {
+      "id": "REL-I2",
+      "text": "Le jardin où poussent ces roses appartient à ma tante.",
+      "prompt": "Délimite la relative et repère son sujet.",
+      "hint": "Le sujet peut être placé après le verbe.",
+      "correction": "Relative : où poussent ces roses. Sujet de poussent : ces roses. Où reprend jardin.",
+      "criteria": [
+        "Délimiter la relative entière.",
+        "Identifier le sujet inversé ces roses.",
+        "Ne pas confondre où et le sujet."
+      ]
+    },
+    {
+      "id": "REL-I3",
+      "text": "Les photographies de la maison que nous avons agrandie sont anciennes.",
+      "prompt": "Identifie l’antécédent de que et justifie grâce à l’accord du participe passé.",
+      "hint": "Observe le genre et le nombre de agrandie.",
+      "correction": "Que reprend maison : Nous avons agrandi la maison. Le participe passé agrandie s’accorde avec le COD que placé avant l’auxiliaire, féminin singulier.",
+      "criteria": [
+        "Identifier maison.",
+        "Reconstruire la proposition.",
+        "Justifier l’accord au féminin singulier."
+      ]
+    },
+    {
+      "id": "REL-I4",
+      "text": "Les carnets du voyageur qui sont posés sur la table sont précieux.",
+      "prompt": "Identifie l’antécédent de qui et justifie par l’accord verbal.",
+      "hint": "Observe le nombre de sont posés.",
+      "correction": "Qui reprend carnets : Les carnets du voyageur sont posés sur la table. Le pluriel exclut voyageur comme antécédent.",
+      "criteria": [
+        "Identifier carnets.",
+        "Reconstituer la proposition.",
+        "Justifier par l’accord au pluriel."
+      ]
+    },
+    {
+      "id": "REL-I5",
+      "text": "Le roman dont je parle est passionnant.",
+      "prompt": "Identifie la nature et la fonction de dont. Justifie par une manipulation.",
+      "hint": "Je parle de quoi ?",
+      "correction": "Dont est un pronom relatif, COI de parle. Reconstruction : Je parle du roman.",
+      "criteria": [
+        "Identifier le pronom relatif.",
+        "Reconstruire avec du roman.",
+        "Identifier le COI de parle."
+      ]
+    },
+    {
+      "id": "REL-I6",
+      "text": "La maison dont le toit est rouge est inhabitée.",
+      "prompt": "Identifie la nature et la fonction de dont. Justifie.",
+      "hint": "À quoi se rattache de la maison ?",
+      "correction": "Dont est un pronom relatif, complément du nom toit. Reconstruction : Le toit de la maison est rouge. De la maison complète toit, non le verbe est.",
+      "criteria": [
+        "Identifier le pronom relatif.",
+        "Reconstituer le toit de la maison.",
+        "Identifier le complément du nom toit."
+      ]
+    },
+    {
+      "id": "REL-I7",
+      "text": "Le résultat dont elle est fière a surpris ses amis.",
+      "prompt": "Identifie la fonction de dont et justifie.",
+      "hint": "Elle est fière de quoi ?",
+      "correction": "Elle est fière du résultat. Dont est complément de l’adjectif fière, et non COI du verbe est.",
+      "criteria": [
+        "Reconstituer du résultat.",
+        "Identifier l’adjectif fière comme mot complété.",
+        "Donner la fonction complément de l’adjectif."
+      ]
+    },
+    {
+      "id": "REL-I8",
+      "text": "Le jardin où les enfants jouent est fermé le soir.",
+      "prompt": "Identifie la fonction de où en reconstruisant la proposition.",
+      "hint": "Réintroduis le jardin avec une préposition.",
+      "correction": "Les enfants jouent dans le jardin. Où est complément circonstanciel de lieu du verbe jouent dans la relative.",
+      "criteria": [
+        "Réintroduire dans le jardin.",
+        "Identifier la valeur de lieu.",
+        "Donner la fonction dans la relative."
+      ]
+    },
+    {
+      "id": "REL-I9",
+      "text": "L’ami à qui elle écrit vit à Rome.",
+      "prompt": "Identifie la nature de qui et la fonction du groupe à qui.",
+      "hint": "Elle écrit à quelqu’un.",
+      "correction": "Qui est un pronom relatif. Elle écrit à cet ami : le groupe à qui est COI de écrit.",
+      "criteria": [
+        "Identifier la nature de qui.",
+        "Reconstruire avec à cet ami.",
+        "Identifier le COI de écrit."
+      ]
+    },
+    {
+      "id": "REL-I10",
+      "text": "Les spectateurs qui possèdent un billet peuvent entrer.",
+      "prompt": "Identifie la fonction de la relative et explique son rôle dans le sens de la phrase.",
+      "hint": "Tous les spectateurs peuvent-ils entrer ?",
+      "correction": "La relative qui possèdent un billet est épithète du nom spectateurs. Elle est déterminative : seuls les spectateurs munis d’un billet sont concernés.",
+      "criteria": [
+        "Délimiter la relative.",
+        "Identifier la fonction épithète.",
+        "Expliquer la restriction de l’ensemble des spectateurs."
+      ]
+    },
+    {
+      "id": "REL-I11",
+      "text": "Mon père, qui travaille à domicile, prépare le déjeuner.",
+      "prompt": "Identifie la fonction de la relative et explique le rôle des virgules.",
+      "hint": "L’information est-elle nécessaire pour identifier mon père ?",
+      "correction": "La relative qui travaille à domicile est en apposition au nom père. Explicative, elle apporte une information supplémentaire, détachée par les virgules.",
+      "criteria": [
+        "Délimiter la relative.",
+        "Identifier la fonction apposition.",
+        "Expliquer le détachement et la valeur explicative."
+      ]
+    },
+    {
+      "id": "REL-I12",
+      "text": "Je sais que tu lis le roman que je t’ai conseillé.",
+      "prompt": "Identifie la nature de chaque que et justifie la différence.",
+      "hint": "Un seul des deux reprend un nom.",
+      "correction": "Premier que : conjonction de subordination, sans fonction dans la complétive. Second que : pronom relatif, antécédent roman, COD de ai conseillé : Je t’ai conseillé le roman.",
+      "criteria": [
+        "Identifier la première conjonction.",
+        "Identifier le second pronom et son antécédent.",
+        "Justifier sa fonction par reconstruction."
+      ]
+    },
+    {
+      "id": "REL-I13",
+      "text": "Le message que tu as reçu annonce que le cours est annulé.",
+      "prompt": "Distingue les deux subordonnées et indique la nature des mots introducteurs.",
+      "hint": "Cherche un antécédent pour chaque que.",
+      "correction": "Que tu as reçu : relative, introduite par le pronom que, COD de as reçu. Que le cours est annulé : complétive, introduite par une conjonction sans fonction dans la subordonnée.",
+      "criteria": [
+        "Délimiter les deux subordonnées.",
+        "Identifier le pronom relatif et sa fonction.",
+        "Identifier la conjonction de subordination."
+      ]
+    },
+    {
+      "id": "REL-I14",
+      "text": "J’ai rencontré une chercheuse. Cette chercheuse étudie les océans.",
+      "prompt": "Réunis les phrases à l’aide d’une relative, puis indique la fonction du pronom et celle de la relative.",
+      "hint": "Remplace le sujet de la deuxième phrase par qui.",
+      "correction": "J’ai rencontré une chercheuse qui étudie les océans. Qui est sujet de étudie ; la relative est épithète du nom chercheuse.",
+      "criteria": [
+        "Construire une relative avec qui.",
+        "Identifier qui comme sujet de étudie.",
+        "Identifier la relative comme épithète."
+      ]
+    },
+    {
+      "id": "REL-I15",
+      "text": "Qui respecte les règles peut participer.",
+      "prompt": "Délimite la relative, indique si elle possède un antécédent exprimé et donne sa fonction.",
+      "hint": "Remplace toute la relative par un groupe nominal.",
+      "correction": "Qui respecte les règles : relative substantive sans antécédent exprimé, sujet de peut participer. Reformulation : Toute personne respectant les règles peut participer. Qui est sujet de respecte.",
+      "criteria": [
+        "Délimiter la relative substantive.",
+        "Constater l’absence d’antécédent exprimé.",
+        "Identifier la fonction sujet de la relative entière."
+      ]
+    }
+  ],
   "autonomous": []
 }
