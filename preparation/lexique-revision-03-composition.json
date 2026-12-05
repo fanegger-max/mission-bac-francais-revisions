@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "lexique-composition-populaire",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-composition-populaire-1",
+            "text": "ramasse-miettes",
+            "prompt": "Quels éléments forment ce nom ?",
+            "answer": "Une forme verbale et un nom",
+            "options": [
+              "Une forme verbale et un nom",
+              "Deux noms",
+              "Deux adjectifs"
+            ],
+            "explanation": "Ramasse est une forme de ramasser ; miettes est un nom.",
+            "hint": "Identifie la classe de chaque élément."
+          },
+          {
+            "id": "LEX-R-G-composition-populaire-2",
+            "text": "sourd-muet",
+            "prompt": "Quelles classes grammaticales sont associées ?",
+            "answer": "Deux adjectifs",
+            "options": [
+              "Deux adjectifs",
+              "Deux verbes",
+              "Un verbe et un nom"
+            ],
+            "explanation": "Sourd et muet sont deux adjectifs.",
+            "hint": "Observe les deux qualités exprimées."
+          },
+          {
+            "id": "LEX-R-G-composition-populaire-3",
+            "text": "passe-partout",
+            "prompt": "Quel procédé forme ce mot ?",
+            "answer": "Composition",
+            "options": [
+              "Composition",
+              "Suffixation",
+              "Troncation"
+            ],
+            "explanation": "Le mot associe passe et partout.",
+            "hint": "Repère les deux éléments courants."
+          },
+          {
+            "id": "LEX-R-G-composition-populaire-4",
+            "text": "pied-à-terre",
+            "prompt": "Que désigne cette unité lexicale ?",
+            "answer": "Un logement où l’on séjourne occasionnellement",
+            "options": [
+              "Un logement où l’on séjourne occasionnellement",
+              "Un pied blessé",
+              "Une chaussure"
+            ],
+            "explanation": "Le sens de pied-à-terre ne se réduit pas à la juxtaposition des sens littéraux.",
+            "hint": "Pense à un logement utilisé lors de déplacements."
+          },
+          {
+            "id": "LEX-R-G-composition-populaire-5",
+            "text": "garde-meuble / gardiennage",
+            "prompt": "Lequel est formé par composition ?",
+            "answer": "garde-meuble",
+            "options": [
+              "garde-meuble",
+              "gardiennage",
+              "Les deux"
+            ],
+            "explanation": "Garde-meuble associe garde et meuble ; gardiennage est dérivé de gardien.",
+            "hint": "Cherche deux éléments lexicaux courants."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-composition-populaire-1",
+            "text": "coupe-vent",
+            "prompt": "Identifiez les éléments et expliquez le sens du nom.",
+            "hint": "Quel effet produit ce vêtement ?",
+            "correction": "Coupe-vent associe une forme de couper et le nom vent ; il désigne notamment un vêtement qui protège du vent.",
+            "criteria": [
+              "Je relève coupe et vent.",
+              "J’explique le sens du composé."
+            ]
+          },
+          {
+            "id": "LEX-R-I-composition-populaire-2",
+            "text": "tête-à-tête",
+            "prompt": "Expliquez pourquoi ce groupe forme une unité lexicale.",
+            "hint": "Pensez à une conversation entre deux personnes.",
+            "correction": "Tête-à-tête est une expression lexicalisée qui désigne notamment un entretien entre deux personnes seules.",
+            "criteria": [
+              "Je reconnais une unité lexicale.",
+              "Je précise son sens."
+            ]
+          },
+          {
+            "id": "LEX-R-I-composition-populaire-3",
+            "text": "essuie-mains",
+            "prompt": "Identifiez les éléments et leurs classes.",
+            "hint": "Comparez avec essuyer.",
+            "correction": "Essuie est une forme verbale et mains un nom ; le composé désigne un objet servant à s’essuyer les mains.",
+            "criteria": [
+              "Je relève les deux éléments.",
+              "Je distingue verbe et nom.",
+              "J’explique la fonction."
+            ]
+          },
+          {
+            "id": "LEX-R-I-composition-populaire-4",
+            "text": "arrière-boutique",
+            "prompt": "Décomposez le nom et expliquez le rapport spatial.",
+            "hint": "Situez le local par rapport à la boutique.",
+            "correction": "Arrière-boutique associe arrière et boutique et désigne un local situé derrière la boutique.",
+            "criteria": [
+              "Je relève les deux éléments.",
+              "J’explique la position."
+            ]
+          },
+          {
+            "id": "LEX-R-I-composition-populaire-5",
+            "text": "casse-croûte / cassure",
+            "prompt": "Distinguez les procédés de formation.",
+            "hint": "Repérez les bases lexicales et le suffixe.",
+            "correction": "Casse-croûte est composé de casse et croûte ; cassure est dérivé de casser avec -ure.",
+            "criteria": [
+              "Je reconnais la composition.",
+              "Je reconnais la suffixation en -ure."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-composition-populaire-1",
+            "text": "porte-bagages, repose-pieds",
+            "prompt": "Comparez la structure et le sens des deux composés.",
+            "hint": null,
+            "correction": "Les deux associent une forme verbale et un nom. Le premier sert à porter des bagages, le second à reposer les pieds.",
+            "criteria": [
+              "Je relève les éléments.",
+              "Je reconnais la structure commune.",
+              "J’explique les fonctions."
+            ]
+          },
+          {
+            "id": "LEX-R-A-composition-populaire-2",
+            "text": "poisson-chat / poisson frais",
+            "prompt": "Distinguez une unité lexicale d’un groupe libre.",
+            "hint": null,
+            "correction": "Poisson-chat est un nom composé désignant un type de poisson ; poisson frais associe un nom à un adjectif qui indique son état.",
+            "criteria": [
+              "Je reconnais le composé.",
+              "J’explique son sens spécifique.",
+              "Je distingue le groupe libre."
+            ]
+          },
+          {
+            "id": "LEX-R-A-composition-populaire-3",
+            "text": "chef-lieu, lieu agréable",
+            "prompt": "Expliquez la différence de formation et de sens.",
+            "hint": null,
+            "correction": "Chef-lieu est un composé lexicalisé désignant le centre administratif d’une circonscription ; lieu agréable est un groupe nominal libre.",
+            "criteria": [
+              "Je reconnais chef-lieu comme composé.",
+              "Je précise son sens.",
+              "Je distingue le groupe libre."
+            ]
+          },
+          {
+            "id": "LEX-R-A-composition-populaire-4",
+            "text": "chasse-neige, enneigement",
+            "prompt": "Comparez les procédés de formation.",
+            "hint": null,
+            "correction": "Chasse-neige associe chasse et neige ; enneigement est un nom dérivé du verbe enneiger par suffixation en -ment.",
+            "criteria": [
+              "Je relève les éléments du composé.",
+              "Je relève la base enneiger et -ment.",
+              "Je distingue les procédés."
+            ]
+          },
+          {
+            "id": "LEX-R-A-composition-populaire-5",
+            "text": "savoir-faire, savoir-vivre",
+            "prompt": "Analysez les éléments et expliquez les différences de sens.",
+            "hint": null,
+            "correction": "Les deux composés associent deux infinitifs. Savoir-faire désigne une compétence pratique ; savoir-vivre désigne la connaissance des usages sociaux.",
+            "criteria": [
+              "Je relève les deux infinitifs dans chaque mot.",
+              "Je distingue les deux sens."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-composition-savante",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-composition-savante-1",
+            "text": "hématologie : hémato- (sang), -logie (étude)",
+            "prompt": "Quel domaine ce mot désigne-t-il ?",
+            "answer": "L’étude du sang",
+            "options": [
+              "L’étude du sang",
+              "L’étude des os",
+              "L’étude des plantes"
+            ],
+            "explanation": "Les éléments renvoient au sang et à son étude.",
+            "hint": "Associe les deux définitions."
+          },
+          {
+            "id": "LEX-R-G-composition-savante-2",
+            "text": "géothermie : géo- (terre), -thermie (chaleur)",
+            "prompt": "Quelle réalité évoque ce mot ?",
+            "answer": "La chaleur de la Terre",
+            "options": [
+              "La chaleur de la Terre",
+              "La lumière des étoiles",
+              "Le mouvement de l’air"
+            ],
+            "explanation": "Géothermie associe terre et chaleur.",
+            "hint": "Combine le sens des éléments."
+          },
+          {
+            "id": "LEX-R-G-composition-savante-3",
+            "text": "dactylographie : dactylo- (doigt), -graphie (écriture)",
+            "prompt": "Quelle activité ce mot désigne-t-il ?",
+            "answer": "La frappe d’un texte au clavier",
+            "options": [
+              "La frappe d’un texte au clavier",
+              "La mesure des doigts",
+              "La lecture à voix haute"
+            ],
+            "explanation": "La dactylographie désigne la frappe de textes à la machine ou au clavier.",
+            "hint": "Associe l’écriture et l’action des doigts."
+          },
+          {
+            "id": "LEX-R-G-composition-savante-4",
+            "text": "phytophage : phyto- (plante), -phage (qui mange)",
+            "prompt": "Que signifie phytophage ?",
+            "answer": "Qui se nourrit de végétaux",
+            "options": [
+              "Qui se nourrit de végétaux",
+              "Qui se nourrit de poissons",
+              "Qui produit de la lumière"
+            ],
+            "explanation": "Phyto- renvoie aux plantes et -phage à l’alimentation.",
+            "hint": "Associe les deux éléments."
+          },
+          {
+            "id": "LEX-R-G-composition-savante-5",
+            "text": "néphrologie / néphrologue : néphro- (rein)",
+            "prompt": "Quel mot désigne un spécialiste ?",
+            "answer": "néphrologue",
+            "options": [
+              "néphrologue",
+              "néphrologie",
+              "Les deux"
+            ],
+            "explanation": "-logue désigne ici le spécialiste ; -logie la discipline.",
+            "hint": "Compare les terminaisons."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-composition-savante-1",
+            "text": "entomologie : entomo- (insecte), -logie (étude)",
+            "prompt": "Déduisez le sens du mot et identifiez les éléments.",
+            "hint": "Quel est l’objet de cette étude ?",
+            "correction": "Entomologie désigne l’étude scientifique des insectes ; entomo- renvoie aux insectes et -logie à l’étude.",
+            "criteria": [
+              "Je relève les deux éléments.",
+              "Je définis le mot."
+            ]
+          },
+          {
+            "id": "LEX-R-I-composition-savante-2",
+            "text": "baromètre : baro- (pression), -mètre (mesure)",
+            "prompt": "Expliquez le sens du nom.",
+            "hint": "Pensez à un instrument météorologique.",
+            "correction": "Le baromètre mesure la pression atmosphérique.",
+            "criteria": [
+              "Je relève baro- et -mètre.",
+              "Je précise la pression atmosphérique."
+            ]
+          },
+          {
+            "id": "LEX-R-I-composition-savante-3",
+            "text": "anthropophage : anthropo- (être humain), -phage (qui mange)",
+            "prompt": "Déduisez le sens de cet adjectif.",
+            "hint": "Identifiez ce qui est consommé.",
+            "correction": "Anthropophage signifie qui se nourrit de chair humaine.",
+            "criteria": [
+              "Je relève les deux éléments.",
+              "Je définis le mot."
+            ]
+          },
+          {
+            "id": "LEX-R-I-composition-savante-4",
+            "text": "pyromanie : pyro- (feu), -manie (impulsion ou obsession)",
+            "prompt": "Expliquez le lien entre les éléments et le sens du mot.",
+            "hint": "Pensez à une impulsion liée au feu.",
+            "correction": "La pyromanie désigne un trouble caractérisé par des impulsions à allumer des incendies.",
+            "criteria": [
+              "Je relève les deux éléments.",
+              "Je précise le lien avec les incendies."
+            ]
+          },
+          {
+            "id": "LEX-R-I-composition-savante-5",
+            "text": "morphologie : morpho- (forme), -logie (étude)",
+            "prompt": "Déduisez le sens général du mot.",
+            "hint": "Quel aspect d’un objet étudie-t-on ?",
+            "correction": "La morphologie est l’étude des formes ; en linguistique, elle étudie notamment la structure des mots.",
+            "criteria": [
+              "Je relève les deux éléments.",
+              "Je précise le sens général."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-composition-savante-1",
+            "text": "aérophobie, claustrophobie (aéro- : air ; claustro- : espace clos ; -phobie : peur)",
+            "prompt": "Comparez les deux mots et précisez leurs sens usuels.",
+            "hint": null,
+            "correction": "Les deux contiennent -phobie. Aérophobie désigne notamment la peur des voyages en avion ; claustrophobie la peur des espaces clos.",
+            "criteria": [
+              "Je relève -phobie.",
+              "Je distingue les deux peurs."
+            ]
+          },
+          {
+            "id": "LEX-R-A-composition-savante-2",
+            "text": "mycologie, mycologue (myco- : champignon ; -logie : étude ; -logue : spécialiste)",
+            "prompt": "Comparez les deux formations et leurs classes de sens.",
+            "hint": null,
+            "correction": "La mycologie est l’étude des champignons ; un mycologue est un spécialiste de cette discipline.",
+            "criteria": [
+              "Je relève myco-.",
+              "Je distingue discipline et spécialiste."
+            ]
+          },
+          {
+            "id": "LEX-R-A-composition-savante-3",
+            "text": "insectivore, granivore (-vore : qui mange ; insecti- : insecte ; grani- : grain)",
+            "prompt": "Comparez la formation et le régime alimentaire désigné.",
+            "hint": null,
+            "correction": "Insectivore désigne un animal qui se nourrit d’insectes ; granivore un animal qui se nourrit de graines. -vore est commun aux deux formations.",
+            "criteria": [
+              "Je relève -vore.",
+              "Je distingue les deux régimes."
+            ]
+          },
+          {
+            "id": "LEX-R-A-composition-savante-4",
+            "text": "héliocentrique, géocentrique (hélio- : soleil ; géo- : terre)",
+            "prompt": "Expliquez l’opposition entre les deux adjectifs.",
+            "hint": null,
+            "correction": "Héliocentrique signifie centré sur le Soleil ; géocentrique signifie centré sur la Terre. L’élément initial indique le centre choisi.",
+            "criteria": [
+              "Je relève les éléments initiaux.",
+              "Je distingue les deux centres."
+            ]
+          },
+          {
+            "id": "LEX-R-A-composition-savante-5",
+            "text": "tachycardie, bradycardie (tachy- : rapide ; brady- : lent ; -cardie : rythme cardiaque)",
+            "prompt": "Expliquez la différence de sens à partir des éléments.",
+            "hint": null,
+            "correction": "Tachycardie désigne un rythme cardiaque anormalement rapide ; bradycardie un rythme cardiaque lent. Les éléments initiaux s’opposent.",
+            "criteria": [
+              "Je relève tachy- et brady-.",
+              "Je précise le domaine cardiaque.",
+              "Je distingue rapidité et lenteur."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
