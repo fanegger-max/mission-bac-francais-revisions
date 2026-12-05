@@ -1,0 +1,201 @@
+{
+  "guided": [
+    {
+      "id": "NEG-G1",
+      "text": "Le train n’arrive pas.",
+      "prompt": "Quelles sont les marques de la négation ?",
+      "answer": "n’ et pas",
+      "options": [
+        "n’ et pas",
+        "n’ et arrive",
+        "pas uniquement"
+      ],
+      "explanation": "N’ est la forme élidée de ne ; pas est un adverbe de négation. Les deux encadrent le verbe conjugué.",
+      "hint": "Repère les mots qui disparaissent dans Le train arrive."
+    },
+    {
+      "id": "NEG-G2",
+      "text": "Elle n’a jamais visité Rome.",
+      "prompt": "Où se placent les marques négatives ?",
+      "answer": "Autour de l’auxiliaire a",
+      "options": [
+        "Autour du participe visité",
+        "Autour de l’auxiliaire a",
+        "Après le participe"
+      ],
+      "explanation": "Au passé composé, ne et jamais encadrent ici l’auxiliaire a.",
+      "hint": "Identifie l’auxiliaire."
+    },
+    {
+      "id": "NEG-G3",
+      "text": "Ne pas ouvrir cette porte.",
+      "prompt": "Où se placent ne et pas ?",
+      "answer": "Avant l’infinitif",
+      "options": [
+        "De part et d’autre de l’infinitif",
+        "Après l’infinitif",
+        "Avant l’infinitif"
+      ],
+      "explanation": "Avec cet infinitif, ne et pas se placent ensemble avant ouvrir.",
+      "hint": "Observe le mode du verbe."
+    },
+    {
+      "id": "NEG-G4",
+      "text": "Il ne dort pas.",
+      "prompt": "Quelle est la portée de la négation dans cette phrase sans autre contexte ?",
+      "answer": "Totale",
+      "options": [
+        "Totale",
+        "Partielle sur le lieu",
+        "Restrictive"
+      ],
+      "explanation": "La négation porte ici sur l’ensemble de la proposition Il dort.",
+      "hint": "Cherche un élément particulier qui serait opposé à un autre."
+    },
+    {
+      "id": "NEG-G5",
+      "text": "Il ne travaille pas le dimanche, mais le samedi.",
+      "prompt": "Quelle est la portée de la négation ?",
+      "answer": "Partielle sur le complément de temps",
+      "options": [
+        "Totale",
+        "Partielle sur le complément de temps",
+        "Restrictive"
+      ],
+      "explanation": "Le travail n’est pas nié dans son ensemble : seul le moment du travail est rectifié par mais le samedi.",
+      "hint": "Avec compléments ? Observe l’opposition."
+    },
+    {
+      "id": "NEG-G6",
+      "text": "Elle ne rencontre personne.",
+      "prompt": "Quelle est la portée de la négation ?",
+      "answer": "Partielle sur l’objet de la rencontre",
+      "options": [
+        "Totale",
+        "Restrictive",
+        "Partielle sur l’objet de la rencontre"
+      ],
+      "explanation": "Personne est un pronom indéfini négatif, COD de rencontre ; la négation porte sur l’identité des personnes rencontrées.",
+      "hint": "Reconstruis Elle rencontre quelqu’un."
+    },
+    {
+      "id": "NEG-G7",
+      "text": "Il ne voyage jamais.",
+      "prompt": "Sur quel élément porte la négation ?",
+      "answer": "Le temps ou la fréquence",
+      "options": [
+        "Le temps ou la fréquence",
+        "Le lieu",
+        "La manière"
+      ],
+      "explanation": "Jamais est un adverbe négatif qui porte sur les occasions où le voyage pourrait avoir lieu : négation partielle.",
+      "hint": "Quel mot répond à Quand ? ou À quelle fréquence ?"
+    },
+    {
+      "id": "NEG-G8",
+      "text": "Elle ne lit que des romans.",
+      "prompt": "Quelle reformulation conserve le sens ?",
+      "answer": "Elle lit seulement des romans.",
+      "options": [
+        "Elle ne lit aucun roman.",
+        "Elle lit seulement des romans.",
+        "Elle lit tout sauf des romans."
+      ],
+      "explanation": "Ne… que exprime une restriction et non une véritable négation : elle lit bien des romans.",
+      "hint": "Remplace ne… que par seulement."
+    },
+    {
+      "id": "NEG-G9",
+      "text": "Aucun élève n’a oublié son livre.",
+      "prompt": "Quelle est la nature de aucun ?",
+      "answer": "Déterminant indéfini négatif",
+      "options": [
+        "Pronom indéfini négatif",
+        "Adverbe",
+        "Déterminant indéfini négatif"
+      ],
+      "explanation": "Aucun accompagne le nom élève. Le GN aucun élève est sujet de a oublié.",
+      "hint": "Observe le nom qui suit."
+    },
+    {
+      "id": "NEG-G10",
+      "text": "Elle n’a rien compris.",
+      "prompt": "Quelle est la nature et la fonction de rien ?",
+      "answer": "Pronom indéfini négatif, COD de a compris",
+      "options": [
+        "Pronom indéfini négatif, COD de a compris",
+        "Adverbe de négation",
+        "Déterminant indéfini négatif"
+      ],
+      "explanation": "Rien remplace quelque chose : Elle a compris quelque chose. Il est COD du verbe comprendre.",
+      "hint": "Remplace rien par quelque chose."
+    },
+    {
+      "id": "NEG-G11",
+      "text": "Ce comportement est injuste.",
+      "prompt": "Quel procédé exprime ici la négation lexicale ?",
+      "answer": "Le préfixe in-",
+      "options": [
+        "L’adverbe ne",
+        "Le préfixe in-",
+        "La restriction"
+      ],
+      "explanation": "In- forme l’antonyme de juste. La phrase reste de forme affirmative sur le plan grammatical.",
+      "hint": "Compare juste et injuste."
+    },
+    {
+      "id": "NEG-G12",
+      "text": "Il refuse cette proposition.",
+      "prompt": "Quel procédé exprime une idée négative ?",
+      "answer": "Un antonyme lexical de accepter",
+      "options": [
+        "Une négation grammaticale",
+        "Un ne explétif",
+        "Un antonyme lexical de accepter"
+      ],
+      "explanation": "Refuser s’oppose lexicalement à accepter ; la phrase ne contient pas de marques de négation grammaticale.",
+      "hint": "Cherche le verbe de sens opposé."
+    },
+    {
+      "id": "NEG-G13",
+      "text": "Elle n’achète ni pommes ni poires.",
+      "prompt": "Quelle est la nature de ni ?",
+      "answer": "Conjonction de coordination",
+      "options": [
+        "Conjonction de coordination",
+        "Pronom négatif",
+        "Déterminant négatif"
+      ],
+      "explanation": "Ni coordonne les deux groupes nominaux pommes et poires dans une construction négative.",
+      "hint": "Quels éléments sont reliés ?"
+    },
+    {
+      "id": "NEG-G14",
+      "text": "Je crains qu’il ne pleuve.",
+      "prompt": "Quelle est la valeur de ne ?",
+      "answer": "Explétive, sans valeur négative",
+      "options": [
+        "Négation totale",
+        "Explétive, sans valeur négative",
+        "Restriction"
+      ],
+      "explanation": "Je crains qu’il pleuve conserve le sens : la pluie est redoutée. Ne est explétif.",
+      "hint": "Supprime ne et compare le sens."
+    },
+    {
+      "id": "NEG-G15",
+      "text": "Je peux pas venir.",
+      "prompt": "Quelle analyse est correcte ?",
+      "answer": "Négation grammaticale avec omission de ne, registre familier",
+      "options": [
+        "Phrase affirmative",
+        "Négation lexicale",
+        "Négation grammaticale avec omission de ne, registre familier"
+      ],
+      "explanation": "Pas marque la négation malgré l’omission de ne, fréquente à l’oral familier. Forme standard écrite : Je ne peux pas venir.",
+      "hint": "Rétablis la marque manquante."
+    }
+  ],
+  "intermediate": [],
+  "autonomous": []
+}
