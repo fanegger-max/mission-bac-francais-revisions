@@ -1,0 +1,201 @@
+{
+  "guided": [
+    {
+      "id": "INT-G1",
+      "text": "As-tu terminé ton devoir ?",
+      "prompt": "Quelle est la portée de l’interrogation ?",
+      "answer": "Totale",
+      "options": [
+        "Totale",
+        "Partielle",
+        "Indirecte"
+      ],
+      "explanation": "La question porte sur l’ensemble de la proposition ; on peut répondre oui ou non.",
+      "hint": "Essaie de répondre par oui ou non."
+    },
+    {
+      "id": "INT-G2",
+      "text": "Pourquoi as-tu fermé la fenêtre ?",
+      "prompt": "Quelle est la portée de l’interrogation ?",
+      "answer": "Partielle",
+      "options": [
+        "Totale",
+        "Partielle",
+        "Aucune interrogation"
+      ],
+      "explanation": "La question porte sur la cause de la fermeture, non sur la réalité de l’action.",
+      "hint": "Quelle information manque ?"
+    },
+    {
+      "id": "INT-G3",
+      "text": "Est-ce que le train arrivera à midi ?",
+      "prompt": "Quelle est la portée de l’interrogation ?",
+      "answer": "Totale",
+      "options": [
+        "Partielle sur le temps",
+        "Partielle sur le sujet",
+        "Totale"
+      ],
+      "explanation": "Malgré la présence de à midi, la question appelle une réponse oui ou non. À midi n’est pas un mot interrogatif.",
+      "hint": "Distingue le complément de temps et le mot interrogatif."
+    },
+    {
+      "id": "INT-G4",
+      "text": "Je me demande si le musée est ouvert.",
+      "prompt": "Quelle analyse est correcte ?",
+      "answer": "Phrase déclarative contenant une interrogative indirecte totale.",
+      "options": [
+        "Phrase déclarative contenant une interrogative indirecte totale.",
+        "Phrase de type interrogatif contenant une relative.",
+        "Phrase interrogative directe totale."
+      ],
+      "explanation": "Si introduit une interrogative indirecte totale, COD de me demande. La phrase entière est déclarative.",
+      "hint": "Distingue le type de la phrase et la nature de la subordonnée."
+    },
+    {
+      "id": "INT-G5",
+      "text": "Dis-moi où tu habites.",
+      "prompt": "Quelle est la nature de où tu habites ?",
+      "answer": "Proposition subordonnée interrogative indirecte partielle",
+      "options": [
+        "Proposition subordonnée relative",
+        "Proposition subordonnée interrogative indirecte partielle",
+        "Proposition indépendante interrogative"
+      ],
+      "explanation": "Où introduit une interrogative indirecte partielle, COD de dis. La phrase entière est de type injonctif.",
+      "hint": "La question est rapportée dans une autre proposition."
+    },
+    {
+      "id": "INT-G6",
+      "text": "Sais-tu quand le train partira ?",
+      "prompt": "Quelle analyse est correcte ?",
+      "answer": "Interrogation directe totale contenant une interrogative indirecte partielle.",
+      "options": [
+        "Interrogation directe partielle sans subordonnée.",
+        "Phrase déclarative contenant une temporelle.",
+        "Interrogation directe totale contenant une interrogative indirecte partielle."
+      ],
+      "explanation": "Sais-tu… ? appelle oui ou non ; quand le train partira est une interrogative indirecte partielle COD de sais.",
+      "hint": "Analyse séparément la phrase entière et la subordonnée."
+    },
+    {
+      "id": "INT-G7",
+      "text": "Qui a ouvert la porte ?",
+      "prompt": "Quelle est la nature et la fonction de qui ?",
+      "answer": "Pronom interrogatif sujet de a ouvert",
+      "options": [
+        "Pronom interrogatif sujet de a ouvert",
+        "Pronom relatif COD de a ouvert",
+        "Déterminant interrogatif"
+      ],
+      "explanation": "Qui remplace la personne recherchée et occupe la fonction sujet : Quelqu’un a ouvert la porte.",
+      "hint": "Remplace qui par quelqu’un."
+    },
+    {
+      "id": "INT-G8",
+      "text": "Que lis-tu ?",
+      "prompt": "Quelle est la nature et la fonction de que ?",
+      "answer": "Pronom interrogatif COD de lis",
+      "options": [
+        "Conjonction de subordination",
+        "Pronom interrogatif COD de lis",
+        "Pronom interrogatif sujet de lis"
+      ],
+      "explanation": "Tu lis quelque chose : que représente l’objet de la lecture et est COD de lis.",
+      "hint": "Reconstitue une phrase déclarative."
+    },
+    {
+      "id": "INT-G9",
+      "text": "Quel roman as-tu choisi ?",
+      "prompt": "Quelle est la nature de quel ?",
+      "answer": "Déterminant interrogatif",
+      "options": [
+        "Pronom interrogatif",
+        "Adverbe interrogatif",
+        "Déterminant interrogatif"
+      ],
+      "explanation": "Quel accompagne le nom roman et s’accorde avec lui. Le groupe quel roman est COD de as choisi.",
+      "hint": "Observe le nom qui suit quel."
+    },
+    {
+      "id": "INT-G10",
+      "text": "Tu viendras demain ?",
+      "prompt": "Quelle reformulation correspond au registre soutenu ?",
+      "answer": "Viendras-tu demain ?",
+      "options": [
+        "Viendras-tu demain ?",
+        "Est-ce que tu viendras demain ?",
+        "Tu viens demain, hein ?"
+      ],
+      "explanation": "L’inversion du sujet pronominal caractérise ici la formulation soutenue ; est-ce que relève du registre courant.",
+      "hint": "Cherche l’inversion du sujet."
+    },
+    {
+      "id": "INT-G11",
+      "text": "Où vas-tu ?",
+      "prompt": "Quelle transformation en interrogation indirecte est correcte ?",
+      "answer": "Je me demande où tu vas.",
+      "options": [
+        "Je me demande où vas-tu.",
+        "Je me demande où tu vas.",
+        "Je me demande si où tu vas."
+      ],
+      "explanation": "Le mot interrogatif où est conservé ; l’inversion pronominale disparaît et la phrase déclarative se termine par un point.",
+      "hint": "Replace le sujet avant le verbe."
+    },
+    {
+      "id": "INT-G12",
+      "text": "Un professeur dit à un élève qui bavarde : « Peux-tu te taire ? »",
+      "prompt": "Quelle est la visée principale de cette interrogation ?",
+      "answer": "Donner un ordre indirectement",
+      "options": [
+        "Vérifier une capacité physique",
+        "Exprimer une affirmation sur le silence",
+        "Donner un ordre indirectement"
+      ],
+      "explanation": "Dans ce contexte, le professeur demande à l’élève de se taire ; il ne cherche pas à connaître sa capacité à le faire.",
+      "hint": "Tiens compte de la situation d’énonciation."
+    },
+    {
+      "id": "INT-G13",
+      "text": "Face à une injustice, une personne s’indigne : « Comment pourrait-on accepter cela ? »",
+      "prompt": "Quelle est la visée de cette interrogation ?",
+      "answer": "Affirmer indirectement que cela est inacceptable",
+      "options": [
+        "Affirmer indirectement que cela est inacceptable",
+        "Demander une méthode pour accepter cela",
+        "Inviter à accepter cela"
+      ],
+      "explanation": "La question oratoire n’attend pas de véritable réponse : elle exprime ici le refus d’accepter l’injustice.",
+      "hint": "Observe le contexte d’indignation."
+    },
+    {
+      "id": "INT-G14",
+      "text": "Elle arrivera demain.",
+      "prompt": "Quelle interrogation avec inversion est correctement orthographiée ?",
+      "answer": "Arrivera-t-elle demain ?",
+      "options": [
+        "Arrivera-t’elle demain ?",
+        "Arrivera-t-elle demain ?",
+        "Arrivera-elle demain ?"
+      ],
+      "explanation": "Le t euphonique est placé entre le verbe terminé par a et le pronom elle, avec deux traits d’union.",
+      "hint": "Observe la terminaison du verbe."
+    },
+    {
+      "id": "INT-G15",
+      "text": "Paul vient ce soir.",
+      "prompt": "Quelle interrogation avec inversion complexe est correcte ?",
+      "answer": "Paul vient-il ce soir ?",
+      "options": [
+        "Paul vient-t-il ce soir ?",
+        "Paul vient il ce soir ?",
+        "Paul vient-il ce soir ?"
+      ],
+      "explanation": "Le sujet nominal Paul est repris par il après le verbe. Vient se termine déjà par t : aucun t supplémentaire n’est nécessaire.",
+      "hint": "Repère la dernière lettre de vient."
+    }
+  ],
+  "intermediate": [],
+  "autonomous": []
+}
