@@ -1,0 +1,205 @@
+{
+  "modules": [
+    {
+      "id": "lexique-synthese-reperage",
+      "title": "Identifier les procédés lexicaux",
+      "courseAnchor": "relations-sens",
+      "intermediate": [
+        {
+          "id": "LEX-I-lexique-synthese-reperage-1",
+          "text": "La chambre était glaciale, les vitres couvertes de givre et le sol gelé.",
+          "prompt": "Identifiez le champ lexical dominant et justifiez par trois relevés.",
+          "hint": "Cherchez les indices de température.",
+          "correction": "« glaciale », « givre » et « gelé » appartiennent au champ lexical du froid.",
+          "criteria": [
+            "J’ai identifié le froid.",
+            "J’ai cité glaciale.",
+            "J’ai cité givre et gelé."
+          ]
+        },
+        {
+          "id": "LEX-I-lexique-synthese-reperage-2",
+          "text": "Il accueillit la nouvelle avec joie, puis son visage se ferma et la tristesse l’envahit.",
+          "prompt": "Identifiez une relation lexicale et deux indices du changement d’émotion.",
+          "hint": "Comparez les noms d’émotions.",
+          "correction": "Joie et tristesse sont antonymes ; « puis » et « son visage se ferma » marquent le passage d’une émotion à l’autre.",
+          "criteria": [
+            "J’ai identifié joie et tristesse.",
+            "J’ai nommé l’antonymie.",
+            "J’ai relevé les indices du changement."
+          ]
+        },
+        {
+          "id": "LEX-I-lexique-synthese-reperage-3",
+          "text": "Le silence engloutit ses dernières paroles.",
+          "prompt": "Identifiez le sens de engloutit dans ce contexte et son domaine d’origine.",
+          "hint": "Pensez à ce qui peut être avalé.",
+          "correction": "Engloutir évoque concrètement l’action d’avaler ou de submerger ; ici le silence fait disparaître les paroles. Le verbe est employé au sens figuré.",
+          "criteria": [
+            "J’ai identifié le sens figuré.",
+            "J’ai expliqué le sens concret.",
+            "J’ai reformulé le sens contextuel."
+          ]
+        },
+        {
+          "id": "LEX-I-lexique-synthese-reperage-4",
+          "text": "Cette admirable décision témoigne d’un courage exceptionnel.",
+          "prompt": "Relevez le vocabulaire évaluatif et précisez le jugement exprimé.",
+          "hint": "Repérez les adjectifs.",
+          "correction": "Admirable et exceptionnel, associé à courage, valorisent la décision et la personne qui la prend.",
+          "criteria": [
+            "J’ai cité admirable.",
+            "J’ai cité courage exceptionnel.",
+            "J’ai identifié le jugement mélioratif."
+          ]
+        },
+        {
+          "id": "LEX-I-lexique-synthese-reperage-5",
+          "text": "Un corbeau se posa sur le toit. L’oiseau observait la cour.",
+          "prompt": "Identifiez la relation lexicale entre les deux noms et son rôle.",
+          "hint": "Utilisez la formule tout corbeau est un…",
+          "correction": "Oiseau est l’hyperonyme de corbeau. La reprise nominale désigne le même animal sans répéter le nom spécifique.",
+          "criteria": [
+            "J’ai identifié l’hyperonyme.",
+            "J’ai expliqué l’inclusion.",
+            "J’ai expliqué la reprise nominale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexique-synthese-interpretation",
+      "title": "Combiner plusieurs procédés lexicaux",
+      "courseAnchor": "relations-sens",
+      "intermediate": [
+        {
+          "id": "LEX-I-lexique-synthese-interpretation-1",
+          "text": "Les couloirs déserts, les portes closes et les fenêtres condamnées donnaient au bâtiment un aspect inquiétant.",
+          "prompt": "Expliquez comment le lexique construit l’atmosphère du lieu.",
+          "hint": "Rapprochez les indices d’absence et de fermeture.",
+          "correction": "Déserts évoque l’absence humaine ; closes et condamnées évoquent la fermeture. Leur association construit un lieu isolé et inquiétant.",
+          "criteria": [
+            "J’ai cité les indices d’absence et de fermeture.",
+            "J’ai expliqué leur association.",
+            "J’ai caractérisé l’atmosphère."
+          ]
+        },
+        {
+          "id": "LEX-I-lexique-synthese-interpretation-2",
+          "text": "Il qualifia son adversaire de pantin, incapable de décider sans ses conseillers.",
+          "prompt": "Interprétez le choix du nom pantin.",
+          "hint": "Comparez un jouet articulé et la situation de l’adversaire.",
+          "correction": "Le pantin est une figurine manipulable ; l’emploi figuré dévalorise l’adversaire en suggérant sa dépendance et son manque d’autonomie.",
+          "criteria": [
+            "J’ai expliqué le sens concret.",
+            "J’ai identifié l’emploi figuré.",
+            "J’ai interprété le jugement dépréciatif."
+          ]
+        },
+        {
+          "id": "LEX-I-lexique-synthese-interpretation-3",
+          "text": "Le village s’éveillait : les volets s’ouvraient, les voix résonnaient, les rues s’animaient.",
+          "prompt": "Expliquez l’effet produit par le rapprochement des verbes.",
+          "hint": "Observez le passage de l’immobilité à l’activité.",
+          "correction": "S’éveillait, s’ouvraient, résonnaient et s’animaient évoquent une reprise progressive de l’activité. Le village est présenté comme un espace vivant.",
+          "criteria": [
+            "J’ai cité au moins trois verbes.",
+            "J’ai expliqué la progression vers l’activité.",
+            "J’ai interprété l’image du village."
+          ]
+        },
+        {
+          "id": "LEX-I-lexique-synthese-interpretation-4",
+          "text": "« Quel exploit ! » murmura-t-elle devant le vase que son frère venait de briser.",
+          "prompt": "Expliquez le jugement réel exprimé par la réplique.",
+          "hint": "Comparez le sens habituel d’exploit et la situation.",
+          "correction": "Exploit désigne normalement une action remarquable et valorisante. Le vase brisé contredit cet éloge apparent : le mot est employé ironiquement pour reprocher la maladresse.",
+          "criteria": [
+            "J’ai expliqué la valeur habituelle d’exploit.",
+            "J’ai cité le contexte contradictoire.",
+            "J’ai identifié l’ironie et le reproche."
+          ]
+        },
+        {
+          "id": "LEX-I-lexique-synthese-interpretation-5",
+          "text": "Il n’était plus simplement inquiet : il était terrifié.",
+          "prompt": "Analysez la progression lexicale et son effet.",
+          "hint": "Comparez les degrés de peur.",
+          "correction": "Inquiet et terrifié évoquent des états liés à la peur, mais terrifié exprime une intensité bien supérieure. La construction souligne l’aggravation de l’état du personnage.",
+          "criteria": [
+            "J’ai identifié le domaine de la peur.",
+            "J’ai distingué les intensités.",
+            "J’ai expliqué l’aggravation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexique-synthese-redaction",
+      "title": "Rédiger une analyse lexicale",
+      "courseAnchor": "relations-sens",
+      "intermediate": [
+        {
+          "id": "LEX-I-lexique-synthese-redaction-1",
+          "text": "Les branches griffaient les vitres, le vent hurlait et la pluie assaillait la maison.",
+          "prompt": "Rédigez deux ou trois phrases analysant la représentation des éléments naturels.",
+          "hint": "Associez les citations à leur domaine de sens et à leur effet.",
+          "correction": "Les verbes « griffaient », « hurlait » et « assaillait » évoquent des comportements agressifs ou menaçants. Appliqués aux éléments naturels, ils construisent une représentation hostile de la tempête.",
+          "criteria": [
+            "J’ai intégré au moins deux citations.",
+            "J’ai caractérisé les emplois figurés.",
+            "J’ai interprété l’hostilité de la nature."
+          ]
+        },
+        {
+          "id": "LEX-I-lexique-synthese-redaction-2",
+          "text": "La pièce était somptueuse : les étoffes précieuses, les dorures éclatantes et les meubles raffinés attiraient le regard.",
+          "prompt": "Rédigez une analyse du vocabulaire qui caractérise la pièce.",
+          "hint": "Distinguez le domaine du luxe et le jugement exprimé.",
+          "correction": "Les expressions « étoffes précieuses », « dorures éclatantes » et « meubles raffinés » évoquent le luxe. Ce vocabulaire valorisant souligne la richesse et le caractère spectaculaire du décor.",
+          "criteria": [
+            "J’ai intégré au moins deux citations.",
+            "J’ai identifié le domaine du luxe.",
+            "J’ai expliqué la valeur méliorative et son effet."
+          ]
+        },
+        {
+          "id": "LEX-I-lexique-synthese-redaction-3",
+          "text": "Autrefois, il rêvait de départs et d’horizons nouveaux ; désormais, il redoutait chaque voyage.",
+          "prompt": "Rédigez une analyse du changement d’attitude du personnage.",
+          "hint": "Comparez les verbes et les repères temporels.",
+          "correction": "Les verbes « rêvait » et « redoutait » opposent le désir de voyager à la peur du voyage. Les repères « autrefois » et « désormais » soulignent le renversement de l’attitude du personnage.",
+          "criteria": [
+            "J’ai cité les deux verbes.",
+            "J’ai expliqué l’opposition contextuelle.",
+            "J’ai exploité les repères temporels."
+          ]
+        },
+        {
+          "id": "LEX-I-lexique-synthese-redaction-4",
+          "text": "Il avançait sans parler, les poings serrés et le visage tendu.",
+          "prompt": "Rédigez une interprétation nuancée de l’état du personnage.",
+          "hint": "Distinguez les gestes observables des émotions possibles.",
+          "correction": "Les expressions « poings serrés » et « visage tendu » décrivent une tension corporelle. Associées au silence, elles peuvent suggérer une colère contenue ou une forte inquiétude, sans permettre de déterminer précisément l’émotion.",
+          "criteria": [
+            "J’ai cité deux indices corporels.",
+            "J’ai proposé une interprétation plausible.",
+            "J’ai nuancé mon interprétation."
+          ]
+        },
+        {
+          "id": "LEX-I-lexique-synthese-redaction-5",
+          "text": "Ses promesses étaient un mirage : à mesure que nous approchions du but, elles se dissipaient.",
+          "prompt": "Rédigez une analyse du choix lexical qui caractérise les promesses.",
+          "hint": "Expliquez le sens concret de mirage puis son application aux promesses.",
+          "correction": "Le nom « mirage » désigne une illusion optique ; appliqué aux promesses, il suggère leur caractère trompeur. Le verbe « se dissipaient » prolonge cette image et souligne la disparition des espoirs suscités.",
+          "criteria": [
+            "J’ai cité mirage et se dissipaient.",
+            "J’ai expliqué le sens figuré.",
+            "J’ai interprété la cohérence de l’image."
+          ]
+        }
+      ]
+    }
+  ]
+}
