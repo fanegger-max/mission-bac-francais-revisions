@@ -1,0 +1,220 @@
+{
+  "modules": [
+    {
+      "id": "polysemie",
+      "title": "Identifier les différents sens d’un mot",
+      "courseAnchor": "sens-mot",
+      "guided": [
+        {
+          "id": "LEX-polysemie-1",
+          "text": "Le pied du lit. / Le pied du marcheur.",
+          "prompt": "Quel lien unit les deux sens de pied ?",
+          "answer": "Une analogie de position et de soutien",
+          "options": [
+            "Une analogie de position et de soutien",
+            "Une opposition de sens",
+            "Une simple ressemblance sonore sans lien de sens"
+          ],
+          "explanation": "Le pied du lit désigne par analogie une partie inférieure qui soutient le meuble.",
+          "hint": "Compare la position et la fonction des deux éléments."
+        },
+        {
+          "id": "LEX-polysemie-2",
+          "text": "Une feuille de papier. / Une feuille de chêne.",
+          "prompt": "Quelle notion illustre cet exemple ?",
+          "answer": "La polysémie",
+          "options": [
+            "L’antonymie",
+            "La polysémie",
+            "La paronymie"
+          ],
+          "explanation": "Les deux sens de feuille sont liés notamment par l’idée d’une surface mince et plate.",
+          "hint": "Cherche un lien entre les deux objets."
+        },
+        {
+          "id": "LEX-polysemie-3",
+          "text": "La bouche du volcan. / La bouche de l’enfant.",
+          "prompt": "Quel élément commun explique le rapprochement ?",
+          "answer": "L’idée d’une ouverture",
+          "options": [
+            "L’idée de chaleur",
+            "L’idée de parole",
+            "L’idée d’une ouverture"
+          ],
+          "explanation": "La bouche du volcan désigne son ouverture par analogie avec une partie du corps.",
+          "hint": "Observe la forme et la fonction."
+        },
+        {
+          "id": "LEX-polysemie-4",
+          "text": "Une souris grignote du fromage. / Il clique avec sa souris.",
+          "prompt": "Pourquoi parle-t-on de polysémie ?",
+          "answer": "Le second sens est lié au premier par une analogie de forme.",
+          "options": [
+            "Le second sens est lié au premier par une analogie de forme.",
+            "Les deux objets sont identiques.",
+            "Les mots ont des sens opposés."
+          ],
+          "explanation": "Le nom de l’accessoire informatique provient d’une ressemblance avec l’animal.",
+          "hint": "Imagine la forme d’une souris informatique traditionnelle."
+        },
+        {
+          "id": "LEX-polysemie-5",
+          "text": "Un avocat plaide au tribunal. / Elle mange un avocat.",
+          "prompt": "Quelle relation distingue ces emplois ?",
+          "answer": "L’homonymie",
+          "options": [
+            "La polysémie",
+            "L’homonymie",
+            "La synonymie"
+          ],
+          "explanation": "Les deux noms avocat ont des origines et des sens distincts, malgré leur forme identique.",
+          "hint": "Cherche un lien de sens entre le fruit et la profession."
+        }
+      ]
+    },
+    {
+      "id": "champ-semantique",
+      "title": "Champ sémantique, sens propre et sens figuré",
+      "courseAnchor": "sens-mot",
+      "guided": [
+        {
+          "id": "LEX-champ-semantique-1",
+          "text": "La racine du rosier. / La racine du conflit. / La racine d’un mot.",
+          "prompt": "Que constituent ces différents sens de racine ?",
+          "answer": "Son champ sémantique",
+          "options": [
+            "Son champ sémantique",
+            "Un champ lexical",
+            "Une famille de mots"
+          ],
+          "explanation": "Le champ sémantique rassemble les différents sens d’un même mot.",
+          "hint": "Compte le nombre de mots différents étudiés."
+        },
+        {
+          "id": "LEX-champ-semantique-2",
+          "text": "orage, éclair, tonnerre, foudre",
+          "prompt": "Que constitue cet ensemble ?",
+          "answer": "Un champ lexical",
+          "options": [
+            "Le champ sémantique du mot orage",
+            "Un champ lexical",
+            "Une famille de mots"
+          ],
+          "explanation": "Ces mots différents évoquent un même domaine : les phénomènes orageux.",
+          "hint": "Distingue plusieurs mots et plusieurs sens d’un mot."
+        },
+        {
+          "id": "LEX-champ-semantique-3",
+          "text": "Il a brisé un verre. / Cette nouvelle a brisé ses espoirs.",
+          "prompt": "Dans quelle phrase briser est-il employé au sens figuré ?",
+          "answer": "Dans la seconde",
+          "options": [
+            "Dans la première",
+            "Dans les deux",
+            "Dans la seconde"
+          ],
+          "explanation": "Briser des espoirs signifie les anéantir ; il ne s’agit pas de casser un objet matériel.",
+          "hint": "Peut-on casser matériellement des espoirs ?"
+        },
+        {
+          "id": "LEX-champ-semantique-4",
+          "text": "Une montagne de dossiers attendait sur son bureau.",
+          "prompt": "Quel sens prend montagne ?",
+          "answer": "Une quantité très importante",
+          "options": [
+            "Une quantité très importante",
+            "Un relief naturel",
+            "Un dossier particulièrement léger"
+          ],
+          "explanation": "L’image de la montagne souligne l’accumulation des dossiers.",
+          "hint": "Observe ce que désigne le complément de dossiers."
+        },
+        {
+          "id": "LEX-champ-semantique-5",
+          "text": "Le médecin ausculte le cœur. / Le village est au cœur de la vallée.",
+          "prompt": "Quel sens prend cœur dans la seconde phrase ?",
+          "answer": "La partie centrale",
+          "options": [
+            "L’organe qui fait circuler le sang",
+            "La partie centrale",
+            "Le courage"
+          ],
+          "explanation": "Au cœur de signifie au centre de. Le sens spatial est lié à l’idée de centralité.",
+          "hint": "Observe le complément de la vallée."
+        }
+      ]
+    },
+    {
+      "id": "sens-contexte",
+      "title": "Déduire le sens d’un mot en contexte",
+      "courseAnchor": "sens-mot",
+      "guided": [
+        {
+          "id": "LEX-sens-contexte-1",
+          "text": "Le témoin a livré un récit circonstancié : il a précisé les lieux, les dates et les personnes présentes.",
+          "prompt": "Que signifie circonstancié ?",
+          "answer": "Détaillé et précis",
+          "options": [
+            "Détaillé et précis",
+            "Inventé",
+            "Très bref"
+          ],
+          "explanation": "Les précisions qui suivent les deux-points explicitent le sens de circonstancié.",
+          "hint": "Lis les éléments après les deux-points."
+        },
+        {
+          "id": "LEX-sens-contexte-2",
+          "text": "Malgré les supplications de son ami, il resta inflexible et refusa de modifier sa décision.",
+          "prompt": "Que signifie inflexible ?",
+          "answer": "Qui ne cède pas",
+          "options": [
+            "Qui ne comprend pas",
+            "Qui ne cède pas",
+            "Qui change facilement d’avis"
+          ],
+          "explanation": "Le refus de modifier sa décision montre que le personnage ne cède pas.",
+          "hint": "Observe le verbe refusa."
+        },
+        {
+          "id": "LEX-sens-contexte-3",
+          "text": "Le paysage était aride : aucune végétation ne poussait sur cette terre desséchée.",
+          "prompt": "Quels indices éclairent le sens de aride ?",
+          "answer": "aucune végétation et terre desséchée",
+          "options": [
+            "paysage et était",
+            "sur et cette",
+            "aucune végétation et terre desséchée"
+          ],
+          "explanation": "Ces indices décrivent un milieu très sec, peu favorable à la végétation.",
+          "hint": "Cherche les expressions qui décrivent le sol."
+        },
+        {
+          "id": "LEX-sens-contexte-4",
+          "text": "Son discours était émaillé de plaisanteries qui interrompaient régulièrement son argumentation.",
+          "prompt": "Que signifie émaillé de ?",
+          "answer": "Parsemé de",
+          "options": [
+            "Parsemé de",
+            "Dépourvu de",
+            "Contredit par"
+          ],
+          "explanation": "Les plaisanteries apparaissent à plusieurs endroits du discours : elles le parsèment.",
+          "hint": "Observe régulièrement."
+        },
+        {
+          "id": "LEX-sens-contexte-5",
+          "text": "Il affectait une grande indifférence, mais ses mains tremblantes trahissaient son inquiétude.",
+          "prompt": "Quel sens prend affectait ?",
+          "answer": "Feignait, affichait une attitude",
+          "options": [
+            "Éprouvait sincèrement",
+            "Feignait, affichait une attitude",
+            "Blessait physiquement"
+          ],
+          "explanation": "Le contraste introduit par mais oppose l’indifférence affichée à l’inquiétude réelle révélée par les mains tremblantes.",
+          "hint": "Observe l’opposition entre l’attitude et les gestes."
+        }
+      ]
+    }
+  ]
+}
