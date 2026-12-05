@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "prefixes",
+      "questions": [
+        {
+          "id": "LEX-T-prefixes-1",
+          "prompt": "Que signifie inter- dans intercontinental ?",
+          "answer": "Entre",
+          "distractors": [
+            "Avant",
+            "Contre"
+          ],
+          "explanation": "Inter- indique une relation entre plusieurs continents.",
+          "topic": "prefixes"
+        },
+        {
+          "id": "LEX-T-prefixes-2",
+          "prompt": "Dans antiraciste, quel sens apporte anti- ?",
+          "answer": "Opposition",
+          "distractors": [
+            "Répétition",
+            "Intensité"
+          ],
+          "explanation": "Anti- exprime ici une opposition au racisme.",
+          "topic": "prefixes"
+        },
+        {
+          "id": "LEX-T-prefixes-3",
+          "prompt": "Quel mot contient un préfixe de négation ?",
+          "answer": "Inexact",
+          "distractors": [
+            "Intérieur",
+            "Insecte"
+          ],
+          "explanation": "In- nie la qualité exprimée par exact.",
+          "topic": "prefixes"
+        },
+        {
+          "id": "LEX-T-prefixes-4",
+          "prompt": "Que signifie post- dans postopératoire ?",
+          "answer": "Après",
+          "distractors": [
+            "Avant",
+            "Pendant"
+          ],
+          "explanation": "Post- indique ce qui suit une opération.",
+          "topic": "prefixes"
+        },
+        {
+          "id": "LEX-T-prefixes-5",
+          "prompt": "Quelle est la base de décolorer ?",
+          "answer": "Colorer",
+          "distractors": [
+            "Couleur",
+            "Décoloration"
+          ],
+          "explanation": "Dé- est ajouté à la base colorer.",
+          "topic": "prefixes"
+        }
+      ]
+    },
+    {
+      "id": "suffixes",
+      "questions": [
+        {
+          "id": "LEX-T-suffixes-1",
+          "prompt": "Quel suffixe forme courageux à partir de courage ?",
+          "answer": "-eux",
+          "distractors": [
+            "-age",
+            "-eur"
+          ],
+          "explanation": "Le suffixe -eux forme un adjectif à partir du nom courage.",
+          "topic": "suffixes"
+        },
+        {
+          "id": "LEX-T-suffixes-2",
+          "prompt": "Quel mot désigne une action grâce au suffixe -age ?",
+          "answer": "Montage",
+          "distractors": [
+            "Monteur",
+            "Montable"
+          ],
+          "explanation": "-age désigne ici l’action de monter.",
+          "topic": "suffixes"
+        },
+        {
+          "id": "LEX-T-suffixes-3",
+          "prompt": "Que signifie -able dans transportable ?",
+          "answer": "Qui peut être transporté",
+          "distractors": [
+            "Qui transporte",
+            "Lieu de transport"
+          ],
+          "explanation": "-able exprime une possibilité.",
+          "topic": "suffixes"
+        },
+        {
+          "id": "LEX-T-suffixes-4",
+          "prompt": "Quelle est la classe de solidité ?",
+          "answer": "Nom",
+          "distractors": [
+            "Adjectif",
+            "Adverbe"
+          ],
+          "explanation": "-ité forme ici un nom à partir de solide.",
+          "topic": "suffixes"
+        },
+        {
+          "id": "LEX-T-suffixes-5",
+          "prompt": "Quel mot est formé avec un suffixe diminutif ?",
+          "answer": "Cuisinette",
+          "distractors": [
+            "Cuisine",
+            "Cuisiner"
+          ],
+          "explanation": "-ette exprime ici une petite dimension.",
+          "topic": "suffixes"
+        }
+      ]
+    },
+    {
+      "id": "derivation",
+      "questions": [
+        {
+          "id": "LEX-T-derivation-1",
+          "prompt": "Quelle chaîne forme indirectement ?",
+          "answer": "direct → indirect → indirectement",
+          "distractors": [
+            "direct → direction → indirectement",
+            "direct → indirectement → indirect"
+          ],
+          "explanation": "In- forme indirect, puis -ment forme l’adverbe.",
+          "topic": "derivation"
+        },
+        {
+          "id": "LEX-T-derivation-2",
+          "prompt": "Quelle est la base immédiate de démontage ?",
+          "answer": "Démonter",
+          "distractors": [
+            "Montage",
+            "Mont"
+          ],
+          "explanation": "Le nom démontage est formé à partir du verbe démonter.",
+          "topic": "derivation"
+        },
+        {
+          "id": "LEX-T-derivation-3",
+          "prompt": "Comment forme-t-on nationaliser à partir de national ?",
+          "answer": "Suffixation",
+          "distractors": [
+            "Préfixation",
+            "Composition"
+          ],
+          "explanation": "Le suffixe -iser forme un verbe.",
+          "topic": "derivation"
+        },
+        {
+          "id": "LEX-T-derivation-4",
+          "prompt": "Quelle chaîne forme insensibilité ?",
+          "answer": "sensible → insensible → insensibilité",
+          "distractors": [
+            "sensible → sensation → insensibilité",
+            "sensible → insensibilité → insensible"
+          ],
+          "explanation": "Insensible est formé par préfixation, puis insensibilité par suffixation.",
+          "topic": "derivation"
+        },
+        {
+          "id": "LEX-T-derivation-5",
+          "prompt": "Quel procédé forme réutiliser à partir de utiliser ?",
+          "answer": "Préfixation",
+          "distractors": [
+            "Suffixation",
+            "Troncation"
+          ],
+          "explanation": "Ré- est ajouté devant utiliser.",
+          "topic": "derivation"
+        }
+      ]
+    },
+    {
+      "id": "familles",
+      "questions": [
+        {
+          "id": "LEX-T-familles-1",
+          "prompt": "Quel est l’intrus : peindre, peinture, peintre, peine ?",
+          "answer": "Peine",
+          "distractors": [
+            "Peintre",
+            "Peinture"
+          ],
+          "explanation": "Peine n’est pas apparenté à peindre.",
+          "topic": "familles"
+        },
+        {
+          "id": "LEX-T-familles-2",
+          "prompt": "Quel mot appartient à la famille de neige ?",
+          "answer": "Enneiger",
+          "distractors": [
+            "Nuage",
+            "Hiver"
+          ],
+          "explanation": "Enneiger est formé sur neige.",
+          "topic": "familles"
+        },
+        {
+          "id": "LEX-T-familles-3",
+          "prompt": "Pourquoi vente et vendeur appartiennent-ils à la même famille ?",
+          "answer": "Ils sont apparentés au verbe vendre.",
+          "distractors": [
+            "Ils sont synonymes.",
+            "Ils ont la même classe grammaticale."
+          ],
+          "explanation": "Vente et vendeur sont apparentés à vendre malgré la variation de forme.",
+          "topic": "familles"
+        },
+        {
+          "id": "LEX-T-familles-4",
+          "prompt": "Quel mot appartient à la famille de nuit ?",
+          "answer": "Nocturne",
+          "distractors": [
+            "Étoile",
+            "Sommeil"
+          ],
+          "explanation": "Nocturne et nuit remontent à des formes latines apparentées.",
+          "topic": "familles"
+        },
+        {
+          "id": "LEX-T-familles-5",
+          "prompt": "Quelle série constitue une famille de mots ?",
+          "answer": "Laver, lavage, lavette",
+          "distractors": [
+            "Laver, savon, eau",
+            "Laver, nettoyer, rincer"
+          ],
+          "explanation": "Les trois mots sont apparentés par leur formation et leur sens.",
+          "topic": "familles"
+        }
+      ]
+    },
+    {
+      "id": "composition-populaire",
+      "questions": [
+        {
+          "id": "LEX-T-composition-populaire-1",
+          "prompt": "Quels éléments composent casse-noisette ?",
+          "answer": "Une forme de casser et le nom noisette",
+          "distractors": [
+            "Deux adjectifs",
+            "Un préfixe et un nom"
+          ],
+          "explanation": "Le composé associe casse et noisette.",
+          "topic": "composition-populaire"
+        },
+        {
+          "id": "LEX-T-composition-populaire-2",
+          "prompt": "Quel mot est composé ?",
+          "answer": "Essuie-glace",
+          "distractors": [
+            "Essuyage",
+            "Essuyeur"
+          ],
+          "explanation": "Essuie-glace associe une forme verbale et un nom.",
+          "topic": "composition-populaire"
+        },
+        {
+          "id": "LEX-T-composition-populaire-3",
+          "prompt": "Quels éléments composent rouge-gorge ?",
+          "answer": "Un adjectif et un nom",
+          "distractors": [
+            "Deux verbes",
+            "Deux adjectifs"
+          ],
+          "explanation": "Rouge est un adjectif et gorge un nom.",
+          "topic": "composition-populaire"
+        },
+        {
+          "id": "LEX-T-composition-populaire-4",
+          "prompt": "Quel groupe constitue un nom composé désignant un animal ?",
+          "answer": "Chauve-souris",
+          "distractors": [
+            "Souris grise",
+            "Petite souris"
+          ],
+          "explanation": "Chauve-souris est une unité lexicale désignant un animal.",
+          "topic": "composition-populaire"
+        },
+        {
+          "id": "LEX-T-composition-populaire-5",
+          "prompt": "Comment est formé sous-sol ?",
+          "answer": "Association de sous et sol",
+          "distractors": [
+            "Suffixation en -sol",
+            "Troncation"
+          ],
+          "explanation": "Sous-sol associe la préposition sous et le nom sol.",
+          "topic": "composition-populaire"
+        }
+      ]
+    },
+    {
+      "id": "composition-savante",
+      "questions": [
+        {
+          "id": "LEX-T-composition-savante-1",
+          "prompt": "Ornitho- signifie oiseau et -logie étude. Que signifie ornithologie ?",
+          "answer": "Étude des oiseaux",
+          "distractors": [
+            "Élevage des oiseaux",
+            "Étude des insectes"
+          ],
+          "explanation": "Les deux éléments donnent le sens étude des oiseaux.",
+          "topic": "composition-savante"
+        },
+        {
+          "id": "LEX-T-composition-savante-2",
+          "prompt": "Photo- signifie lumière et -graphie écriture ou représentation. Quel élément de photographie renvoie à la lumière ?",
+          "answer": "Photo-",
+          "distractors": [
+            "-graphie",
+            "-ie"
+          ],
+          "explanation": "Photo- renvoie à la lumière.",
+          "topic": "composition-savante"
+        },
+        {
+          "id": "LEX-T-composition-savante-3",
+          "prompt": "Télé- signifie loin et -phone voix ou son. Quel élément de téléphone évoque la distance ?",
+          "answer": "Télé-",
+          "distractors": [
+            "-phone",
+            "-one"
+          ],
+          "explanation": "Télé- renvoie à la distance.",
+          "topic": "composition-savante"
+        },
+        {
+          "id": "LEX-T-composition-savante-4",
+          "prompt": "Cardio- signifie cœur. Quel mot désigne un spécialiste du cœur ?",
+          "answer": "Cardiologue",
+          "distractors": [
+            "Dermatologue",
+            "Neurologue"
+          ],
+          "explanation": "Cardio- renvoie au cœur.",
+          "topic": "composition-savante"
+        },
+        {
+          "id": "LEX-T-composition-savante-5",
+          "prompt": "Quel mot contient deux éléments de formation savante ?",
+          "answer": "Sismographe",
+          "distractors": [
+            "Porte-plume",
+            "Plumage"
+          ],
+          "explanation": "Sismo- renvoie aux séismes et -graphe à l’enregistrement.",
+          "topic": "composition-savante"
+        }
+      ]
+    },
+    {
+      "id": "emprunts",
+      "questions": [
+        {
+          "id": "LEX-T-emprunts-1",
+          "prompt": "Quel mot est emprunté à une autre langue ?",
+          "answer": "Judo",
+          "distractors": [
+            "Chanteuse",
+            "Maisonnée"
+          ],
+          "explanation": "Judo vient du japonais.",
+          "topic": "emprunts"
+        },
+        {
+          "id": "LEX-T-emprunts-2",
+          "prompt": "De quelle langue vient le mot kimono ?",
+          "answer": "Japonais",
+          "distractors": [
+            "Anglais",
+            "Italien"
+          ],
+          "explanation": "Kimono est emprunté au japonais.",
+          "topic": "emprunts"
+        },
+        {
+          "id": "LEX-T-emprunts-3",
+          "prompt": "Que montre le pluriel des matchs ?",
+          "answer": "L’intégration grammaticale d’un emprunt",
+          "distractors": [
+            "La disparition de l’emprunt",
+            "La formation d’un sigle"
+          ],
+          "explanation": "Le mot emprunté reçoit une marque française du pluriel.",
+          "topic": "emprunts"
+        },
+        {
+          "id": "LEX-T-emprunts-4",
+          "prompt": "Quel procédé forme skieur à partir de skier ?",
+          "answer": "Suffixation",
+          "distractors": [
+            "Emprunt direct du nom skieur",
+            "Composition savante"
+          ],
+          "explanation": "Le suffixe -eur forme un nom d’agent à partir de skier.",
+          "topic": "emprunts"
+        },
+        {
+          "id": "LEX-T-emprunts-5",
+          "prompt": "Quel mot français est emprunté à l’arabe ?",
+          "answer": "Algèbre",
+          "distractors": [
+            "Chaleur",
+            "Chauffage"
+          ],
+          "explanation": "Algèbre vient de l’arabe.",
+          "topic": "emprunts"
+        }
+      ]
+    },
+    {
+      "id": "sigles-abreviations",
+      "questions": [
+        {
+          "id": "LEX-T-sigles-abreviations-1",
+          "prompt": "Quel procédé forme vélo à partir de vélocipède ?",
+          "answer": "Troncation",
+          "distractors": [
+            "Suffixation",
+            "Siglaison"
+          ],
+          "explanation": "Vélo est une forme raccourcie de vélocipède.",
+          "topic": "sigles-abreviations"
+        },
+        {
+          "id": "LEX-T-sigles-abreviations-2",
+          "prompt": "Que représente chaque lettre de TGV ?",
+          "answer": "Une initiale de l’expression train à grande vitesse",
+          "distractors": [
+            "Une syllabe du mot train",
+            "Un suffixe"
+          ],
+          "explanation": "TGV reprend les initiales des mots principaux.",
+          "topic": "sigles-abreviations"
+        },
+        {
+          "id": "LEX-T-sigles-abreviations-3",
+          "prompt": "Quel procédé forme télé à partir de télévision ?",
+          "answer": "Troncation",
+          "distractors": [
+            "Composition",
+            "Préfixation"
+          ],
+          "explanation": "Télé est une forme raccourcie de télévision.",
+          "topic": "sigles-abreviations"
+        },
+        {
+          "id": "LEX-T-sigles-abreviations-4",
+          "prompt": "Quelle forme est une abréviation graphique de monsieur ?",
+          "answer": "M.",
+          "distractors": [
+            "Mons",
+            "Mr"
+          ],
+          "explanation": "M. est l’abréviation conventionnelle de monsieur.",
+          "topic": "sigles-abreviations"
+        },
+        {
+          "id": "LEX-T-sigles-abreviations-5",
+          "prompt": "Quel élément est un sigle ?",
+          "answer": "RATP",
+          "distractors": [
+            "Cantine",
+            "Appli"
+          ],
+          "explanation": "RATP est formé d’initiales.",
+          "topic": "sigles-abreviations"
+        }
+      ]
+    }
+  ]
+}
