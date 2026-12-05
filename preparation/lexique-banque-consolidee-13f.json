@@ -1403,7 +1403,7 @@
         "guided": [
           {
             "id": "LEX-emprunts-1",
-            "text": "football, emprunté à l’anglais",
+            "text": "football",
             "prompt": "Quel procédé a enrichi le lexique français ?",
             "answer": "L’emprunt",
             "options": [
@@ -1411,8 +1411,8 @@
               "La suffixation",
               "La siglaison"
             ],
-            "explanation": "Le français a intégré un mot d’une autre langue.",
-            "hint": "Observe l’origine indiquée."
+            "explanation": "Le français a intégré football, un mot emprunté à l’anglais.",
+            "hint": "Ce mot vient-il d’une autre langue ou est-il formé à partir d’un mot français ?"
           },
           {
             "id": "LEX-emprunts-2",
@@ -1429,7 +1429,7 @@
           },
           {
             "id": "LEX-emprunts-3",
-            "text": "pizza, emprunté à l’italien",
+            "text": "pizza",
             "prompt": "Quel énoncé est correct ?",
             "answer": "Un mot emprunté peut devenir courant en français.",
             "options": [
@@ -1437,7 +1437,7 @@
               "Un emprunt est un suffixe.",
               "Un mot emprunté peut devenir courant en français."
             ],
-            "explanation": "Pizza est intégré au vocabulaire courant français.",
+            "explanation": "Pizza, emprunté à l’italien, est intégré au vocabulaire courant français.",
             "hint": "Pense à l’usage quotidien."
           },
           {
@@ -1455,7 +1455,7 @@
           },
           {
             "id": "LEX-emprunts-5",
-            "text": "week-end (anglais) / maisonnette",
+            "text": "week-end / maisonnette",
             "prompt": "Quel mot illustre un emprunt ?",
             "answer": "week-end",
             "options": [
@@ -1470,9 +1470,9 @@
         "intermediate": [
           {
             "id": "LEX-I-emprunts-1",
-            "text": "basket-ball (anglais)",
+            "text": "basket-ball",
             "prompt": "Identifiez le procédé d’enrichissement du français.",
-            "hint": "Observez l’origine.",
+            "hint": "À quelle langue ce mot te fait-il penser ?",
             "correction": "Emprunt à l’anglais.",
             "criteria": [
               "J’ai identifié un emprunt.",
@@ -1481,10 +1481,10 @@
           },
           {
             "id": "LEX-I-emprunts-2",
-            "text": "spaghetti (italien)",
+            "text": "spaghetti",
             "prompt": "Expliquez pourquoi ce mot appartient au lexique français.",
             "hint": "Pensez à son usage courant.",
-            "correction": "Un emprunt peut être intégré au lexique français sans perdre sa graphie d’origine.",
+            "correction": "Spaghetti est emprunté à l’italien. Un emprunt peut être intégré au lexique français sans perdre sa graphie d’origine.",
             "criteria": [
               "J’ai identifié un emprunt à l’italien.",
               "J’ai expliqué que l’intégration au français n’impose pas un changement de graphie."
@@ -1492,7 +1492,7 @@
           },
           {
             "id": "LEX-I-emprunts-3",
-            "text": "football (anglais) / footballeuse",
+            "text": "football / footballeuse",
             "prompt": "Distinguez emprunt et dérivation.",
             "hint": "Repérez le suffixe.",
             "correction": "Football est emprunté à l’anglais. Footballeur est formé en français par suffixation en -eur ; footballeuse est son féminin, avec alternance -eur / -euse.",
@@ -1527,7 +1527,7 @@
         "autonomous": [
           {
             "id": "LEX-A-emprunts-1",
-            "text": "week-end (anglais), week-ends",
+            "text": "week-end, week-ends",
             "prompt": "Expliquez ce que montre la marque du pluriel.",
             "hint": null,
             "correction": "Le nom est emprunté à l’anglais et peut recevoir la marque française du pluriel -s ; l’emprunt s’intègre au système grammatical.",
@@ -1539,7 +1539,7 @@
           },
           {
             "id": "LEX-A-emprunts-2",
-            "text": "football (anglais), foot, footballeur",
+            "text": "football, foot, footballeur",
             "prompt": "Distinguez les trois procédés.",
             "hint": null,
             "correction": "Football est emprunté ; foot est une troncation ; footballeur est une dérivation française en -eur.",
@@ -1550,10 +1550,10 @@
           },
           {
             "id": "LEX-A-emprunts-3",
-            "text": "balcon (italien balcone), football (anglais), footballeuse",
+            "text": "balcon, football, footballeuse",
             "prompt": "Distinguez les emprunts et la dérivation française.",
             "hint": null,
-            "correction": "Balcon et football sont empruntés ; footballeuse est un dérivé français de la famille de football.",
+            "correction": "Balcon est emprunté à l’italien et football à l’anglais ; footballeuse appartient à une famille de mots formés en français à partir de football.",
             "criteria": [
               "Je relève les deux emprunts.",
               "Je reconnais la dérivation."
@@ -1561,7 +1561,7 @@
           },
           {
             "id": "LEX-A-emprunts-4",
-            "text": "paquebot (anglais packet-boat), parking (anglais)",
+            "text": "paquebot (forme d’origine : packet-boat), parking",
             "prompt": "Comparez leur intégration graphique.",
             "hint": null,
             "correction": "Paquebot présente une adaptation graphique importante ; parking conserve une graphie proche de l’anglais. Les emprunts ne suivent pas tous le même modèle.",
@@ -1573,10 +1573,10 @@
           },
           {
             "id": "LEX-A-emprunts-5",
-            "text": "pizza (italien), pizzas",
+            "text": "pizza, pizzas",
             "prompt": "Expliquez pourquoi un mot emprunté peut appartenir au lexique français.",
             "hint": null,
-            "correction": "Pizza est employé en français avec des déterminants et un pluriel français. L’origine étrangère n’empêche pas l’intégration lexicale.",
+            "correction": "Pizza est emprunté à l’italien et employé en français avec des déterminants et un pluriel français. L’origine étrangère n’empêche pas l’intégration lexicale.",
             "criteria": [
               "Je distingue origine et usage.",
               "Je relève un indice grammatical."
