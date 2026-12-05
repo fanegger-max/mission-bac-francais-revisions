@@ -1661,7 +1661,7 @@
         {
           "id": "LEX-paronymie-4",
           "text": "Il cherche à … la question plutôt qu’à y répondre.",
-          "prompt": "Quel verbe convient dans : Il cherche à … la question plutôt qu’à y répondre ?",
+          "prompt": "Quel verbe convient ?",
           "answer": "éluder",
           "options": [
             "élucider",
