@@ -382,5 +382,136 @@
       ]
     }
   ],
-  "autonomous": []
+  "autonomous": [
+    {
+      "id": "NEG-A1",
+      "text": "Elle n’a jamais confié ses secrets à personne.",
+      "prompt": "Analyse les marques négatives, leur nature, leur place et leur portée. Justifie la fonction de personne.",
+      "hint": null,
+      "correction": "N’ est la forme élidée de ne, jamais est un adverbe négatif placé après l’auxiliaire, personne un pronom indéfini négatif après la préposition à. À personne est COI de a confié : Elle a confié ses secrets à quelqu’un. La négation porte sur les occasions et les destinataires de la confidence. Les marques se combinent sans s’annuler.",
+      "criteria": [
+        "Relever et classer les marques.",
+        "Expliquer leur place.",
+        "Justifier le COI.",
+        "Expliquer les deux éléments visés."
+      ]
+    },
+    {
+      "id": "NEG-A2",
+      "text": "Il ne part pas demain, mais lundi prochain. / Il ne part pas.",
+      "prompt": "Compare les deux négations, en précisant leur portée et les manipulations permettant de justifier ton analyse.",
+      "hint": null,
+      "correction": "Dans la première, ne… pas porte sur le CC de temps demain, opposé à lundi prochain. Reformulation : Il part lundi prochain plutôt que demain. Dans la seconde, sans contexte particulier, la négation est totale : elle nie Il part. Les mêmes marques peuvent donc avoir des portées différentes.",
+      "criteria": [
+        "Identifier les marques communes.",
+        "Identifier et justifier la portée partielle.",
+        "Identifier la portée totale.",
+        "Reformuler la première phrase."
+      ]
+    },
+    {
+      "id": "NEG-A3",
+      "text": "Je ne pense pas qu’il ait compris. / Je pense qu’il n’a pas compris.",
+      "prompt": "Localise la négation dans chaque phrase, analyse les subordonnées et compare les modes verbaux.",
+      "hint": null,
+      "correction": "Dans la première, ne… pas encadre pense : la négation affecte la principale. Qu’il ait compris est une conjonctive complétive COD de pense, au subjonctif passé, favorisé ici par la négation du verbe d’opinion. Dans la seconde, n’… pas encadre a dans la complétive COD de pense, à l’indicatif passé composé. La première nie l’adhésion à une opinion, la seconde affirme une opinion négative ; les sens sont proches mais pas strictement identiques.",
+      "criteria": [
+        "Localiser les deux négations.",
+        "Identifier nature et fonction des complétives.",
+        "Identifier et expliquer les modes.",
+        "Nuancer la différence de sens."
+      ]
+    },
+    {
+      "id": "NEG-A4",
+      "text": "Il ne reste que deux places. / Il ne reste plus aucune place.",
+      "prompt": "Analyse les marques et distingue les deux constructions. Reformule la première avec seulement.",
+      "hint": null,
+      "correction": "Ne… que exprime une restriction : Il reste seulement deux places. La présence de deux places est affirmée. Ne… plus aucune exprime une négation grammaticale : plus est un adverbe marquant la cessation, aucune un déterminant indéfini négatif du nom place. Il ne reste désormais zéro place.",
+      "criteria": [
+        "Identifier la restriction et la reformuler.",
+        "Identifier les marques de la seconde.",
+        "Donner la nature de plus et aucune.",
+        "Comparer les sens."
+      ]
+    },
+    {
+      "id": "NEG-A5",
+      "text": "Je crains qu’il ne parte avant que nous ne soyons prêts.",
+      "prompt": "Délimite les subordonnées, analyse les deux ne et justifie leur valeur.",
+      "hint": null,
+      "correction": "Qu’il ne parte avant que nous ne soyons prêts est une conjonctive complétive COD de crains. Elle contient avant que nous ne soyons prêts, conjonctive circonstancielle de temps, CC de parte. Les deux ne sont explétifs : Je crains qu’il parte avant que nous soyons prêts conserve le sens. Les verbes parte et soyons sont au subjonctif, après craindre que et avant que.",
+      "criteria": [
+        "Délimiter les deux subordonnées imbriquées.",
+        "Identifier leurs natures et fonctions.",
+        "Justifier les deux ne explétifs par suppression.",
+        "Identifier les modes."
+      ]
+    },
+    {
+      "id": "NEG-A6",
+      "text": "Je ne puis accepter cette décision. / Je crains que cette décision ne soit injuste.",
+      "prompt": "Compare les valeurs de ne et identifie les éventuels procédés de négation lexicale.",
+      "hint": null,
+      "correction": "Dans la première, ne seul a une valeur négative, dans un registre soutenu : Je ne peux pas accepter cette décision. Dans la seconde, ne est explétif après craindre que : Je crains que cette décision soit injuste. Injuste contient le préfixe négatif in-, procédé lexical ; la subordonnée n’est pas grammaticalement négative.",
+      "criteria": [
+        "Identifier le ne négatif seul.",
+        "Justifier par reformulation.",
+        "Identifier le ne explétif par suppression.",
+        "Analyser le préfixe in-."
+      ]
+    },
+    {
+      "id": "NEG-A7",
+      "text": "Ne veux-tu pas venir avec nous ?",
+      "prompt": "Analyse le type et la forme de la phrase, la construction et la portée de l’interrogation, puis les marques et la portée de la négation. Transforme après Je me demande.",
+      "hint": null,
+      "correction": "Phrase interrogative de forme négative ; interrogation directe totale avec inversion pronominale. Ne et pas encadrent veux. Sans contraste particulier, la négation porte sur la proposition Tu veux venir avec nous. Transformation : Je me demande si tu ne veux pas venir avec nous. La phrase entière est déclarative ; la subordonnée interrogative indirecte totale, COD de me demande, conserve la négation.",
+      "criteria": [
+        "Distinguer type et forme.",
+        "Analyser l’interrogation.",
+        "Analyser la négation et sa portée.",
+        "Transformer et analyser la subordonnée."
+      ]
+    },
+    {
+      "id": "NEG-A8",
+      "text": "Ni Paul ni Léa n’ont répondu. / Paul n’a répondu ni à Léa ni à son frère.",
+      "prompt": "Analyse les marques négatives et compare les éléments coordonnés, leurs fonctions et la portée de la négation.",
+      "hint": null,
+      "correction": "Ni est une conjonction de coordination dans les deux phrases, associée à ne. Dans la première, ni Paul ni Léa coordonne deux noms propres constituant le sujet de ont répondu ; la négation vise les personnes susceptibles de répondre. Dans la seconde, ni à Léa ni à son frère coordonne deux groupes prépositionnels COI de a répondu ; la négation vise les destinataires. Reformulations : Paul n’a pas répondu et Léa n’a pas répondu ; Paul n’a pas répondu à Léa et il n’a pas répondu à son frère.",
+      "criteria": [
+        "Identifier les marques et la nature de ni.",
+        "Identifier les sujets coordonnés.",
+        "Identifier les COI coordonnés.",
+        "Justifier les portées par reformulation."
+      ]
+    },
+    {
+      "id": "NEG-A9",
+      "text": "Il n’est pas impossible de réussir.",
+      "prompt": "Analyse les procédés négatifs et explique pourquoi la phrase ne signifie pas Il est certain de réussir.",
+      "hint": null,
+      "correction": "N’… pas constitue une négation grammaticale ; impossible contient le préfixe négatif im-. La négation grammaticale porte sur l’impossibilité de réussir. Il est possible de réussir est une reformulation du sens essentiel, éventuellement moins prudente. La possibilité n’implique pas la certitude : les deux procédés négatifs ne permettent pas d’affirmer que la réussite aura lieu.",
+      "criteria": [
+        "Identifier la négation grammaticale.",
+        "Identifier la négation lexicale.",
+        "Reformuler le sens.",
+        "Distinguer possibilité et certitude."
+      ]
+    },
+    {
+      "id": "NEG-A10",
+      "text": "Je n’ai rien dit parce que je ne voulais inquiéter personne.",
+      "prompt": "Délimite les propositions et analyse les marques, leurs fonctions éventuelles et leur portée dans chacune. Précise la nature et la fonction de la subordonnée.",
+      "hint": null,
+      "correction": "Je n’ai rien dit est la principale ; parce que je ne voulais inquiéter personne est une conjonctive circonstancielle, CC de cause de la principale. Dans la principale, n’ et rien marquent une négation partielle sur le COD : rien est pronom indéfini négatif COD de ai dit. Dans la subordonnée, ne précède voulais et personne suit inquiéter ; personne est pronom indéfini négatif COD de inquiéter. La négation vise les personnes à inquiéter ; elle est construite avec le verbe conjugué voulais et le complément de l’infinitif. Reconstructions : J’ai dit quelque chose ; je voulais inquiéter quelqu’un.",
+      "criteria": [
+        "Délimiter et analyser la circonstancielle.",
+        "Identifier les marques dans chaque proposition.",
+        "Justifier les deux COD par reconstruction.",
+        "Expliquer la portée et la place des marques."
+      ]
+    }
+  ]
 }
