@@ -192,7 +192,7 @@
         "Juxtaposition et subordination",
         "Coordination et subordination"
       ],
-      "explanation": "Et coordonne Le soleil se couche et nous rentrons parce qu’il fait froid ; parce que introduit une subordonnée dépendant de nous rentrons.",
+      "explanation": "Et coordonne « Le soleil se couche » et l’ensemble « nous rentrons parce qu’il fait froid ». Parce que introduit une subordonnée de cause dépendant de « nous rentrons ».",
       "hint": "Repère et puis parce que."
     }
   ],
@@ -320,13 +320,13 @@
     {
       "id": "PCI11",
       "text": "Tu termineras ton travail. Tu pourras ensuite sortir.",
-      "prompt": "Réunis les phrases par subordination en employant quand.",
+      "prompt": "Réunis les phrases par subordination en employant quand. Adapte les temps si nécessaire.",
       "hint": "Quelle action doit être terminée avant l’autre ?",
       "correction": "Quand tu auras terminé ton travail, tu pourras sortir. On peut aussi placer la subordonnée après la principale.",
       "criteria": [
         "Introduire la subordonnée par quand.",
         "Conserver l’ordre chronologique des actions.",
-        "Employer un temps adapté : ici le futur antérieur."
+        "Employer des temps cohérents avec la succession des actions."
       ]
     },
     {
@@ -408,7 +408,7 @@
       "text": "Je crois que le train partira quand tous les voyageurs seront montés.",
       "prompt": "Délimite les propositions et précise de quelle proposition dépend chaque subordonnée.",
       "hint": null,
-      "correction": "[Je crois] est la principale. [Que le train partira quand tous les voyageurs seront montés] est la subordonnée complétive dépendant de crois. À l’intérieur de cette complétive, [quand tous les voyageurs seront montés] est une subordonnée temporelle qui dépend de le train partira.",
+      "correction": "[Je crois] : principale. [Que le train partira quand tous les voyageurs seront montés] : complétive dépendant de crois. À l’intérieur de cette complétive, [quand tous les voyageurs seront montés] : temporelle qui précise le moment du départ.",
       "criteria": [
         "Repérer les trois verbes conjugués.",
         "Délimiter la complétive entière, y compris la temporelle enchâssée.",
