@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "homophonie",
+      "questions": [
+        {
+          "id": "LEX-T-homophonie-1",
+          "prompt": "Une ancre retient le bateau. / L’encre sèche sur le papier. Quelle relation unit ancre et encre ?",
+          "answer": "L’homophonie",
+          "distractors": [
+            "La synonymie",
+            "La paronymie"
+          ],
+          "explanation": "Ancre et encre se prononcent de la même manière mais ont des graphies et des sens différents.",
+          "topic": "homophonie"
+        },
+        {
+          "id": "LEX-T-homophonie-2",
+          "prompt": "Quel mot complète la phrase : Le cheval franchit un … ?",
+          "answer": "Saut",
+          "distractors": [
+            "Sceau",
+            "Seau"
+          ],
+          "explanation": "Un saut est un mouvement qui permet de franchir un obstacle.",
+          "topic": "homophonie"
+        },
+        {
+          "id": "LEX-T-homophonie-3",
+          "prompt": "Quel couple présente une homophonie avec des graphies différentes ?",
+          "answer": "Voie / voix",
+          "distractors": [
+            "Voile / voile",
+            "Voie / voyage"
+          ],
+          "explanation": "Voie et voix ont la même prononciation mais des graphies et des sens différents.",
+          "topic": "homophonie"
+        },
+        {
+          "id": "LEX-T-homophonie-4",
+          "prompt": "Quel homophone de faim désigne l’achèvement de quelque chose ?",
+          "answer": "Fin",
+          "distractors": [
+            "Feint",
+            "Fente"
+          ],
+          "explanation": "La faim est le besoin de manger ; la fin est le terme de quelque chose.",
+          "topic": "homophonie"
+        },
+        {
+          "id": "LEX-T-homophonie-5",
+          "prompt": "Un chêne pousse dans le parc. / Une chaîne retient le portail. Quelle propriété partagent chêne et chaîne ?",
+          "answer": "La prononciation",
+          "distractors": [
+            "La graphie",
+            "Le sens"
+          ],
+          "explanation": "Les deux noms ont la même prononciation dans la prononciation française courante.",
+          "topic": "homophonie"
+        }
+      ]
+    },
+    {
+      "id": "homographie",
+      "questions": [
+        {
+          "id": "LEX-T-homographie-1",
+          "prompt": "Le président ouvre la séance. / Ils président la séance. Les deux formes président sont-elles homographes ?",
+          "answer": "Oui, elles ont la même graphie mais des prononciations différentes.",
+          "distractors": [
+            "Non, elles ont des graphies différentes.",
+            "Non, elles sont synonymes."
+          ],
+          "explanation": "Président est un nom dans la première phrase et une forme verbale dans la seconde.",
+          "topic": "homographie"
+        },
+        {
+          "id": "LEX-T-homographie-2",
+          "prompt": "Une grue soulève une poutre. / Une grue vole au-dessus du marais. Quelle relation unit les deux noms grue ?",
+          "answer": "Homographie et homophonie",
+          "distractors": [
+            "Paronymie seulement",
+            "Antonymie"
+          ],
+          "explanation": "Les deux noms désignent des réalités différentes et ont la même graphie et la même prononciation.",
+          "topic": "homographie"
+        },
+        {
+          "id": "LEX-T-homographie-3",
+          "prompt": "Il a acheté un poêle. / Elle cuisine dans une poêle. Quelle différence distingue ces homographes ?",
+          "answer": "Le genre et le sens",
+          "distractors": [
+            "La graphie",
+            "La prononciation"
+          ],
+          "explanation": "Un poêle est notamment un appareil de chauffage ; une poêle est un ustensile de cuisine.",
+          "topic": "homographie"
+        },
+        {
+          "id": "LEX-T-homographie-4",
+          "prompt": "Le car arrive. / Il reste car il pleut. Quelles sont les classes des deux emplois de car ?",
+          "answer": "Nom puis conjonction de coordination",
+          "distractors": [
+            "Deux noms",
+            "Verbe puis adverbe"
+          ],
+          "explanation": "Le premier désigne un véhicule ; le second introduit une explication.",
+          "topic": "homographie"
+        },
+        {
+          "id": "LEX-T-homographie-5",
+          "prompt": "Quel couple présente une homographie malgré une différence de genre ?",
+          "answer": "Un manche / une manche",
+          "distractors": [
+            "Un bateau / un navire",
+            "Un chant / un champ"
+          ],
+          "explanation": "Manche s’écrit de la même façon dans les deux emplois, mais son genre et son sens diffèrent.",
+          "topic": "homographie"
+        }
+      ]
+    },
+    {
+      "id": "paronymie",
+      "questions": [
+        {
+          "id": "LEX-T-paronymie-1",
+          "prompt": "Le médecin recommande de respecter la … du médicament. Quel mot convient ?",
+          "answer": "Posologie",
+          "distractors": [
+            "Pathologie",
+            "Psychologie"
+          ],
+          "explanation": "La posologie indique les doses et les modalités de prise.",
+          "topic": "paronymie"
+        },
+        {
+          "id": "LEX-T-paronymie-2",
+          "prompt": "Le médecin cherche à établir un … précis de la maladie.",
+          "answer": "Diagnostic",
+          "distractors": [
+            "Pronostic",
+            "Diapason"
+          ],
+          "explanation": "Le diagnostic identifie la maladie ; le pronostic prévoit son évolution.",
+          "topic": "paronymie"
+        },
+        {
+          "id": "LEX-T-paronymie-3",
+          "prompt": "Quel mot signifie qui agit avec prudence et discernement ?",
+          "answer": "Circonspect",
+          "distractors": [
+            "Circonscrit",
+            "Circulaire"
+          ],
+          "explanation": "Circonspect qualifie une personne prudente dans ses jugements ou ses actes.",
+          "topic": "paronymie"
+        },
+        {
+          "id": "LEX-T-paronymie-4",
+          "prompt": "Le suspect bénéficie d’une … d’innocence.",
+          "answer": "Présomption",
+          "distractors": [
+            "Préemption",
+            "Prescription"
+          ],
+          "explanation": "La présomption d’innocence est le principe selon lequel une personne est considérée innocente tant que sa culpabilité n’est pas établie.",
+          "topic": "paronymie"
+        },
+        {
+          "id": "LEX-T-paronymie-5",
+          "prompt": "Quelle différence distingue collision et collusion ?",
+          "answer": "Collision désigne un choc ; collusion une entente secrète.",
+          "distractors": [
+            "Les deux désignent un choc.",
+            "Collision désigne une entente ; collusion un choc."
+          ],
+          "explanation": "Ces paronymes ont des formes proches mais des sens différents.",
+          "topic": "paronymie"
+        }
+      ]
+    }
+  ]
+}
