@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "polysemie",
+      "questions": [
+        {
+          "id": "LEX-T-polysemie-1",
+          "prompt": "Le col d’une chemise / le col d’une montagne. Quel lien unit ces sens ?",
+          "answer": "Une analogie de forme ou de position",
+          "distractors": [
+            "Une opposition",
+            "Une synonymie"
+          ],
+          "explanation": "Les deux emplois renvoient à une zone resserrée ou de passage.",
+          "topic": "polysemie"
+        },
+        {
+          "id": "LEX-T-polysemie-2",
+          "prompt": "Une branche d’arbre / une branche de la médecine. Quel procédé explique le second sens ?",
+          "answer": "Une extension par analogie",
+          "distractors": [
+            "Une suffixation",
+            "Une antonymie"
+          ],
+          "explanation": "Une branche désigne par analogie une subdivision.",
+          "topic": "polysemie"
+        },
+        {
+          "id": "LEX-T-polysemie-3",
+          "prompt": "Un plateau de fromages / un plateau montagneux. Quel trait rapproche ces sens ?",
+          "answer": "Une surface relativement plane",
+          "distractors": [
+            "Une couleur identique",
+            "Une origine animale"
+          ],
+          "explanation": "La notion de surface plane rapproche les emplois.",
+          "topic": "polysemie"
+        },
+        {
+          "id": "LEX-T-polysemie-4",
+          "prompt": "Il ouvre la porte / il ouvre la séance. Que signifie ouvre dans le second emploi ?",
+          "answer": "Commence",
+          "distractors": [
+            "Déplace",
+            "Ferme"
+          ],
+          "explanation": "Ouvrir une séance signifie la faire commencer.",
+          "topic": "polysemie"
+        },
+        {
+          "id": "LEX-T-polysemie-5",
+          "prompt": "Une étoile brille dans le ciel / une étoile du cinéma. Pourquoi parler de polysémie ?",
+          "answer": "Le second sens évoque par analogie une personne qui se distingue.",
+          "distractors": [
+            "Les mots ont des sens opposés.",
+            "Les mots ont des graphies différentes."
+          ],
+          "explanation": "La célébrité est associée à l’éclat de l’astre.",
+          "topic": "polysemie"
+        }
+      ]
+    },
+    {
+      "id": "champ-semantique",
+      "questions": [
+        {
+          "id": "LEX-T-champ-semantique-1",
+          "prompt": "Le volume d’un livre, le volume sonore, le volume d’une boîte : que forment ces emplois ?",
+          "answer": "Une partie du champ sémantique de volume",
+          "distractors": [
+            "Une famille de mots",
+            "Un champ lexical du livre"
+          ],
+          "explanation": "Ils présentent différents sens du même mot.",
+          "topic": "champ-semantique"
+        },
+        {
+          "id": "LEX-T-champ-semantique-2",
+          "prompt": "Il a dénoué ses lacets / il a dénoué la crise. Quel emploi est figuré ?",
+          "answer": "Il a dénoué la crise.",
+          "distractors": [
+            "Il a dénoué ses lacets.",
+            "Aucun des deux."
+          ],
+          "explanation": "Résoudre une crise est assimilé au fait de défaire un nœud.",
+          "topic": "champ-semantique"
+        },
+        {
+          "id": "LEX-T-champ-semantique-3",
+          "prompt": "Une avalanche de messages. Quel sens prend avalanche ?",
+          "answer": "Une arrivée massive de messages",
+          "distractors": [
+            "Une chute de neige réelle",
+            "Un message isolé"
+          ],
+          "explanation": "Le sens figuré évoque une accumulation soudaine.",
+          "topic": "champ-semantique"
+        },
+        {
+          "id": "LEX-T-champ-semantique-4",
+          "prompt": "Quel ensemble illustre un champ sémantique ?",
+          "answer": "Le rayon du soleil, le rayon d’un magasin, le rayon d’un cercle",
+          "distractors": [
+            "Soleil, chaleur, lumière",
+            "Rayon, rayonnage, rayonner"
+          ],
+          "explanation": "Le même mot rayon est employé avec plusieurs sens.",
+          "topic": "champ-semantique"
+        },
+        {
+          "id": "LEX-T-champ-semantique-5",
+          "prompt": "Le rideau tombe / le rideau de pluie masque la route. Quel trait est transféré au second emploi ?",
+          "answer": "Ce qui masque la vue",
+          "distractors": [
+            "Ce qui sert à écrire",
+            "Ce qui produit un bruit"
+          ],
+          "explanation": "La pluie forme un écran comparable à un rideau.",
+          "topic": "champ-semantique"
+        }
+      ]
+    },
+    {
+      "id": "sens-contexte",
+      "questions": [
+        {
+          "id": "LEX-T-sens-contexte-1",
+          "prompt": "Il resta dubitatif : les preuves ne suffisaient pas à le convaincre. Que signifie dubitatif ?",
+          "answer": "Qui doute",
+          "distractors": [
+            "Qui est convaincu",
+            "Qui est pressé"
+          ],
+          "explanation": "Le manque de conviction indique le doute.",
+          "topic": "sens-contexte"
+        },
+        {
+          "id": "LEX-T-sens-contexte-2",
+          "prompt": "La réponse fut laconique : trois mots seulement. Que signifie laconique ?",
+          "answer": "Très concise",
+          "distractors": [
+            "Très agressive",
+            "Très détaillée"
+          ],
+          "explanation": "Trois mots seulement indiquent la brièveté.",
+          "topic": "sens-contexte"
+        },
+        {
+          "id": "LEX-T-sens-contexte-3",
+          "prompt": "Elle tergiversait, reportant sans cesse le moment de choisir. Que signifie tergiverser ?",
+          "answer": "Retarder une décision par des hésitations",
+          "distractors": [
+            "Décider immédiatement",
+            "Se souvenir"
+          ],
+          "explanation": "Le report répété indique une hésitation prolongée.",
+          "topic": "sens-contexte"
+        },
+        {
+          "id": "LEX-T-sens-contexte-4",
+          "prompt": "Le sol était meuble : la pelle s’y enfonçait facilement. Que signifie meuble ?",
+          "answer": "Peu compact",
+          "distractors": [
+            "Recouvert de mobilier",
+            "Gelé"
+          ],
+          "explanation": "La facilité à creuser indique un sol peu compact.",
+          "topic": "sens-contexte"
+        },
+        {
+          "id": "LEX-T-sens-contexte-5",
+          "prompt": "Il se montra magnanime : il pardonna à son adversaire vaincu. Que signifie magnanime ?",
+          "answer": "Généreux envers autrui, même envers un adversaire",
+          "distractors": [
+            "Avide de vengeance",
+            "Indifférent à tout"
+          ],
+          "explanation": "Le pardon manifeste ici la grandeur d’âme.",
+          "topic": "sens-contexte"
+        }
+      ]
+    },
+    {
+      "id": "denotation-connotation",
+      "questions": [
+        {
+          "id": "LEX-T-denotation-connotation-1",
+          "prompt": "Un palace / un hôtel. Quelle association palace suggère-t-il généralement ?",
+          "answer": "Le luxe",
+          "distractors": [
+            "La gratuité",
+            "La solitude"
+          ],
+          "explanation": "Palace évoque un établissement luxueux.",
+          "topic": "denotation-connotation"
+        },
+        {
+          "id": "LEX-T-denotation-connotation-2",
+          "prompt": "Une couronne figure sur l’emblème du royaume. Quelle valeur symbolique peut-elle prendre ?",
+          "answer": "Le pouvoir monarchique",
+          "distractors": [
+            "La vitesse",
+            "La pauvreté"
+          ],
+          "explanation": "La couronne est traditionnellement associée à la royauté.",
+          "topic": "denotation-connotation"
+        },
+        {
+          "id": "LEX-T-denotation-connotation-3",
+          "prompt": "Il a choisi une tenue sobre. Quel jugement ce mot peut-il suggérer ici ?",
+          "answer": "Une appréciation de la simplicité",
+          "distractors": [
+            "Une accusation de violence",
+            "Une indication de prix précise"
+          ],
+          "explanation": "Sobre peut valoriser l’absence d’excès.",
+          "topic": "denotation-connotation"
+        },
+        {
+          "id": "LEX-T-denotation-connotation-4",
+          "prompt": "Une pluie fine / une pluie maussade. Quel adjectif exprime davantage une appréciation subjective ?",
+          "answer": "Maussade",
+          "distractors": [
+            "Fine",
+            "Les deux désignent uniquement une quantité."
+          ],
+          "explanation": "Maussade traduit une impression désagréable.",
+          "topic": "denotation-connotation"
+        },
+        {
+          "id": "LEX-T-denotation-connotation-5",
+          "prompt": "Un nid d’oiseau / un nid douillet pour un couple. Quelle association le second emploi suggère-t-il ?",
+          "answer": "La protection et l’intimité",
+          "distractors": [
+            "La menace militaire",
+            "La distance géographique"
+          ],
+          "explanation": "Le nid évoque par analogie un refuge chaleureux.",
+          "topic": "denotation-connotation"
+        }
+      ]
+    },
+    {
+      "id": "connotations-jugement",
+      "questions": [
+        {
+          "id": "LEX-T-connotations-jugement-1",
+          "prompt": "Un chercheur persévérant / un chercheur entêté. Quel adjectif est généralement péjoratif ?",
+          "answer": "Entêté",
+          "distractors": [
+            "Persévérant",
+            "Chercheur"
+          ],
+          "explanation": "Entêté suggère une obstination excessive.",
+          "topic": "connotations-jugement"
+        },
+        {
+          "id": "LEX-T-connotations-jugement-2",
+          "prompt": "Le critique salue une interprétation magistrale. Quel jugement porte-t-il ?",
+          "answer": "Très favorable",
+          "distractors": [
+            "Défavorable",
+            "Strictement neutre"
+          ],
+          "explanation": "Magistrale valorise la qualité de l’interprétation.",
+          "topic": "connotations-jugement"
+        },
+        {
+          "id": "LEX-T-connotations-jugement-3",
+          "prompt": "Il qualifie le projet de dérisoire. Quelle valeur domine ?",
+          "answer": "Péjorative",
+          "distractors": [
+            "Méliorative",
+            "Strictement descriptive"
+          ],
+          "explanation": "Dérisoire dévalorise l’importance du projet.",
+          "topic": "connotations-jugement"
+        },
+        {
+          "id": "LEX-T-connotations-jugement-4",
+          "prompt": "« Quel travail impeccable ! » dit-elle devant les pages couvertes d’erreurs. Quel effet produit impeccable ?",
+          "answer": "Une critique ironique",
+          "distractors": [
+            "Un compliment sincère",
+            "Une mesure de longueur"
+          ],
+          "explanation": "Le contexte contredit le compliment apparent.",
+          "topic": "connotations-jugement"
+        },
+        {
+          "id": "LEX-T-connotations-jugement-5",
+          "prompt": "Un personnage réservé / un personnage renfermé. Quel terme suggère plus facilement un jugement défavorable ?",
+          "answer": "Renfermé",
+          "distractors": [
+            "Réservé",
+            "Personnage"
+          ],
+          "explanation": "Renfermé peut présenter le retrait comme un défaut.",
+          "topic": "connotations-jugement"
+        }
+      ]
+    },
+    {
+      "id": "connotations-litterature",
+      "questions": [
+        {
+          "id": "LEX-T-connotations-litterature-1",
+          "prompt": "Le narrateur décrit le héros comme un pantin docile entre les mains du ministre. Que suggère pantin ?",
+          "answer": "Une absence d’autonomie",
+          "distractors": [
+            "Une grande indépendance",
+            "Une profession de marionnettiste"
+          ],
+          "explanation": "L’image du pantin dévalorise le personnage en le présentant comme manipulé.",
+          "topic": "connotations-litterature"
+        },
+        {
+          "id": "LEX-T-connotations-litterature-2",
+          "prompt": "Le narrateur évoque les mains secourables de son hôte. Quel effet produit secourables ?",
+          "answer": "Il valorise la générosité de l’hôte.",
+          "distractors": [
+            "Il condamne son indifférence.",
+            "Il précise la taille de ses mains."
+          ],
+          "explanation": "Secourables suggère une disposition à aider.",
+          "topic": "connotations-litterature"
+        },
+        {
+          "id": "LEX-T-connotations-litterature-3",
+          "prompt": "Le personnage appelle ses rivaux une meute. Quelle valeur prend ce terme ?",
+          "answer": "Une valeur dévalorisante qui les assimile à des animaux menaçants",
+          "distractors": [
+            "Une description de leur métier",
+            "Un éloge de leur politesse"
+          ],
+          "explanation": "La métaphore animale suggère ici une menace collective.",
+          "topic": "connotations-litterature"
+        },
+        {
+          "id": "LEX-T-connotations-litterature-4",
+          "prompt": "« Notre illustre protecteur ! » s’exclame le personnage après avoir été abandonné par celui-ci. Quelle lecture est justifiée ?",
+          "answer": "Un éloge apparent qui devient un reproche ironique",
+          "distractors": [
+            "Une gratitude sans réserve",
+            "Une indication de nationalité"
+          ],
+          "explanation": "L’abandon contredit les qualités suggérées par illustre et protecteur.",
+          "topic": "connotations-litterature"
+        },
+        {
+          "id": "LEX-T-connotations-litterature-5",
+          "prompt": "Le narrateur qualifie la demeure familiale de sanctuaire de ses souvenirs. Quelle association domine ?",
+          "answer": "Le caractère précieux et presque sacré des souvenirs",
+          "distractors": [
+            "La banalité du logement",
+            "La preuve que la maison est une église"
+          ],
+          "explanation": "Sanctuaire confère aux souvenirs une valeur affective et sacrée.",
+          "topic": "connotations-litterature"
+        }
+      ]
+    }
+  ]
+}
