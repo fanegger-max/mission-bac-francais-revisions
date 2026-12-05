@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "lexique-prefixes",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-prefixes-1",
+            "text": "reconstruire",
+            "prompt": "Quel sens apporte re- ?",
+            "answer": "Construire de nouveau",
+            "options": [
+              "Construire de nouveau",
+              "Construire avant",
+              "Construire moins"
+            ],
+            "explanation": "Re- indique la répétition de la construction.",
+            "hint": "Compare avec construire."
+          },
+          {
+            "id": "LEX-R-G-prefixes-2",
+            "text": "malhonnête",
+            "prompt": "Quel élément modifie le sens de honnête ?",
+            "answer": "mal-",
+            "options": [
+              "mal-",
+              "-ête",
+              "hon-"
+            ],
+            "explanation": "Mal- marque ici une opposition à l’honnêteté.",
+            "hint": "Repère la base honnête."
+          },
+          {
+            "id": "LEX-R-G-prefixes-3",
+            "text": "extraterrestre",
+            "prompt": "Quel sens apporte extra- ?",
+            "answer": "En dehors de",
+            "options": [
+              "En dehors de",
+              "Au-dessous de",
+              "Avant"
+            ],
+            "explanation": "Extra- signifie ici en dehors de la Terre.",
+            "hint": "Pense à un être venu d’une autre planète."
+          },
+          {
+            "id": "LEX-R-G-prefixes-4",
+            "text": "cohabiter",
+            "prompt": "Que signifie co- ?",
+            "answer": "Ensemble",
+            "options": [
+              "Ensemble",
+              "Après",
+              "À nouveau"
+            ],
+            "explanation": "Cohabiter signifie habiter ensemble.",
+            "hint": "Imagine deux personnes dans un même logement."
+          },
+          {
+            "id": "LEX-R-G-prefixes-5",
+            "text": "désobéir",
+            "prompt": "Quelle est la base de ce verbe ?",
+            "answer": "obéir",
+            "options": [
+              "obéir",
+              "désir",
+              "obéissance"
+            ],
+            "explanation": "Dés- est ajouté à obéir et marque ici le refus d’obéir.",
+            "hint": "Cherche le verbe sans le préfixe."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-prefixes-1",
+            "text": "bimensuel",
+            "prompt": "Identifiez le préfixe et expliquez le sens du mot.",
+            "hint": "Pensez au nombre de parutions dans un mois.",
+            "correction": "Bi- signifie deux : bimensuel signifie deux fois par mois.",
+            "criteria": [
+              "Je relève bi-.",
+              "Je précise deux fois par mois."
+            ]
+          },
+          {
+            "id": "LEX-R-I-prefixes-2",
+            "text": "mécontent",
+            "prompt": "Identifiez le préfixe et expliquez son effet.",
+            "hint": "Comparez avec content.",
+            "correction": "Mé- marque ici la négation de la satisfaction : mécontent signifie insatisfait.",
+            "criteria": [
+              "Je relève mé-.",
+              "J’explique l’absence de satisfaction."
+            ]
+          },
+          {
+            "id": "LEX-R-I-prefixes-3",
+            "text": "transatlantique",
+            "prompt": "Expliquez la valeur du préfixe.",
+            "hint": "Imaginez un trajet entre les deux rives de l’Atlantique.",
+            "correction": "Trans- signifie à travers ou au-delà : un trajet transatlantique traverse l’Atlantique.",
+            "criteria": [
+              "Je relève trans-.",
+              "J’explique la traversée de l’Atlantique."
+            ]
+          },
+          {
+            "id": "LEX-R-I-prefixes-4",
+            "text": "dévisser",
+            "prompt": "Expliquez la formation et le sens.",
+            "hint": "Comparez avec visser.",
+            "correction": "Dé- ajouté à visser marque l’action inverse : desserrer ou retirer ce qui est vissé.",
+            "criteria": [
+              "Je relève dé- et visser.",
+              "J’explique l’inversion de l’action."
+            ]
+          },
+          {
+            "id": "LEX-R-I-prefixes-5",
+            "text": "préinscription",
+            "prompt": "Identifiez la base et la valeur du préfixe.",
+            "hint": "Situez cette démarche par rapport à l’inscription définitive.",
+            "correction": "Pré- ajouté à inscription indique une démarche préalable.",
+            "criteria": [
+              "Je relève inscription et pré-.",
+              "J’explique l’antériorité."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-prefixes-1",
+            "text": "unilatéral, bilatéral",
+            "prompt": "Comparez les éléments initiaux et le sens des deux adjectifs.",
+            "hint": null,
+            "correction": "Uni- indique un seul côté ou une seule partie ; bi- indique deux côtés ou deux parties.",
+            "criteria": [
+              "Je relève uni- et bi-.",
+              "Je distingue un et deux côtés ou parties."
+            ]
+          },
+          {
+            "id": "LEX-R-A-prefixes-2",
+            "text": "hyperactif, hypoactif",
+            "prompt": "Expliquez l’opposition de sens.",
+            "hint": null,
+            "correction": "Hyper- indique une activité excessive ; hypo- une activité inférieure à la normale.",
+            "criteria": [
+              "Je relève hyper- et hypo-.",
+              "Je distingue excès et insuffisance."
+            ]
+          },
+          {
+            "id": "LEX-R-A-prefixes-3",
+            "text": "déshabiller, désagréable",
+            "prompt": "Comparez les valeurs de dés-.",
+            "hint": null,
+            "correction": "Déshabiller inverse l’action d’habiller ; désagréable exprime le contraire d’agréable.",
+            "criteria": [
+              "Je distingue inversion d’action et opposition de qualité.",
+              "Je cite les deux bases."
+            ]
+          },
+          {
+            "id": "LEX-R-A-prefixes-4",
+            "text": "replanter, transplanter",
+            "prompt": "Expliquez les différences de formation et de sens.",
+            "hint": null,
+            "correction": "Re- indique une nouvelle plantation ; trans- indique le transfert d’une plante vers un autre lieu.",
+            "criteria": [
+              "Je relève re- et trans-.",
+              "Je distingue répétition et transfert."
+            ]
+          },
+          {
+            "id": "LEX-R-A-prefixes-5",
+            "text": "illisible, irréalisable",
+            "prompt": "Analysez les préfixes et justifiez leur forme.",
+            "hint": null,
+            "correction": "Il- et ir- sont des variantes de in- devant l et r ; elles expriment la négation de la possibilité de lire ou de réaliser.",
+            "criteria": [
+              "Je relève il- et ir-.",
+              "Je relie les variantes à la consonne suivante.",
+              "J’explique les deux sens négatifs."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-suffixes",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-suffixes-1",
+            "text": "nageur",
+            "prompt": "Quel suffixe désigne celui qui nage ?",
+            "answer": "-eur",
+            "options": [
+              "-eur",
+              "-age",
+              "-able"
+            ],
+            "explanation": "-eur forme un nom d’agent.",
+            "hint": "Compare avec nager."
+          },
+          {
+            "id": "LEX-R-G-suffixes-2",
+            "text": "cassable",
+            "prompt": "Quel sens apporte -able ?",
+            "answer": "Qui peut être cassé",
+            "options": [
+              "Qui peut être cassé",
+              "Qui casse toujours",
+              "Qui ne casse jamais"
+            ],
+            "explanation": "-able exprime la possibilité d’être cassé.",
+            "hint": "Pense à un objet fragile."
+          },
+          {
+            "id": "LEX-R-G-suffixes-3",
+            "text": "blancheur",
+            "prompt": "Quelle classe grammaticale a le mot obtenu ?",
+            "answer": "Nom",
+            "options": [
+              "Nom",
+              "Verbe",
+              "Adverbe"
+            ],
+            "explanation": "-eur forme ici un nom de qualité à partir de blanc (radical blanch-).",
+            "hint": "Essaie de placer un déterminant devant le mot."
+          },
+          {
+            "id": "LEX-R-G-suffixes-4",
+            "text": "renardeau",
+            "prompt": "Quel sens apporte -eau ?",
+            "answer": "Petit du renard",
+            "options": [
+              "Petit du renard",
+              "Lieu où vit le renard",
+              "Personne qui chasse le renard"
+            ],
+            "explanation": "Le suffixe -eau désigne ici le jeune animal.",
+            "hint": "Compare avec renard."
+          },
+          {
+            "id": "LEX-R-G-suffixes-5",
+            "text": "bruyamment",
+            "prompt": "Quelle classe grammaticale a ce mot ?",
+            "answer": "Adverbe",
+            "options": [
+              "Adverbe",
+              "Nom",
+              "Adjectif"
+            ],
+            "explanation": "Le suffixe adverbial -amment permet de former bruyamment à partir de bruyant.",
+            "hint": "Observe comment il peut préciser un verbe."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-suffixes-1",
+            "text": "boulangerie",
+            "prompt": "Identifiez le suffixe et expliquez le sens du nom.",
+            "hint": "Comparez avec boulanger.",
+            "correction": "-ie ajouté à boulanger désigne notamment le commerce du boulanger.",
+            "criteria": [
+              "Je relève -ie.",
+              "J’explique le sens de lieu de commerce."
+            ]
+          },
+          {
+            "id": "LEX-R-I-suffixes-2",
+            "text": "robustesse",
+            "prompt": "Identifiez le suffixe et les classes grammaticales de la base et du mot dérivé.",
+            "hint": "Comparez avec robuste.",
+            "correction": "-esse forme le nom robustesse à partir de l’adjectif robuste.",
+            "criteria": [
+              "Je relève -esse.",
+              "Je distingue adjectif et nom."
+            ]
+          },
+          {
+            "id": "LEX-R-I-suffixes-3",
+            "text": "verdâtre",
+            "prompt": "Expliquez la valeur du suffixe.",
+            "hint": "Comparez avec vert.",
+            "correction": "-âtre indique une teinte qui tire sur le vert, parfois avec une nuance dépréciative.",
+            "criteria": [
+              "Je relève -âtre.",
+              "J’explique la nuance de couleur."
+            ]
+          },
+          {
+            "id": "LEX-R-I-suffixes-4",
+            "text": "clochette",
+            "prompt": "Identifiez le suffixe et expliquez son apport de sens.",
+            "hint": "Comparez avec cloche.",
+            "correction": "-ette est diminutif : une clochette est une petite cloche.",
+            "criteria": [
+              "Je relève -ette.",
+              "J’explique la petite dimension."
+            ]
+          },
+          {
+            "id": "LEX-R-I-suffixes-5",
+            "text": "prudemment",
+            "prompt": "Expliquez la formation et la classe du mot.",
+            "hint": "Comparez avec prudent.",
+            "correction": "L’adverbe prudemment est formé sur prudent avec la terminaison adverbiale -emment.",
+            "criteria": [
+              "Je relève prudent et -emment.",
+              "J’identifie un adverbe."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-suffixes-1",
+            "text": "pêcheur, pêcherie",
+            "prompt": "Comparez la formation et le sens des deux noms.",
+            "hint": null,
+            "correction": "Pêcheur désigne celui qui pêche (-eur) ; pêcherie désigne notamment un établissement ou un lieu de pêche (-erie).",
+            "criteria": [
+              "Je relève -eur et -erie.",
+              "Je distingue personne et lieu ou établissement."
+            ]
+          },
+          {
+            "id": "LEX-R-A-suffixes-2",
+            "text": "réparable, réparation",
+            "prompt": "Analysez les suffixes et les classes grammaticales.",
+            "hint": null,
+            "correction": "-able forme un adjectif de possibilité ; -ation forme un nom d’action, sur la base de réparer.",
+            "criteria": [
+              "Je relève -able et -ation.",
+              "Je distingue adjectif et nom.",
+              "Je précise les deux valeurs."
+            ]
+          },
+          {
+            "id": "LEX-R-A-suffixes-3",
+            "text": "rougeâtre, rougeur",
+            "prompt": "Comparez les formations et les sens.",
+            "hint": null,
+            "correction": "-âtre forme un adjectif de nuance de couleur ; -eur forme un nom désignant la qualité ou la manifestation du rouge.",
+            "criteria": [
+              "Je relève les suffixes.",
+              "Je distingue adjectif et nom.",
+              "J’explique les deux sens."
+            ]
+          },
+          {
+            "id": "LEX-R-A-suffixes-4",
+            "text": "montagnard, montagneux",
+            "prompt": "Expliquez la différence de sens et de formation.",
+            "hint": null,
+            "correction": "-ard forme notamment un nom désignant une personne de la montagne ; -eux forme un adjectif caractérisant un relief riche en montagnes.",
+            "criteria": [
+              "Je relève -ard et -eux.",
+              "Je distingue les sens."
+            ]
+          },
+          {
+            "id": "LEX-R-A-suffixes-5",
+            "text": "sincère, sincèrement, sincérité",
+            "prompt": "Analysez les deux dérivations.",
+            "hint": null,
+            "correction": "-ment forme un adverbe à partir de sincère ; -ité forme le nom sincérité avec adaptation du radical.",
+            "criteria": [
+              "Je relève -ment et -ité.",
+              "Je distingue adverbe et nom.",
+              "Je relie les deux mots à sincère."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
