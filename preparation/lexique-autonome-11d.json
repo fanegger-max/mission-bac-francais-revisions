@@ -7,10 +7,10 @@
       "autonomous": [
         {
           "id": "LEX-A-homophonie-1",
-          "text": "Le conte raconte les aventures d’un comte qui règle ses comptes.",
-          "prompt": "Analysez les relations de forme entre conte, comte et comptes, puis expliquez leurs sens.",
+          "text": "Le conte raconte les aventures d’un comte qui règle un compte.",
+          "prompt": "Analysez les relations de forme entre conte, comte et compte, puis expliquez leurs sens.",
           "hint": null,
-          "correction": "Conte désigne un récit, comte un titre de noblesse, comptes des relevés ou calculs. Ces formes sont homophones mais leurs graphies et leurs sens diffèrent.",
+          "correction": "Conte désigne un récit, comte un titre de noblesse, compte un relevé ou un calcul. Ces trois noms au singulier sont homophones mais leurs graphies et leurs sens diffèrent.",
           "criteria": [
             "Je relève les trois formes.",
             "Je distingue leurs sens.",
@@ -153,14 +153,14 @@
         },
         {
           "id": "LEX-A-paronymie-2",
-          "text": "Le critique souligne l’imminence de cet écrivain dans le monde littéraire.",
+          "text": "Le jury salue les qualités imminentes de cette chercheuse.",
           "prompt": "Corrigez le mot impropre et expliquez la distinction.",
           "hint": null,
-          "correction": "Le critique souligne l’éminence de cet écrivain, c’est-à-dire son rang ou sa qualité remarquable. Imminence désigne le caractère de ce qui va survenir très bientôt.",
+          "correction": "Le jury salue les qualités éminentes de cette chercheuse : des qualités remarquables. Imminent signifie sur le point de survenir.",
           "criteria": [
-            "Je propose éminence.",
-            "Je définis éminence.",
-            "Je distingue imminence."
+            "Je remplace imminentes par éminentes.",
+            "Je définis éminent.",
+            "Je distingue imminent."
           ]
         },
         {
@@ -177,7 +177,7 @@
         },
         {
           "id": "LEX-A-paronymie-4",
-          "text": "Le témoin a apporté une précision sur les faits. / Le témoin a fait preuve de prévision.",
+          "text": "Le témoin apporte une précision sur les faits. / La prévision d’une tempête inquiète les marins.",
           "prompt": "Expliquez les sens de précision et prévision puis rédigez une phrase pertinente pour chacun.",
           "hint": null,
           "correction": "Précision désigne ici un détail exact ou complémentaire ; prévision désigne l’anticipation d’un événement. Exemples : Il apporte une précision sur la date. La prévision d’une tempête entraîne l’annulation du voyage.",
