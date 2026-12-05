@@ -1,0 +1,172 @@
+{
+  "counts": {
+    "guided": 130,
+    "intermediate": 130,
+    "autonomous": 130,
+    "memory": 156
+  },
+  "modules": 26,
+  "uniqueIds": 390,
+  "issues": [
+    {
+      "id": "LEX-I-prefixes-1",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-prefixes-2",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-prefixes-3",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-prefixes-4",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-prefixes-5",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-suffixes-1",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-suffixes-2",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-suffixes-3",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-suffixes-4",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-suffixes-5",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-derivation-1",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-derivation-2",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-derivation-3",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-derivation-4",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-derivation-5",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-familles-1",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-familles-2",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-familles-3",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-familles-4",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-familles-5",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-composition-populaire-1",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-composition-populaire-2",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-composition-populaire-3",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-composition-populaire-4",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-composition-populaire-5",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-composition-savante-1",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-composition-savante-2",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-composition-savante-3",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-composition-savante-4",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-composition-savante-5",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-emprunts-1",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-emprunts-2",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-emprunts-3",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-emprunts-4",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-emprunts-5",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-sigles-abreviations-1",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-sigles-abreviations-2",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-sigles-abreviations-3",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-sigles-abreviations-4",
+      "criteria": "missing or generic"
+    },
+    {
+      "id": "LEX-I-sigles-abreviations-5",
+      "criteria": "missing or generic"
+    }
+  ]
+}
