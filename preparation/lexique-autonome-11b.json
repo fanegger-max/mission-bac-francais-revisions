@@ -1,0 +1,394 @@
+{
+  "modules": [
+    {
+      "id": "synonymie",
+      "title": "Les synonymes et les nuances de sens",
+      "courseAnchor": "relations-sens",
+      "autonomous": [
+        {
+          "id": "LEX-A-synonymie-1",
+          "text": "Le narrateur affirme que le personnage ment. / Le narrateur suggère que le personnage ment.",
+          "prompt": "Comparez les deux verbes et expliquez pourquoi leur substitution modifie l’analyse.",
+          "hint": null,
+          "correction": "Affirmer présente explicitement une idée ; suggérer la laisse entendre. Le remplacement modifie le degré d’explicitation.",
+          "criteria": [
+            "Je définis les deux verbes.",
+            "Je distingue affirmation explicite et suggestion."
+          ]
+        },
+        {
+          "id": "LEX-A-synonymie-2",
+          "text": "Il observe la scène. / Il surveille la scène.",
+          "prompt": "Analysez la nuance entre les verbes.",
+          "hint": null,
+          "correction": "Observer implique de regarder attentivement ; surveiller implique une vigilance orientée vers le contrôle ou la sécurité.",
+          "criteria": [
+            "Je relève le sens commun.",
+            "Je précise la nuance de vigilance."
+          ]
+        },
+        {
+          "id": "LEX-A-synonymie-3",
+          "text": "L’auteur critique, condamne et dénonce cette pratique.",
+          "prompt": "Comparez les trois verbes sans les considérer comme parfaitement interchangeables.",
+          "hint": null,
+          "correction": "Critiquer consiste à porter un jugement défavorable ici ; condamner marque une réprobation nette ; dénoncer met en évidence un fait jugé répréhensible.",
+          "criteria": [
+            "Je distingue les trois valeurs.",
+            "Je justifie la non-interchangeabilité."
+          ]
+        },
+        {
+          "id": "LEX-A-synonymie-4",
+          "text": "Une réponse précise. / Une réponse exacte.",
+          "prompt": "Expliquez pourquoi ces adjectifs ne sont pas toujours synonymes.",
+          "hint": null,
+          "correction": "Précise signifie détaillée ou déterminée sans ambiguïté ; exacte signifie conforme à la réalité. Une réponse peut être exacte mais peu précise.",
+          "criteria": [
+            "Je définis les deux adjectifs.",
+            "Je donne un contre-exemple pertinent."
+          ]
+        },
+        {
+          "id": "LEX-A-synonymie-5",
+          "text": "Il murmure, parle, crie.",
+          "prompt": "Analysez les relations de sens et classez les verbes selon l’intensité sonore.",
+          "hint": null,
+          "correction": "Parler est le terme général ; murmurer et crier précisent une faible ou forte intensité sonore. L’ordre usuel est murmurer, parler à voix normale, crier.",
+          "criteria": [
+            "Je distingue terme général et verbes spécifiques.",
+            "Je justifie le classement sonore."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "antonymie",
+      "title": "Les antonymes en contexte",
+      "courseAnchor": "relations-sens",
+      "autonomous": [
+        {
+          "id": "LEX-A-antonymie-1",
+          "text": "Une personne froide. / Une boisson froide.",
+          "prompt": "Proposez des antonymes adaptés et expliquez leur différence.",
+          "hint": null,
+          "correction": "Une personne chaleureuse ; une boisson chaude. Le premier emploi concerne l’attitude, le second la température.",
+          "criteria": [
+            "Je propose deux antonymes adaptés.",
+            "Je distingue les sens."
+          ]
+        },
+        {
+          "id": "LEX-A-antonymie-2",
+          "text": "Présent / absent ; grand / petit.",
+          "prompt": "Comparez les deux oppositions dans un contexte de présence en classe et de taille.",
+          "hint": null,
+          "correction": "Présent et absent s’excluent dans le contexte défini ; grand et petit admettent des degrés intermédiaires.",
+          "criteria": [
+            "Je distingue les deux types d’opposition.",
+            "Je justifie par les degrés intermédiaires."
+          ]
+        },
+        {
+          "id": "LEX-A-antonymie-3",
+          "text": "Le professeur enseigne une notion à l’élève ; l’élève apprend cette notion.",
+          "prompt": "Ces verbes sont-ils nécessairement réciproques ? Justifiez.",
+          "hint": null,
+          "correction": "Ils décrivent des activités liées mais enseigner ne garantit pas qu’un élève apprenne. Ils ne constituent donc pas une relation réciproque stricte.",
+          "criteria": [
+            "Je distingue les activités.",
+            "Je montre que l’une ne garantit pas l’autre."
+          ]
+        },
+        {
+          "id": "LEX-A-antonymie-4",
+          "text": "Il promettait des merveilles ; il ne livra que des ruines.",
+          "prompt": "Analysez l’opposition sans présenter merveilles et ruines comme des antonymes systématiques.",
+          "hint": null,
+          "correction": "Le contexte oppose une promesse valorisante à un résultat désastreux. Les noms ne sont pas des antonymes lexicaux réguliers.",
+          "criteria": [
+            "Je cite les deux noms.",
+            "J’explique le contraste.",
+            "Je distingue opposition contextuelle et antonymie."
+          ]
+        },
+        {
+          "id": "LEX-A-antonymie-5",
+          "text": "Construire / déconstruire ; loyal / déloyal.",
+          "prompt": "Comparez la formation et la nature des oppositions.",
+          "hint": null,
+          "correction": "Dé- inverse ici une action dans déconstruire et marque l’opposition à une qualité dans déloyal.",
+          "criteria": [
+            "Je relève le préfixe.",
+            "Je distingue les deux valeurs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hyperonymie",
+      "title": "Les termes génériques et spécifiques",
+      "courseAnchor": "relations-sens",
+      "autonomous": [
+        {
+          "id": "LEX-A-hyperonymie-1",
+          "text": "Animal, oiseau, rapace, aigle.",
+          "prompt": "Organisez ces termes selon leur degré de généralité et justifiez chaque inclusion.",
+          "hint": null,
+          "correction": "Animal → oiseau → rapace → aigle. Chaque aigle est un rapace, chaque rapace un oiseau, chaque oiseau un animal.",
+          "criteria": [
+            "Je donne le classement.",
+            "Je justifie les trois inclusions."
+          ]
+        },
+        {
+          "id": "LEX-A-hyperonymie-2",
+          "text": "Un violon et un piano occupaient la scène. Ces instruments avaient été accordés.",
+          "prompt": "Analysez la reprise nominale et son effet.",
+          "hint": null,
+          "correction": "Instruments est un hyperonyme commun de violon et piano ; la reprise regroupe les deux référents.",
+          "criteria": [
+            "Je nomme l’hyperonyme.",
+            "Je précise les deux référents.",
+            "J’explique le regroupement."
+          ]
+        },
+        {
+          "id": "LEX-A-hyperonymie-3",
+          "text": "Un arbre, une branche, une feuille.",
+          "prompt": "Peut-on présenter arbre comme hyperonyme des deux autres noms ?",
+          "hint": null,
+          "correction": "Non : branche et feuille sont des parties d’un arbre, non des sortes d’arbres. Il faut distinguer inclusion de catégories et relation partie-tout.",
+          "criteria": [
+            "Je refuse l’hyperonymie.",
+            "Je justifie par la relation partie-tout."
+          ]
+        },
+        {
+          "id": "LEX-A-hyperonymie-4",
+          "text": "Un personnage, un protagoniste, un narrateur.",
+          "prompt": "Expliquez pourquoi un classement unique du plus général au plus spécifique serait trompeur.",
+          "hint": null,
+          "correction": "Un protagoniste est un personnage principal ; un narrateur raconte et peut être extérieur à l’histoire. Les catégories ne s’emboîtent pas nécessairement.",
+          "criteria": [
+            "Je définis protagoniste.",
+            "Je définis narrateur.",
+            "Je justifie la limite du classement."
+          ]
+        },
+        {
+          "id": "LEX-A-hyperonymie-5",
+          "text": "Une tulipe rouge se fanait. La plante perdait ses pétales.",
+          "prompt": "Analysez le choix de la reprise et la perte de précision.",
+          "hint": null,
+          "correction": "Plante est un hyperonyme de tulipe ; la reprise conserve le référent mais ne précise plus l’espèce au sens courant ni la couleur.",
+          "criteria": [
+            "Je nomme l’hyperonyme.",
+            "Je reconnais le même référent.",
+            "Je précise les informations perdues."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champ-lexical-identification",
+      "title": "Identifier un champ lexical",
+      "courseAnchor": "relations-sens",
+      "autonomous": [
+        {
+          "id": "LEX-A-champ-lexical-identification-1",
+          "text": "Le marin consulta la carte, ajusta la voile et scruta l’horizon.",
+          "prompt": "Identifiez le champ lexical dominant et distinguez les indices spécialisés des indices contextuels.",
+          "hint": null,
+          "correction": "Marin et voile évoquent directement la navigation ; carte et horizon prennent cette valeur dans le contexte.",
+          "criteria": [
+            "Je nomme la navigation.",
+            "Je cite les indices directs.",
+            "Je distingue les indices contextuels."
+          ]
+        },
+        {
+          "id": "LEX-A-champ-lexical-identification-2",
+          "text": "Le juge entendit le témoin, examina les preuves et prononça le verdict.",
+          "prompt": "Analysez le champ lexical et les classes grammaticales de quatre indices.",
+          "hint": null,
+          "correction": "Juge, témoin, preuves et verdict sont des noms liés à la justice ; prononça est un verbe dont le complément précise l’emploi judiciaire.",
+          "criteria": [
+            "Je nomme la justice.",
+            "Je cite quatre indices.",
+            "Je précise leurs classes."
+          ]
+        },
+        {
+          "id": "LEX-A-champ-lexical-identification-3",
+          "text": "La lecture, le lecteur, lire, le livre, la bibliothèque.",
+          "prompt": "Distinguez les mots apparentés et le champ lexical.",
+          "hint": null,
+          "correction": "Lecture, lecteur et lire sont apparentés ; les cinq termes relèvent du domaine de la lecture.",
+          "criteria": [
+            "Je relève les trois mots apparentés.",
+            "Je distingue le champ lexical."
+          ]
+        },
+        {
+          "id": "LEX-A-champ-lexical-identification-4",
+          "text": "Le soleil brillait, les fleurs s’ouvraient et les enfants riaient.",
+          "prompt": "Peut-on ranger tous les mots dans un champ lexical de la joie ? Justifiez.",
+          "hint": null,
+          "correction": "Riaient évoque directement la joie ; soleil et fleurs peuvent contribuer à une atmosphère agréable sans désigner des émotions.",
+          "criteria": [
+            "Je distingue sens lexical et effet contextuel.",
+            "Je justifie par des citations."
+          ]
+        },
+        {
+          "id": "LEX-A-champ-lexical-identification-5",
+          "text": "Le débat s’enflamma, les accusations fusèrent et les adversaires ripostèrent.",
+          "prompt": "Identifiez les domaines de sens mobilisés et expliquez les emplois figurés.",
+          "hint": null,
+          "correction": "S’enflamma évoque le feu ; fusèrent et ripostèrent évoquent le mouvement rapide et l’affrontement. Ces emplois rendent le débat vif et conflictuel.",
+          "criteria": [
+            "Je cite les verbes.",
+            "Je distingue leurs domaines.",
+            "J’explique l’effet figuré."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champs-lexicaux-relations",
+      "title": "Mettre en relation plusieurs champs lexicaux",
+      "courseAnchor": "relations-sens",
+      "autonomous": [
+        {
+          "id": "LEX-A-champs-lexicaux-relations-1",
+          "text": "Les salons resplendissaient de dorures tandis que les ouvriers grelottaient dans leurs logements délabrés.",
+          "prompt": "Analysez le contraste lexical et sa portée sociale.",
+          "hint": null,
+          "correction": "Dorures et resplendissaient valorisent le luxe ; grelottaient et délabrés évoquent le froid et la précarité. Le contraste souligne une inégalité matérielle.",
+          "criteria": [
+            "Je cite les deux ensembles.",
+            "J’explique le contraste.",
+            "Je formule une interprétation sociale."
+          ]
+        },
+        {
+          "id": "LEX-A-champs-lexicaux-relations-2",
+          "text": "Les murs semblaient se rapprocher ; au-delà des fenêtres, la mer s’étendait jusqu’à l’horizon.",
+          "prompt": "Analysez les deux représentations de l’espace.",
+          "hint": null,
+          "correction": "Murs et se rapprocher suggèrent la fermeture ; mer, s’étendait et horizon évoquent l’ouverture. Le contraste oppose confinement et espace vaste.",
+          "criteria": [
+            "Je cite les indices de fermeture.",
+            "Je cite les indices d’ouverture.",
+            "J’interprète le contraste."
+          ]
+        },
+        {
+          "id": "LEX-A-champs-lexicaux-relations-3",
+          "text": "Les machines rugissaient, les courroies sifflaient, les ouvriers criaient.",
+          "prompt": "Analysez le lexique sonore et les rapprochements entre machines et êtres vivants.",
+          "hint": null,
+          "correction": "Rugissaient évoque un cri animal, sifflaient un bruit aigu, criaient la voix humaine. L’ensemble crée une atmosphère bruyante et rapproche les machines du vivant.",
+          "criteria": [
+            "Je cite les trois verbes.",
+            "Je distingue leurs valeurs.",
+            "J’explique l’atmosphère."
+          ]
+        },
+        {
+          "id": "LEX-A-champs-lexicaux-relations-4",
+          "text": "Il accumulait les titres et les honneurs, mais perdait ses amis et sa tranquillité.",
+          "prompt": "Analysez l’opposition entre les deux ensembles lexicaux.",
+          "hint": null,
+          "correction": "Titres et honneurs évoquent la réussite sociale ; amis et tranquillité, les relations et le bien-être. Accumulait et perdait opposent gains publics et pertes personnelles.",
+          "criteria": [
+            "Je caractérise les deux ensembles.",
+            "Je cite les verbes opposés.",
+            "J’interprète le paradoxe."
+          ]
+        },
+        {
+          "id": "LEX-A-champs-lexicaux-relations-5",
+          "text": "Les mots de réconfort apaisaient ses craintes, mais le souvenir du danger ravivait son angoisse.",
+          "prompt": "Analysez les relations entre les émotions et leur évolution.",
+          "hint": null,
+          "correction": "Réconfort et apaisaient évoquent le soulagement ; craintes, danger et angoisse la menace ressentie. Ravivait indique le retour de l’inquiétude.",
+          "criteria": [
+            "Je cite les indices de soulagement.",
+            "Je cite les indices d’inquiétude.",
+            "J’explique leur évolution."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champs-lexicaux-interpretation",
+      "title": "Interpréter les champs lexicaux dans un texte",
+      "courseAnchor": "relations-sens",
+      "autonomous": [
+        {
+          "id": "LEX-A-champs-lexicaux-interpretation-1",
+          "text": "« Je vis, je meurs ; je me brûle et me noie ; / J’ai chaud extrême en endurant froidure. » — Louise Labé, Sonnet VIII, Œuvres (1555), orthographe modernisée.",
+          "prompt": "Analysez les oppositions lexicales et leur effet sur la représentation de l’expérience amoureuse.",
+          "hint": null,
+          "correction": "Vis/meurs et chaud/froidure construisent des oppositions de sens ; brûle/noie rapproche des expériences contradictoires. Ces antithèses représentent l’amour comme une expérience bouleversante et contradictoire.",
+          "criteria": [
+            "Je cite les oppositions.",
+            "Je distingue antonymie et contraste contextuel.",
+            "J’interprète les contradictions amoureuses."
+          ]
+        },
+        {
+          "id": "LEX-A-champs-lexicaux-interpretation-2",
+          "text": "« Les sanglots longs / Des violons / De l’automne / Blessent mon cœur / D’une langueur / Monotone. » — Paul Verlaine, Chanson d’automne, Poèmes saturniens (1866).",
+          "prompt": "Rédigez une analyse de l’association du lexique sonore et de la souffrance.",
+          "hint": null,
+          "correction": "Violons évoque la musique ; sanglots, blessent et langueur évoquent la souffrance. L’association transforme la musique automnale en expression de la mélancolie.",
+          "criteria": [
+            "Je cite les indices sonores.",
+            "Je cite les indices de souffrance.",
+            "J’explique leur association."
+          ]
+        },
+        {
+          "id": "LEX-A-champs-lexicaux-interpretation-3",
+          "text": "« Ma jeunesse ne fut qu’un ténébreux orage » — Charles Baudelaire, L’Ennemi, Les Fleurs du mal (1857).",
+          "prompt": "Analysez le rapprochement lexical entre jeunesse et orage.",
+          "hint": null,
+          "correction": "Orage désigne un phénomène météorologique violent ; son emploi métaphorique, renforcé par ténébreux, représente la jeunesse comme une période troublée et douloureuse.",
+          "criteria": [
+            "Je cite orage et ténébreux.",
+            "J’identifie la métaphore.",
+            "J’interprète la représentation de la jeunesse."
+          ]
+        },
+        {
+          "id": "LEX-A-champs-lexicaux-interpretation-4",
+          "text": "« Ô rage ! ô désespoir ! ô vieillesse ennemie ! » — Pierre Corneille, Le Cid, acte I, scène 4 (1637).",
+          "prompt": "Analysez le vocabulaire des émotions et le jugement porté sur la vieillesse.",
+          "hint": null,
+          "correction": "Rage et désespoir expriment des émotions douloureuses ; ennemie personnifie et dévalorise la vieillesse, présentée comme un obstacle hostile.",
+          "criteria": [
+            "Je cite les noms d’émotions.",
+            "J’analyse ennemie.",
+            "J’explique la représentation de la vieillesse."
+          ]
+        },
+        {
+          "id": "LEX-A-champs-lexicaux-interpretation-5",
+          "text": "« Là, tout n’est qu’ordre et beauté, / Luxe, calme et volupté. » — Charles Baudelaire, L’Invitation au voyage, Les Fleurs du mal (1857).",
+          "prompt": "Analysez les différents domaines de sens et leur contribution à l’idéal évoqué.",
+          "hint": null,
+          "correction": "Ordre et calme évoquent l’harmonie et la tranquillité ; beauté, luxe et volupté évoquent l’agrément esthétique, matériel et sensible. Leur association construit un lieu idéalisé.",
+          "criteria": [
+            "Je cite les deux ensembles.",
+            "Je distingue leurs valeurs.",
+            "J’interprète l’idéal du lieu."
+          ]
+        }
+      ]
+    }
+  ],
+  "documentaryStatus": "Citations reprises de la banque guidée ; contrôle final des éditions et de la ponctuation requis."
+}
