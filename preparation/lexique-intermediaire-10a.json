@@ -12,8 +12,8 @@
           "hint": "Comparez avec écrire.",
           "correction": "ré- marque la répétition : écrire de nouveau.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez le préfixe et expliquez son sens.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié ré-.",
+            "J’ai expliqué la répétition de l’action d’écrire."
           ]
         },
         {
@@ -23,8 +23,8 @@
           "hint": "Comparez avec visible.",
           "correction": "in- exprime la négation : qui ne peut être vu.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez le préfixe et expliquez son sens.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié in-.",
+            "J’ai expliqué la négation de la possibilité d’être vu."
           ]
         },
         {
@@ -34,8 +34,8 @@
           "hint": "Comparez avec estimer.",
           "correction": "sous- indique une estimation inférieure à la valeur réelle.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez le sens du préfixe.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié sous-.",
+            "J’ai expliqué que l’estimation est inférieure à la valeur réelle."
           ]
         },
         {
@@ -45,8 +45,8 @@
           "hint": "Pensez à une date antérieure.",
           "correction": "anti- signifie ici avant : attribuer une date antérieure.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez le préfixe et son sens.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié anti-.",
+            "J’ai expliqué que la date attribuée est antérieure."
           ]
         },
         {
@@ -56,8 +56,8 @@
           "hint": "Pensez à l’action inverse.",
           "correction": "dé- marque l’inversion de l’action : retirer le branchement.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez la modification du sens de brancher.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié dé-.",
+            "J’ai expliqué que l’action inverse le branchement."
           ]
         }
       ]
@@ -74,8 +74,9 @@
           "hint": "Comparez avec chanter.",
           "correction": "Sur chant- (chanter), -eur forme un nom désignant celui qui chante.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez la base verbale, le suffixe et le sens du nom.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié chant- comme radical de chanter.",
+            "J’ai identifié -eur.",
+            "J’ai expliqué que le nom désigne celui qui chante."
           ]
         },
         {
@@ -85,8 +86,8 @@
           "hint": "Comparez avec plier.",
           "correction": "-able exprime la possibilité : qui peut être plié.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez le suffixe et expliquez son sens.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié -able.",
+            "J’ai expliqué la possibilité d’être plié."
           ]
         },
         {
@@ -96,8 +97,9 @@
           "hint": "Observez le déterminant possible.",
           "correction": "-esse forme un nom à partir de l’adjectif triste.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez le suffixe et les classes grammaticales de triste et tristesse.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié -esse.",
+            "J’ai identifié triste comme adjectif.",
+            "J’ai identifié tristesse comme nom."
           ]
         },
         {
@@ -107,8 +109,8 @@
           "hint": "Comparez avec fille.",
           "correction": "-ette est diminutif : une petite fille.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez le sens du suffixe.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié -ette.",
+            "J’ai expliqué la valeur diminutive."
           ]
         },
         {
@@ -118,8 +120,9 @@
           "hint": "Repérez la terminaison ajoutée.",
           "correction": "Le suffixe -ment ajouté à douce forme un adverbe.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez la formation à partir de douce.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié douce comme base.",
+            "J’ai identifié -ment.",
+            "J’ai identifié doucement comme adverbe."
           ]
         }
       ]
@@ -136,8 +139,9 @@
           "hint": "Passez par un adjectif négatif.",
           "correction": "prudent → imprudent → imprudemment ; préfixation puis suffixation avec adaptation de la base.",
           "criteria": [
-            "J’ai répondu à la consigne : Proposez une chaîne de formation à partir de prudent.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai proposé prudent → imprudent → imprudemment.",
+            "J’ai identifié la préfixation en im-.",
+            "J’ai identifié la suffixation adverbiale avec adaptation du radical."
           ]
         },
         {
@@ -147,8 +151,9 @@
           "hint": "Cherchez un verbe intermédiaire.",
           "correction": "charger → décharger → déchargement ; préfixation puis suffixation en -ment.",
           "criteria": [
-            "J’ai répondu à la consigne : Proposez une chaîne à partir de charger.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai proposé charger → décharger → déchargement.",
+            "J’ai identifié dé-.",
+            "J’ai identifié -ment."
           ]
         },
         {
@@ -158,8 +163,9 @@
           "hint": "Comparez les deux noms.",
           "correction": "Préfixation en re-, exprimant la répétition.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez le procédé qui forme ce mot à partir de construction.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié construction comme base.",
+            "J’ai identifié re- et la préfixation.",
+            "J’ai expliqué la répétition."
           ]
         },
         {
@@ -169,8 +175,8 @@
           "hint": "Pensez au féminin.",
           "correction": "Suffixation en -eur sur le radical blanch-, variante de blanc.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez la formation à partir de blanc.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié -eur.",
+            "J’ai repéré la variante blanch- du radical."
           ]
         },
         {
@@ -180,8 +186,9 @@
           "hint": "Cherchez l’adjectif contraire.",
           "correction": "heureux → malheureux → malheureusement ; préfixation en mal-, puis suffixation adverbiale sur malheureuse.",
           "criteria": [
-            "J’ai répondu à la consigne : Proposez une chaîne à partir de heureux.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai proposé heureux → malheureux → malheureusement.",
+            "J’ai identifié mal-.",
+            "J’ai expliqué l’ajout de -ment à malheureuse."
           ]
         }
       ]
@@ -198,8 +205,8 @@
           "hint": "Comparez le radical et le sens.",
           "correction": "Danse ne partage ni le radical dent- ni le sens lié aux dents.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez l’intrus et justifiez.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié danse comme intrus.",
+            "J’ai justifié par le radical et le sens."
           ]
         },
         {
@@ -209,8 +216,8 @@
           "hint": "Distinguez thème et radical.",
           "correction": "Bouquet relève du même domaine mais n’est pas formé sur fleur-.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez l’intrus et justifiez.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié bouquet comme intrus.",
+            "J’ai distingué le domaine floral de la famille de fleur."
           ]
         },
         {
@@ -220,8 +227,8 @@
           "hint": "Comparez les formes et les sens.",
           "correction": "écri- et écriv- sont apparentés ; les mots renvoient à l’activité d’écrire.",
           "criteria": [
-            "J’ai répondu à la consigne : Relevez les variantes du radical et justifiez la famille.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai repéré écri- et écriv-.",
+            "J’ai expliqué le lien avec l’activité d’écrire."
           ]
         },
         {
@@ -231,8 +238,8 @@
           "hint": "Cherchez le lien de formation.",
           "correction": "Lumière appartient au même domaine mais pas à la famille de soleil.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez l’intrus morphologique.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié lumière comme intrus.",
+            "J’ai distingué le domaine de la lumière de la famille de soleil."
           ]
         },
         {
@@ -242,8 +249,8 @@
           "hint": "Comparez les radicaux.",
           "correction": "Chant, chanteur et chanter appartiennent à une famille ; mélodie peut rejoindre leur champ lexical sans partager leur radical.",
           "criteria": [
-            "J’ai répondu à la consigne : Distinguez famille et champ lexical.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai regroupé chant, chanteur et chanter.",
+            "J’ai expliqué que mélodie appartient au champ lexical mais pas à cette famille."
           ]
         }
       ]
@@ -260,8 +267,8 @@
           "hint": "Repérez une action et son objet.",
           "correction": "lave, forme verbale de laver, et vaisselle, nom ; composition populaire.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez les éléments et leur classe grammaticale.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié lave comme forme verbale.",
+            "J’ai identifié vaisselle comme nom."
           ]
         },
         {
@@ -271,8 +278,8 @@
           "hint": "Repérez deux noms.",
           "correction": "chou et fleur sont deux noms associés par composition populaire.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez les éléments et le procédé.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié chou et fleur comme noms.",
+            "J’ai nommé la composition populaire."
           ]
         },
         {
@@ -282,8 +289,8 @@
           "hint": "Pensez à la fonction de la pièce.",
           "correction": "L’ensemble figé désigne une pièce destinée aux repas ; il associe nom, préposition et infinitif.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez pourquoi cette expression constitue une unité lexicale.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai expliqué que l’ensemble désigne une pièce destinée aux repas.",
+            "J’ai identifié le nom, la préposition et l’infinitif."
           ]
         },
         {
@@ -293,8 +300,8 @@
           "hint": "Cherchez les mots autonomes.",
           "correction": "Coupe-papier associe coupe et papier ; découpage est dérivé de découper par suffixation.",
           "criteria": [
-            "J’ai répondu à la consigne : Distinguez les procédés de formation.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié coupe-papier comme composé.",
+            "J’ai identifié découpage comme dérivé de découper par suffixation."
           ]
         },
         {
@@ -304,8 +311,8 @@
           "hint": "Associez les deux éléments.",
           "correction": "Brise, forme de briser, et glace : navire conçu pour briser la glace.",
           "criteria": [
-            "J’ai répondu à la consigne : Déduisez le sens du composé dans un contexte maritime.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié brise et glace.",
+            "J’ai expliqué que le composé désigne un navire qui brise la glace."
           ]
         }
       ]
@@ -322,8 +329,9 @@
           "hint": "Associez les deux éléments grecs.",
           "correction": "Composition savante : étude de la Terre.",
           "criteria": [
-            "J’ai répondu à la consigne : Déduisez le sens et nommez le procédé.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai associé géo- à la Terre et -logie à l’étude.",
+            "J’ai déduit le sens : étude de la Terre.",
+            "J’ai nommé la composition savante."
           ]
         },
         {
@@ -333,8 +341,8 @@
           "hint": "Associez aimer et être humain.",
           "correction": "Personne qui cherche à favoriser le bien d’autrui ; éléments d’origine grecque.",
           "criteria": [
-            "J’ai répondu à la consigne : Déduisez le sens du nom.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai associé phil- à aimer et anthrop- à l’être humain.",
+            "J’ai déduit le sens : personne qui cherche le bien d’autrui."
           ]
         },
         {
@@ -344,8 +352,8 @@
           "hint": "Pensez à la température.",
           "correction": "Instrument qui mesure la température ; composition savante.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez le sens du mot.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai associé thermo- à la chaleur et -mètre à la mesure.",
+            "J’ai expliqué que l’instrument mesure la température."
           ]
         },
         {
@@ -355,8 +363,8 @@
           "hint": "Repérez l’élément commun.",
           "correction": "Les deux comportent -mètre ; le chronomètre mesure une durée, le thermomètre une température.",
           "criteria": [
-            "J’ai répondu à la consigne : Comparez sa formation avec thermomètre.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai repéré -mètre dans les deux mots.",
+            "J’ai distingué la mesure d’une durée de celle d’une température."
           ]
         },
         {
@@ -366,8 +374,8 @@
           "hint": "Pensez à un lieu de conservation.",
           "correction": "Les éléments grecs évoquent un dépôt de livres ; le mot désigne notamment un lieu où ils sont conservés et consultés.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez le lien entre les éléments et le sens actuel.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai associé biblio- aux livres et -thèque au dépôt.",
+            "J’ai expliqué le lien avec un lieu de conservation et de consultation des livres."
           ]
         }
       ]
@@ -384,8 +392,8 @@
           "hint": "Observez l’origine.",
           "correction": "Emprunt à l’anglais.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez le procédé d’enrichissement du français.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié un emprunt.",
+            "J’ai précisé la langue anglaise."
           ]
         },
         {
@@ -395,8 +403,8 @@
           "hint": "Pensez à son usage courant.",
           "correction": "Un emprunt peut être intégré au lexique français sans perdre sa graphie d’origine.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez pourquoi ce mot appartient au lexique français.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié un emprunt à l’italien.",
+            "J’ai expliqué que l’intégration au français n’impose pas un changement de graphie."
           ]
         },
         {
@@ -404,10 +412,10 @@
           "text": "football (anglais) / footballeuse",
           "prompt": "Distinguez emprunt et dérivation.",
           "hint": "Repérez le suffixe.",
-          "correction": "Football est emprunté à l’anglais ; footballeuse appartient à la famille dérivée en français, avec le suffixe -euse.",
+          "correction": "Football est emprunté à l’anglais. Footballeur est formé en français par suffixation en -eur ; footballeuse est son féminin, avec alternance -eur / -euse.",
           "criteria": [
-            "J’ai répondu à la consigne : Distinguez emprunt et dérivation.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié football comme emprunt anglais.",
+            "J’ai distingué la formation française de footballeur et son féminin footballeuse."
           ]
         },
         {
@@ -417,8 +425,8 @@
           "hint": "Comparez les formes.",
           "correction": "L’emprunt peut subir une adaptation graphique et phonétique.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez ce que montre la différence de graphie.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai repéré la différence graphique entre packet-boat et paquebot.",
+            "J’ai expliqué l’adaptation graphique et phonétique."
           ]
         },
         {
@@ -428,8 +436,8 @@
           "hint": "Tenez compte de l’origine italienne.",
           "correction": "Pizza et pizzéria sont des emprunts à l’italien ; la proximité formelle ne suffit pas à établir une dérivation en français.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez pourquoi la proximité des formes ne prouve pas une dérivation française.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié pizza et pizzéria comme emprunts italiens.",
+            "J’ai expliqué que leur ressemblance ne prouve pas une dérivation française."
           ]
         }
       ]
@@ -446,8 +454,8 @@
           "hint": "Repérez les initiales.",
           "correction": "Siglaison : initiales des mots principaux.",
           "criteria": [
-            "J’ai répondu à la consigne : Identifiez le procédé et justifiez.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié la siglaison.",
+            "J’ai associé S, V et T aux mots sciences, vie et Terre."
           ]
         },
         {
@@ -457,8 +465,8 @@
           "hint": "Comparez les longueurs.",
           "correction": "Troncation : métro est une forme abrégée de métropolitain.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez le procédé de formation.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié métropolitain comme forme longue.",
+            "J’ai nommé la troncation."
           ]
         },
         {
@@ -468,8 +476,8 @@
           "hint": "Comparez avec un sigle épelé.",
           "correction": "C’est un sigle prononcé comme un mot.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez pourquoi c’est un acronyme.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié les initiales d’objet volant non identifié.",
+            "J’ai expliqué que le sigle se prononce comme un mot."
           ]
         },
         {
@@ -479,8 +487,8 @@
           "hint": "Imaginez un écrit officiel.",
           "correction": "Troncation ; ordi est généralement plus familier.",
           "criteria": [
-            "J’ai répondu à la consigne : Expliquez le procédé et la différence de registre.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié la troncation d’ordinateur.",
+            "J’ai précisé le registre plus familier d’ordi."
           ]
         },
         {
@@ -490,8 +498,8 @@
           "hint": "Développez les deux formes.",
           "correction": "CDI est un sigle de centre de documentation et d’information ; labo est une troncation de laboratoire.",
           "criteria": [
-            "J’ai répondu à la consigne : Distinguez les deux procédés.",
-            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+            "J’ai identifié CDI comme sigle.",
+            "J’ai identifié labo comme troncation de laboratoire."
           ]
         }
       ]
