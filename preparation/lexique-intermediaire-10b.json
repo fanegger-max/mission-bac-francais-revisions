@@ -1,0 +1,395 @@
+{
+  "modules": [
+    {
+      "id": "synonymie",
+      "title": "Les synonymes et les nuances de sens",
+      "courseAnchor": "relations-sens",
+      "intermediate": [
+        {
+          "id": "LEX-I-synonymie-1",
+          "text": "Le témoin fournit une réponse brève.",
+          "prompt": "Remplacez « brève » par un synonyme adapté et justifiez votre choix.",
+          "hint": "Pensez à la durée ou à la longueur de la réponse.",
+          "correction": "Courte ou concise convient : la réponse comporte peu de mots. Concise suggère en outre une expression resserrée.",
+          "criteria": [
+            "J’ai proposé courte, concise ou un équivalent pertinent.",
+            "J’ai expliqué le sens de brève dans ce contexte."
+          ]
+        },
+        {
+          "id": "LEX-I-synonymie-2",
+          "text": "Une douleur faible, une douleur vive, une douleur insupportable.",
+          "prompt": "Classez les adjectifs selon une intensité croissante et expliquez la nuance.",
+          "hint": "Imaginez une échelle de douleur.",
+          "correction": "Faible → vive → insupportable : la douleur passe d’une intensité limitée à une intensité forte puis difficile à supporter.",
+          "criteria": [
+            "J’ai respecté l’ordre croissant.",
+            "J’ai expliqué la différence d’intensité."
+          ]
+        },
+        {
+          "id": "LEX-I-synonymie-3",
+          "text": "Le narrateur regarde le tableau. / Le narrateur contemple le tableau.",
+          "prompt": "Expliquez la nuance apportée par contemple.",
+          "hint": "Pensez à la durée et à l’attention.",
+          "correction": "Contempler suggère un regard prolongé et attentif, éventuellement admiratif, contrairement au verbe plus général regarder.",
+          "criteria": [
+            "J’ai identifié l’idée de regard.",
+            "J’ai précisé la durée ou l’attention supplémentaire."
+          ]
+        },
+        {
+          "id": "LEX-I-synonymie-4",
+          "text": "Il a formulé une remarque pertinente.",
+          "prompt": "Proposez un synonyme de pertinente et expliquez pourquoi il convient.",
+          "hint": "La remarque répond bien à la question.",
+          "correction": "Judicieuse ou appropriée convient : la remarque est adaptée à la situation ou au sujet.",
+          "criteria": [
+            "J’ai proposé un adjectif de sens proche.",
+            "J’ai justifié son adéquation au contexte."
+          ]
+        },
+        {
+          "id": "LEX-I-synonymie-5",
+          "text": "Le personnage est irrité, puis furieux.",
+          "prompt": "Expliquez la relation de sens et la progression.",
+          "hint": "Comparez la force de la colère.",
+          "correction": "Les adjectifs sont proches par le sens ; furieux exprime une colère beaucoup plus intense qu’irrité.",
+          "criteria": [
+            "J’ai identifié la proximité de sens.",
+            "J’ai expliqué l’intensification de la colère."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "antonymie",
+      "title": "Les antonymes en contexte",
+      "courseAnchor": "relations-sens",
+      "intermediate": [
+        {
+          "id": "LEX-I-antonymie-1",
+          "text": "Une voix douce. / Une surface douce.",
+          "prompt": "Proposez un antonyme de douce dans chaque contexte.",
+          "hint": "Distinguez le son et le toucher.",
+          "correction": "Une voix dure, rude ou agressive ; une surface rugueuse. L’antonyme dépend du sens de douce.",
+          "criteria": [
+            "J’ai proposé un antonyme adapté à la voix.",
+            "J’ai proposé rugueuse ou un équivalent pour la surface.",
+            "J’ai distingué les deux sens."
+          ]
+        },
+        {
+          "id": "LEX-I-antonymie-2",
+          "text": "lisible / illisible",
+          "prompt": "Expliquez la formation de l’antonyme et le sens du préfixe.",
+          "hint": "Comparez les deux adjectifs.",
+          "correction": "Il- est une variante du préfixe négatif in- devant l ; illisible signifie qui ne peut être lu.",
+          "criteria": [
+            "J’ai identifié il-.",
+            "J’ai expliqué la valeur négative."
+          ]
+        },
+        {
+          "id": "LEX-I-antonymie-3",
+          "text": "riche / pauvre",
+          "prompt": "Expliquez pourquoi ces adjectifs admettent des degrés intermédiaires.",
+          "hint": "Pensez aux ressources d’une personne.",
+          "correction": "Dans leur sens économique, ils désignent des positions opposées sur une échelle de richesse ; des situations intermédiaires existent.",
+          "criteria": [
+            "J’ai précisé le sens économique.",
+            "J’ai expliqué l’existence de degrés intermédiaires."
+          ]
+        },
+        {
+          "id": "LEX-I-antonymie-4",
+          "text": "prêter / emprunter",
+          "prompt": "Expliquez la relation entre les deux verbes dans une même transaction.",
+          "hint": "Identifiez les deux participants.",
+          "correction": "Ils décrivent une même opération sous deux points de vue : le prêteur remet temporairement un bien, l’emprunteur le reçoit.",
+          "criteria": [
+            "J’ai identifié la même opération.",
+            "J’ai distingué les rôles des participants."
+          ]
+        },
+        {
+          "id": "LEX-I-antonymie-5",
+          "text": "Un espoir naît, puis s’éteint.",
+          "prompt": "Expliquez la relation entre les deux verbes dans ce contexte et son effet.",
+          "hint": "Comparez apparition et disparition.",
+          "correction": "Naître et s’éteindre s’opposent ici par leur sens figuré : apparition puis disparition de l’espoir. Leur rapprochement souligne un renversement.",
+          "criteria": [
+            "J’ai identifié les deux sens figurés.",
+            "J’ai expliqué leur opposition.",
+            "J’ai interprété le renversement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hyperonymie",
+      "title": "Les termes génériques et spécifiques",
+      "courseAnchor": "relations-sens",
+      "intermediate": [
+        {
+          "id": "LEX-I-hyperonymie-1",
+          "text": "violon, flûte, trompette",
+          "prompt": "Proposez un terme générique et justifiez.",
+          "hint": "Utilisez la formule chaque X est un Y.",
+          "correction": "Instrument de musique : chacun de ces objets est un instrument de musique.",
+          "criteria": [
+            "J’ai proposé instrument de musique.",
+            "J’ai justifié l’inclusion de chaque terme."
+          ]
+        },
+        {
+          "id": "LEX-I-hyperonymie-2",
+          "text": "véhicule, bicyclette, vélo électrique",
+          "prompt": "Classez les termes du plus général au plus spécifique.",
+          "hint": "Cherchez la catégorie la plus large.",
+          "correction": "Véhicule → bicyclette → vélo électrique, dans le sens usuel d’un vélo à assistance électrique.",
+          "criteria": [
+            "J’ai placé véhicule en premier.",
+            "J’ai placé vélo électrique en dernier.",
+            "J’ai expliqué le rapport d’inclusion."
+          ]
+        },
+        {
+          "id": "LEX-I-hyperonymie-3",
+          "text": "Un rossignol chantait. Cet oiseau semblait infatigable.",
+          "prompt": "Identifiez le terme générique et expliquez son rôle.",
+          "hint": "Repérez la reprise nominale.",
+          "correction": "Oiseau est l’hyperonyme de rossignol ; cet oiseau reprend le même référent et évite la répétition.",
+          "criteria": [
+            "J’ai identifié oiseau comme hyperonyme.",
+            "J’ai identifié le même référent.",
+            "J’ai expliqué le rôle de la reprise."
+          ]
+        },
+        {
+          "id": "LEX-I-hyperonymie-4",
+          "text": "Le personnage éprouve un sentiment : de la honte.",
+          "prompt": "Identifiez le terme générique et le terme spécifique.",
+          "hint": "Quel mot précise la nature du sentiment ?",
+          "correction": "Sentiment est générique ; honte désigne un sentiment particulier.",
+          "criteria": [
+            "J’ai identifié sentiment.",
+            "J’ai identifié honte.",
+            "J’ai expliqué le rapport de sens."
+          ]
+        },
+        {
+          "id": "LEX-I-hyperonymie-5",
+          "text": "roman policier, roman, œuvre littéraire",
+          "prompt": "Classez ces termes et expliquez ce que perd une reprise par œuvre littéraire.",
+          "hint": "Comparez leur degré de précision.",
+          "correction": "Œuvre littéraire → roman → roman policier. La reprise générique ne précise plus le genre ni le sous-genre.",
+          "criteria": [
+            "J’ai établi le classement.",
+            "J’ai expliqué la perte de précision."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champ-lexical-identification",
+      "title": "Identifier un champ lexical",
+      "courseAnchor": "relations-sens",
+      "intermediate": [
+        {
+          "id": "LEX-I-champ-lexical-identification-1",
+          "text": "Le tonnerre grondait, les éclairs zébraient le ciel et la grêle martelait les toits.",
+          "prompt": "Relevez trois noms appartenant au champ lexical de l’orage.",
+          "hint": "Cherchez les phénomènes météorologiques.",
+          "correction": "Tonnerre, éclairs et grêle désignent des phénomènes associés à l’orage.",
+          "criteria": [
+            "J’ai relevé tonnerre.",
+            "J’ai relevé éclairs.",
+            "J’ai relevé grêle."
+          ]
+        },
+        {
+          "id": "LEX-I-champ-lexical-identification-2",
+          "text": "Elle hésitait, redoutait la réponse et demeurait anxieuse.",
+          "prompt": "Relevez les mots associés à l’inquiétude et précisez leur classe grammaticale.",
+          "hint": "Repérez les verbes et l’adjectif.",
+          "correction": "Hésitait et redoutait sont des verbes ; anxieuse est un adjectif. Ils contribuent à exprimer l’inquiétude.",
+          "criteria": [
+            "J’ai relevé les trois mots.",
+            "J’ai identifié les deux verbes.",
+            "J’ai identifié l’adjectif."
+          ]
+        },
+        {
+          "id": "LEX-I-champ-lexical-identification-3",
+          "text": "Peindre, peinture, peintre, pinceau, toile.",
+          "prompt": "Distinguez famille de mots et champ lexical.",
+          "hint": "Comparez les radicaux.",
+          "correction": "Peindre, peinture et peintre sont apparentés ; les cinq mots peuvent appartenir au champ lexical de la peinture.",
+          "criteria": [
+            "J’ai identifié les trois mots apparentés.",
+            "J’ai inclus pinceau et toile dans le champ lexical.",
+            "J’ai distingué les deux notions."
+          ]
+        },
+        {
+          "id": "LEX-I-champ-lexical-identification-4",
+          "text": "Le médecin ausculta le malade, prescrivit un traitement et demanda une analyse.",
+          "prompt": "Nommez le champ lexical dominant et justifiez par trois citations.",
+          "hint": "Identifiez le domaine professionnel.",
+          "correction": "Champ lexical de la médecine : médecin, ausculta, malade, traitement, analyse (dans ce contexte).",
+          "criteria": [
+            "J’ai nommé la médecine ou les soins.",
+            "J’ai cité au moins trois indices pertinents."
+          ]
+        },
+        {
+          "id": "LEX-I-champ-lexical-identification-5",
+          "text": "Le lecteur engloutit les pages, avide de connaître la suite.",
+          "prompt": "Identifiez le domaine évoqué par engloutit et avide et expliquez leur emploi.",
+          "hint": "Comparez lecture et alimentation.",
+          "correction": "Engloutit et avide évoquent figurément l’appétit ; ils représentent la lecture comme une activité intense, nourrie par le désir de connaître la suite.",
+          "criteria": [
+            "J’ai identifié le domaine de l’appétit.",
+            "J’ai expliqué l’emploi figuré.",
+            "J’ai interprété l’intensité de la lecture."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champs-lexicaux-relations",
+      "title": "Mettre en relation plusieurs champs lexicaux",
+      "courseAnchor": "relations-sens",
+      "intermediate": [
+        {
+          "id": "LEX-I-champs-lexicaux-relations-1",
+          "text": "Dans la cour, les enfants riaient et jouaient ; derrière la fenêtre, le vieillard pleurait en silence.",
+          "prompt": "Identifiez deux champs lexicaux et expliquez leur opposition.",
+          "hint": "Comparez les deux espaces et les émotions.",
+          "correction": "Riaient et jouaient évoquent la joie ; pleurait évoque la tristesse, renforcée par en silence. Le contraste oppose l’animation des enfants à la solitude douloureuse du vieillard.",
+          "criteria": [
+            "J’ai cité les indices de joie.",
+            "J’ai cité les indices de tristesse.",
+            "J’ai expliqué le contraste."
+          ]
+        },
+        {
+          "id": "LEX-I-champs-lexicaux-relations-2",
+          "text": "Les projecteurs illuminaient la scène, mais les coulisses restaient obscures, plongées dans l’ombre.",
+          "prompt": "Relevez les deux champs lexicaux opposés et interprétez le contraste spatial.",
+          "hint": "Repérez ce qui est visible et caché.",
+          "correction": "Projecteurs, illuminaient : lumière ; obscures, ombre : obscurité. Le contraste distingue l’espace exposé au public de l’espace dissimulé.",
+          "criteria": [
+            "J’ai cité les mots de la lumière.",
+            "J’ai cité les mots de l’obscurité.",
+            "J’ai expliqué le contraste spatial."
+          ]
+        },
+        {
+          "id": "LEX-I-champs-lexicaux-relations-3",
+          "text": "Les canons grondaient, les obus éclataient ; les habitants, terrifiés, se réfugiaient dans les caves.",
+          "prompt": "Montrez comment deux ensembles lexicaux associent guerre et peur.",
+          "hint": "Distinguez les événements et les réactions.",
+          "correction": "Canons, obus, éclataient évoquent les combats ; terrifiés et se réfugiaient traduisent la peur et la recherche de protection. Le passage insiste sur les conséquences des combats pour les habitants.",
+          "criteria": [
+            "J’ai relevé les indices de guerre.",
+            "J’ai relevé les indices de peur ou de protection.",
+            "J’ai expliqué le lien entre les deux."
+          ]
+        },
+        {
+          "id": "LEX-I-champs-lexicaux-relations-4",
+          "text": "Le vent giflait les passants, la pluie les frappait et les rafales les repoussaient.",
+          "prompt": "Identifiez deux domaines de sens et expliquez leur combinaison.",
+          "hint": "Comparez météo et agression physique.",
+          "correction": "Vent, pluie, rafales relèvent des intempéries ; giflait, frappait, repoussaient évoquent l’agression. Les emplois figurés présentent la météo comme hostile.",
+          "criteria": [
+            "J’ai cité les mots des intempéries.",
+            "J’ai cité les verbes d’agression.",
+            "J’ai interprété leur combinaison."
+          ]
+        },
+        {
+          "id": "LEX-I-champs-lexicaux-relations-5",
+          "text": "Il referma la porte, tira le verrou et contempla par la fenêtre les oiseaux qui s’envolaient vers l’horizon.",
+          "prompt": "Montrez comment le lexique construit une opposition entre fermeture et ouverture.",
+          "hint": "Comparez l’espace intérieur et extérieur.",
+          "correction": "Referma, porte, verrou évoquent la fermeture ; s’envolaient, horizon évoquent le mouvement et l’ouverture. Le contraste oppose l’espace clos à l’espace libre, sans prouver à lui seul un désir d’évasion.",
+          "criteria": [
+            "J’ai relevé les indices de fermeture.",
+            "J’ai relevé les indices d’ouverture.",
+            "J’ai interprété le contraste sans extrapoler."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champs-lexicaux-interpretation",
+      "title": "Interpréter les champs lexicaux dans un texte",
+      "courseAnchor": "relations-sens",
+      "intermediate": [
+        {
+          "id": "LEX-I-champs-lexicaux-interpretation-1",
+          "text": "La pièce étouffante, les murs rapprochés et l’air lourd semblaient emprisonner le personnage.",
+          "prompt": "Rédigez deux phrases montrant comment le lexique crée une impression d’enfermement.",
+          "hint": "Citez au moins deux mots et expliquez leur effet.",
+          "correction": "Les adjectifs « étouffante » et « rapprochés », associés au verbe « emprisonner », construisent une impression d’enfermement. L’espace paraît oppressant pour le personnage.",
+          "criteria": [
+            "J’ai cité au moins deux indices précis.",
+            "J’ai nommé l’enfermement ou l’oppression.",
+            "J’ai expliqué l’effet sur la représentation de l’espace."
+          ]
+        },
+        {
+          "id": "LEX-I-champs-lexicaux-interpretation-2",
+          "text": "La foule rugissait, grondait, puis éclata en cris.",
+          "prompt": "Analysez le lexique sonore et son effet dans une phrase rédigée.",
+          "hint": "Observez les verbes et le nom cris.",
+          "correction": "Les verbes « rugissait », « grondait » et l’expression « éclata en cris » soulignent l’intensité du bruit et donnent de la foule une image tumultueuse.",
+          "criteria": [
+            "J’ai cité au moins deux expressions.",
+            "J’ai caractérisé le lexique sonore.",
+            "J’ai expliqué l’image de la foule."
+          ]
+        },
+        {
+          "id": "LEX-I-champs-lexicaux-interpretation-3",
+          "text": "Ses paroles étaient des armes : chaque accusation blessait, chaque reproche frappait.",
+          "prompt": "Montrez comment le champ lexical de la violence caractérise la parole.",
+          "hint": "Repérez les mots employés au sens figuré.",
+          "correction": "Les mots « armes », « blessait » et « frappait » transposent la violence physique au domaine de la parole. Ils présentent les accusations et reproches comme des moyens de faire souffrir.",
+          "criteria": [
+            "J’ai cité les mots de la violence.",
+            "J’ai identifié leur emploi figuré.",
+            "J’ai interprété la représentation de la parole."
+          ]
+        },
+        {
+          "id": "LEX-I-champs-lexicaux-interpretation-4",
+          "text": "La maison retrouvée lui semblait lumineuse, paisible, accueillante.",
+          "prompt": "Rédigez une analyse du vocabulaire appréciatif sans confondre champ lexical et connotation.",
+          "hint": "Observez les trois adjectifs.",
+          "correction": "Les adjectifs « lumineuse », « paisible » et « accueillante » valorisent la maison et suggèrent une impression de sécurité et de bien-être. Ils ne constituent pas tous un champ lexical de la lumière.",
+          "criteria": [
+            "J’ai cité les adjectifs.",
+            "J’ai identifié leur valeur méliorative.",
+            "J’ai interprété l’impression produite sans inventer un champ lexical."
+          ]
+        },
+        {
+          "id": "LEX-I-champs-lexicaux-interpretation-5",
+          "text": "Il avançait à pas lents, le regard baissé, les épaules affaissées.",
+          "prompt": "Expliquez comment les indices corporels suggèrent un état intérieur, en nuançant votre interprétation.",
+          "hint": "Distinguez ce qui est observé et ce qui est suggéré.",
+          "correction": "Les expressions « pas lents », « regard baissé » et « épaules affaissées » décrivent une attitude corporelle qui peut suggérer l’abattement ou la fatigue. Le passage seul ne permet pas de trancher avec certitude.",
+          "criteria": [
+            "J’ai cité les indices corporels.",
+            "J’ai proposé une interprétation plausible.",
+            "J’ai nuancé cette interprétation."
+          ]
+        }
+      ]
+    }
+  ]
+}
