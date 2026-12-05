@@ -97,7 +97,7 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       }
       const record=score=>{
         const a={id:q.id,score};s.answers.push(a);state.history[q.id]=a;
-        s.draft="";s.checked=false;s.choice=null;s.order=null;persist();
+        s.draft="";s.checked=false;s.choice=null;s.order=null;s.criteriaChecks={};persist();
         if(s.answers.length===s.ids.length)finish();draw();
       };
       if(state.level==="guided"){
@@ -118,7 +118,23 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
         input.oninput=()=>{s.draft=input.value;persist();};
         if(!s.checked)button("Comparer avec la correction",body,()=>{if(!s.draft.trim()){input.focus();return;}s.checked=true;persist();draw();},"next-stage");
         else{
-          el("h4","Correction",body);el("p",q.correction,body);
+          const correctionBox=el("section","",body,"differentiated-correction");
+          correctionBox.style.cssText="border:1px solid #b9c9d8;border-left:4px solid #285c98;border-radius:10px;padding:14px 16px;margin:16px 0;";
+          el("h4","Correction",correctionBox);el("p",q.correction,correctionBox);
+          if(q.criteria?.length){
+            const checklist=el("fieldset","",correctionBox);
+            checklist.style.cssText="border:0;padding:0;margin:12px 0;min-width:0;";
+            el("legend","Les points à vérifier dans ta réponse",checklist).style.fontWeight="700";
+            s.criteriaChecks ||= {};
+            q.criteria.forEach((criterion,i)=>{
+              const row=el("label","",checklist);
+              row.style.cssText="display:flex;align-items:flex-start;gap:10px;padding:6px 0;";
+              const check=el("input","",row);check.type="checkbox";check.checked=!!s.criteriaChecks[i];
+              check.style.cssText="width:16px;height:16px;margin:3px 0 0;flex:0 0 16px;";
+              el("span",criterion,row);
+              check.onchange=()=>{s.criteriaChecks[i]=check.checked;persist();};
+            });
+          }else if(q.explanation){el("p",q.explanation,correctionBox);}
           const ratings=el("fieldset","",body,"differentiated-ratings");
           ratings.style.cssText="border:0;padding:0;margin:16px 0;min-width:0;";
           el("legend","Je m’autoévalue",ratings).style.fontWeight="700";
