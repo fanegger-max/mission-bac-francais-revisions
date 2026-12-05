@@ -1890,7 +1890,7 @@
         {
           "id": "LEX-lexique-synthese-redaction-5",
           "text": "Elle chérissait encore, après tant d’années, le souvenir de cette rencontre.",
-          "prompt": "Quelle formulation respecte les indices du vers sans extrapoler ?",
+          "prompt": "Quelle formulation respecte les indices du texte sans extrapoler ?",
           "answer": "Le verbe « chérissait », associé à « encore » et « après tant d’années », exprime un attachement durable au souvenir.",
           "options": [
             "Le verbe « chérissait », associé à « encore » et « après tant d’années », exprime un attachement durable au souvenir.",
