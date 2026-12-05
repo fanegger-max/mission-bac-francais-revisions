@@ -385,5 +385,136 @@
       ]
     }
   ],
-  "autonomous": []
+  "autonomous": [
+    {
+      "id": "CIRC-A1",
+      "text": "Lorsque le brouillard se dissipera, nous reprendrons la route parce que le danger aura disparu.",
+      "prompt": "Délimite les deux subordonnées, indique leur nature, leur fonction et leur valeur, puis identifie le mode et le temps de leurs verbes.",
+      "hint": null,
+      "correction": "Lorsque le brouillard se dissipera : conjonctive circonstancielle, CC de temps de la principale nous reprendrons la route ; futur simple de l’indicatif. Parce que le danger aura disparu : conjonctive circonstancielle, CC de cause de la même principale ; futur antérieur de l’indicatif, marquant l’antériorité de la disparition du danger par rapport à la reprise de la route.",
+      "criteria": [
+        "Délimiter les deux subordonnées.",
+        "Identifier leurs fonctions et valeurs.",
+        "Identifier les deux temps de l’indicatif.",
+        "Expliquer l’antériorité exprimée par le futur antérieur."
+      ]
+    },
+    {
+      "id": "CIRC-A2",
+      "text": "Nous partirons dès que le soleil se lèvera, mais les bagages sont déjà prêts.",
+      "prompt": "Analyse la temporelle et réalise les trois tests. Précise la portée du déplacement.",
+      "hint": null,
+      "correction": "Dès que le soleil se lèvera : conjonctive circonstancielle, CC de temps ; futur simple de l’indicatif. Suppression : Nous partirons, mais les bagages sont déjà prêts. Déplacement : Dès que le soleil se lèvera, nous partirons, mais les bagages sont déjà prêts. Le déplacement se fait par rapport à nous partirons, non à la proposition indépendante coordonnée. Remplacement : Nous partirons dès le lever du soleil, mais les bagages sont déjà prêts. Groupe 1.",
+      "criteria": [
+        "Délimiter et analyser la temporelle.",
+        "Effectuer suppression et déplacement.",
+        "Identifier la proposition dont dépend la temporelle.",
+        "Remplacer par un CC de temps et conclure."
+      ]
+    },
+    {
+      "id": "CIRC-A3",
+      "text": "Il a oublié son réveil, si bien qu’il est arrivé en retard.",
+      "prompt": "Analyse la subordonnée et réalise les trois tests. Justifie son classement.",
+      "hint": null,
+      "correction": "Si bien qu’il est arrivé en retard : conjonctive de conséquence non corrélative, groupe 2 ; passé composé de l’indicatif. Suppression : Il a oublié son réveil. Déplacement : *Si bien qu’il est arrivé en retard, il a oublié son réveil. Aucun remplacement par un CC de même valeur ne conserve ici la construction et le rapport consécutif. Un groupe comme à cause de son retard inverserait le rapport logique.",
+      "criteria": [
+        "Identifier la conséquence non corrélative et le mode.",
+        "Réaliser la suppression.",
+        "Montrer l’impossibilité du déplacement.",
+        "Justifier la limite du remplacement."
+      ]
+    },
+    {
+      "id": "CIRC-A4",
+      "text": "Cette salle est trop petite pour que tous les élèves puissent s’y installer.",
+      "prompt": "Analyse la subordonnée, identifie le système corrélatif et réalise les trois tests. Justifie le mode verbal.",
+      "hint": null,
+      "correction": "Pour que tous les élèves puissent s’y installer : conjonctive de conséquence corrélative, groupe 3. Trop, adverbe d’intensité modifiant petite, est en corrélation avec pour que. Puissent : présent du subjonctif imposé par la construction, installation empêchée par l’excès. Suppression : Cette salle est trop petite ; grammaticale mais la conséquence explicite et la corrélation disparaissent. Déplacement : *Pour que tous les élèves puissent s’y installer, cette salle est trop petite ; la lecture consécutive est perdue. Aucun CC équivalent ne conserve le système.",
+      "criteria": [
+        "Identifier trop et pour que et la valeur consécutive.",
+        "Justifier le présent du subjonctif.",
+        "Distinguer suppression grammaticale et perte de la corrélation.",
+        "Justifier les limites du déplacement et du remplacement."
+      ]
+    },
+    {
+      "id": "CIRC-A5",
+      "text": "Il a tant neigé que les routes sont fermées.",
+      "prompt": "Transforme la conséquence corrélative en conséquence non corrélative, puis compare les résultats des trois tests.",
+      "hint": null,
+      "correction": "Il a beaucoup neigé, si bien que les routes sont fermées. Dans la première phrase, tant est un adverbe d’intensité corrélé à que ; supprimer la subordonnée (Il a tant neigé) peut laisser une phrase grammaticale mais détruit la corrélation. Dans la seconde, Il a beaucoup neigé reste grammatical sans rupture de corrélation. Dans les deux constructions, le déplacement de la subordonnée en tête ne conserve pas la construction consécutive ; aucun CC de même valeur ne restitue ici le rapport et la construction.",
+      "criteria": [
+        "Identifier tant… que.",
+        "Construire une conséquence non corrélative.",
+        "Comparer les effets de la suppression.",
+        "Comparer déplacement et remplacement."
+      ]
+    },
+    {
+      "id": "CIRC-A6",
+      "text": "Lina lit plus vite que son frère ne lit.",
+      "prompt": "Identifie le système comparatif, explique la valeur de ne et teste les trois manipulations.",
+      "hint": null,
+      "correction": "Plus, adverbe de degré modifiant vite, est corrélé à que. La subordonnée que son frère ne lit exprime une comparaison de supériorité ; lit est au présent de l’indicatif. Ne est explétif, sans valeur négative. Suppression : Lina lit plus vite ; grammaticale si le terme de comparaison est implicite, mais la comparaison explicite disparaît. Déplacement : *Que son frère ne lit, Lina lit plus vite. Un remplacement par un CC ne conserve pas le système ; plus vite que son frère est une réduction de la comparative, non un CC autonome de même valeur.",
+      "criteria": [
+        "Identifier plus… que et la comparaison de supériorité.",
+        "Expliquer le ne explétif.",
+        "Commenter la suppression et le déplacement.",
+        "Distinguer réduction comparative et remplacement par un CC."
+      ]
+    },
+    {
+      "id": "CIRC-A7",
+      "text": "Comme il faisait froid, nous avons allumé le chauffage. / Il réagit comme son père réagissait autrefois.",
+      "prompt": "Compare les deux emplois de comme, puis justifie les modes verbaux.",
+      "hint": null,
+      "correction": "Dans la première phrase, comme introduit une conjonctive circonstancielle de cause : Nous avons allumé le chauffage parce qu’il faisait froid. Dans la seconde, comme introduit une comparative : la manière de réagir est comparée à celle du père. Faisait et réagissait sont à l’imparfait de l’indicatif ; la cause et le comportement passé servant de référence sont présentés comme des faits.",
+      "criteria": [
+        "Identifier les deux valeurs.",
+        "Justifier chacune par le sens ou une reformulation.",
+        "Identifier les imparfaits de l’indicatif.",
+        "Justifier le mode en contexte."
+      ]
+    },
+    {
+      "id": "CIRC-A8",
+      "text": "Nous rentrerons avant que la nuit tombe. / Nous rentrerons après que la nuit sera tombée.",
+      "prompt": "Compare la relation chronologique et justifie le mode et le temps dans chaque subordonnée.",
+      "hint": null,
+      "correction": "Avant que la nuit tombe : temporelle, présent du subjonctif imposé par avant que ; le retour précède la tombée de la nuit. Après que la nuit sera tombée : temporelle, futur antérieur de l’indicatif ; la tombée de la nuit précède le retour. Après que se construit avec l’indicatif même lorsque le fait est futur.",
+      "criteria": [
+        "Identifier les deux temporelles.",
+        "Justifier le présent du subjonctif.",
+        "Justifier le futur antérieur de l’indicatif.",
+        "Comparer les deux chronologies."
+      ]
+    },
+    {
+      "id": "CIRC-A9",
+      "text": "Bien que le vent souffle fort, les marins poursuivent leur route parce qu’ils doivent atteindre le port.",
+      "prompt": "Analyse les deux subordonnées et réalise les trois tests sur chacune séparément.",
+      "hint": null,
+      "correction": "Bien que le vent souffle fort : conjonctive circonstancielle, CC de concession, présent du subjonctif imposé par bien que. Suppression : Les marins poursuivent leur route parce qu’ils doivent atteindre le port. Déplacement : Les marins poursuivent leur route, bien que le vent souffle fort, parce qu’ils doivent atteindre le port. Remplacement : Malgré la force du vent, les marins poursuivent leur route parce qu’ils doivent atteindre le port. Parce qu’ils doivent atteindre le port : conjonctive circonstancielle, CC de cause, présent de l’indicatif. Suppression : Bien que le vent souffle fort, les marins poursuivent leur route. Déplacement : Parce qu’ils doivent atteindre le port, les marins poursuivent leur route, bien que le vent souffle fort. Remplacement : Bien que le vent souffle fort, les marins poursuivent leur route en raison de la nécessité d’atteindre le port. Les deux appartiennent au groupe 1.",
+      "criteria": [
+        "Analyser la concessive et justifier le subjonctif.",
+        "Analyser la causale et justifier l’indicatif.",
+        "Effectuer les trois tests sur la concessive.",
+        "Effectuer les trois tests sur la causale et conclure."
+      ]
+    },
+    {
+      "id": "CIRC-A10",
+      "text": "Si le temps s’améliore, nous partirons tôt pour que les enfants puissent profiter de la plage.",
+      "prompt": "Délimite et analyse les deux subordonnées, justifie les modes verbaux et remplace chacune par un CC de même valeur.",
+      "hint": null,
+      "correction": "Si le temps s’améliore : conjonctive circonstancielle, CC de condition ; présent de l’indicatif dans une hypothèse ouverte portant sur l’avenir. Remplacement : En cas d’amélioration du temps, nous partirons tôt pour que les enfants puissent profiter de la plage. Pour que les enfants puissent profiter de la plage : conjonctive circonstancielle, CC de but ; présent du subjonctif imposé par pour que, objectif recherché. Remplacement : Si le temps s’améliore, nous partirons tôt dans le but de permettre aux enfants de profiter de la plage.",
+      "criteria": [
+        "Délimiter les deux subordonnées et identifier leurs fonctions.",
+        "Justifier le présent de l’indicatif dans la conditionnelle.",
+        "Justifier le présent du subjonctif dans la finale.",
+        "Proposer deux remplacements conservant les valeurs."
+      ]
+    }
+  ]
 }
