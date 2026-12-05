@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "lexique-champs-lexicaux-relations",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-champs-lexicaux-relations-1",
+            "text": "Les lustres étincelaient dans le salon ; dehors, les passants grelottaient dans leurs haillons.",
+            "prompt": "Quels champs lexicaux s’opposent ?",
+            "answer": "Luxe et misère",
+            "options": [
+              "Luxe et misère",
+              "Fête et musique",
+              "Voyage et solitude"
+            ],
+            "explanation": "Lustres et salon évoquent ici le luxe ; haillons et grelottaient suggèrent le dénuement.",
+            "hint": "Compare les conditions de vie."
+          },
+          {
+            "id": "LEX-R-G-champs-lexicaux-relations-2",
+            "text": "Les éclairs déchiraient le ciel ; les soldats tiraient et les canons grondaient.",
+            "prompt": "Quels domaines sont associés ?",
+            "answer": "Orage et guerre",
+            "options": [
+              "Lumière et fête",
+              "Voyage et commerce",
+              "Orage et guerre"
+            ],
+            "explanation": "Éclairs et ciel évoquent l’orage ; soldats et canons évoquent la guerre.",
+            "hint": "Distingue phénomène naturel et activité humaine."
+          },
+          {
+            "id": "LEX-R-G-champs-lexicaux-relations-3",
+            "text": "Il semait des graines, arrosait les jeunes pousses et récoltait les légumes.",
+            "prompt": "Quelle relation unit ces évocations ?",
+            "answer": "Des étapes complémentaires de la culture",
+            "options": [
+              "Une opposition entre nature et industrie",
+              "Des étapes complémentaires de la culture",
+              "Une opposition entre deux saisons"
+            ],
+            "explanation": "Semer, arroser et récolter désignent des étapes complémentaires.",
+            "hint": "Observe la succession des actions."
+          },
+          {
+            "id": "LEX-R-G-champs-lexicaux-relations-4",
+            "text": "Le matin, les rires emplissaient la maison. Le soir, les sanglots résonnaient dans les chambres.",
+            "prompt": "Quelle relation domine ?",
+            "answer": "Opposition entre joie et tristesse",
+            "options": [
+              "Opposition entre joie et tristesse",
+              "Association entre peur et colère",
+              "Répétition du même sentiment"
+            ],
+            "explanation": "Rires et sanglots signalent un changement de sentiment.",
+            "hint": "Compare les deux moments."
+          },
+          {
+            "id": "LEX-R-G-champs-lexicaux-relations-5",
+            "text": "Ses paroles étaient des flèches ; chaque reproche blessait son interlocuteur.",
+            "prompt": "Quels domaines sont associés ?",
+            "answer": "Parole et combat",
+            "options": [
+              "Écriture et voyage",
+              "Médecine et repos",
+              "Parole et combat"
+            ],
+            "explanation": "Paroles et reproche relèvent de la parole ; flèches et blessait évoquent le combat.",
+            "hint": "Repère les mots employés au sens figuré."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-champs-lexicaux-relations-1",
+            "text": "Les boutiques ouvraient, les marchands criaient leurs prix ; au monastère, les moines priaient en silence.",
+            "prompt": "Identifiez les deux champs lexicaux et leur relation.",
+            "hint": "Comparez les activités et l’ambiance.",
+            "correction": "Commerce : boutiques, marchands, prix ; religion : monastère, moines, priaient. Le bruit du commerce contraste avec le silence de la prière.",
+            "criteria": [
+              "Je relève des indices des deux domaines.",
+              "Je précise le contraste."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champs-lexicaux-relations-2",
+            "text": "Le prisonnier rêvait de chemins ouverts, d’horizons lointains et de voyages derrière les murs de sa cellule.",
+            "prompt": "Identifiez les champs lexicaux et expliquez leur opposition.",
+            "hint": "Distinguez le rêve et la situation réelle.",
+            "correction": "Liberté et déplacement : chemins ouverts, horizons, voyages ; captivité : prisonnier, murs, cellule. Le rêve de liberté contraste avec l’enfermement.",
+            "criteria": [
+              "Je cite les deux réseaux.",
+              "Je formule leur opposition."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champs-lexicaux-relations-3",
+            "text": "Le vent soufflait, les branches ployaient ; le marin luttait contre les vagues et tenait fermement la barre.",
+            "prompt": "Expliquez comment les deux domaines se complètent.",
+            "hint": "Distinguez les forces naturelles et les actions humaines.",
+            "correction": "Tempête : vent, branches ployaient, vagues ; navigation : marin, barre. Leur association montre les difficultés du marin face aux éléments.",
+            "criteria": [
+              "Je relève les deux réseaux.",
+              "J’explique leur complémentarité."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champs-lexicaux-relations-4",
+            "text": "Elle effaçait ses phrases, corrigeait ses erreurs et reprenait son brouillon avant de recopier le texte.",
+            "prompt": "Montrez comment les réseaux de l’écriture et de la correction sont liés.",
+            "hint": "Repérez ce qui est produit et ce qui est modifié.",
+            "correction": "Écriture : phrases, brouillon, texte, recopier ; correction : effaçait, corrigeait, erreurs, reprenait. La correction est présentée comme une étape du travail d’écriture.",
+            "criteria": [
+              "Je relève des indices précis.",
+              "J’explique le lien."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champs-lexicaux-relations-5",
+            "text": "Les applaudissements saluaient le vainqueur ; son rival baissait les yeux, humilié par sa défaite.",
+            "prompt": "Identifiez les deux réseaux opposés.",
+            "hint": "Comparez les deux personnages.",
+            "correction": "Victoire et reconnaissance : applaudissements, saluaient, vainqueur ; défaite et humiliation : rival, baissait les yeux, humilié, défaite. Le contraste oppose leurs situations.",
+            "criteria": [
+              "Je relève les deux réseaux.",
+              "Je précise leur opposition."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-champs-lexicaux-relations-1",
+            "text": "La ville s’éveillait : moteurs, klaxons et conversations envahissaient les rues. Dans sa chambre, il cherchait encore le calme, le repos, le silence.",
+            "prompt": "Analysez la relation entre les réseaux lexicaux.",
+            "hint": null,
+            "correction": "Bruit et agitation : moteurs, klaxons, conversations, envahissaient ; calme : calme, repos, silence. Le contraste oppose l’activité extérieure au besoin de tranquillité du personnage.",
+            "criteria": [
+              "Je cite les deux réseaux.",
+              "Je relie leur opposition à la situation."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champs-lexicaux-relations-2",
+            "text": "Il bâtissait son raisonnement, consolidait ses arguments et démolissait les objections adverses.",
+            "prompt": "Identifiez les domaines associés et expliquez leur relation.",
+            "hint": null,
+            "correction": "Construction : bâtissait, consolidait, démolissait ; argumentation : raisonnement, arguments, objections. Le premier réseau représente figurativement le travail argumentatif.",
+            "criteria": [
+              "Je relève les deux domaines.",
+              "J’explique l’association figurée."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champs-lexicaux-relations-3",
+            "text": "Les bouquets, les guirlandes et les rubans décoraient la salle ; pourtant, les visages étaient graves et les regards humides.",
+            "prompt": "Analysez le décalage entre les deux réseaux.",
+            "hint": null,
+            "correction": "Décoration festive : bouquets, guirlandes, rubans ; tristesse : graves, regards humides. Le contraste suggère que le décor festif ne correspond pas à l’état émotionnel des personnes.",
+            "criteria": [
+              "Je relève des indices précis.",
+              "J’interprète le décalage sans inventer sa cause."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champs-lexicaux-relations-4",
+            "text": "Les pages du registre énuméraient les dépenses, les recettes et les bénéfices ; il ne voyait dans les ouvriers que des chiffres à additionner.",
+            "prompt": "Montrez comment les réseaux de la comptabilité et du travail humain sont mis en relation.",
+            "hint": null,
+            "correction": "Comptabilité : registre, dépenses, recettes, bénéfices, chiffres, additionner ; travail humain : ouvriers. Le rapprochement réduit les personnes à des données comptables et suggère une déshumanisation.",
+            "criteria": [
+              "Je relève les indices.",
+              "J’explique la réduction des personnes à des chiffres."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champs-lexicaux-relations-5",
+            "text": "La neige fondait, les ruisseaux grossissaient et les premières feuilles apparaissaient sur les arbres.",
+            "prompt": "Expliquez la relation entre les évocations de l’eau et du renouveau végétal.",
+            "hint": null,
+            "correction": "Eau : neige fondait, ruisseaux grossissaient ; végétation : premières feuilles, arbres. Ces réseaux convergent vers l’évocation du retour du printemps.",
+            "criteria": [
+              "Je cite les deux réseaux.",
+              "Je formule leur convergence."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-champs-lexicaux-interpretation",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-champs-lexicaux-interpretation-1",
+            "text": "La porte grinça ; une ombre glissa sur le mur et un souffle inconnu troubla le silence.",
+            "prompt": "Quel effet produit ce réseau lexical ?",
+            "answer": "Une atmosphère inquiétante",
+            "options": [
+              "Une atmosphère inquiétante",
+              "Une ambiance comique",
+              "Une description rassurante"
+            ],
+            "explanation": "Grinça, ombre et souffle inconnu rendent la scène inquiétante.",
+            "hint": "Observe ce qui reste mystérieux."
+          },
+          {
+            "id": "LEX-R-G-champs-lexicaux-interpretation-2",
+            "text": "Il répétait ses ordres, exigeait le silence et imposait ses décisions.",
+            "prompt": "Que suggère le lexique employé ?",
+            "answer": "Une attitude autoritaire",
+            "options": [
+              "Une attitude hésitante",
+              "Une attitude conciliante",
+              "Une attitude autoritaire"
+            ],
+            "explanation": "Ordres, exigeait et imposait caractérisent une attitude autoritaire.",
+            "hint": "Observe le rapport aux autres."
+          },
+          {
+            "id": "LEX-R-G-champs-lexicaux-interpretation-3",
+            "text": "La rivière murmurait ; les feuilles frémissaient et la brise caressait les herbes.",
+            "prompt": "Quelle impression domine ?",
+            "answer": "Une nature paisible et animée",
+            "options": [
+              "Une nature immobile et stérile",
+              "Une nature paisible et animée",
+              "Une nature hostile et violente"
+            ],
+            "explanation": "Murmurait, frémissaient et caressait évoquent des mouvements doux.",
+            "hint": "Observe la douceur des verbes."
+          },
+          {
+            "id": "LEX-R-G-champs-lexicaux-interpretation-4",
+            "text": "Il rampait, suppliait et implorait un pardon.",
+            "prompt": "Que révèle le réseau lexical ?",
+            "answer": "Une position de soumission",
+            "options": [
+              "Une position de soumission",
+              "Une volonté de domination",
+              "Une attitude indifférente"
+            ],
+            "explanation": "Ramper, supplier et implorer suggèrent une position de faiblesse.",
+            "hint": "Observe la relation de pouvoir."
+          },
+          {
+            "id": "LEX-R-G-champs-lexicaux-interpretation-5",
+            "text": "Les horloges, les échéances et les délais rythmaient chacune de ses journées.",
+            "prompt": "Que suggère ce lexique ?",
+            "answer": "Une vie soumise aux contraintes du temps",
+            "options": [
+              "Une vie consacrée aux voyages",
+              "Une vie libérée des obligations",
+              "Une vie soumise aux contraintes du temps"
+            ],
+            "explanation": "Horloges, échéances et délais insistent sur les contraintes temporelles.",
+            "hint": "Repère ce qui organise les journées."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-champs-lexicaux-interpretation-1",
+            "text": "Les murs s’effritaient, le toit s’affaissait et les fenêtres brisées laissaient entrer la pluie.",
+            "prompt": "Relevez le champ lexical de la dégradation et interprétez son effet.",
+            "hint": "Observez l’état du bâtiment.",
+            "correction": "S’effritaient, s’affaissait et brisées évoquent la dégradation. Ils donnent l’image d’un bâtiment délabré et vulnérable aux intempéries.",
+            "criteria": [
+              "Je cite trois indices.",
+              "Je formule une interprétation."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champs-lexicaux-interpretation-2",
+            "text": "Il chuchotait ses secrets, dissimulait ses lettres et verrouillait ses tiroirs.",
+            "prompt": "Expliquez ce que le réseau lexical révèle du comportement du personnage.",
+            "hint": "Pensez à ce qu’il cherche à cacher.",
+            "correction": "Chuchotait, secrets, dissimulait, verrouillait suggèrent une volonté de préserver des informations cachées.",
+            "criteria": [
+              "Je cite des indices.",
+              "Je caractérise le comportement."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champs-lexicaux-interpretation-3",
+            "text": "La foule rugissait, grondait et déferlait dans les rues.",
+            "prompt": "Analysez les effets des verbes employés.",
+            "hint": "Pensez aux images animales et naturelles.",
+            "correction": "Rugissait et grondait évoquent notamment des bruits animaux ; déferlait évoque une vague. Ces verbes présentent la foule comme une force puissante, potentiellement menaçante.",
+            "criteria": [
+              "Je relève les verbes.",
+              "J’explique les images et leur effet."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champs-lexicaux-interpretation-4",
+            "text": "Les souvenirs s’effaçaient, les noms se perdaient, les visages devenaient flous.",
+            "prompt": "Montrez comment le lexique traduit une expérience intérieure.",
+            "hint": "Repérez ce qui disparaît progressivement.",
+            "correction": "S’effaçaient, se perdaient, flous évoquent la disparition progressive des souvenirs et suggèrent une mémoire qui se fragilise.",
+            "criteria": [
+              "Je cite les indices.",
+              "J’interprète l’expérience."
+            ]
+          },
+          {
+            "id": "LEX-R-I-champs-lexicaux-interpretation-5",
+            "text": "Il pesait chaque mot, mesurait ses réponses et calculait ses silences.",
+            "prompt": "Expliquez ce que suggère le lexique de la mesure.",
+            "hint": "Observez son emploi figuré.",
+            "correction": "Pesait, mesurait et calculait présentent la parole comme une activité contrôlée et réfléchie, plutôt que spontanée.",
+            "criteria": [
+              "Je cite trois verbes.",
+              "J’explique leur sens figuré."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-champs-lexicaux-interpretation-1",
+            "text": "Les promesses s’enchaînaient : lendemains radieux, prospérité, bonheur pour tous. Mais aucun engagement précis ne suivait.",
+            "prompt": "Analysez le réseau lexical et sa portée argumentative.",
+            "hint": null,
+            "correction": "Radieux, prospérité, bonheur construisent une vision positive de l’avenir. Le contraste avec aucun engagement précis met en doute la valeur des promesses et suggère une critique du discours.",
+            "criteria": [
+              "Je relève les indices.",
+              "Je relie le réseau au contraste argumentatif."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champs-lexicaux-interpretation-2",
+            "text": "Les rouages de l’administration broyaient les demandes ; les dossiers circulaient sans que personne ne les lise.",
+            "prompt": "Analysez le réseau lexical figuré et l’image de l’administration.",
+            "hint": null,
+            "correction": "Rouages et broyaient évoquent une machine. Cette image présente l’administration comme un mécanisme impersonnel qui traite mal les demandes ; personne ne les lise renforce cette critique.",
+            "criteria": [
+              "Je relève les termes figurés.",
+              "J’interprète l’image à partir du texte."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champs-lexicaux-interpretation-3",
+            "text": "Elle avançait vers la tribune, droite, ferme, résolue ; sa voix ne tremblait plus.",
+            "prompt": "Montrez comment le vocabulaire contribue à caractériser le personnage.",
+            "hint": null,
+            "correction": "Droite, ferme, résolue et ne tremblait plus construisent une image de détermination. Plus suggère un changement par rapport à une hésitation antérieure.",
+            "criteria": [
+              "Je cite les indices.",
+              "Je caractérise le personnage et son évolution."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champs-lexicaux-interpretation-4",
+            "text": "Les minutes s’étiraient, l’attente semblait interminable, chaque seconde pesait.",
+            "prompt": "Analysez le traitement lexical du temps et son effet.",
+            "hint": null,
+            "correction": "Minutes, attente, interminable, seconde forment un réseau temporel. S’étiraient et pesait traduisent figurativement la lenteur ressentie et le poids de l’attente.",
+            "criteria": [
+              "Je relève le réseau temporel.",
+              "J’explique la perception subjective du temps."
+            ]
+          },
+          {
+            "id": "LEX-R-A-champs-lexicaux-interpretation-5",
+            "text": "Il distribuait des sourires, récoltait des compliments et cultivait ses relations avec soin.",
+            "prompt": "Analysez les images lexicales et proposez une interprétation nuancée.",
+            "hint": null,
+            "correction": "Récoltait et cultivait évoquent la culture des plantes ; distribuait peut évoquer un échange. Le personnage entretient activement ses relations pour obtenir des compliments, ce qui peut suggérer une attitude intéressée sans la prouver à lui seul.",
+            "criteria": [
+              "Je cite les indices.",
+              "Je propose une interprétation nuancée."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
