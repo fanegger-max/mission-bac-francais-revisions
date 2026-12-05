@@ -25,7 +25,7 @@
           {
             "prompt": "Quelle différence entre polysémie et homonymie ?",
             "hint": "LIEN DE SENS",
-            "answer": "Polysémie : sens liés d’un même mot ; homonymie : mots distincts de forme identique, comme ver et verre."
+            "answer": "Polysémie : sens liés d’un même mot ; homonymie : mots distincts ayant la même prononciation ou la même graphie, ou les deux. Ex. ver et verre."
           },
           {
             "prompt": "Un mot polysémique a-t-il toujours les mêmes synonymes ?",
