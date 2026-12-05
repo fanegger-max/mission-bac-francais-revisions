@@ -1,0 +1,394 @@
+{
+  "modules": [
+    {
+      "id": "polysemie",
+      "title": "Identifier les différents sens d’un mot",
+      "courseAnchor": "sens-mot",
+      "autonomous": [
+        {
+          "id": "LEX-A-polysemie-1",
+          "text": "Le réseau routier. / Un réseau d’amis. / Un réseau informatique.",
+          "prompt": "Analysez les sens de réseau et leur point commun.",
+          "hint": null,
+          "correction": "Le mot désigne des voies, des relations humaines ou des équipements interconnectés. L’idée commune est celle d’éléments reliés entre eux.",
+          "criteria": [
+            "Je définis les trois emplois.",
+            "Je dégage le lien de sens."
+          ]
+        },
+        {
+          "id": "LEX-A-polysemie-2",
+          "text": "Le sommet de la montagne. / Le sommet de sa carrière. / Un sommet diplomatique.",
+          "prompt": "Comparez les trois emplois de sommet.",
+          "hint": null,
+          "correction": "Le premier désigne le point le plus élevé ; le deuxième une période d’accomplissement maximal ; le troisième une réunion de hauts responsables. Les emplois exploitent l’idée de hauteur physique ou de position élevée.",
+          "criteria": [
+            "Je distingue les trois sens.",
+            "Je précise le lien entre hauteur et importance."
+          ]
+        },
+        {
+          "id": "LEX-A-polysemie-3",
+          "text": "Le poids du colis. / Le poids des responsabilités.",
+          "prompt": "Analysez le passage d’un sens à l’autre.",
+          "hint": null,
+          "correction": "Poids désigne une grandeur physique puis, figurément, la charge morale que représentent les responsabilités.",
+          "criteria": [
+            "Je distingue les sens.",
+            "J’explique le rapprochement entre charge physique et morale."
+          ]
+        },
+        {
+          "id": "LEX-A-polysemie-4",
+          "text": "Une opération chirurgicale. / Une opération bancaire. / Une opération militaire.",
+          "prompt": "Dégagez le sens commun et les particularités de chaque emploi.",
+          "hint": null,
+          "correction": "Opération désigne une action organisée visant un résultat ; les compléments précisent les domaines médical, financier et militaire.",
+          "criteria": [
+            "Je dégage le sens commun.",
+            "Je précise les trois domaines."
+          ]
+        },
+        {
+          "id": "LEX-A-polysemie-5",
+          "text": "Une grève de travailleurs. / Une grève de galets.",
+          "prompt": "Expliquez pourquoi l’identité de forme ne permet pas à elle seule de conclure à la polysémie.",
+          "hint": null,
+          "correction": "Grève désigne un arrêt collectif du travail ou un rivage. La forme identique ne suffit pas à établir un lien sémantique ; un dictionnaire historique permet d’examiner leur relation.",
+          "criteria": [
+            "Je définis les deux emplois.",
+            "Je distingue identité de forme et lien de sens."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champ-semantique",
+      "title": "Champ sémantique, sens propre et sens figuré",
+      "courseAnchor": "sens-mot",
+      "autonomous": [
+        {
+          "id": "LEX-A-champ-semantique-1",
+          "text": "Le noyau d’un fruit. / Le noyau d’un atome. / Le noyau d’un groupe.",
+          "prompt": "Analysez le champ sémantique de noyau.",
+          "hint": null,
+          "correction": "Les emplois désignent une partie centrale du fruit, la région centrale de l’atome et le groupe restreint autour duquel s’organise un ensemble. L’idée de centre les rapproche.",
+          "criteria": [
+            "Je définis les trois sens.",
+            "Je distingue les domaines.",
+            "Je dégage l’idée commune."
+          ]
+        },
+        {
+          "id": "LEX-A-champ-semantique-2",
+          "text": "La profondeur du puits. / La profondeur de sa réflexion.",
+          "prompt": "Analysez le lien entre les deux emplois.",
+          "hint": null,
+          "correction": "La profondeur est une dimension spatiale dans le premier cas ; dans le second, elle caractérise une réflexion qui dépasse les apparences.",
+          "criteria": [
+            "Je distingue concret et figuré.",
+            "J’explique le lien de sens."
+          ]
+        },
+        {
+          "id": "LEX-A-champ-semantique-3",
+          "text": "Le courant électrique, un courant marin, un courant artistique ; peinture, sculpture, gravure.",
+          "prompt": "Identifiez les deux types d’ensembles et justifiez.",
+          "hint": null,
+          "correction": "Le premier rassemble des sens de courant : champ sémantique. Le second rassemble des mots associés aux arts plastiques : champ lexical.",
+          "criteria": [
+            "Je nomme les deux notions.",
+            "Je justifie par un mot ou plusieurs mots."
+          ]
+        },
+        {
+          "id": "LEX-A-champ-semantique-4",
+          "text": "Une articulation du genou. / L’articulation des arguments.",
+          "prompt": "Expliquez le sens de articulation dans les deux domaines.",
+          "hint": null,
+          "correction": "Dans le premier cas, il s’agit de la jonction entre des os ; dans le second, de l’organisation des liens entre les arguments.",
+          "criteria": [
+            "Je définis les deux emplois.",
+            "Je dégage l’idée de liaison."
+          ]
+        },
+        {
+          "id": "LEX-A-champ-semantique-5",
+          "text": "Une fracture du poignet. / Une fracture sociale.",
+          "prompt": "Analysez la transposition du sens et son effet.",
+          "hint": null,
+          "correction": "La fracture désigne une rupture osseuse ; figurément, elle représente une division profonde dans la société. L’image souligne la gravité de la séparation.",
+          "criteria": [
+            "Je définis le sens concret.",
+            "Je définis le sens figuré.",
+            "J’interprète l’effet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sens-contexte",
+      "title": "Déduire le sens d’un mot en contexte",
+      "courseAnchor": "sens-mot",
+      "autonomous": [
+        {
+          "id": "LEX-A-sens-contexte-1",
+          "text": "Ses explications étaient sibyllines : personne ne parvenait à déterminer ce qu’il voulait annoncer.",
+          "prompt": "Déduisez le sens de sibyllines et justifiez la définition.",
+          "hint": null,
+          "correction": "Sibyllines signifie obscures, énigmatiques. L’impossibilité de comprendre ce qu’il annonce constitue l’indice.",
+          "criteria": [
+            "Je propose une définition pertinente.",
+            "Je cite l’indice."
+          ]
+        },
+        {
+          "id": "LEX-A-sens-contexte-2",
+          "text": "Il réfuta cette accusation en produisant des documents qui démontraient qu’elle était fausse.",
+          "prompt": "Expliquez réfuta et distinguez ce verbe de contesta.",
+          "hint": null,
+          "correction": "Réfuter consiste à montrer qu’une affirmation est fausse ; contester consiste à la mettre en cause sans nécessairement démontrer sa fausseté. Les documents constituent ici la preuve.",
+          "criteria": [
+            "Je définis réfuter.",
+            "Je distingue contester.",
+            "Je cite la preuve contextuelle."
+          ]
+        },
+        {
+          "id": "LEX-A-sens-contexte-3",
+          "text": "Le discours était prolixe : l’orateur multipliait les digressions et les répétitions.",
+          "prompt": "Déduisez le sens de prolixe et précisez le jugement possible.",
+          "hint": null,
+          "correction": "Prolixe signifie excessivement abondant en paroles ou en développements. Digressions et répétitions suggèrent ici un jugement défavorable.",
+          "criteria": [
+            "Je définis prolixe.",
+            "Je cite les indices.",
+            "Je précise le jugement."
+          ]
+        },
+        {
+          "id": "LEX-A-sens-contexte-4",
+          "text": "Le projet périclitait : les financements diminuaient et les partenaires se retiraient.",
+          "prompt": "Déduisez le sens de périclitait sans affirmer que le projet est déjà terminé.",
+          "hint": null,
+          "correction": "Péricliter signifie être en déclin, menacé de ruine ou d’échec. La diminution des financements et le retrait des partenaires indiquent une dégradation en cours.",
+          "criteria": [
+            "Je définis le déclin.",
+            "Je cite les deux indices.",
+            "Je distingue menace et échec accompli."
+          ]
+        },
+        {
+          "id": "LEX-A-sens-contexte-5",
+          "text": "Son attitude équivoque suscitait des interprétations opposées : certains y voyaient un accord, d’autres un refus.",
+          "prompt": "Définissez équivoque et expliquez comment le contexte permet de comprendre le mot.",
+          "hint": null,
+          "correction": "Équivoque signifie susceptible de plusieurs interprétations. L’opposition entre accord et refus illustre cette ambiguïté.",
+          "criteria": [
+            "Je définis l’ambiguïté.",
+            "Je cite les deux interprétations."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "denotation-connotation",
+      "title": "Distinguer dénotation et connotation",
+      "courseAnchor": "sens-mot",
+      "autonomous": [
+        {
+          "id": "LEX-A-denotation-connotation-1",
+          "text": "Un vieil homme / un vénérable vieillard.",
+          "prompt": "Comparez les référents possibles et le jugement exprimé.",
+          "hint": null,
+          "correction": "Les expressions peuvent désigner une même personne âgée ; vénérable exprime le respect. Vieillard seul n’implique pas nécessairement ce jugement.",
+          "criteria": [
+            "Je distingue référent et jugement.",
+            "J’identifie la valeur de vénérable."
+          ]
+        },
+        {
+          "id": "LEX-A-denotation-connotation-2",
+          "text": "Le serpent se glisse sous la pierre. / Il traite son rival de serpent.",
+          "prompt": "Analysez les niveaux de sens et le jugement possible.",
+          "hint": null,
+          "correction": "Le premier nom désigne un reptile ; le second est métaphorique et peut suggérer la perfidie ou le danger. Le contexte d’insulte soutient une lecture péjorative.",
+          "criteria": [
+            "Je définis le sens concret.",
+            "J’identifie la métaphore.",
+            "Je justifie le jugement par le contexte."
+          ]
+        },
+        {
+          "id": "LEX-A-denotation-connotation-3",
+          "text": "Elle portait une tenue noire pour la cérémonie funéraire.",
+          "prompt": "Distinguez le sens de noire et sa valeur culturelle possible.",
+          "hint": null,
+          "correction": "Noire désigne une couleur ; le contexte funéraire peut lui associer le deuil dans certaines traditions. La couleur ne signifie pas intrinsèquement tristesse.",
+          "criteria": [
+            "Je distingue couleur et association culturelle.",
+            "Je justifie par le contexte.",
+            "Je nuance la généralisation."
+          ]
+        },
+        {
+          "id": "LEX-A-denotation-connotation-4",
+          "text": "Un petit appartement / un appartement exigu.",
+          "prompt": "Comparez le sens descriptif et la valeur évaluative.",
+          "hint": null,
+          "correction": "Petit indique une dimension réduite ; exigu suggère un espace insuffisant ou trop étroit pour l’usage attendu.",
+          "criteria": [
+            "Je définis les deux adjectifs.",
+            "Je précise le jugement impliqué par exigu."
+          ]
+        },
+        {
+          "id": "LEX-A-denotation-connotation-5",
+          "text": "Le chevalier est un lion au combat.",
+          "prompt": "Distinguez sens figuré et connotation et justifiez leur rôle.",
+          "hint": null,
+          "correction": "Lion désigne littéralement un animal ; métaphoriquement, il caractérise le chevalier. L’association culturelle au courage ou à la force produit ici une valorisation.",
+          "criteria": [
+            "Je distingue sens concret et figuré.",
+            "Je précise les associations valorisantes.",
+            "Je relie au combat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connotations-jugement",
+      "title": "Identifier les connotations mélioratives et péjoratives",
+      "courseAnchor": "sens-mot",
+      "autonomous": [
+        {
+          "id": "LEX-A-connotations-jugement-1",
+          "text": "Le directeur loue la prudence de son employé ; son collègue lui reproche sa timidité.",
+          "prompt": "Analysez les jugements et identifiez ceux qui les expriment.",
+          "hint": null,
+          "correction": "Prudence valorise ici la précaution ; timidité désigne une disposition jugée défavorable par le collègue. Les deux jugements sont attribués à des locuteurs différents.",
+          "criteria": [
+            "Je distingue les valeurs.",
+            "J’attribue chaque jugement au bon locuteur."
+          ]
+        },
+        {
+          "id": "LEX-A-connotations-jugement-2",
+          "text": "« Ce misérable ambitieux ! » pensa le personnage en voyant son rival recevoir une récompense.",
+          "prompt": "Analysez le jugement sans l’attribuer automatiquement au narrateur.",
+          "hint": null,
+          "correction": "Misérable dévalorise le rival ; ambitieux prend ici une valeur négative. Pensa le personnage attribue explicitement ce jugement au personnage, non au narrateur.",
+          "criteria": [
+            "Je cite les indices évaluatifs.",
+            "Je justifie leur valeur.",
+            "J’identifie la source du jugement."
+          ]
+        },
+        {
+          "id": "LEX-A-connotations-jugement-3",
+          "text": "Le journaliste qualifie la mesure de courageuse ; son contradicteur la juge imprudente.",
+          "prompt": "Analysez les deux points de vue.",
+          "hint": null,
+          "correction": "Courageuse valorise la prise de risque ; imprudente critique le manque de précaution. Les deux adjectifs expriment des appréciations opposées de la même mesure.",
+          "criteria": [
+            "Je distingue les jugements.",
+            "J’identifie les deux locuteurs.",
+            "Je précise le référent commun."
+          ]
+        },
+        {
+          "id": "LEX-A-connotations-jugement-4",
+          "text": "« Une organisation exemplaire ! » lança-t-il devant les dossiers égarés et les rendez-vous oubliés.",
+          "prompt": "Analysez le fonctionnement du jugement ironique.",
+          "hint": null,
+          "correction": "Exemplaire exprime un éloge apparent ; les dossiers égarés et rendez-vous oubliés le contredisent. L’ironie dénonce la désorganisation.",
+          "criteria": [
+            "Je relève l’éloge apparent.",
+            "Je cite les indices contradictoires.",
+            "J’explique le jugement réel."
+          ]
+        },
+        {
+          "id": "LEX-A-connotations-jugement-5",
+          "text": "Le texte décrit un personnage tenace, puis le présente comme incapable de renoncer malgré les conséquences désastreuses.",
+          "prompt": "Analysez comment le contexte modifie la valeur de tenace.",
+          "hint": null,
+          "correction": "Tenace peut valoriser la persévérance ; l’incapacité de renoncer malgré les conséquences désastreuses invite ici à une lecture critique de cette persistance.",
+          "criteria": [
+            "Je précise la valeur possible du mot.",
+            "Je cite le contexte.",
+            "Je justifie la lecture critique."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connotations-litterature",
+      "title": "Interpréter le jugement dans les textes littéraires",
+      "courseAnchor": "sens-mot",
+      "autonomous": [
+        {
+          "id": "LEX-A-connotations-litterature-1",
+          "text": "« Vous êtes le phénix des hôtes de ces bois. » — Jean de La Fontaine, Le Corbeau et le Renard, Fables, I, 2 (1668). Le renard cherche à obtenir le fromage du corbeau.",
+          "prompt": "Analysez le jugement exprimé et sa fonction dans la stratégie du personnage.",
+          "hint": null,
+          "correction": "Phénix évoque un être exceptionnel ; la métaphore valorise le corbeau. Dans le contexte fourni, cet éloge relève de la flatterie intéressée du renard, non d’un jugement directement attribuable à La Fontaine.",
+          "criteria": [
+            "Je cite phénix.",
+            "J’explique la valorisation.",
+            "J’identifie la stratégie et son énonciateur."
+          ]
+        },
+        {
+          "id": "LEX-A-connotations-litterature-2",
+          "text": "« Heureux qui, comme Ulysse, a fait un beau voyage » — Joachim Du Bellay, Les Regrets, sonnet XXXI (1558), orthographe modernisée.",
+          "prompt": "Analysez la valeur du vocabulaire et les limites d’une interprétation fondée sur ce seul vers.",
+          "hint": null,
+          "correction": "Heureux et beau valorisent le voyageur et le voyage ; la comparaison avec Ulysse inscrit le propos dans un imaginaire héroïque. Ce seul vers ne suffit pas à déterminer le sens de l’ensemble du sonnet.",
+          "criteria": [
+            "Je cite les adjectifs.",
+            "J’analyse leur valeur et la comparaison.",
+            "Je limite la portée de l’interprétation."
+          ]
+        },
+        {
+          "id": "LEX-A-connotations-litterature-3",
+          "text": "« La raison du plus fort est toujours la meilleure » — Jean de La Fontaine, Le Loup et l’Agneau, Fables, I, 10 (1668). Le loup dévore l’agneau malgré les arguments de celui-ci.",
+          "prompt": "Analysez le décalage entre le jugement apparent et la portée critique de la fable.",
+          "hint": null,
+          "correction": "Meilleure semble valoriser la raison du plus fort ; l’issue montre que la force l’emporte sur la justice des arguments. La maxime expose ainsi un rapport de domination plutôt qu’un éloge moral de la violence.",
+          "criteria": [
+            "Je cite meilleure.",
+            "J’exploite l’issue de la fable.",
+            "Je distingue constat critique et approbation."
+          ]
+        },
+        {
+          "id": "LEX-A-connotations-litterature-4",
+          "text": "« Ô rage ! ô désespoir ! ô vieillesse ennemie ! » — Pierre Corneille, Le Cid, acte I, scène 4 (1637). Don Diègue vient de subir un affront.",
+          "prompt": "Analysez le jugement sur la vieillesse et attribuez-le précisément.",
+          "hint": null,
+          "correction": "Ennemie personnifie la vieillesse et la présente comme hostile. Rage et désespoir traduisent la souffrance de Don Diègue ; le jugement appartient au personnage dans cette situation.",
+          "criteria": [
+            "Je cite ennemie et les émotions.",
+            "J’analyse la personnification.",
+            "J’attribue le jugement à Don Diègue."
+          ]
+        },
+        {
+          "id": "LEX-A-connotations-litterature-5",
+          "text": "« Je fais souvent ce rêve étrange et pénétrant / D’une femme inconnue, et que j’aime, et qui m’aime » — Paul Verlaine, Mon rêve familier, Poèmes saturniens (1866).",
+          "prompt": "Analysez les nuances du vocabulaire sans réduire étrange à un jugement péjoratif.",
+          "hint": null,
+          "correction": "Étrange marque le caractère inhabituel du rêve ; pénétrant suggère son intensité intime. La réciprocité exprimée par aime donne au rêve une dimension affective. Étrange n’implique pas ici à lui seul un rejet.",
+          "criteria": [
+            "Je cite les adjectifs.",
+            "J’exploite la réciprocité affective.",
+            "Je nuance la valeur de étrange."
+          ]
+        }
+      ]
+    }
+  ],
+  "documentaryStatus": "Citations reprises des banques précédentes ; vérification sur éditions de référence avant publication."
+}
