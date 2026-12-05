@@ -19,7 +19,7 @@
           },
           {
             "prompt": "Que peut exprimer re- ?",
-            "hint": "À NOUVEAU",
+            "hint": "RELIRE / REFAIRE",
             "answer": "La répétition : refaire."
           },
           {
@@ -224,8 +224,8 @@
           },
           {
             "prompt": "Que signifient chrono- et -mètre ?",
-            "hint": "TEMPS / MESURE",
-            "answer": "Chronomètre : instrument qui mesure une durée."
+            "hint": "CHRONOMÈTRE",
+            "answer": "Chrono- : temps ; -mètre : mesure. Un chronomètre mesure une durée."
           },
           {
             "prompt": "Comment distinguer composition populaire et savante ?",
