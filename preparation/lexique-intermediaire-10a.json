@@ -1,0 +1,500 @@
+{
+  "modules": [
+    {
+      "id": "prefixes",
+      "title": "Identifier et interpréter les préfixes",
+      "courseAnchor": "formation",
+      "intermediate": [
+        {
+          "id": "LEX-I-prefixes-1",
+          "text": "réécrire",
+          "prompt": "Identifiez le préfixe et expliquez son sens.",
+          "hint": "Comparez avec écrire.",
+          "correction": "ré- marque la répétition : écrire de nouveau.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez le préfixe et expliquez son sens.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-prefixes-2",
+          "text": "invisible",
+          "prompt": "Identifiez le préfixe et expliquez son sens.",
+          "hint": "Comparez avec visible.",
+          "correction": "in- exprime la négation : qui ne peut être vu.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez le préfixe et expliquez son sens.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-prefixes-3",
+          "text": "sous-estimer",
+          "prompt": "Expliquez le sens du préfixe.",
+          "hint": "Comparez avec estimer.",
+          "correction": "sous- indique une estimation inférieure à la valeur réelle.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez le sens du préfixe.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-prefixes-4",
+          "text": "antidater",
+          "prompt": "Identifiez le préfixe et son sens.",
+          "hint": "Pensez à une date antérieure.",
+          "correction": "anti- signifie ici avant : attribuer une date antérieure.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez le préfixe et son sens.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-prefixes-5",
+          "text": "débrancher",
+          "prompt": "Expliquez la modification du sens de brancher.",
+          "hint": "Pensez à l’action inverse.",
+          "correction": "dé- marque l’inversion de l’action : retirer le branchement.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez la modification du sens de brancher.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suffixes",
+      "title": "Identifier et interpréter les suffixes",
+      "courseAnchor": "formation",
+      "intermediate": [
+        {
+          "id": "LEX-I-suffixes-1",
+          "text": "chanteur",
+          "prompt": "Identifiez la base verbale, le suffixe et le sens du nom.",
+          "hint": "Comparez avec chanter.",
+          "correction": "Sur chant- (chanter), -eur forme un nom désignant celui qui chante.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez la base verbale, le suffixe et le sens du nom.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-suffixes-2",
+          "text": "pliable",
+          "prompt": "Identifiez le suffixe et expliquez son sens.",
+          "hint": "Comparez avec plier.",
+          "correction": "-able exprime la possibilité : qui peut être plié.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez le suffixe et expliquez son sens.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-suffixes-3",
+          "text": "tristesse",
+          "prompt": "Identifiez le suffixe et les classes grammaticales de triste et tristesse.",
+          "hint": "Observez le déterminant possible.",
+          "correction": "-esse forme un nom à partir de l’adjectif triste.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez le suffixe et les classes grammaticales de triste et tristesse.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-suffixes-4",
+          "text": "fillette",
+          "prompt": "Expliquez le sens du suffixe.",
+          "hint": "Comparez avec fille.",
+          "correction": "-ette est diminutif : une petite fille.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez le sens du suffixe.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-suffixes-5",
+          "text": "doucement",
+          "prompt": "Expliquez la formation à partir de douce.",
+          "hint": "Repérez la terminaison ajoutée.",
+          "correction": "Le suffixe -ment ajouté à douce forme un adverbe.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez la formation à partir de douce.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derivation",
+      "title": "Analyser les étapes de la dérivation",
+      "courseAnchor": "formation",
+      "intermediate": [
+        {
+          "id": "LEX-I-derivation-1",
+          "text": "imprudemment",
+          "prompt": "Proposez une chaîne de formation à partir de prudent.",
+          "hint": "Passez par un adjectif négatif.",
+          "correction": "prudent → imprudent → imprudemment ; préfixation puis suffixation avec adaptation de la base.",
+          "criteria": [
+            "J’ai répondu à la consigne : Proposez une chaîne de formation à partir de prudent.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-derivation-2",
+          "text": "déchargement",
+          "prompt": "Proposez une chaîne à partir de charger.",
+          "hint": "Cherchez un verbe intermédiaire.",
+          "correction": "charger → décharger → déchargement ; préfixation puis suffixation en -ment.",
+          "criteria": [
+            "J’ai répondu à la consigne : Proposez une chaîne à partir de charger.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-derivation-3",
+          "text": "reconstruction",
+          "prompt": "Identifiez le procédé qui forme ce mot à partir de construction.",
+          "hint": "Comparez les deux noms.",
+          "correction": "Préfixation en re-, exprimant la répétition.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez le procédé qui forme ce mot à partir de construction.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-derivation-4",
+          "text": "blancheur",
+          "prompt": "Expliquez la formation à partir de blanc.",
+          "hint": "Pensez au féminin.",
+          "correction": "Suffixation en -eur sur le radical blanch-, variante de blanc.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez la formation à partir de blanc.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-derivation-5",
+          "text": "malheureusement",
+          "prompt": "Proposez une chaîne à partir de heureux.",
+          "hint": "Cherchez l’adjectif contraire.",
+          "correction": "heureux → malheureux → malheureusement ; préfixation en mal-, puis suffixation adverbiale sur malheureuse.",
+          "criteria": [
+            "J’ai répondu à la consigne : Proposez une chaîne à partir de heureux.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "familles",
+      "title": "Reconnaître les familles de mots",
+      "courseAnchor": "formation",
+      "intermediate": [
+        {
+          "id": "LEX-I-familles-1",
+          "text": "dent, dentiste, dentaire, danse",
+          "prompt": "Identifiez l’intrus et justifiez.",
+          "hint": "Comparez le radical et le sens.",
+          "correction": "Danse ne partage ni le radical dent- ni le sens lié aux dents.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez l’intrus et justifiez.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-familles-2",
+          "text": "fleur, fleurir, fleuriste, bouquet",
+          "prompt": "Identifiez l’intrus et justifiez.",
+          "hint": "Distinguez thème et radical.",
+          "correction": "Bouquet relève du même domaine mais n’est pas formé sur fleur-.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez l’intrus et justifiez.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-familles-3",
+          "text": "écrire, écriture, écrivain",
+          "prompt": "Relevez les variantes du radical et justifiez la famille.",
+          "hint": "Comparez les formes et les sens.",
+          "correction": "écri- et écriv- sont apparentés ; les mots renvoient à l’activité d’écrire.",
+          "criteria": [
+            "J’ai répondu à la consigne : Relevez les variantes du radical et justifiez la famille.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-familles-4",
+          "text": "soleil, solaire, ensoleiller, lumière",
+          "prompt": "Identifiez l’intrus morphologique.",
+          "hint": "Cherchez le lien de formation.",
+          "correction": "Lumière appartient au même domaine mais pas à la famille de soleil.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez l’intrus morphologique.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-familles-5",
+          "text": "chant, chanteur, chanter, mélodie",
+          "prompt": "Distinguez famille et champ lexical.",
+          "hint": "Comparez les radicaux.",
+          "correction": "Chant, chanteur et chanter appartiennent à une famille ; mélodie peut rejoindre leur champ lexical sans partager leur radical.",
+          "criteria": [
+            "J’ai répondu à la consigne : Distinguez famille et champ lexical.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "composition-populaire",
+      "title": "La composition populaire",
+      "courseAnchor": "formation",
+      "intermediate": [
+        {
+          "id": "LEX-I-composition-populaire-1",
+          "text": "lave-vaisselle",
+          "prompt": "Identifiez les éléments et leur classe grammaticale.",
+          "hint": "Repérez une action et son objet.",
+          "correction": "lave, forme verbale de laver, et vaisselle, nom ; composition populaire.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez les éléments et leur classe grammaticale.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-composition-populaire-2",
+          "text": "chou-fleur",
+          "prompt": "Identifiez les éléments et le procédé.",
+          "hint": "Repérez deux noms.",
+          "correction": "chou et fleur sont deux noms associés par composition populaire.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez les éléments et le procédé.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-composition-populaire-3",
+          "text": "salle à manger",
+          "prompt": "Expliquez pourquoi cette expression constitue une unité lexicale.",
+          "hint": "Pensez à la fonction de la pièce.",
+          "correction": "L’ensemble figé désigne une pièce destinée aux repas ; il associe nom, préposition et infinitif.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez pourquoi cette expression constitue une unité lexicale.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-composition-populaire-4",
+          "text": "coupe-papier / découpage",
+          "prompt": "Distinguez les procédés de formation.",
+          "hint": "Cherchez les mots autonomes.",
+          "correction": "Coupe-papier associe coupe et papier ; découpage est dérivé de découper par suffixation.",
+          "criteria": [
+            "J’ai répondu à la consigne : Distinguez les procédés de formation.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-composition-populaire-5",
+          "text": "brise-glace",
+          "prompt": "Déduisez le sens du composé dans un contexte maritime.",
+          "hint": "Associez les deux éléments.",
+          "correction": "Brise, forme de briser, et glace : navire conçu pour briser la glace.",
+          "criteria": [
+            "J’ai répondu à la consigne : Déduisez le sens du composé dans un contexte maritime.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "composition-savante",
+      "title": "La composition savante",
+      "courseAnchor": "formation",
+      "intermediate": [
+        {
+          "id": "LEX-I-composition-savante-1",
+          "text": "géologie : géo- (terre), -logie (étude)",
+          "prompt": "Déduisez le sens et nommez le procédé.",
+          "hint": "Associez les deux éléments grecs.",
+          "correction": "Composition savante : étude de la Terre.",
+          "criteria": [
+            "J’ai répondu à la consigne : Déduisez le sens et nommez le procédé.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-composition-savante-2",
+          "text": "philanthrope : phil- (aimer), anthrop- (être humain)",
+          "prompt": "Déduisez le sens du nom.",
+          "hint": "Associez aimer et être humain.",
+          "correction": "Personne qui cherche à favoriser le bien d’autrui ; éléments d’origine grecque.",
+          "criteria": [
+            "J’ai répondu à la consigne : Déduisez le sens du nom.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-composition-savante-3",
+          "text": "thermomètre : thermo- (chaleur), -mètre (mesure)",
+          "prompt": "Expliquez le sens du mot.",
+          "hint": "Pensez à la température.",
+          "correction": "Instrument qui mesure la température ; composition savante.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez le sens du mot.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-composition-savante-4",
+          "text": "chronomètre : chrono- (temps), -mètre (mesure)",
+          "prompt": "Comparez sa formation avec thermomètre.",
+          "hint": "Repérez l’élément commun.",
+          "correction": "Les deux comportent -mètre ; le chronomètre mesure une durée, le thermomètre une température.",
+          "criteria": [
+            "J’ai répondu à la consigne : Comparez sa formation avec thermomètre.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-composition-savante-5",
+          "text": "bibliothèque : biblio- (livre), -thèque (dépôt)",
+          "prompt": "Expliquez le lien entre les éléments et le sens actuel.",
+          "hint": "Pensez à un lieu de conservation.",
+          "correction": "Les éléments grecs évoquent un dépôt de livres ; le mot désigne notamment un lieu où ils sont conservés et consultés.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez le lien entre les éléments et le sens actuel.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emprunts",
+      "title": "Les emprunts",
+      "courseAnchor": "formation",
+      "intermediate": [
+        {
+          "id": "LEX-I-emprunts-1",
+          "text": "basket-ball (anglais)",
+          "prompt": "Identifiez le procédé d’enrichissement du français.",
+          "hint": "Observez l’origine.",
+          "correction": "Emprunt à l’anglais.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez le procédé d’enrichissement du français.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-emprunts-2",
+          "text": "spaghetti (italien)",
+          "prompt": "Expliquez pourquoi ce mot appartient au lexique français.",
+          "hint": "Pensez à son usage courant.",
+          "correction": "Un emprunt peut être intégré au lexique français sans perdre sa graphie d’origine.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez pourquoi ce mot appartient au lexique français.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-emprunts-3",
+          "text": "football (anglais) / footballeuse",
+          "prompt": "Distinguez emprunt et dérivation.",
+          "hint": "Repérez le suffixe.",
+          "correction": "Football est emprunté à l’anglais ; footballeuse appartient à la famille dérivée en français, avec le suffixe -euse.",
+          "criteria": [
+            "J’ai répondu à la consigne : Distinguez emprunt et dérivation.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-emprunts-4",
+          "text": "paquebot, de l’anglais packet-boat",
+          "prompt": "Expliquez ce que montre la différence de graphie.",
+          "hint": "Comparez les formes.",
+          "correction": "L’emprunt peut subir une adaptation graphique et phonétique.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez ce que montre la différence de graphie.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-emprunts-5",
+          "text": "pizza / pizzéria",
+          "prompt": "Expliquez pourquoi la proximité des formes ne prouve pas une dérivation française.",
+          "hint": "Tenez compte de l’origine italienne.",
+          "correction": "Pizza et pizzéria sont des emprunts à l’italien ; la proximité formelle ne suffit pas à établir une dérivation en français.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez pourquoi la proximité des formes ne prouve pas une dérivation française.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sigles-abreviations",
+      "title": "Les sigles et les abréviations",
+      "courseAnchor": "formation",
+      "intermediate": [
+        {
+          "id": "LEX-I-sigles-abreviations-1",
+          "text": "SVT : sciences de la vie et de la Terre",
+          "prompt": "Identifiez le procédé et justifiez.",
+          "hint": "Repérez les initiales.",
+          "correction": "Siglaison : initiales des mots principaux.",
+          "criteria": [
+            "J’ai répondu à la consigne : Identifiez le procédé et justifiez.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-sigles-abreviations-2",
+          "text": "métro / métropolitain",
+          "prompt": "Expliquez le procédé de formation.",
+          "hint": "Comparez les longueurs.",
+          "correction": "Troncation : métro est une forme abrégée de métropolitain.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez le procédé de formation.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-sigles-abreviations-3",
+          "text": "OVNI : objet volant non identifié",
+          "prompt": "Expliquez pourquoi c’est un acronyme.",
+          "hint": "Comparez avec un sigle épelé.",
+          "correction": "C’est un sigle prononcé comme un mot.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez pourquoi c’est un acronyme.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-sigles-abreviations-4",
+          "text": "ordinateur / ordi",
+          "prompt": "Expliquez le procédé et la différence de registre.",
+          "hint": "Imaginez un écrit officiel.",
+          "correction": "Troncation ; ordi est généralement plus familier.",
+          "criteria": [
+            "J’ai répondu à la consigne : Expliquez le procédé et la différence de registre.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        },
+        {
+          "id": "LEX-I-sigles-abreviations-5",
+          "text": "CDI / labo",
+          "prompt": "Distinguez les deux procédés.",
+          "hint": "Développez les deux formes.",
+          "correction": "CDI est un sigle de centre de documentation et d’information ; labo est une troncation de laboratoire.",
+          "criteria": [
+            "J’ai répondu à la consigne : Distinguez les deux procédés.",
+            "J’ai justifié ma réponse en m’appuyant sur la forme ou le sens des mots."
+          ]
+        }
+      ]
+    }
+  ]
+}
