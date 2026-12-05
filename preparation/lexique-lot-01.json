@@ -1,0 +1,292 @@
+{
+  "modules": [
+    {
+      "id": "prefixes",
+      "title": "Identifier et interpréter les préfixes",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-prefixes-1",
+          "text": "relire",
+          "prompt": "Quel est le préfixe et quel sens apporte-t-il ?",
+          "answer": "re- : répétition",
+          "options": [
+            "re- : répétition",
+            "re- : opposition",
+            "re- : lieu"
+          ],
+          "explanation": "Relire signifie lire de nouveau. Le préfixe re- marque ici la répétition.",
+          "hint": "Compare lire et relire."
+        },
+        {
+          "id": "LEX-prefixes-2",
+          "text": "impatient",
+          "prompt": "Quel élément exprime la négation ?",
+          "answer": "im-",
+          "options": [
+            "-patient",
+            "im-",
+            "-ent"
+          ],
+          "explanation": "Im- est une variante du préfixe négatif in- devant p.",
+          "hint": "Compare patient et impatient."
+        },
+        {
+          "id": "LEX-prefixes-3",
+          "text": "surcharger",
+          "prompt": "Quel sens apporte sur- ?",
+          "answer": "Un excès",
+          "options": [
+            "Une répétition",
+            "Une absence",
+            "Un excès"
+          ],
+          "explanation": "Surcharger signifie charger excessivement.",
+          "hint": "Compare charger et surcharger."
+        },
+        {
+          "id": "LEX-prefixes-4",
+          "text": "préhistoire",
+          "prompt": "Quel sens apporte pré- ?",
+          "answer": "Antériorité",
+          "options": [
+            "Antériorité",
+            "Postériorité",
+            "Opposition"
+          ],
+          "explanation": "Pré- signifie avant : la préhistoire précède l’histoire au sens traditionnel du terme.",
+          "hint": "Pense à préavis."
+        },
+        {
+          "id": "LEX-prefixes-5",
+          "text": "défaire",
+          "prompt": "Quel sens apporte dé- ?",
+          "answer": "Inversion de l’action",
+          "options": [
+            "Intensification",
+            "Inversion de l’action",
+            "Répétition"
+          ],
+          "explanation": "Défaire consiste à annuler le résultat de l’action de faire.",
+          "hint": "Compare faire et défaire."
+        }
+      ]
+    },
+    {
+      "id": "suffixes",
+      "title": "Identifier et interpréter les suffixes",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-suffixes-1",
+          "text": "lentement",
+          "prompt": "Quel suffixe forme cet adverbe ?",
+          "answer": "-ement",
+          "options": [
+            "-ement",
+            "-ent",
+            "-menter"
+          ],
+          "explanation": "À partir de lent, la suffixation forme l’adverbe lentement.",
+          "hint": "Compare lent et lentement."
+        },
+        {
+          "id": "LEX-suffixes-2",
+          "text": "jardinier",
+          "prompt": "Quel suffixe désigne ici une personne ?",
+          "answer": "-ier",
+          "options": [
+            "-in",
+            "-ier",
+            "-er"
+          ],
+          "explanation": "Jardinier est formé sur jardin avec le suffixe -ier.",
+          "hint": "Repère la base jardin."
+        },
+        {
+          "id": "LEX-suffixes-3",
+          "text": "lavable",
+          "prompt": "Quel sens apporte -able ?",
+          "answer": "Possibilité d’être lavé",
+          "options": [
+            "Action passée",
+            "Personne qui lave",
+            "Possibilité d’être lavé"
+          ],
+          "explanation": "Lavable signifie qui peut être lavé.",
+          "hint": "Compare lavable et pliable."
+        },
+        {
+          "id": "LEX-suffixes-4",
+          "text": "maisonnette",
+          "prompt": "Quel sens apporte -ette ?",
+          "answer": "Petite maison",
+          "options": [
+            "Petite maison",
+            "Grande maison",
+            "Absence de maison"
+          ],
+          "explanation": "Le suffixe diminutif -ette ne change pas ici la classe grammaticale : les deux mots sont des noms.",
+          "hint": "Compare maison et maisonnette."
+        },
+        {
+          "id": "LEX-suffixes-5",
+          "text": "rapidité",
+          "prompt": "Quelle classe grammaticale obtient-on à partir de rapide ?",
+          "answer": "Un nom",
+          "options": [
+            "Un verbe",
+            "Un nom",
+            "Un adverbe"
+          ],
+          "explanation": "Le suffixe -ité permet de former le nom rapidité à partir de l’adjectif rapide.",
+          "hint": "On dit la rapidité."
+        }
+      ]
+    },
+    {
+      "id": "derivation",
+      "title": "Analyser les étapes de la dérivation",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-derivation-1",
+          "text": "injustement",
+          "prompt": "Quelle chaîne de formation est possible ?",
+          "answer": "juste → injuste → injustement",
+          "options": [
+            "juste → injuste → injustement",
+            "juste → justice → injustement",
+            "juste → injustement → injuste"
+          ],
+          "explanation": "Le préfixe in- forme injuste ; la suffixation en -ment forme ensuite l’adverbe.",
+          "hint": "Repère un adjectif intermédiaire."
+        },
+        {
+          "id": "LEX-derivation-2",
+          "text": "relecture",
+          "prompt": "Quels éléments entourent la base lect- ?",
+          "answer": "re- et -ure",
+          "options": [
+            "re- et -eur",
+            "re- et -ure",
+            "rel- et -ture"
+          ],
+          "explanation": "Relecture associe le préfixe re- à lecture, où lect- est une variante du radical de lire et -ure un suffixe nominal.",
+          "hint": "Compare lecture et relecture."
+        },
+        {
+          "id": "LEX-derivation-3",
+          "text": "illégal",
+          "prompt": "Quel procédé forme ce mot à partir de légal ?",
+          "answer": "Préfixation",
+          "options": [
+            "Composition",
+            "Suffixation",
+            "Préfixation"
+          ],
+          "explanation": "Il- est une variante de in- devant l ; la classe adjectivale est conservée.",
+          "hint": "Compare légal et illégal."
+        },
+        {
+          "id": "LEX-derivation-4",
+          "text": "douceur",
+          "prompt": "Quel procédé forme ce nom à partir de doux ?",
+          "answer": "Suffixation avec modification du radical",
+          "options": [
+            "Suffixation avec modification du radical",
+            "Composition",
+            "Emprunt"
+          ],
+          "explanation": "Le radical apparaît sous la forme douc- devant le suffixe -eur.",
+          "hint": "Compare doux, douce et douceur."
+        },
+        {
+          "id": "LEX-derivation-5",
+          "text": "déloyalement",
+          "prompt": "Quels procédés se combinent ?",
+          "answer": "Préfixation et suffixation",
+          "options": [
+            "Deux préfixations",
+            "Préfixation et suffixation",
+            "Composition savante"
+          ],
+          "explanation": "Dé- forme déloyal à partir de loyal ; -ement permet de former l’adverbe déloyalement.",
+          "hint": "Repère déloyal."
+        }
+      ]
+    },
+    {
+      "id": "familles",
+      "title": "Reconnaître les familles de mots",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-familles-1",
+          "text": "terre, terrestre, terrain, terrible",
+          "prompt": "Quel mot est l’intrus ?",
+          "answer": "terrible",
+          "options": [
+            "terrible",
+            "terrain",
+            "terrestre"
+          ],
+          "explanation": "Terrible appartient à la famille de terreur, non à celle de terre.",
+          "hint": "Vérifie le lien de sens."
+        },
+        {
+          "id": "LEX-familles-2",
+          "text": "lait, laitier, laitage, laid",
+          "prompt": "Quel mot est l’intrus ?",
+          "answer": "laid",
+          "options": [
+            "laitier",
+            "laid",
+            "laitage"
+          ],
+          "explanation": "Laid n’a pas de lien de formation avec lait.",
+          "hint": "La ressemblance sonore ne suffit pas."
+        },
+        {
+          "id": "LEX-familles-3",
+          "text": "chant, chanter, chanteur",
+          "prompt": "Quel mot complète la famille ?",
+          "answer": "chanson",
+          "options": [
+            "musique",
+            "mélodie",
+            "chanson"
+          ],
+          "explanation": "Chanson appartient à la famille de chant, contrairement à musique et mélodie qui relèvent du même domaine.",
+          "hint": "Distingue famille et champ lexical."
+        },
+        {
+          "id": "LEX-familles-4",
+          "text": "lire, lecture, lecteur",
+          "prompt": "Pourquoi ces mots appartiennent-ils à la même famille ?",
+          "answer": "Ils partagent une origine et un radical apparenté.",
+          "options": [
+            "Ils partagent une origine et un radical apparenté.",
+            "Ils sont tous des verbes.",
+            "Ils sont synonymes."
+          ],
+          "explanation": "Le radical présente des variantes (li-, lect-). Les classes grammaticales diffèrent.",
+          "hint": "Compare leurs sens et leurs formes."
+        },
+        {
+          "id": "LEX-familles-5",
+          "text": "mer, marin, maritime",
+          "prompt": "Quel mot appartient au champ lexical de la mer sans appartenir à cette famille ?",
+          "answer": "vague",
+          "options": [
+            "maritime",
+            "vague",
+            "marin"
+          ],
+          "explanation": "Vague évoque la mer mais n’est pas construit sur un radical apparenté à mer.",
+          "hint": "Cherche un mot du même thème mais d’une autre famille."
+        }
+      ]
+    }
+  ]
+}
