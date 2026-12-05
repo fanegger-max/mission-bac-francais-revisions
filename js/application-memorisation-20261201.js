@@ -194,7 +194,42 @@ refreshFinish();renderDashboard(modules.filter(m=>selected.has(m.id)||m.question
 function workProgress(m){return m.id==="les-cahiers-de-douai"?rimbaudProgress():window.MBFWorks?.progress(m.id)}
 function addWorkLink(m,parent){if(m.id==="les-cahiers-de-douai")return addRimbaudLink(parent);const a=el("a","Accéder au parcours complet — "+m.title,parent);a.href=window.MBFWorks.url(m.id);a.className="rimbaud-parcours-link";return a}
 function addRimbaudLink(parent){const a=el("a","Accéder au parcours complet — Les Cahiers de Douai",parent);a.href="./parcours-rimbaud.html";a.className="rimbaud-parcours-link";a.style.cssText="display:block;margin:8px 0 12px;padding:10px 14px;border:1px solid #aebdcb;border-radius:8px;font-weight:700";return a}
-function renderResults(){results.replaceChildren();const visible=modules.filter(m=>(level==="Tous les niveaux"||m.levels?.includes(level))&&(category==="Toutes"||m.category===category)&&normalize(m.title+" "+m.group).includes(normalize(query)));if(!visible.length)el("p","Aucune notion trouvée.",results);for(const group of new Set(visible.map(m=>m.category+" — "+m.group))){const field=el("fieldset","",results);el("legend",group,field);for(const m of visible.filter(m=>m.category+" — "+m.group===group)){const label=el("label","",field);label.className="choice";const c=el("input","",label);c.type="checkbox";c.checked=selected.has(m.id);el("span",m.title,label);if(m.levels)el("small"," — "+m.levels.join(" / "),label);c.onchange=()=>{if(c.checked)selected.add(m.id);else selected.delete(m.id);planTitle="";renderSummary()};}}}
+const lexiqueDomains=[
+["La formation des mots",["prefixes","suffixes","derivation","familles","composition-populaire","composition-savante","emprunts","sigles-abreviations"]],
+["Les relations de sens",["synonymie","antonymie","hyperonymie","champ-lexical-identification","champs-lexicaux-relations","champs-lexicaux-interpretation"]],
+["Le sens des mots",["polysemie","champ-semantique","sens-contexte","denotation-connotation","connotations-jugement","connotations-litterature"]],
+["Les relations de forme",["homophonie","homographie","paronymie"]],
+["L’analyse lexicale d’un texte",["synthese-reperage","synthese-interpretation","synthese-redaction"]]];
+const lexiqueOpen=new Set();
+function renderResults(){
+ results.replaceChildren();
+ const eligible=modules.filter(m=>(level==="Tous les niveaux"||m.levels?.includes(level))&&(category==="Toutes"||m.category===category));
+ const domainFor=m=>lexiqueDomains.find(d=>d[1].some(id=>m.id==="lexique-"+id));
+ const visible=eligible.filter(m=>normalize(m.title+" "+m.group+" "+(domainFor(m)?.[0]||"")).includes(normalize(query)));
+ if(!visible.length)el("p","Aucune notion trouvée.",results);
+ function choice(m,parent,refresh=false){const label=el("label","",parent);label.className="choice";const c=el("input","",label);c.type="checkbox";c.checked=selected.has(m.id);el("span",m.title,label);if(m.levels)el("small"," — "+m.levels.join(" / "),label);c.onchange=()=>{if(c.checked)selected.add(m.id);else selected.delete(m.id);planTitle="";if(refresh)renderResults();renderSummary()};}
+ for(const group of new Set(visible.map(m=>m.category+" — "+m.group))){
+ const field=el("fieldset","",results);el("legend",group,field);
+ const members=visible.filter(m=>m.category+" — "+m.group===group);
+ if(group!=="Grammaire — Lexique"){for(const m of members)choice(m,field);continue;}
+ for(const [title,ids] of lexiqueDomains){
+ const all=eligible.filter(m=>ids.includes(m.id.replace(/^lexique-/,""))&&m.group==="Lexique");
+ const shown=members.filter(m=>all.includes(m));if(!shown.length)continue;
+ const panel=el("div","",field);panel.className="lexique-domain";panel.style.cssText="grid-column:1/-1;border:1px solid #b9c9d8;border-radius:16px;padding:12px;background:#f7fafb";
+ const head=el("div","",panel);head.style.cssText="display:flex;align-items:center;gap:12px;flex-wrap:wrap";
+ const label=el("label","",head);label.style.cssText="display:flex;align-items:center;gap:10px;flex:1;cursor:pointer";
+ const check=el("input","",label);check.type="checkbox";const count=all.filter(m=>selected.has(m.id)).length;check.checked=count===all.length;check.indeterminate=count>0&&count<all.length;el("strong",title,label);
+ check.setAttribute("aria-label","Sélectionner toutes les notions : "+title);
+ el("small",count+" / "+all.length+" sélectionnées",head);
+ const toggle=el("button","",head);toggle.type="button";const open=lexiqueOpen.has(title)||!!query.trim();toggle.textContent=open?"Replier":"Déplier";toggle.setAttribute("aria-expanded",String(open));
+ const body=el("div","",panel);body.hidden=!open;body.style.cssText="margin-top:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px";if(!open)body.style.display="none";
+ for(const m of shown)choice(m,body,true);
+ toggle.onclick=()=>{const next=body.hidden;body.hidden=!next;body.style.display=next?"grid":"none";toggle.textContent=next?"Replier":"Déplier";toggle.setAttribute("aria-expanded",String(next));if(next)lexiqueOpen.add(title);else lexiqueOpen.delete(title)};
+ check.onchange=()=>{for(const m of all){if(check.checked)selected.add(m.id);else selected.delete(m.id)}planTitle="";renderResults();renderSummary()};
+ }
+ for(const m of members.filter(m=>!domainFor(m)))choice(m,field);
+ }
+}
 function renderNav(){nav.replaceChildren();for(const name of categories){const b=el("button",name,nav);const symbols={"Toutes":"✦","Grammaire":"Aa","Notions littéraires":"✎","Histoire littéraire":"⌛","Méthodes":"✓","Œuvres":"▤"};const symbol=el("span",symbols[name]||"◇",b);symbol.className="domain-symbol";symbol.setAttribute("aria-hidden","true");b.prepend(symbol);b.setAttribute("aria-pressed",String(name===category));b.onclick=()=>{category=name;renderNav();renderResults()}}}
 search.oninput=()=>{query=search.value;renderResults()};renderNav();renderResults();renderSummary(true);const incoming=receiveTeacherLink();if(incoming){renderResults();renderSummary();}if((incoming||restoredPlan)&&selected.size)renderPlan();openView(incoming?"plan":"dashboard");
 }catch(e){app.textContent="Impossible de charger le catalogue. Recharge la page.";console.error(e)}
