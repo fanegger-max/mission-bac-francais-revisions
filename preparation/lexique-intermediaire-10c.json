@@ -334,7 +334,7 @@
       "intermediate": [
         {
           "id": "LEX-I-connotations-litterature-1",
-          "text": "« Mon enfant, ma sœur, / Songe à la douceur / D’aller là-bas vivre ensemble ! » — Charles Baudelaire, L’Invitation au voyage, Les Fleurs du mal (1857).",
+          "text": "« Mon enfant, ma sœur, / Songe à la douceur / D’aller là-bas vivre ensemble ; » — Charles Baudelaire, L’Invitation au voyage, Les Fleurs du mal (1857).",
           "prompt": "Analysez le vocabulaire affectif et l’image du séjour imaginé.",
           "hint": "Observez les appellations et le nom douceur.",
           "correction": "Les appellations « mon enfant, ma sœur » expriment une proximité affective ; « douceur » valorise le séjour imaginé, présenté comme une expérience agréable à partager.",
