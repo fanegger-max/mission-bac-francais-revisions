@@ -1,0 +1,1930 @@
+{
+  "audit": {
+    "status": "audit-partiel",
+    "modules": 26,
+    "questions": 130,
+    "corrections": [
+      "LEX-prefixes-4",
+      "LEX-suffixes-1",
+      "LEX-derivation-2",
+      "LEX-derivation-5",
+      "LEX-composition-populaire-2",
+      "LEX-champ-lexical-identification-2",
+      "LEX-champ-lexical-identification-4",
+      "LEX-lexique-synthese-interpretation-3"
+    ],
+    "anchorsCorriges": 3,
+    "duplicates": [
+      "LEX-connotations-litterature-3",
+      "LEX-lexique-synthese-interpretation-1",
+      "LEX-lexique-synthese-redaction-1",
+      "LEX-lexique-synthese-redaction-3",
+      "LEX-lexique-synthese-redaction-5"
+    ],
+    "pending": [
+      "Vérification des citations sur éditions de référence",
+      "Diversification des supports répétés",
+      "Harmonisation avec le cours WordPress",
+      "Relecture exhaustive des distracteurs et corrections",
+      "Intégration et tests"
+    ]
+  },
+  "modules": [
+    {
+      "id": "prefixes",
+      "title": "Identifier et interpréter les préfixes",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-prefixes-1",
+          "text": "relire",
+          "prompt": "Quel est le préfixe et quel sens apporte-t-il ?",
+          "answer": "re- : répétition",
+          "options": [
+            "re- : répétition",
+            "re- : opposition",
+            "re- : lieu"
+          ],
+          "explanation": "Relire signifie lire de nouveau. Le préfixe re- marque ici la répétition.",
+          "hint": "Compare lire et relire."
+        },
+        {
+          "id": "LEX-prefixes-2",
+          "text": "impatient",
+          "prompt": "Quel élément exprime la négation ?",
+          "answer": "im-",
+          "options": [
+            "-patient",
+            "im-",
+            "-ent"
+          ],
+          "explanation": "Im- est une variante du préfixe négatif in- devant p.",
+          "hint": "Compare patient et impatient."
+        },
+        {
+          "id": "LEX-prefixes-3",
+          "text": "surcharger",
+          "prompt": "Quel sens apporte sur- ?",
+          "answer": "Un excès",
+          "options": [
+            "Une répétition",
+            "Une absence",
+            "Un excès"
+          ],
+          "explanation": "Surcharger signifie charger excessivement.",
+          "hint": "Compare charger et surcharger."
+        },
+        {
+          "id": "LEX-prefixes-4",
+          "text": "préhistoire",
+          "prompt": "Quel sens apporte pré- ?",
+          "answer": "Antériorité",
+          "options": [
+            "Antériorité",
+            "Postériorité",
+            "Opposition"
+          ],
+          "explanation": "Pré- marque l’antériorité : la préhistoire désigne conventionnellement la période antérieure à l’apparition de l’écriture.",
+          "hint": "Pense à préavis."
+        },
+        {
+          "id": "LEX-prefixes-5",
+          "text": "défaire",
+          "prompt": "Quel sens apporte dé- ?",
+          "answer": "Inversion de l’action",
+          "options": [
+            "Intensification",
+            "Inversion de l’action",
+            "Répétition"
+          ],
+          "explanation": "Défaire consiste à annuler le résultat de l’action de faire.",
+          "hint": "Compare faire et défaire."
+        }
+      ]
+    },
+    {
+      "id": "suffixes",
+      "title": "Identifier et interpréter les suffixes",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-suffixes-1",
+          "text": "lentement",
+          "prompt": "Quel suffixe ajouté à lente forme cet adverbe ?",
+          "answer": "-ment",
+          "options": [
+            "-ment",
+            "-ent",
+            "-menter"
+          ],
+          "explanation": "L’adverbe est formé à partir du féminin lente et du suffixe -ment ; on peut aussi repérer la terminaison -ement dans lentement.",
+          "hint": "Compare lent et lentement."
+        },
+        {
+          "id": "LEX-suffixes-2",
+          "text": "jardinier",
+          "prompt": "Quel suffixe désigne ici une personne ?",
+          "answer": "-ier",
+          "options": [
+            "-in",
+            "-ier",
+            "-er"
+          ],
+          "explanation": "Jardinier est formé sur jardin avec le suffixe -ier.",
+          "hint": "Repère la base jardin."
+        },
+        {
+          "id": "LEX-suffixes-3",
+          "text": "lavable",
+          "prompt": "Quel sens apporte -able ?",
+          "answer": "Possibilité d’être lavé",
+          "options": [
+            "Action passée",
+            "Personne qui lave",
+            "Possibilité d’être lavé"
+          ],
+          "explanation": "Lavable signifie qui peut être lavé.",
+          "hint": "Compare lavable et pliable."
+        },
+        {
+          "id": "LEX-suffixes-4",
+          "text": "maisonnette",
+          "prompt": "Quel sens apporte -ette ?",
+          "answer": "Petite maison",
+          "options": [
+            "Petite maison",
+            "Grande maison",
+            "Absence de maison"
+          ],
+          "explanation": "Le suffixe diminutif -ette ne change pas ici la classe grammaticale : les deux mots sont des noms.",
+          "hint": "Compare maison et maisonnette."
+        },
+        {
+          "id": "LEX-suffixes-5",
+          "text": "rapidité",
+          "prompt": "Quelle classe grammaticale obtient-on à partir de rapide ?",
+          "answer": "Un nom",
+          "options": [
+            "Un verbe",
+            "Un nom",
+            "Un adverbe"
+          ],
+          "explanation": "Le suffixe -ité permet de former le nom rapidité à partir de l’adjectif rapide.",
+          "hint": "On dit la rapidité."
+        }
+      ]
+    },
+    {
+      "id": "derivation",
+      "title": "Analyser les étapes de la dérivation",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-derivation-1",
+          "text": "injustement",
+          "prompt": "Quelle chaîne de formation est possible ?",
+          "answer": "juste → injuste → injustement",
+          "options": [
+            "juste → injuste → injustement",
+            "juste → justice → injustement",
+            "juste → injustement → injuste"
+          ],
+          "explanation": "Le préfixe in- forme injuste ; la suffixation en -ment forme ensuite l’adverbe.",
+          "hint": "Repère un adjectif intermédiaire."
+        },
+        {
+          "id": "LEX-derivation-2",
+          "text": "relecture",
+          "prompt": "Quel procédé forme relecture à partir de lecture ?",
+          "answer": "Préfixation",
+          "options": [
+            "Suffixation",
+            "Préfixation",
+            "Composition"
+          ],
+          "explanation": "Le préfixe re- s’ajoute à la base lecture et exprime ici la répétition.",
+          "hint": "Compare lecture et relecture."
+        },
+        {
+          "id": "LEX-derivation-3",
+          "text": "illégal",
+          "prompt": "Quel procédé forme ce mot à partir de légal ?",
+          "answer": "Préfixation",
+          "options": [
+            "Composition",
+            "Suffixation",
+            "Préfixation"
+          ],
+          "explanation": "Il- est une variante de in- devant l ; la classe adjectivale est conservée.",
+          "hint": "Compare légal et illégal."
+        },
+        {
+          "id": "LEX-derivation-4",
+          "text": "douceur",
+          "prompt": "Quel procédé forme ce nom à partir de doux ?",
+          "answer": "Suffixation avec modification du radical",
+          "options": [
+            "Suffixation avec modification du radical",
+            "Composition",
+            "Emprunt"
+          ],
+          "explanation": "Le radical apparaît sous la forme douc- devant le suffixe -eur.",
+          "hint": "Compare doux, douce et douceur."
+        },
+        {
+          "id": "LEX-derivation-5",
+          "text": "déloyalement",
+          "prompt": "Quels procédés se combinent ?",
+          "answer": "Préfixation et suffixation",
+          "options": [
+            "Deux préfixations",
+            "Préfixation et suffixation",
+            "Composition savante"
+          ],
+          "explanation": "Dé- forme déloyal à partir de loyal ; le suffixe -ment ajouté à déloyale forme déloyalement.",
+          "hint": "Repère déloyal."
+        }
+      ]
+    },
+    {
+      "id": "familles",
+      "title": "Reconnaître les familles de mots",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-familles-1",
+          "text": "terre, terrestre, terrain, terrible",
+          "prompt": "Quel mot est l’intrus ?",
+          "answer": "terrible",
+          "options": [
+            "terrible",
+            "terrain",
+            "terrestre"
+          ],
+          "explanation": "Terrible appartient à la famille de terreur, non à celle de terre.",
+          "hint": "Vérifie le lien de sens."
+        },
+        {
+          "id": "LEX-familles-2",
+          "text": "lait, laitier, laitage, laid",
+          "prompt": "Quel mot est l’intrus ?",
+          "answer": "laid",
+          "options": [
+            "laitier",
+            "laid",
+            "laitage"
+          ],
+          "explanation": "Laid n’a pas de lien de formation avec lait.",
+          "hint": "La ressemblance sonore ne suffit pas."
+        },
+        {
+          "id": "LEX-familles-3",
+          "text": "chant, chanter, chanteur",
+          "prompt": "Quel mot complète la famille ?",
+          "answer": "chanson",
+          "options": [
+            "musique",
+            "mélodie",
+            "chanson"
+          ],
+          "explanation": "Chanson appartient à la famille de chant, contrairement à musique et mélodie qui relèvent du même domaine.",
+          "hint": "Distingue famille et champ lexical."
+        },
+        {
+          "id": "LEX-familles-4",
+          "text": "lire, lecture, lecteur",
+          "prompt": "Pourquoi ces mots appartiennent-ils à la même famille ?",
+          "answer": "Ils partagent une origine et un radical apparenté.",
+          "options": [
+            "Ils partagent une origine et un radical apparenté.",
+            "Ils sont tous des verbes.",
+            "Ils sont synonymes."
+          ],
+          "explanation": "Le radical présente des variantes (li-, lect-). Les classes grammaticales diffèrent.",
+          "hint": "Compare leurs sens et leurs formes."
+        },
+        {
+          "id": "LEX-familles-5",
+          "text": "mer, marin, maritime",
+          "prompt": "Quel mot appartient au champ lexical de la mer sans appartenir à cette famille ?",
+          "answer": "vague",
+          "options": [
+            "maritime",
+            "vague",
+            "marin"
+          ],
+          "explanation": "Vague évoque la mer mais n’est pas construit sur un radical apparenté à mer.",
+          "hint": "Cherche un mot du même thème mais d’une autre famille."
+        }
+      ]
+    },
+    {
+      "id": "composition-populaire",
+      "title": "La composition populaire",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-composition-populaire-1",
+          "text": "porte-monnaie",
+          "prompt": "Quels mots composent ce nom ?",
+          "answer": "porte et monnaie",
+          "options": [
+            "porte et monnaie",
+            "port et monnaie",
+            "porte et mon"
+          ],
+          "explanation": "Le nom associe une forme du verbe porter et le nom monnaie.",
+          "hint": "Repère les deux mots."
+        },
+        {
+          "id": "LEX-composition-populaire-2",
+          "text": "tournesol",
+          "prompt": "Quel procédé explique la formation de ce mot ?",
+          "answer": "Composition populaire",
+          "options": [
+            "Préfixation",
+            "Composition populaire",
+            "Suffixation"
+          ],
+          "explanation": "Tournesol associe historiquement des éléments correspondant à tourner et soleil ; il relève de la composition populaire.",
+          "hint": "Cherche deux éléments lexicaux."
+        },
+        {
+          "id": "LEX-composition-populaire-3",
+          "text": "pomme de terre",
+          "prompt": "Pourquoi est-ce un nom composé ?",
+          "answer": "Plusieurs mots désignent ensemble une seule réalité.",
+          "options": [
+            "Il contient un préfixe.",
+            "Il est emprunté à l’anglais.",
+            "Plusieurs mots désignent ensemble une seule réalité."
+          ],
+          "explanation": "Pomme de terre est une unité lexicale figée qui désigne un tubercule. Un composé peut comporter des espaces ; toute suite de mots désignant une réalité n’est cependant pas un composé.",
+          "hint": "Observe ce que désigne l’ensemble."
+        },
+        {
+          "id": "LEX-composition-populaire-4",
+          "text": "ouvre-boîte / ouverture",
+          "prompt": "Quel mot est formé par composition ?",
+          "answer": "ouvre-boîte",
+          "options": [
+            "ouvre-boîte",
+            "ouverture",
+            "Les deux"
+          ],
+          "explanation": "Ouvre-boîte associe ouvre et boîte ; ouverture relève de la dérivation.",
+          "hint": "Distingue association de mots et ajout d’un suffixe."
+        },
+        {
+          "id": "LEX-composition-populaire-5",
+          "text": "gratte-ciel",
+          "prompt": "Quel sens peut-on déduire de sa formation ?",
+          "answer": "Un bâtiment très élevé",
+          "options": [
+            "Un outil de jardinage",
+            "Un bâtiment très élevé",
+            "Un phénomène météorologique"
+          ],
+          "explanation": "Le composé évoque figurément un bâtiment si haut qu’il semble gratter le ciel.",
+          "hint": "Interprète les deux éléments ensemble."
+        }
+      ]
+    },
+    {
+      "id": "composition-savante",
+      "title": "La composition savante",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-composition-savante-1",
+          "text": "biologie : bio- (vie), -logie (étude)",
+          "prompt": "Quel est le sens du mot ?",
+          "answer": "Étude du vivant",
+          "options": [
+            "Étude du vivant",
+            "Étude des pierres",
+            "Étude des sons"
+          ],
+          "explanation": "Les éléments grecs bio- et -logie permettent de déduire le sens.",
+          "hint": "Associe les deux définitions."
+        },
+        {
+          "id": "LEX-composition-savante-2",
+          "text": "chronologie : chrono- (temps), -logie (étude, discours)",
+          "prompt": "Quel sens correspond au mot dans un récit ?",
+          "answer": "Organisation des événements dans le temps",
+          "options": [
+            "Description des lieux",
+            "Organisation des événements dans le temps",
+            "Étude des personnages"
+          ],
+          "explanation": "La chronologie concerne l’ordre temporel des événements.",
+          "hint": "Repère l’élément lié au temps."
+        },
+        {
+          "id": "LEX-composition-savante-3",
+          "text": "bibliophile : biblio- (livre), -phile (qui aime)",
+          "prompt": "Que désigne un bibliophile ?",
+          "answer": "Une personne qui aime les livres",
+          "options": [
+            "Une personne qui écrit des dictionnaires",
+            "Une personne qui craint les livres",
+            "Une personne qui aime les livres"
+          ],
+          "explanation": "Les deux éléments grecs désignent les livres et l’attachement à ceux-ci.",
+          "hint": "Associe livre et aimer."
+        },
+        {
+          "id": "LEX-composition-savante-4",
+          "text": "aqueduc : aqua (eau), duc- (conduire)",
+          "prompt": "Quelle est la fonction d’un aqueduc ?",
+          "answer": "Acheminer de l’eau",
+          "options": [
+            "Acheminer de l’eau",
+            "Mesurer la pluie",
+            "Produire de l’électricité"
+          ],
+          "explanation": "Le mot est emprunté au latin aquaeductus ; ses éléments latins éclairent sa signification. Il ne s’agit pas d’une création savante moderne en français.",
+          "hint": "Associe eau et conduire."
+        },
+        {
+          "id": "LEX-composition-savante-5",
+          "text": "géographie / porte-clés",
+          "prompt": "Quel mot relève de la composition savante ?",
+          "answer": "géographie",
+          "options": [
+            "porte-clés",
+            "géographie",
+            "Les deux"
+          ],
+          "explanation": "Géographie associe des éléments grecs liés à la terre et à sa description ; porte-clés associe des mots français.",
+          "hint": "Observe l’origine des éléments."
+        }
+      ]
+    },
+    {
+      "id": "emprunts",
+      "title": "Les emprunts",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-emprunts-1",
+          "text": "football, emprunté à l’anglais",
+          "prompt": "Quel procédé a enrichi le lexique français ?",
+          "answer": "L’emprunt",
+          "options": [
+            "L’emprunt",
+            "La suffixation",
+            "La siglaison"
+          ],
+          "explanation": "Le français a intégré un mot d’une autre langue.",
+          "hint": "Observe l’origine indiquée."
+        },
+        {
+          "id": "LEX-emprunts-2",
+          "text": "balcon, emprunté à l’italien balcone",
+          "prompt": "Que montre cet exemple ?",
+          "answer": "Un emprunt peut être adapté à la forme du français.",
+          "options": [
+            "Un emprunt conserve toujours sa graphie.",
+            "Un emprunt peut être adapté à la forme du français.",
+            "Un emprunt est nécessairement récent."
+          ],
+          "explanation": "Balcone a été adapté en balcon.",
+          "hint": "Compare les deux formes."
+        },
+        {
+          "id": "LEX-emprunts-3",
+          "text": "pizza, emprunté à l’italien",
+          "prompt": "Quel énoncé est correct ?",
+          "answer": "Un mot emprunté peut devenir courant en français.",
+          "options": [
+            "Un mot emprunté reste toujours étranger au lexique français.",
+            "Un emprunt est un suffixe.",
+            "Un mot emprunté peut devenir courant en français."
+          ],
+          "explanation": "Pizza est intégré au vocabulaire courant français.",
+          "hint": "Pense à l’usage quotidien."
+        },
+        {
+          "id": "LEX-emprunts-4",
+          "text": "football / footballeur",
+          "prompt": "Quel procédé forme footballeur à partir de football ?",
+          "answer": "Suffixation",
+          "options": [
+            "Suffixation",
+            "Emprunt direct du mot footballeur à l’anglais",
+            "Composition savante"
+          ],
+          "explanation": "La base empruntée football reçoit le suffixe français -eur.",
+          "hint": "Repère l’élément ajouté."
+        },
+        {
+          "id": "LEX-emprunts-5",
+          "text": "week-end (anglais) / maisonnette",
+          "prompt": "Quel mot illustre un emprunt ?",
+          "answer": "week-end",
+          "options": [
+            "maisonnette",
+            "week-end",
+            "Les deux"
+          ],
+          "explanation": "Week-end est emprunté à l’anglais ; maisonnette est dérivé de maison.",
+          "hint": "Distingue origine étrangère et dérivation."
+        }
+      ]
+    },
+    {
+      "id": "sigles-abreviations",
+      "title": "Les sigles et les abréviations",
+      "courseAnchor": "formation",
+      "guided": [
+        {
+          "id": "LEX-sigles-abreviations-1",
+          "text": "SNCF : Société nationale des chemins de fer français",
+          "prompt": "Quel procédé a formé SNCF ?",
+          "answer": "La siglaison",
+          "options": [
+            "La siglaison",
+            "La suffixation",
+            "La troncation"
+          ],
+          "explanation": "Le sigle est constitué des initiales des mots principaux de l’expression.",
+          "hint": "Observe les majuscules."
+        },
+        {
+          "id": "LEX-sigles-abreviations-2",
+          "text": "photo (photographie)",
+          "prompt": "Quel procédé a formé photo ?",
+          "answer": "La troncation",
+          "options": [
+            "La siglaison",
+            "La troncation",
+            "La préfixation"
+          ],
+          "explanation": "Photo est une forme abrégée obtenue en supprimant la fin de photographie.",
+          "hint": "Compare la longueur des mots."
+        },
+        {
+          "id": "LEX-sigles-abreviations-3",
+          "text": "ONU : Organisation des Nations unies",
+          "prompt": "Pourquoi ONU est-il un acronyme ?",
+          "answer": "C’est un sigle prononcé comme un mot.",
+          "options": [
+            "C’est un mot emprunté.",
+            "C’est un mot formé par suffixation.",
+            "C’est un sigle prononcé comme un mot."
+          ],
+          "explanation": "Un acronyme est un sigle que l’on prononce comme un mot, ici onu.",
+          "hint": "Compare la prononciation de ONU et SNCF."
+        },
+        {
+          "id": "LEX-sigles-abreviations-4",
+          "text": "prof / professeur",
+          "prompt": "Quelle différence de registre observe-t-on généralement ?",
+          "answer": "Prof est plus familier que professeur.",
+          "options": [
+            "Prof est plus familier que professeur.",
+            "Prof est plus soutenu.",
+            "Les deux sont toujours interchangeables."
+          ],
+          "explanation": "La troncation prof est courante à l’oral et dans les échanges familiers.",
+          "hint": "Imagine une lettre administrative."
+        },
+        {
+          "id": "LEX-sigles-abreviations-5",
+          "text": "BD / cinéma / ciné",
+          "prompt": "Quel couple illustre une troncation ?",
+          "answer": "cinéma / ciné",
+          "options": [
+            "BD / cinéma",
+            "cinéma / ciné",
+            "BD / ciné"
+          ],
+          "explanation": "Ciné est la forme raccourcie de cinéma ; BD est un sigle de bande dessinée.",
+          "hint": "Cherche un mot dont la fin a été supprimée."
+        }
+      ]
+    },
+    {
+      "id": "synonymie",
+      "title": "Les synonymes et les nuances de sens",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-synonymie-1",
+          "text": "Une lumière vive éclairait la pièce.",
+          "prompt": "Quel adjectif peut remplacer vive dans ce contexte ?",
+          "answer": "intense",
+          "options": [
+            "intense",
+            "rapide",
+            "vivante"
+          ],
+          "explanation": "Vive qualifie ici l’intensité lumineuse. Ses synonymes varient selon le contexte.",
+          "hint": "Observe le nom lumière."
+        },
+        {
+          "id": "LEX-synonymie-2",
+          "text": "Le personnage éprouve de la peur, puis de la terreur.",
+          "prompt": "Quelle différence distingue ces deux noms ?",
+          "answer": "La terreur exprime une peur plus intense.",
+          "options": [
+            "La terreur est moins intense.",
+            "La terreur exprime une peur plus intense.",
+            "Les deux mots sont antonymes."
+          ],
+          "explanation": "Ces mots sont proches par le sens mais diffèrent par leur degré d’intensité.",
+          "hint": "Compare la force des émotions."
+        },
+        {
+          "id": "LEX-synonymie-3",
+          "text": "L’auteur critique les injustices sociales.",
+          "prompt": "Quel verbe exprime plus précisément une condamnation publique ?",
+          "answer": "dénonce",
+          "options": [
+            "décrit",
+            "évoque",
+            "dénonce"
+          ],
+          "explanation": "Dénoncer implique de signaler et de condamner ce que l’on juge répréhensible.",
+          "hint": "Cherche un verbe exprimant un jugement."
+        },
+        {
+          "id": "LEX-synonymie-4",
+          "text": "Il demeure à Lyon.",
+          "prompt": "Quel synonyme de demeure convient ici ?",
+          "answer": "habite",
+          "options": [
+            "habite",
+            "reste immobile",
+            "persiste"
+          ],
+          "explanation": "Demeurer signifie ici habiter, en raison du complément de lieu.",
+          "hint": "Observe à Lyon."
+        },
+        {
+          "id": "LEX-synonymie-5",
+          "text": "Il a commis une erreur. / Il a commis une faute.",
+          "prompt": "Quelle nuance peut apporter faute ?",
+          "answer": "Une idée de responsabilité ou de manquement",
+          "options": [
+            "Une réussite",
+            "Une idée de responsabilité ou de manquement",
+            "Une absence de jugement dans tous les contextes"
+          ],
+          "explanation": "Faute peut impliquer un manquement à une règle ou une responsabilité, alors qu’erreur peut désigner une simple méprise.",
+          "hint": "Pense à une faute morale."
+        }
+      ]
+    },
+    {
+      "id": "antonymie",
+      "title": "Les antonymes en contexte",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-antonymie-1",
+          "text": "Un sac léger. / Une sanction légère.",
+          "prompt": "Quels antonymes conviennent respectivement ?",
+          "answer": "lourd / sévère",
+          "options": [
+            "lourd / sévère",
+            "sévère / lourd",
+            "grave / lumineux"
+          ],
+          "explanation": "Léger concerne le poids du sac et la faible gravité de la sanction. Lourd convient au sac ; sévère convient à la sanction. Une sanction lourde serait également possible.",
+          "hint": "Identifie le sens de chaque adjectif."
+        },
+        {
+          "id": "LEX-antonymie-2",
+          "text": "possible / impossible",
+          "prompt": "Comment l’antonyme est-il formé ?",
+          "answer": "Par préfixation",
+          "options": [
+            "Par suffixation",
+            "Par préfixation",
+            "Par composition"
+          ],
+          "explanation": "Le préfixe im-, variante de in-, exprime ici la négation.",
+          "hint": "Repère l’élément ajouté."
+        },
+        {
+          "id": "LEX-antonymie-3",
+          "text": "chaud / froid",
+          "prompt": "Pourquoi tiède peut-il se situer entre ces deux antonymes ?",
+          "answer": "Ils expriment des degrés opposés sur une échelle.",
+          "options": [
+            "Ils sont synonymes.",
+            "Ils désignent deux catégories sans intermédiaire.",
+            "Ils expriment des degrés opposés sur une échelle."
+          ],
+          "explanation": "Chaud et froid sont des antonymes graduables : des températures intermédiaires existent.",
+          "hint": "Imagine une échelle de température."
+        },
+        {
+          "id": "LEX-antonymie-4",
+          "text": "acheter / vendre",
+          "prompt": "Quelle relation unit ces verbes ?",
+          "answer": "Ils présentent une même transaction selon deux points de vue opposés.",
+          "options": [
+            "Ils présentent une même transaction selon deux points de vue opposés.",
+            "Ils expriment exactement la même action du même agent.",
+            "Ils appartiennent à la même famille morphologique."
+          ],
+          "explanation": "Acheter et vendre sont des antonymes réciproques : l’acheteur et le vendeur occupent des rôles complémentaires.",
+          "hint": "Imagine les deux personnes dans une transaction."
+        },
+        {
+          "id": "LEX-antonymie-5",
+          "text": "Un discours clair. / Une eau claire.",
+          "prompt": "Quels antonymes conviennent respectivement ?",
+          "answer": "confus / trouble",
+          "options": [
+            "trouble / confus",
+            "confus / trouble",
+            "sombre / bruyant"
+          ],
+          "explanation": "Clair signifie compréhensible pour un discours et limpide pour une eau. L’antonyme dépend du sens retenu.",
+          "hint": "Reformule clair dans chaque contexte."
+        }
+      ]
+    },
+    {
+      "id": "hyperonymie",
+      "title": "Les termes génériques et spécifiques",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-hyperonymie-1",
+          "text": "rose, tulipe, marguerite",
+          "prompt": "Quel terme générique englobe ces trois mots ?",
+          "answer": "fleur",
+          "options": [
+            "fleur",
+            "rose",
+            "jardin"
+          ],
+          "explanation": "Fleur est un hyperonyme de rose, tulipe et marguerite. Jardin désigne un lieu, non leur catégorie.",
+          "hint": "Chaque rose est une…"
+        },
+        {
+          "id": "LEX-hyperonymie-2",
+          "text": "animal, mammifère, chat",
+          "prompt": "Quel classement va du plus général au plus spécifique ?",
+          "answer": "animal → mammifère → chat",
+          "options": [
+            "chat → animal → mammifère",
+            "animal → mammifère → chat",
+            "mammifère → chat → animal"
+          ],
+          "explanation": "Chaque chat est un mammifère et chaque mammifère est un animal.",
+          "hint": "Teste la formule chaque X est un Y."
+        },
+        {
+          "id": "LEX-hyperonymie-3",
+          "text": "Le personnage ressent une émotion : de la jalousie.",
+          "prompt": "Quel mot est le terme spécifique ?",
+          "answer": "jalousie",
+          "options": [
+            "émotion",
+            "personnage",
+            "jalousie"
+          ],
+          "explanation": "Jalousie désigne une émotion particulière ; émotion est le terme générique.",
+          "hint": "Quel mot précise la nature du sentiment ?"
+        },
+        {
+          "id": "LEX-hyperonymie-4",
+          "text": "roman, nouvelle, conte",
+          "prompt": "Quel terme générique peut les réunir dans un classement littéraire ?",
+          "answer": "récit",
+          "options": [
+            "récit",
+            "roman",
+            "chapitre"
+          ],
+          "explanation": "Ces formes littéraires relèvent du récit ; un chapitre est une subdivision possible d’une œuvre.",
+          "hint": "Cherche la catégorie commune."
+        },
+        {
+          "id": "LEX-hyperonymie-5",
+          "text": "Un chêne se dressait devant la maison. Cet arbre était centenaire.",
+          "prompt": "Quel rôle joue arbre dans la seconde phrase ?",
+          "answer": "Il reprend chêne par un terme générique.",
+          "options": [
+            "Il introduit nécessairement un autre végétal.",
+            "Il reprend chêne par un terme générique.",
+            "Il reprend chêne par un antonyme."
+          ],
+          "explanation": "Arbre est un hyperonyme de chêne. Cette reprise nominale assure la continuité du texte et évite la répétition.",
+          "hint": "Identifie ce que désigne cet arbre."
+        }
+      ]
+    },
+    {
+      "id": "champ-lexical-identification",
+      "title": "Identifier un champ lexical",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-champ-lexical-identification-1",
+          "text": "La houle soulevait le navire ; l’écume jaillissait sur le pont.",
+          "prompt": "Quel champ lexical domine ?",
+          "answer": "La navigation et la mer",
+          "options": [
+            "La navigation et la mer",
+            "La montagne",
+            "La lumière"
+          ],
+          "explanation": "Houle, navire, écume et pont (du navire) renvoient au domaine maritime.",
+          "hint": "Cherche le thème commun aux noms."
+        },
+        {
+          "id": "LEX-champ-lexical-identification-2",
+          "text": "Il tremblait, inquiet, saisi d’effroi.",
+          "prompt": "Quels mots appartiennent au champ lexical de la peur ?",
+          "answer": "tremblait, inquiet, effroi",
+          "options": [
+            "il, saisi, de",
+            "tremblait, inquiet, effroi",
+            "inquiet, il, de"
+          ],
+          "explanation": "Tremblait, inquiet et effroi évoquent ici la peur. Saisi participe à l’expression saisi d’effroi, mais ne désigne pas à lui seul cette émotion.",
+          "hint": "Repère les manifestations et les noms de l’émotion."
+        },
+        {
+          "id": "LEX-champ-lexical-identification-3",
+          "text": "forêt, feuillage, chêne, feuille",
+          "prompt": "Quel mot appartient au champ lexical des arbres sans appartenir à la famille de feuille ?",
+          "answer": "chêne",
+          "options": [
+            "feuillage",
+            "feuille",
+            "chêne"
+          ],
+          "explanation": "Chêne évoque le même domaine mais ne partage pas le radical de feuille. Feuillage appartient à sa famille.",
+          "hint": "Distingue lien thématique et lien morphologique."
+        },
+        {
+          "id": "LEX-champ-lexical-identification-4",
+          "text": "Le jardin était silencieux. Les roses embaumaient, les jasmins fleurissaient.",
+          "prompt": "Quel ensemble contient uniquement des mots qui renvoient directement au domaine végétal ?",
+          "answer": "jardin, roses, jasmins, fleurissaient",
+          "options": [
+            "jardin, roses, jasmins, fleurissaient",
+            "silencieux, embaumaient",
+            "était, les, jardin"
+          ],
+          "explanation": "Ces quatre mots renvoient au domaine des plantes ; embaumaient évoque ici leur parfum, mais n’est pas spécifiquement végétal.",
+          "hint": "Cherche les lieux, plantes et actions liés à la végétation."
+        },
+        {
+          "id": "LEX-champ-lexical-identification-5",
+          "text": "Il dévora le roman en une soirée.",
+          "prompt": "À quel domaine le verbe dévorer emprunte-t-il son sens figuré ?",
+          "answer": "L’alimentation",
+          "options": [
+            "La navigation",
+            "L’alimentation",
+            "La justice"
+          ],
+          "explanation": "Dévorer signifie au sens propre manger avidement. Ici, il évoque une lecture passionnée et rapide.",
+          "hint": "Imagine le sens concret du verbe."
+        }
+      ]
+    },
+    {
+      "id": "champs-lexicaux-relations",
+      "title": "Mettre en relation plusieurs champs lexicaux",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-champs-lexicaux-relations-1",
+          "text": "Les rires et les chants emplissaient la salle, tandis que dehors les sanglots et les plaintes retentissaient.",
+          "prompt": "Quels champs lexicaux s’opposent ?",
+          "answer": "La joie et la souffrance",
+          "options": [
+            "La joie et la souffrance",
+            "La mer et la terre",
+            "Le travail et le repos"
+          ],
+          "explanation": "Rires et chants évoquent ici la joie ; sanglots et plaintes évoquent la souffrance. Leur opposition construit un contraste.",
+          "hint": "Observe les deux groupes séparés par tandis que."
+        },
+        {
+          "id": "LEX-champs-lexicaux-relations-2",
+          "text": "La nuit enveloppait la ville ; une lampe brillait encore à la fenêtre.",
+          "prompt": "Quels domaines sont mis en contraste ?",
+          "answer": "L’obscurité et la lumière",
+          "options": [
+            "Le bruit et le silence",
+            "L’obscurité et la lumière",
+            "La richesse et la pauvreté"
+          ],
+          "explanation": "Nuit évoque l’obscurité, tandis que lampe et brillait évoquent la lumière. Encore souligne la persistance de cette lumière.",
+          "hint": "Repère ce qui éclaire et ce qui obscurcit."
+        },
+        {
+          "id": "LEX-champs-lexicaux-relations-3",
+          "text": "Le soldat avançait sous les tirs, le cœur serré, tremblant d’effroi.",
+          "prompt": "Quels champs lexicaux se combinent ?",
+          "answer": "La guerre et la peur",
+          "options": [
+            "La guerre et la fête",
+            "La peur et la gourmandise",
+            "La guerre et la peur"
+          ],
+          "explanation": "Soldat et tirs situent la scène dans un contexte guerrier ; cœur serré, tremblant et effroi traduisent l’angoisse du personnage.",
+          "hint": "Distingue la situation extérieure et l’émotion."
+        },
+        {
+          "id": "LEX-champs-lexicaux-relations-4",
+          "text": "Les branches ployaient, le vent hurlait, la pluie fouettait les vitres.",
+          "prompt": "Quel domaine se superpose à celui des intempéries ?",
+          "answer": "La violence",
+          "options": [
+            "La violence",
+            "La musique paisible",
+            "La cuisine"
+          ],
+          "explanation": "Hurlait et fouettait prêtent aux éléments naturels des actions violentes. Le paysage devient menaçant.",
+          "hint": "Observe les verbes employés pour le vent et la pluie."
+        },
+        {
+          "id": "LEX-champs-lexicaux-relations-5",
+          "text": "Des chaînes, des verrous et des barreaux l’entouraient ; il rêvait d’évasion, de liberté et de grands espaces.",
+          "prompt": "Quelle relation unit les deux ensembles lexicaux ?",
+          "answer": "Ils opposent l’enfermement à la liberté.",
+          "options": [
+            "Ils décrivent uniquement la prison.",
+            "Ils opposent l’enfermement à la liberté.",
+            "Ils appartiennent tous à une même famille de mots."
+          ],
+          "explanation": "Le premier ensemble décrit les obstacles matériels ; le second exprime le désir de s’en libérer.",
+          "hint": "Distingue la réalité vécue et le rêve."
+        }
+      ]
+    },
+    {
+      "id": "champs-lexicaux-interpretation",
+      "title": "Interpréter les champs lexicaux dans un texte",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-champs-lexicaux-interpretation-1",
+          "text": "« Les sanglots longs / Des violons / De l’automne / Blessent mon cœur / D’une langueur / Monotone. » — Paul Verlaine, Chanson d’automne, Poèmes saturniens (1866).",
+          "prompt": "Quelle interprétation s’appuie le mieux sur les mots sanglots, blessent et langueur ?",
+          "answer": "Le paysage sonore est associé à une souffrance intime.",
+          "options": [
+            "Le paysage sonore est associé à une souffrance intime.",
+            "Le poète célèbre une fête musicale.",
+            "Le poète décrit une blessure physique avec précision."
+          ],
+          "explanation": "Sanglots évoque les pleurs, blessent une douleur et langueur un abattement. Associés au cœur, ces mots suggèrent une souffrance affective.",
+          "hint": "Relie les mots de la souffrance au cœur du locuteur."
+        },
+        {
+          "id": "LEX-champs-lexicaux-interpretation-2",
+          "text": "« Là, tout n’est qu’ordre et beauté, / Luxe, calme et volupté. » — Charles Baudelaire, L’Invitation au voyage, Les Fleurs du mal (1857).",
+          "prompt": "Quelle vision du lieu les mots beauté, luxe, calme et volupté construisent-ils ?",
+          "answer": "Un lieu idéal associant harmonie, bien-être et plaisir.",
+          "options": [
+            "Un lieu dangereux et chaotique.",
+            "Un lieu idéal associant harmonie, bien-être et plaisir.",
+            "Un lieu décrit sans jugement de valeur."
+          ],
+          "explanation": "Les termes valorisants associent beauté, confort, tranquillité et plaisir sensible. Ils construisent une représentation idéalisée du lieu.",
+          "hint": "Observe la valeur positive des termes."
+        },
+        {
+          "id": "LEX-champs-lexicaux-interpretation-3",
+          "text": "« Demain, dès l’aube, à l’heure où blanchit la campagne, / Je partirai. Vois-tu, je sais que tu m’attends. / J’irai par la forêt, j’irai par la montagne. » — Victor Hugo, Les Contemplations (1856).",
+          "prompt": "Que suggère l’association des verbes partirai, irai et des lieux traversés ?",
+          "answer": "La détermination du locuteur à accomplir un déplacement.",
+          "options": [
+            "L’immobilité du locuteur.",
+            "Une description exclusivement botanique.",
+            "La détermination du locuteur à accomplir un déplacement."
+          ],
+          "explanation": "Les verbes de déplacement au futur, associés à forêt et montagne, annoncent un trajet. La répétition de j’irai souligne la détermination.",
+          "hint": "Observe les verbes de mouvement et leur répétition."
+        },
+        {
+          "id": "LEX-champs-lexicaux-interpretation-4",
+          "text": "« C’est un trou de verdure où chante une rivière, / Accrochant follement aux herbes des haillons / D’argent ; où le soleil, de la montagne fière, / Luit : c’est un petit val qui mousse de rayons. » — Arthur Rimbaud, Le Dormeur du val, Cahiers de Douai (1870).",
+          "prompt": "Quel effet produit l’association du lexique de la nature et de la lumière ?",
+          "answer": "Elle construit un paysage vivant et lumineux.",
+          "options": [
+            "Elle construit un paysage vivant et lumineux.",
+            "Elle décrit un paysage nocturne et stérile.",
+            "Elle annonce explicitement la mort du soldat dès le premier vers."
+          ],
+          "explanation": "Verdure, rivière, herbes et val évoquent la nature ; argent, soleil, luit et rayons évoquent la lumière. Chante et mousse animent ce cadre.",
+          "hint": "Relève les éléments naturels et lumineux."
+        },
+        {
+          "id": "LEX-champs-lexicaux-interpretation-5",
+          "text": "« Je vis, je meurs ; je me brûle et me noie ; / J’ai chaud extrême en endurant froidure. » — Louise Labé, Sonnet VIII, Œuvres (1555), orthographe modernisée.",
+          "prompt": "Quelle interprétation rend compte des oppositions lexicales ?",
+          "answer": "Le sujet lyrique exprime des sensations contradictoires.",
+          "options": [
+            "Le sujet décrit une température stable.",
+            "Le sujet lyrique exprime des sensations contradictoires.",
+            "Le sujet énumère des synonymes sans opposition."
+          ],
+          "explanation": "Vis et meurs, chaud et froidure s’opposent ; brûle et noie associent des images contraires. Ces antithèses expriment les contradictions de l’expérience amoureuse.",
+          "hint": "Repère les termes opposés et explique leur coexistence."
+        }
+      ]
+    },
+    {
+      "id": "polysemie",
+      "title": "Identifier les différents sens d’un mot",
+      "courseAnchor": "sens-mot",
+      "guided": [
+        {
+          "id": "LEX-polysemie-1",
+          "text": "Le pied du lit. / Le pied du marcheur.",
+          "prompt": "Quel lien unit les deux sens de pied ?",
+          "answer": "Une analogie de position et de soutien",
+          "options": [
+            "Une analogie de position et de soutien",
+            "Une opposition de sens",
+            "Une simple ressemblance sonore sans lien de sens"
+          ],
+          "explanation": "Le pied du lit désigne par analogie une partie inférieure qui soutient le meuble.",
+          "hint": "Compare la position et la fonction des deux éléments."
+        },
+        {
+          "id": "LEX-polysemie-2",
+          "text": "Une feuille de papier. / Une feuille de chêne.",
+          "prompt": "Quelle notion illustre cet exemple ?",
+          "answer": "La polysémie",
+          "options": [
+            "L’antonymie",
+            "La polysémie",
+            "La paronymie"
+          ],
+          "explanation": "Les deux sens de feuille sont liés notamment par l’idée d’une surface mince et plate.",
+          "hint": "Cherche un lien entre les deux objets."
+        },
+        {
+          "id": "LEX-polysemie-3",
+          "text": "La bouche du volcan. / La bouche de l’enfant.",
+          "prompt": "Quel élément commun explique le rapprochement ?",
+          "answer": "L’idée d’une ouverture",
+          "options": [
+            "L’idée de chaleur",
+            "L’idée de parole",
+            "L’idée d’une ouverture"
+          ],
+          "explanation": "La bouche du volcan désigne son ouverture par analogie avec une partie du corps.",
+          "hint": "Observe la forme et la fonction."
+        },
+        {
+          "id": "LEX-polysemie-4",
+          "text": "Une souris grignote du fromage. / Il clique avec sa souris.",
+          "prompt": "Pourquoi parle-t-on de polysémie ?",
+          "answer": "Le second sens est lié au premier par une analogie de forme.",
+          "options": [
+            "Le second sens est lié au premier par une analogie de forme.",
+            "Les deux objets sont identiques.",
+            "Les mots ont des sens opposés."
+          ],
+          "explanation": "Le nom de l’accessoire informatique provient d’une ressemblance avec l’animal.",
+          "hint": "Imagine la forme d’une souris informatique traditionnelle."
+        },
+        {
+          "id": "LEX-polysemie-5",
+          "text": "Un avocat plaide au tribunal. / Elle mange un avocat.",
+          "prompt": "Quelle relation distingue ces emplois ?",
+          "answer": "L’homonymie",
+          "options": [
+            "La polysémie",
+            "L’homonymie",
+            "La synonymie"
+          ],
+          "explanation": "Les deux noms avocat ont des origines et des sens distincts, malgré leur forme identique.",
+          "hint": "Cherche un lien de sens entre le fruit et la profession."
+        }
+      ]
+    },
+    {
+      "id": "champ-semantique",
+      "title": "Champ sémantique, sens propre et sens figuré",
+      "courseAnchor": "sens-mot",
+      "guided": [
+        {
+          "id": "LEX-champ-semantique-1",
+          "text": "La racine du rosier. / La racine du conflit. / La racine d’un mot.",
+          "prompt": "Que constituent ces différents sens de racine ?",
+          "answer": "Son champ sémantique",
+          "options": [
+            "Son champ sémantique",
+            "Un champ lexical",
+            "Une famille de mots"
+          ],
+          "explanation": "Le champ sémantique rassemble les différents sens d’un même mot.",
+          "hint": "Compte le nombre de mots différents étudiés."
+        },
+        {
+          "id": "LEX-champ-semantique-2",
+          "text": "orage, éclair, tonnerre, foudre",
+          "prompt": "Que constitue cet ensemble ?",
+          "answer": "Un champ lexical",
+          "options": [
+            "Le champ sémantique du mot orage",
+            "Un champ lexical",
+            "Une famille de mots"
+          ],
+          "explanation": "Ces mots différents évoquent un même domaine : les phénomènes orageux.",
+          "hint": "Distingue plusieurs mots et plusieurs sens d’un mot."
+        },
+        {
+          "id": "LEX-champ-semantique-3",
+          "text": "Il a brisé un verre. / Cette nouvelle a brisé ses espoirs.",
+          "prompt": "Dans quelle phrase briser est-il employé au sens figuré ?",
+          "answer": "Dans la seconde",
+          "options": [
+            "Dans la première",
+            "Dans les deux",
+            "Dans la seconde"
+          ],
+          "explanation": "Briser des espoirs signifie les anéantir ; il ne s’agit pas de casser un objet matériel.",
+          "hint": "Peut-on casser matériellement des espoirs ?"
+        },
+        {
+          "id": "LEX-champ-semantique-4",
+          "text": "Une montagne de dossiers attendait sur son bureau.",
+          "prompt": "Quel sens prend montagne ?",
+          "answer": "Une quantité très importante",
+          "options": [
+            "Une quantité très importante",
+            "Un relief naturel",
+            "Un dossier particulièrement léger"
+          ],
+          "explanation": "L’image de la montagne souligne l’accumulation des dossiers.",
+          "hint": "Observe ce que désigne le complément de dossiers."
+        },
+        {
+          "id": "LEX-champ-semantique-5",
+          "text": "Le médecin ausculte le cœur. / Le village est au cœur de la vallée.",
+          "prompt": "Quel sens prend cœur dans la seconde phrase ?",
+          "answer": "La partie centrale",
+          "options": [
+            "L’organe qui fait circuler le sang",
+            "La partie centrale",
+            "Le courage"
+          ],
+          "explanation": "Au cœur de signifie au centre de. Le sens spatial est lié à l’idée de centralité.",
+          "hint": "Observe le complément de la vallée."
+        }
+      ]
+    },
+    {
+      "id": "sens-contexte",
+      "title": "Déduire le sens d’un mot en contexte",
+      "courseAnchor": "sens-mot",
+      "guided": [
+        {
+          "id": "LEX-sens-contexte-1",
+          "text": "Le témoin a livré un récit circonstancié : il a précisé les lieux, les dates et les personnes présentes.",
+          "prompt": "Que signifie circonstancié ?",
+          "answer": "Détaillé et précis",
+          "options": [
+            "Détaillé et précis",
+            "Inventé",
+            "Très bref"
+          ],
+          "explanation": "Les précisions qui suivent les deux-points explicitent le sens de circonstancié.",
+          "hint": "Lis les éléments après les deux-points."
+        },
+        {
+          "id": "LEX-sens-contexte-2",
+          "text": "Malgré les supplications de son ami, il resta inflexible et refusa de modifier sa décision.",
+          "prompt": "Que signifie inflexible ?",
+          "answer": "Qui ne cède pas",
+          "options": [
+            "Qui ne comprend pas",
+            "Qui ne cède pas",
+            "Qui change facilement d’avis"
+          ],
+          "explanation": "Le refus de modifier sa décision montre que le personnage ne cède pas.",
+          "hint": "Observe le verbe refusa."
+        },
+        {
+          "id": "LEX-sens-contexte-3",
+          "text": "Le paysage était aride : aucune végétation ne poussait sur cette terre desséchée.",
+          "prompt": "Quels indices éclairent le sens de aride ?",
+          "answer": "aucune végétation et terre desséchée",
+          "options": [
+            "paysage et était",
+            "sur et cette",
+            "aucune végétation et terre desséchée"
+          ],
+          "explanation": "Ces indices décrivent un milieu très sec, peu favorable à la végétation.",
+          "hint": "Cherche les expressions qui décrivent le sol."
+        },
+        {
+          "id": "LEX-sens-contexte-4",
+          "text": "Son discours était émaillé de plaisanteries qui interrompaient régulièrement son argumentation.",
+          "prompt": "Que signifie émaillé de ?",
+          "answer": "Parsemé de",
+          "options": [
+            "Parsemé de",
+            "Dépourvu de",
+            "Contredit par"
+          ],
+          "explanation": "Les plaisanteries apparaissent à plusieurs endroits du discours : elles le parsèment.",
+          "hint": "Observe régulièrement."
+        },
+        {
+          "id": "LEX-sens-contexte-5",
+          "text": "Il affectait une grande indifférence, mais ses mains tremblantes trahissaient son inquiétude.",
+          "prompt": "Quel sens prend affectait ?",
+          "answer": "Feignait, affichait une attitude",
+          "options": [
+            "Éprouvait sincèrement",
+            "Feignait, affichait une attitude",
+            "Blessait physiquement"
+          ],
+          "explanation": "Le contraste introduit par mais oppose l’indifférence affichée à l’inquiétude réelle révélée par les mains tremblantes.",
+          "hint": "Observe l’opposition entre l’attitude et les gestes."
+        }
+      ]
+    },
+    {
+      "id": "denotation-connotation",
+      "title": "Distinguer dénotation et connotation",
+      "courseAnchor": "sens-mot",
+      "guided": [
+        {
+          "id": "LEX-denotation-connotation-1",
+          "text": "Une demeure / une baraque",
+          "prompt": "Quelle différence peut-on observer lorsque ces mots désignent une même habitation ?",
+          "answer": "Ils peuvent suggérer des jugements différents.",
+          "options": [
+            "Ils peuvent suggérer des jugements différents.",
+            "Ils désignent nécessairement deux bâtiments différents.",
+            "Ils sont antonymes."
+          ],
+          "explanation": "Demeure peut suggérer une habitation prestigieuse, tandis que baraque peut évoquer un logement rudimentaire ou dévalorisé. Le contexte précise ces valeurs.",
+          "hint": "Distingue ce qui est désigné et le jugement suggéré."
+        },
+        {
+          "id": "LEX-denotation-connotation-2",
+          "text": "Le renard est un mammifère. / Cet homme est un renard.",
+          "prompt": "Quelle idée est associée au renard dans la seconde phrase ?",
+          "answer": "La ruse",
+          "options": [
+            "La taille de l’animal",
+            "La ruse",
+            "La couleur du pelage"
+          ],
+          "explanation": "Le nom renard est employé métaphoriquement pour évoquer la ruse traditionnellement associée à cet animal.",
+          "hint": "Pense au personnage du renard dans les fables."
+        },
+        {
+          "id": "LEX-denotation-connotation-3",
+          "text": "Il porte un vêtement noir. / Une atmosphère noire pesait sur la maison.",
+          "prompt": "Que suggère noir dans la seconde phrase ?",
+          "answer": "Une ambiance sombre et inquiétante",
+          "options": [
+            "Une couleur matérielle uniquement",
+            "Une ambiance festive",
+            "Une ambiance sombre et inquiétante"
+          ],
+          "explanation": "Noir prend ici un sens figuré associé à une impression négative.",
+          "hint": "Observe le nom atmosphère et le verbe pesait."
+        },
+        {
+          "id": "LEX-denotation-connotation-4",
+          "text": "La colombe est un oiseau. / Une colombe figure sur une affiche pour la paix.",
+          "prompt": "Quelle valeur symbolique prend la colombe sur cette affiche ?",
+          "answer": "La paix",
+          "options": [
+            "La paix",
+            "La violence",
+            "La richesse"
+          ],
+          "explanation": "La colombe désigne un oiseau mais peut également évoquer la paix par convention culturelle.",
+          "hint": "Observe le sujet de l’affiche."
+        },
+        {
+          "id": "LEX-denotation-connotation-5",
+          "text": "Un homme mince. / Un homme maigre.",
+          "prompt": "Pourquoi faut-il tenir compte du contexte pour interpréter ces adjectifs ?",
+          "answer": "Leur valeur appréciative dépend de l’emploi et du jugement exprimé.",
+          "options": [
+            "Ils ont toujours une valeur identique.",
+            "Leur valeur appréciative dépend de l’emploi et du jugement exprimé.",
+            "Ils désignent des réalités opposées."
+          ],
+          "explanation": "Mince peut être valorisant ou neutre ; maigre peut suggérer une insuffisance, sans être nécessairement péjoratif dans tous les contextes.",
+          "hint": "Imagine un portrait admiratif puis un constat médical."
+        }
+      ]
+    },
+    {
+      "id": "connotations-jugement",
+      "title": "Identifier les connotations mélioratives et péjoratives",
+      "courseAnchor": "sens-mot",
+      "guided": [
+        {
+          "id": "LEX-connotations-jugement-1",
+          "text": "Elle gère son argent avec soin : elle est économe. / Elle refuse toute dépense : elle est radine.",
+          "prompt": "Quel adjectif traduit un jugement défavorable ?",
+          "answer": "radine",
+          "options": [
+            "radine",
+            "économe",
+            "Les deux nécessairement"
+          ],
+          "explanation": "Radine dévalorise une personne jugée excessivement attachée à son argent ; économe peut valoriser la prudence.",
+          "hint": "Observe le jugement porté sur la manière de dépenser."
+        },
+        {
+          "id": "LEX-connotations-jugement-2",
+          "text": "Ce jeune homme est audacieux. / Ce jeune homme est téméraire.",
+          "prompt": "Quel adjectif peut suggérer une prise de risque excessive ?",
+          "answer": "téméraire",
+          "options": [
+            "audacieux",
+            "téméraire",
+            "jeune"
+          ],
+          "explanation": "Téméraire suggère souvent un manque de prudence, alors qu’audacieux peut valoriser le courage.",
+          "hint": "Distingue courage et imprudence."
+        },
+        {
+          "id": "LEX-connotations-jugement-3",
+          "text": "Un sourire chaleureux accueillit les visiteurs.",
+          "prompt": "Quel mot contribue à une représentation favorable de l’accueil ?",
+          "answer": "chaleureux",
+          "options": [
+            "visiteurs",
+            "accueillit nécessairement à lui seul",
+            "chaleureux"
+          ],
+          "explanation": "Chaleureux évoque ici la bienveillance et la cordialité.",
+          "hint": "Repère l’adjectif qui qualifie le sourire."
+        },
+        {
+          "id": "LEX-connotations-jugement-4",
+          "text": "Ce prétendu expert débita un flot de sottises.",
+          "prompt": "Quels mots manifestent le plus nettement le jugement négatif ?",
+          "answer": "prétendu, sottises",
+          "options": [
+            "prétendu, sottises",
+            "expert, flot",
+            "ce, un"
+          ],
+          "explanation": "Prétendu met en doute la qualité d’expert ; sottises dévalorise ses propos. Débita renforce également cette impression.",
+          "hint": "Cherche les mots qui discréditent la personne et ses paroles."
+        },
+        {
+          "id": "LEX-connotations-jugement-5",
+          "text": "Quel génie ! Il a encore oublié ses clés.",
+          "prompt": "Pourquoi génie peut-il exprimer ici un jugement défavorable ?",
+          "answer": "Le contexte suggère un emploi ironique.",
+          "options": [
+            "Génie est toujours péjoratif.",
+            "Le contexte suggère un emploi ironique.",
+            "Le mot est un antonyme de clés."
+          ],
+          "explanation": "L’éloge apparent contraste avec l’oubli répété. L’ironie invite à comprendre un reproche plutôt qu’un compliment.",
+          "hint": "Compare le compliment apparent et le comportement décrit."
+        }
+      ]
+    },
+    {
+      "id": "connotations-litterature",
+      "title": "Interpréter le jugement dans les textes littéraires",
+      "courseAnchor": "sens-mot",
+      "guided": [
+        {
+          "id": "LEX-connotations-litterature-1",
+          "text": "« Vous êtes le phénix des hôtes de ces bois. » — Jean de La Fontaine, Le Corbeau et le Renard, Fables, I, 2 (1668).",
+          "prompt": "Quel rôle joue le terme phénix dans les paroles du Renard ?",
+          "answer": "Il valorise excessivement le Corbeau pour le flatter.",
+          "options": [
+            "Il valorise excessivement le Corbeau pour le flatter.",
+            "Il présente une classification scientifique.",
+            "Il exprime ouvertement un reproche."
+          ],
+          "explanation": "Le phénix, oiseau mythique exceptionnel, suggère une supériorité remarquable. Cette valorisation sert la flatterie du Renard.",
+          "hint": "Observe qui parle et à qui."
+        },
+        {
+          "id": "LEX-connotations-litterature-2",
+          "text": "« Un mal qui répand la terreur, / Mal que le Ciel en sa fureur / Inventa pour punir les crimes de la terre » — Jean de La Fontaine, Les Animaux malades de la peste, Fables, VII, 1 (1678).",
+          "prompt": "Quelle représentation du fléau construisent terreur, fureur et punir ?",
+          "answer": "Une menace terrifiante présentée comme un châtiment.",
+          "options": [
+            "Un événement heureux.",
+            "Une menace terrifiante présentée comme un châtiment.",
+            "Une maladie décrite de manière strictement médicale."
+          ],
+          "explanation": "Terreur exprime une peur intense, fureur une colère violente et punir inscrit le fléau dans une logique de châtiment.",
+          "hint": "Relie les mots à la peur et à la sanction."
+        },
+        {
+          "id": "LEX-connotations-litterature-3",
+          "text": "Le narrateur découvre une demeure somptueuse, aux jardins magnifiques et aux salons raffinés.",
+          "prompt": "Quelle valeur appréciative domine dans cette description ?",
+          "answer": "Méliorative",
+          "options": [
+            "Péjorative",
+            "Strictement neutre",
+            "Méliorative"
+          ],
+          "explanation": "Somptueuse, magnifiques et raffinés valorisent la demeure et contribuent à son idéalisation.",
+          "hint": "Observe les adjectifs qualificatifs."
+        },
+        {
+          "id": "LEX-connotations-litterature-4",
+          "text": "« Ô rage ! ô désespoir ! ô vieillesse ennemie ! » — Pierre Corneille, Le Cid, acte I, scène 4 (1637).",
+          "prompt": "Quel jugement sur la vieillesse traduit l’adjectif ennemie ?",
+          "answer": "Elle est présentée comme un obstacle hostile.",
+          "options": [
+            "Elle est présentée comme un obstacle hostile.",
+            "Elle est célébrée comme une récompense.",
+            "Elle est décrite sans appréciation."
+          ],
+          "explanation": "Ennemie personnifie la vieillesse et la présente comme une force hostile. Rage et désespoir renforcent la souffrance du personnage.",
+          "hint": "Observe le mot qui qualifie vieillesse."
+        },
+        {
+          "id": "LEX-connotations-litterature-5",
+          "text": "« Je fais souvent ce rêve étrange et pénétrant / D’une femme inconnue, et que j’aime, et qui m’aime » — Paul Verlaine, Mon rêve familier, Poèmes saturniens (1866).",
+          "prompt": "Pourquoi étrange ne suffit-il pas à établir un jugement péjoratif sur le rêve ?",
+          "answer": "Le contexte associe le mystère à un amour réciproque.",
+          "options": [
+            "Étrange est toujours un compliment.",
+            "Le contexte associe le mystère à un amour réciproque.",
+            "Le mot signifie nécessairement dangereux."
+          ],
+          "explanation": "Étrange souligne le caractère inhabituel du rêve ; les expressions j’aime et qui m’aime introduisent une dimension affective positive. L’interprétation doit tenir compte de l’ensemble du passage.",
+          "hint": "Observe les expressions qui suivent étrange."
+        }
+      ]
+    },
+    {
+      "id": "homophonie",
+      "title": "Les homophones",
+      "courseAnchor": "relations-forme",
+      "guided": [
+        {
+          "id": "LEX-homophonie-1",
+          "text": "Le comte entra dans la salle. / Elle lut un conte.",
+          "prompt": "Quelle relation unit comte et conte ?",
+          "answer": "L’homophonie",
+          "options": [
+            "L’homophonie",
+            "La synonymie",
+            "La polysémie"
+          ],
+          "explanation": "Ces noms se prononcent de la même manière mais ont des graphies et des sens différents.",
+          "hint": "Prononce les deux mots."
+        },
+        {
+          "id": "LEX-homophonie-2",
+          "text": "Le ver est dans la terre. / Elle boit un verre d’eau.",
+          "prompt": "Quelle relation unit ver et verre ?",
+          "answer": "L’homophonie",
+          "options": [
+            "La synonymie",
+            "L’homophonie",
+            "La dérivation"
+          ],
+          "explanation": "Ver et verre ont la même prononciation mais des graphies et des sens différents.",
+          "hint": "Compare les deux noms."
+        },
+        {
+          "id": "LEX-homophonie-3",
+          "text": "Le poète cherche à conquérir les cœurs.",
+          "prompt": "Quel mot est homophone de cœur ?",
+          "answer": "chœur",
+          "options": [
+            "cour",
+            "cure",
+            "chœur"
+          ],
+          "explanation": "Cœur et chœur ont la même prononciation mais des sens et des graphies distincts.",
+          "hint": "Pense à un ensemble de chanteurs."
+        },
+        {
+          "id": "LEX-homophonie-4",
+          "text": "Le cygne nage sur le lac. / Ce geste est un signe de reconnaissance.",
+          "prompt": "Quelle relation unit cygne et signe ?",
+          "answer": "L’homophonie",
+          "options": [
+            "L’homophonie",
+            "La paronymie sans identité sonore",
+            "La synonymie"
+          ],
+          "explanation": "Cygne et signe se prononcent de la même manière mais ont des graphies et des sens différents.",
+          "hint": "Prononce les deux noms."
+        },
+        {
+          "id": "LEX-homophonie-5",
+          "text": "Le maire préside la cérémonie. / La mer est agitée. / Sa mère arrive.",
+          "prompt": "Quelle propriété ces trois noms partagent-ils ?",
+          "answer": "La même prononciation",
+          "options": [
+            "La même graphie",
+            "La même prononciation",
+            "Le même sens"
+          ],
+          "explanation": "Maire, mer et mère sont des homophones de graphies et de sens différents.",
+          "hint": "Lis les trois noms à voix haute."
+        }
+      ]
+    },
+    {
+      "id": "homographie",
+      "title": "Les homographes",
+      "courseAnchor": "relations-forme",
+      "guided": [
+        {
+          "id": "LEX-homographie-1",
+          "text": "Les poules du couvent couvent leurs œufs.",
+          "prompt": "Comment se distinguent les deux emplois de couvent ?",
+          "answer": "Même graphie, prononciations et sens différents",
+          "options": [
+            "Même graphie, prononciations et sens différents",
+            "Même prononciation uniquement",
+            "Même sens"
+          ],
+          "explanation": "Le premier couvent est un nom ; le second est une forme du verbe couver. Ils sont homographes non homophones.",
+          "hint": "Identifie les classes grammaticales."
+        },
+        {
+          "id": "LEX-homographie-2",
+          "text": "Il est fier de son travail. / Elle peut se fier à lui.",
+          "prompt": "Quelle relation unit les deux emplois de fier ?",
+          "answer": "L’homographie",
+          "options": [
+            "L’antonymie",
+            "L’homographie",
+            "La synonymie"
+          ],
+          "explanation": "L’adjectif fier et l’infinitif fier ont la même graphie mais des prononciations et des sens différents.",
+          "hint": "Lis les deux phrases à voix haute."
+        },
+        {
+          "id": "LEX-homographie-3",
+          "text": "Le fils du roi. / Les fils de laine.",
+          "prompt": "Quel indice permet de distinguer les deux noms ?",
+          "answer": "Le contexte et la prononciation",
+          "options": [
+            "La graphie seule",
+            "Le nombre de lettres",
+            "Le contexte et la prononciation"
+          ],
+          "explanation": "Dans fils du roi, le l ne se prononce pas et le s se prononce ; dans fils de laine, le l se prononce et le s ne se prononce pas.",
+          "hint": "Observe les compléments du nom."
+        },
+        {
+          "id": "LEX-homographie-4",
+          "text": "Une livre de farine. / Un livre de poésie.",
+          "prompt": "Quel indice grammatical permet de distinguer ces homographes ?",
+          "answer": "Le genre du nom",
+          "options": [
+            "Le genre du nom",
+            "Le temps verbal",
+            "La personne grammaticale"
+          ],
+          "explanation": "Le nom féminin livre désigne ici une unité de masse ; le nom masculin livre désigne un ouvrage.",
+          "hint": "Compare les déterminants."
+        },
+        {
+          "id": "LEX-homographie-5",
+          "text": "Un avocat plaide. / Un avocat mûrit.",
+          "prompt": "Quelle relation unit ces deux noms ?",
+          "answer": "L’homonymie avec identité de graphie et de prononciation",
+          "options": [
+            "La synonymie",
+            "L’homonymie avec identité de graphie et de prononciation",
+            "L’antonymie"
+          ],
+          "explanation": "Les deux noms ont des origines et des sens distincts ; ils sont à la fois homographes et homophones.",
+          "hint": "Distingue le fruit et la profession."
+        }
+      ]
+    },
+    {
+      "id": "paronymie",
+      "title": "Les paronymes et la précision lexicale",
+      "courseAnchor": "relations-forme",
+      "guided": [
+        {
+          "id": "LEX-paronymie-1",
+          "text": "Le personnage fait une ... à son passé sans le raconter explicitement.",
+          "prompt": "Quel mot convient ?",
+          "answer": "allusion",
+          "options": [
+            "allusion",
+            "illusion",
+            "élusion"
+          ],
+          "explanation": "Une allusion est une référence indirecte ; une illusion est une perception ou une croyance trompeuse.",
+          "hint": "Observe sans le raconter explicitement."
+        },
+        {
+          "id": "LEX-paronymie-2",
+          "text": "L’... soudaine du personnage interrompt la conversation.",
+          "prompt": "Quel mot convient ?",
+          "answer": "irruption",
+          "options": [
+            "éruption",
+            "irruption",
+            "corruption"
+          ],
+          "explanation": "Une irruption est une entrée soudaine ; une éruption désigne notamment un phénomène volcanique.",
+          "hint": "Cherche le nom qui désigne une entrée brusque."
+        },
+        {
+          "id": "LEX-paronymie-3",
+          "text": "Le danger est ... : il risque de se produire à tout moment.",
+          "prompt": "Quel adjectif convient ?",
+          "answer": "imminent",
+          "options": [
+            "éminent",
+            "immanent",
+            "imminent"
+          ],
+          "explanation": "Imminent signifie sur le point de se produire ; éminent signifie remarquable par sa qualité ou son rang.",
+          "hint": "Observe à tout moment."
+        },
+        {
+          "id": "LEX-paronymie-4",
+          "text": "Il cherche à … la question plutôt qu’à y répondre.",
+          "prompt": "Quel verbe convient dans : Il cherche à … la question plutôt qu’à y répondre ?",
+          "answer": "éluder",
+          "options": [
+            "élucider",
+            "éluder",
+            "élargir"
+          ],
+          "explanation": "Éluder signifie esquiver une question ou une difficulté ; élucider signifie éclaircir ce qui est obscur.",
+          "hint": "Distingue esquiver et éclaircir."
+        },
+        {
+          "id": "LEX-paronymie-5",
+          "text": "Le personnage éprouve de la compassion pour les victimes. / Il fait preuve de complaisance envers les coupables.",
+          "prompt": "Quelle différence distingue compassion et complaisance ?",
+          "answer": "La compassion est une sensibilité à la souffrance ; la complaisance est une disposition à satisfaire ou à ménager autrui, parfois excessive.",
+          "options": [
+            "Les deux mots désignent nécessairement la même attitude.",
+            "La compassion est une sensibilité à la souffrance ; la complaisance est une disposition à satisfaire ou à ménager autrui, parfois excessive.",
+            "La compassion signifie une condamnation sévère."
+          ],
+          "explanation": "La proximité formelle des mots ne doit pas masquer leurs différences de sens. La complaisance peut suggérer une indulgence excessive.",
+          "hint": "Observe envers qui s’exerce chaque attitude."
+        }
+      ]
+    },
+    {
+      "id": "lexique-synthese-reperage",
+      "title": "Identifier les procédés lexicaux",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-lexique-synthese-reperage-1",
+          "text": "« Je vis, je meurs ; je me brûle et me noie » — Louise Labé, Sonnet VIII, Œuvres (1555), orthographe modernisée.",
+          "prompt": "Quelle relation lexicale unit vis et meurs ?",
+          "answer": "L’antonymie",
+          "options": [
+            "L’antonymie",
+            "La synonymie",
+            "La paronymie"
+          ],
+          "explanation": "Les verbes vivre et mourir expriment des états ou processus opposés ; leur rapprochement construit une antithèse.",
+          "hint": "Compare les sens des deux verbes."
+        },
+        {
+          "id": "LEX-lexique-synthese-reperage-2",
+          "text": "« Ma jeunesse ne fut qu’un ténébreux orage » — Charles Baudelaire, L’Ennemi, Les Fleurs du mal (1857).",
+          "prompt": "Quel sens prend orage dans ce vers ?",
+          "answer": "Une période de troubles et d’épreuves",
+          "options": [
+            "Un phénomène météorologique uniquement",
+            "Une période de troubles et d’épreuves",
+            "Une période de tranquillité"
+          ],
+          "explanation": "La métaphore transpose le vocabulaire météorologique à l’expérience de la jeunesse.",
+          "hint": "Observe ce que le poète assimile à un orage."
+        },
+        {
+          "id": "LEX-lexique-synthese-reperage-3",
+          "text": "« Rien n’était si beau, si leste, si brillant, si bien ordonné que les deux armées. » — Voltaire, Candide, chapitre III (1759).",
+          "prompt": "Quelle valeur appréciative domine dans cette phrase prise isolément ?",
+          "answer": "Méliorative",
+          "options": [
+            "Péjorative",
+            "Strictement neutre",
+            "Méliorative"
+          ],
+          "explanation": "Beau, leste, brillant et bien ordonné construisent un éloge apparent. Le contexte du chapitre permet ensuite d’en comprendre l’ironie.",
+          "hint": "Distingue l’éloge apparent de son interprétation dans le chapitre."
+        },
+        {
+          "id": "LEX-lexique-synthese-reperage-4",
+          "text": "« Les sanglots longs / Des violons / De l’automne » — Paul Verlaine, Chanson d’automne, Poèmes saturniens (1866).",
+          "prompt": "Quel domaine de sens le mot sanglots introduit-il dans la description sonore ?",
+          "answer": "Les pleurs et la souffrance",
+          "options": [
+            "Les pleurs et la souffrance",
+            "La joie",
+            "La navigation"
+          ],
+          "explanation": "Sanglots associe le son des violons à l’expression des pleurs.",
+          "hint": "Pense au sens habituel de sanglot."
+        },
+        {
+          "id": "LEX-lexique-synthese-reperage-5",
+          "text": "« Homme libre, toujours tu chériras la mer ! » — Charles Baudelaire, L’Homme et la Mer, Les Fleurs du mal (1857).",
+          "prompt": "Quel synonyme de chériras conserve le mieux l’intensité affective du verbe ?",
+          "answer": "aimeras profondément",
+          "options": [
+            "observeras",
+            "aimeras profondément",
+            "toléreras"
+          ],
+          "explanation": "Chérir exprime un attachement affectif intense, que le simple fait d’observer ne restitue pas.",
+          "hint": "Cherche un verbe exprimant l’attachement."
+        }
+      ]
+    },
+    {
+      "id": "lexique-synthese-interpretation",
+      "title": "Combiner plusieurs procédés lexicaux",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-lexique-synthese-interpretation-1",
+          "text": "Il contemplait avec effroi cette hideuse silhouette qui surgissait de l’ombre.",
+          "prompt": "Quelle analyse associe correctement lexique et effet ?",
+          "answer": "Le nom de sentiment et l’adjectif dévalorisant construisent une apparition inquiétante.",
+          "options": [
+            "Le nom de sentiment et l’adjectif dévalorisant construisent une apparition inquiétante.",
+            "Le vocabulaire valorise la silhouette.",
+            "Les mots expriment uniquement une indication de lieu."
+          ],
+          "explanation": "Effroi exprime la peur ; hideuse dévalorise l’apparence de la silhouette. L’ombre renforce l’atmosphère inquiétante.",
+          "hint": "Observe le sentiment et l’adjectif."
+        },
+        {
+          "id": "LEX-lexique-synthese-interpretation-2",
+          "text": "« La rue assourdissante autour de moi hurlait. » — Charles Baudelaire, À une passante, Les Fleurs du mal (édition de 1861).",
+          "prompt": "Quel effet produit l’association de assourdissante et hurlait ?",
+          "answer": "Elle représente la ville comme un environnement sonore agressif.",
+          "options": [
+            "Elle insiste sur le silence de la ville.",
+            "Elle représente la ville comme un environnement sonore agressif.",
+            "Elle décrit uniquement l’architecture."
+          ],
+          "explanation": "Les deux mots évoquent un bruit intense ; le verbe hurler attribué à la rue anime et rend agressif le cadre urbain.",
+          "hint": "Observe l’intensité des sons et le sujet du verbe."
+        },
+        {
+          "id": "LEX-lexique-synthese-interpretation-3",
+          "text": "« Je ne regarderai ni l’or du soir qui tombe, / Ni les voiles au loin descendant vers Harfleur » — Victor Hugo, Demain, dès l’aube, Les Contemplations (1856).",
+          "prompt": "Quel contraste construit le passage ?",
+          "answer": "La beauté lumineuse du paysage contraste avec le refus du locuteur de le contempler.",
+          "options": [
+            "Le locuteur célèbre explicitement le commerce de l’or.",
+            "Le paysage est entièrement dépourvu de lumière.",
+            "La beauté lumineuse du paysage contraste avec le refus du locuteur de le contempler."
+          ],
+          "explanation": "L’or du soir est une image valorisante de la lumière ; la négation ne… ni… ni marque le refus de regarder ce paysage.",
+          "hint": "Relie le sens figuré de or à la négation."
+        },
+        {
+          "id": "LEX-lexique-synthese-interpretation-4",
+          "text": "« Le monde est un théâtre »",
+          "prompt": "Si cette formule est employée pour critiquer l’hypocrisie sociale, quelle interprétation est pertinente ?",
+          "answer": "Le sens figuré de théâtre suggère que les individus jouent des rôles.",
+          "options": [
+            "Le sens figuré de théâtre suggère que les individus jouent des rôles.",
+            "Le monde est littéralement un bâtiment.",
+            "Théâtre est un antonyme de monde."
+          ],
+          "explanation": "Dans ce contexte explicitement donné, la métaphore associe la vie sociale à la représentation et à la dissimulation.",
+          "hint": "Pense au rôle joué par un acteur."
+        },
+        {
+          "id": "LEX-lexique-synthese-interpretation-5",
+          "text": "« J’ai chaud extrême en endurant froidure. » — Louise Labé, Sonnet VIII, Œuvres (1555), orthographe modernisée.",
+          "prompt": "Comment l’antonymie contribue-t-elle à l’expression lyrique ?",
+          "answer": "Elle rend sensibles les contradictions éprouvées par le sujet amoureux.",
+          "options": [
+            "Elle fournit une mesure objective de température.",
+            "Elle rend sensibles les contradictions éprouvées par le sujet amoureux.",
+            "Elle efface toute tension."
+          ],
+          "explanation": "Chaud et froidure s’opposent ; leur coexistence exprime paradoxalement les contradictions de l’expérience amoureuse.",
+          "hint": "Observe la simultanéité des sensations opposées."
+        }
+      ]
+    },
+    {
+      "id": "lexique-synthese-redaction",
+      "title": "Rédiger une analyse lexicale",
+      "courseAnchor": "relations-sens",
+      "guided": [
+        {
+          "id": "LEX-lexique-synthese-redaction-1",
+          "text": "Depuis cette annonce, un mur de silence séparait les deux amis.",
+          "prompt": "Quelle rédaction articule citation, procédé et interprétation ?",
+          "answer": "La métaphore du « mur de silence » représente l’absence de communication comme un obstacle entre les amis.",
+          "options": [
+            "La métaphore du « mur de silence » représente l’absence de communication comme un obstacle entre les amis.",
+            "Le texte décrit un obstacle matériel entre deux bâtiments.",
+            "Le mot silence indique seulement une absence de bruit, sans rapport avec les amis."
+          ],
+          "explanation": "La réponse cite l’image, nomme la métaphore et explique la rupture de communication.",
+          "hint": "Que représente le mur dans les relations entre les amis ?"
+        },
+        {
+          "id": "LEX-lexique-synthese-redaction-2",
+          "text": "« La rue assourdissante autour de moi hurlait. » — Charles Baudelaire, À une passante, Les Fleurs du mal (1861).",
+          "prompt": "Quelle analyse justifie le mieux l’impression d’agression sonore ?",
+          "answer": "L’adjectif « assourdissante » et le verbe « hurlait » soulignent la violence du bruit urbain.",
+          "options": [
+            "Le champ lexical est intéressant.",
+            "L’adjectif « assourdissante » et le verbe « hurlait » soulignent la violence du bruit urbain.",
+            "La rue est une rue."
+          ],
+          "explanation": "Les citations précises et leur interprétation expliquent l’effet sonore ; la classe grammaticale est correctement identifiée.",
+          "hint": "Vérifie que la réponse cite et interprète les mots."
+        },
+        {
+          "id": "LEX-lexique-synthese-redaction-3",
+          "text": "« Tu es un véritable héros ! » lança Paul à son frère, qui venait de s’enfuir au premier danger.",
+          "prompt": "Quelle rédaction distingue le locuteur de l’auteur ?",
+          "answer": "Paul emploie ironiquement le terme « héros » pour reprocher à son frère sa fuite.",
+          "options": [
+            "Le narrateur affirme que le frère est courageux.",
+            "Paul emploie ironiquement le terme « héros » pour reprocher à son frère sa fuite.",
+            "Le frère se présente lui-même comme un héros."
+          ],
+          "explanation": "Paul est le locuteur ; l’éloge apparent contraste avec la fuite du frère.",
+          "hint": "Identifie le locuteur et compare ses paroles au comportement du frère."
+        },
+        {
+          "id": "LEX-lexique-synthese-redaction-4",
+          "text": "« Je vis, je meurs » — Louise Labé, Sonnet VIII, Œuvres (1555), orthographe modernisée.",
+          "prompt": "Quelle analyse évite de confondre relation lexicale et figure de style ?",
+          "answer": "L’antonymie entre « vis » et « meurs » construit une antithèse qui traduit une expérience contradictoire.",
+          "options": [
+            "L’antonymie entre « vis » et « meurs » construit une antithèse qui traduit une expérience contradictoire.",
+            "Vis et meurs sont deux synonymes qui forment une comparaison.",
+            "Antonymie et antithèse désignent toujours exactement la même notion."
+          ],
+          "explanation": "L’antonymie est une relation de sens ; l’antithèse est une figure construite par le rapprochement d’éléments opposés.",
+          "hint": "Distingue la relation entre les mots et leur mise en relation dans le texte."
+        },
+        {
+          "id": "LEX-lexique-synthese-redaction-5",
+          "text": "Elle chérissait encore, après tant d’années, le souvenir de cette rencontre.",
+          "prompt": "Quelle formulation respecte les indices du vers sans extrapoler ?",
+          "answer": "Le verbe « chérissait », associé à « encore » et « après tant d’années », exprime un attachement durable au souvenir.",
+          "options": [
+            "Le verbe « chérissait », associé à « encore » et « après tant d’années », exprime un attachement durable au souvenir.",
+            "Le texte prouve que la rencontre a eu lieu en mer.",
+            "Le verbe indique que le personnage a oublié la rencontre."
+          ],
+          "explanation": "Le sens affectif du verbe et les indications temporelles justifient l’interprétation sans extrapolation.",
+          "hint": "Observe le verbe et les indications de durée."
+        }
+      ]
+    }
+  ],
+  "audit09B": {
+    "modified": [
+      "LEX-homophonie-2",
+      "LEX-homophonie-3",
+      "LEX-homographie-3",
+      "LEX-paronymie-4",
+      "LEX-composition-populaire-3",
+      "LEX-composition-savante-4",
+      "LEX-antonymie-1",
+      "LEX-connotations-litterature-3",
+      "LEX-lexique-synthese-interpretation-1",
+      "LEX-lexique-synthese-redaction-1",
+      "LEX-lexique-synthese-redaction-3",
+      "LEX-lexique-synthese-redaction-5"
+    ],
+    "remainingExactDuplicates": [],
+    "documentaryVerification": "non effectuée sur éditions externes",
+    "validation": {
+      "modules": 26,
+      "questions": 130,
+      "unique": 130,
+      "invalid": []
+    }
+  }
+}
