@@ -1,0 +1,129 @@
+{
+  "modules": [
+    {
+      "id": "homophonie",
+      "title": "Les homophones",
+      "courseAnchor": "relations-forme",
+      "memorySheet": {
+        "definition": "Les homophones sont des mots ou des formes de mots qui se prononcent de la même manière mais ont des sens différents.",
+        "items": [
+          {
+            "prompt": "Qu’est-ce que l’homophonie ?",
+            "hint": "PRONONCIATION",
+            "answer": "Une identité de prononciation : ver / verre."
+          },
+          {
+            "prompt": "Les homophones ont-ils nécessairement la même graphie ?",
+            "hint": "ÉCRITURE",
+            "answer": "Non : maire, mer, mère."
+          },
+          {
+            "prompt": "Les homophones appartiennent-ils toujours à la même classe grammaticale ?",
+            "hint": "NOM / VERBE",
+            "answer": "Non : un conte (nom) / il compte (verbe)."
+          },
+          {
+            "prompt": "Comment choisir la bonne graphie d’un homophone ?",
+            "hint": "SENS + SYNTAXE",
+            "answer": "Identifier le sens et la classe grammaticale : un signe de confiance / un cygne sur le lac."
+          },
+          {
+            "prompt": "Une prononciation commune suffit-elle à établir une famille de mots ?",
+            "hint": "FORMATION",
+            "answer": "Non : cygne et signe ne sont pas apparentés."
+          },
+          {
+            "prompt": "Quel effet littéraire peut produire l’homophonie ?",
+            "hint": "JEU SONORE",
+            "answer": "Un jeu de mots fondé sur des sons identiques et des sens différents : un ver vert."
+          }
+        ]
+      }
+    },
+    {
+      "id": "homographie",
+      "title": "Les homographes",
+      "courseAnchor": "relations-forme",
+      "memorySheet": {
+        "definition": "Les homographes sont des mots ou des formes de mots qui s’écrivent de la même manière mais se distinguent par leur sens ou leur analyse grammaticale.",
+        "items": [
+          {
+            "prompt": "Qu’est-ce que l’homographie ?",
+            "hint": "GRAPHIE",
+            "answer": "Une identité d’écriture : un tour de magie / une tour médiévale."
+          },
+          {
+            "prompt": "Les homographes sont-ils toujours homophones ?",
+            "hint": "PRONONCIATION",
+            "answer": "Non : les poules couvent / un couvent."
+          },
+          {
+            "prompt": "Deux mots peuvent-ils être à la fois homographes et homophones ?",
+            "hint": "ÉCRIT + ORAL",
+            "answer": "Oui : un tour / une tour."
+          },
+          {
+            "prompt": "Comment le genre permet-il de distinguer des homographes ?",
+            "hint": "DÉTERMINANT",
+            "answer": "Un tour de magie (masculin) / une tour médiévale (féminin)."
+          },
+          {
+            "prompt": "Comment la syntaxe permet-elle de distinguer des homographes ?",
+            "hint": "CLASSE + FONCTION",
+            "answer": "Il est fier : adjectif attribut ; se fier à quelqu’un : verbe à l’infinitif."
+          },
+          {
+            "prompt": "Quelle différence entre homographie et polysémie ?",
+            "hint": "FORME / LIEN DE SENS",
+            "answer": "L’homographie décrit une identité graphique ; la polysémie concerne plusieurs sens liés d’un même mot. Une graphie identique ne suffit pas à établir une polysémie."
+          }
+        ]
+      }
+    },
+    {
+      "id": "paronymie",
+      "title": "Les paronymes et la précision lexicale",
+      "courseAnchor": "relations-forme",
+      "memorySheet": {
+        "definition": "Les paronymes sont des mots dont les formes sont proches mais dont les sens diffèrent.",
+        "items": [
+          {
+            "prompt": "Qu’est-ce que la paronymie ?",
+            "hint": "RESSEMBLANCE",
+            "answer": "Une ressemblance de forme entre des mots de sens différents : allusion / illusion."
+          },
+          {
+            "prompt": "Quelle différence entre homophonie et paronymie ?",
+            "hint": "IDENTIQUE / PROCHE",
+            "answer": "Homophonie : même prononciation ; paronymie : formes proches, non nécessairement identiques."
+          },
+          {
+            "prompt": "Quelle différence entre allusion et illusion ?",
+            "hint": "RÉFÉRENCE / TROMPERIE",
+            "answer": "Allusion : référence indirecte ; illusion : perception ou croyance trompeuse."
+          },
+          {
+            "prompt": "Quelle différence entre éluder et élucider ?",
+            "hint": "ÉVITER / ÉCLAIRCIR",
+            "answer": "Éluder une question : éviter de la traiter ; élucider une énigme : la résoudre."
+          },
+          {
+            "prompt": "Quelle différence entre imminent et éminent ?",
+            "hint": "TEMPS / IMPORTANCE",
+            "answer": "Imminent : qui va survenir très bientôt ; éminent : remarquable par son rang ou ses qualités."
+          },
+          {
+            "prompt": "Quelle différence entre compassion et complaisance ?",
+            "hint": "SOUFFRANCE / INDULGENCE",
+            "answer": "Compassion : sensibilité à la souffrance d’autrui ; complaisance : disposition à satisfaire autrui, parfois indulgence excessive."
+          },
+          {
+            "prompt": "Comment éviter une confusion entre paronymes ?",
+            "hint": "DÉFINITION + CONTEXTE",
+            "answer": "Vérifier le sens de chaque mot et sa pertinence dans la phrase, au besoin dans un dictionnaire."
+          }
+        ]
+      }
+    }
+  ]
+}
