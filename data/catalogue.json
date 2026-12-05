@@ -12496,7 +12496,523 @@
           "Inversion avec il, elle, on",
           "On ajoute -t- si la forme verbale ne se termine pas déjà par t ou d et que l’inversion l’exige.\nEx. Arrivera-t-elle ? / Aime-t-il ? / Vient-il ? / Prend-il ?"
         ]
-      ]
+      ],
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "INT-G1",
+            "text": "As-tu terminé ton devoir ?",
+            "prompt": "Quelle est la portée de l’interrogation ?",
+            "answer": "Totale",
+            "options": [
+              "Totale",
+              "Partielle",
+              "Indirecte"
+            ],
+            "explanation": "La question porte sur l’ensemble de la proposition ; on peut répondre oui ou non.",
+            "hint": "Essaie de répondre par oui ou non."
+          },
+          {
+            "id": "INT-G2",
+            "text": "Pourquoi as-tu fermé la fenêtre ?",
+            "prompt": "Quelle est la portée de l’interrogation ?",
+            "answer": "Partielle",
+            "options": [
+              "Totale",
+              "Partielle",
+              "Aucune interrogation"
+            ],
+            "explanation": "La question porte sur la cause de la fermeture, non sur la réalité de l’action.",
+            "hint": "Quelle information manque ?"
+          },
+          {
+            "id": "INT-G3",
+            "text": "Est-ce que le train arrivera à midi ?",
+            "prompt": "Quelle est la portée de l’interrogation ?",
+            "answer": "Totale",
+            "options": [
+              "Partielle sur le temps",
+              "Partielle sur le sujet",
+              "Totale"
+            ],
+            "explanation": "Malgré la présence de à midi, la question appelle une réponse oui ou non. À midi n’est pas un mot interrogatif.",
+            "hint": "Distingue le complément de temps et le mot interrogatif."
+          },
+          {
+            "id": "INT-G4",
+            "text": "Je me demande si le musée est ouvert.",
+            "prompt": "Quelle analyse est correcte ?",
+            "answer": "Phrase déclarative contenant une interrogative indirecte totale.",
+            "options": [
+              "Phrase déclarative contenant une interrogative indirecte totale.",
+              "Phrase de type interrogatif contenant une relative.",
+              "Phrase interrogative directe totale."
+            ],
+            "explanation": "Si introduit une interrogative indirecte totale, COD de me demande. La phrase entière est déclarative.",
+            "hint": "Distingue le type de la phrase et la nature de la subordonnée."
+          },
+          {
+            "id": "INT-G5",
+            "text": "Dis-moi où tu habites.",
+            "prompt": "Quelle est la nature de où tu habites ?",
+            "answer": "Proposition subordonnée interrogative indirecte partielle",
+            "options": [
+              "Proposition subordonnée relative",
+              "Proposition subordonnée interrogative indirecte partielle",
+              "Proposition indépendante interrogative"
+            ],
+            "explanation": "Où introduit une interrogative indirecte partielle, COD de dis. La phrase entière est de type injonctif.",
+            "hint": "La question est rapportée dans une autre proposition."
+          },
+          {
+            "id": "INT-G6",
+            "text": "Sais-tu quand le train partira ?",
+            "prompt": "Quelle analyse est correcte ?",
+            "answer": "Interrogation directe totale contenant une interrogative indirecte partielle.",
+            "options": [
+              "Interrogation directe partielle sans subordonnée.",
+              "Phrase déclarative contenant une temporelle.",
+              "Interrogation directe totale contenant une interrogative indirecte partielle."
+            ],
+            "explanation": "Sais-tu… ? appelle oui ou non ; quand le train partira est une interrogative indirecte partielle COD de sais.",
+            "hint": "Analyse séparément la phrase entière et la subordonnée."
+          },
+          {
+            "id": "INT-G7",
+            "text": "Qui a ouvert la porte ?",
+            "prompt": "Quelle est la nature et la fonction de qui ?",
+            "answer": "Pronom interrogatif sujet de a ouvert",
+            "options": [
+              "Pronom interrogatif sujet de a ouvert",
+              "Pronom relatif COD de a ouvert",
+              "Déterminant interrogatif"
+            ],
+            "explanation": "Qui remplace la personne recherchée et occupe la fonction sujet : Quelqu’un a ouvert la porte.",
+            "hint": "Remplace qui par quelqu’un."
+          },
+          {
+            "id": "INT-G8",
+            "text": "Que lis-tu ?",
+            "prompt": "Quelle est la nature et la fonction de que ?",
+            "answer": "Pronom interrogatif COD de lis",
+            "options": [
+              "Conjonction de subordination",
+              "Pronom interrogatif COD de lis",
+              "Pronom interrogatif sujet de lis"
+            ],
+            "explanation": "Tu lis quelque chose : que représente l’objet de la lecture et est COD de lis.",
+            "hint": "Reconstitue une phrase déclarative."
+          },
+          {
+            "id": "INT-G9",
+            "text": "Quel roman as-tu choisi ?",
+            "prompt": "Quelle est la nature de quel ?",
+            "answer": "Déterminant interrogatif",
+            "options": [
+              "Pronom interrogatif",
+              "Adverbe interrogatif",
+              "Déterminant interrogatif"
+            ],
+            "explanation": "Quel accompagne le nom roman et s’accorde avec lui. Le groupe quel roman est COD de as choisi.",
+            "hint": "Observe le nom qui suit quel."
+          },
+          {
+            "id": "INT-G10",
+            "text": "Tu viendras demain ?",
+            "prompt": "Quelle reformulation correspond au registre soutenu ?",
+            "answer": "Viendras-tu demain ?",
+            "options": [
+              "Viendras-tu demain ?",
+              "Est-ce que tu viendras demain ?",
+              "Tu viens demain, hein ?"
+            ],
+            "explanation": "L’inversion du sujet pronominal caractérise ici la formulation soutenue ; est-ce que relève du registre courant.",
+            "hint": "Cherche l’inversion du sujet."
+          },
+          {
+            "id": "INT-G11",
+            "text": "Où vas-tu ?",
+            "prompt": "Quelle transformation en interrogation indirecte est correcte ?",
+            "answer": "Je me demande où tu vas.",
+            "options": [
+              "Je me demande où vas-tu.",
+              "Je me demande où tu vas.",
+              "Je me demande si où tu vas."
+            ],
+            "explanation": "Le mot interrogatif où est conservé ; l’inversion pronominale disparaît et la phrase déclarative se termine par un point.",
+            "hint": "Replace le sujet avant le verbe."
+          },
+          {
+            "id": "INT-G12",
+            "text": "Un professeur dit à un élève qui bavarde : « Peux-tu te taire ? »",
+            "prompt": "Quelle est la visée principale de cette interrogation ?",
+            "answer": "Donner un ordre indirectement",
+            "options": [
+              "Vérifier une capacité physique",
+              "Exprimer une affirmation sur le silence",
+              "Donner un ordre indirectement"
+            ],
+            "explanation": "Dans ce contexte, le professeur demande à l’élève de se taire ; il ne cherche pas à connaître sa capacité à le faire.",
+            "hint": "Tiens compte de la situation d’énonciation."
+          },
+          {
+            "id": "INT-G13",
+            "text": "Face à une injustice, une personne s’indigne : « Comment pourrait-on accepter cela ? »",
+            "prompt": "Quelle est la visée de cette interrogation ?",
+            "answer": "Affirmer indirectement que cela est inacceptable",
+            "options": [
+              "Affirmer indirectement que cela est inacceptable",
+              "Demander une méthode pour accepter cela",
+              "Inviter à accepter cela"
+            ],
+            "explanation": "La question oratoire n’attend pas de véritable réponse : elle exprime ici le refus d’accepter l’injustice.",
+            "hint": "Observe le contexte d’indignation."
+          },
+          {
+            "id": "INT-G14",
+            "text": "Elle arrivera demain.",
+            "prompt": "Quelle interrogation avec inversion est correctement orthographiée ?",
+            "answer": "Arrivera-t-elle demain ?",
+            "options": [
+              "Arrivera-t’elle demain ?",
+              "Arrivera-t-elle demain ?",
+              "Arrivera-elle demain ?"
+            ],
+            "explanation": "Le t euphonique est placé entre le verbe terminé par a et le pronom elle, avec deux traits d’union.",
+            "hint": "Observe la terminaison du verbe."
+          },
+          {
+            "id": "INT-G15",
+            "text": "Paul vient ce soir.",
+            "prompt": "Quelle interrogation avec inversion complexe est correcte ?",
+            "answer": "Paul vient-il ce soir ?",
+            "options": [
+              "Paul vient-t-il ce soir ?",
+              "Paul vient il ce soir ?",
+              "Paul vient-il ce soir ?"
+            ],
+            "explanation": "Le sujet nominal Paul est repris par il après le verbe. Vient se termine déjà par t : aucun t supplémentaire n’est nécessaire.",
+            "hint": "Repère la dernière lettre de vient."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "INT-I1",
+            "text": "Le train part-il à huit heures ? / À quelle heure le train part-il ?",
+            "prompt": "Compare la portée des deux interrogations et propose une réponse possible à chacune.",
+            "hint": "Essaie de répondre par oui ou non.",
+            "correction": "La première est totale : Oui, le train part à huit heures. La seconde est partielle : À neuf heures, par exemple. Elle porte sur le moment du départ.",
+            "criteria": [
+              "Identifier la portée totale.",
+              "Identifier la portée partielle et l’information recherchée.",
+              "Proposer deux réponses adaptées."
+            ]
+          },
+          {
+            "id": "INT-I2",
+            "text": "Combien de livres as-tu lus ? / As-tu lu trois livres ?",
+            "prompt": "Identifie la portée de chaque interrogation et justifie la différence.",
+            "hint": "Distingue quantité recherchée et quantité proposée.",
+            "correction": "La première est partielle : elle demande une quantité. La seconde est totale : elle demande de confirmer ou d’infirmer la proposition entière.",
+            "criteria": [
+              "Identifier la partielle.",
+              "Identifier la totale.",
+              "Justifier par les réponses attendues."
+            ]
+          },
+          {
+            "id": "INT-I3",
+            "text": "Je voudrais savoir si les inscriptions sont ouvertes.",
+            "prompt": "Délimite la subordonnée, donne sa nature, sa fonction et sa portée. Identifie le type de phrase.",
+            "hint": "Retrouve la question directe correspondante.",
+            "correction": "Si les inscriptions sont ouvertes : proposition subordonnée interrogative indirecte totale, COD de savoir. Question directe : Les inscriptions sont-elles ouvertes ? La phrase entière est déclarative.",
+            "criteria": [
+              "Délimiter la subordonnée.",
+              "Identifier nature et portée.",
+              "Identifier le COD de savoir.",
+              "Identifier le type déclaratif."
+            ]
+          },
+          {
+            "id": "INT-I4",
+            "text": "Explique-moi pourquoi tu as changé d’avis.",
+            "prompt": "Analyse la subordonnée et distingue sa portée du type de phrase.",
+            "hint": "Observe le verbe explique et le mot pourquoi.",
+            "correction": "Pourquoi tu as changé d’avis : interrogative indirecte partielle, COD de explique. Pourquoi est un adverbe interrogatif exprimant la cause. La phrase est de type injonctif ; explique est à l’impératif.",
+            "criteria": [
+              "Délimiter et identifier l’interrogative indirecte partielle.",
+              "Identifier sa fonction COD.",
+              "Identifier le type injonctif et le mode impératif."
+            ]
+          },
+          {
+            "id": "INT-I5",
+            "text": "Sais-tu à qui appartient ce sac ?",
+            "prompt": "Analyse séparément la portée de l’interrogation directe et celle de la subordonnée.",
+            "hint": "À Sais-tu… ?, peut-on répondre oui ou non ?",
+            "correction": "La phrase entière est une interrogation directe totale. À qui appartient ce sac est une interrogative indirecte partielle, COD de sais. Qui est un pronom interrogatif ; à qui est COI de appartient : Ce sac appartient à quelqu’un.",
+            "criteria": [
+              "Identifier la portée totale de la phrase.",
+              "Délimiter et analyser la subordonnée partielle.",
+              "Identifier le COD de sais.",
+              "Justifier la fonction de à qui."
+            ]
+          },
+          {
+            "id": "INT-I6",
+            "text": "Qui attends-tu ? / Qui attend devant la porte ?",
+            "prompt": "Donne la nature et la fonction de qui dans les deux phrases et justifie par reconstruction.",
+            "hint": "Remplace qui par quelqu’un.",
+            "correction": "Dans les deux phrases, qui est un pronom interrogatif. Tu attends quelqu’un : COD de attends. Quelqu’un attend devant la porte : sujet de attend.",
+            "criteria": [
+              "Identifier la nature commune.",
+              "Identifier et justifier le COD.",
+              "Identifier et justifier le sujet."
+            ]
+          },
+          {
+            "id": "INT-I7",
+            "text": "À quel élève as-tu prêté ton livre ?",
+            "prompt": "Donne la nature de quel et la fonction du groupe à quel élève. Justifie.",
+            "hint": "Reconstruis une phrase déclarative.",
+            "correction": "Quel est un déterminant interrogatif du nom élève. À quel élève est un groupe prépositionnel COI de as prêté : Tu as prêté ton livre à un élève.",
+            "criteria": [
+              "Identifier le déterminant interrogatif.",
+              "Délimiter le groupe prépositionnel.",
+              "Justifier sa fonction COI."
+            ]
+          },
+          {
+            "id": "INT-I8",
+            "text": "Quand reviendras-tu ? / Pourquoi es-tu parti ?",
+            "prompt": "Identifie la nature et la fonction des mots interrogatifs, puis justifie par remplacement.",
+            "hint": "Utilise demain et à cause de la pluie.",
+            "correction": "Quand et pourquoi sont des adverbes interrogatifs. Quand est CC de temps : Tu reviendras demain. Pourquoi est CC de cause : Tu es parti à cause de la pluie.",
+            "criteria": [
+              "Identifier les deux adverbes interrogatifs.",
+              "Identifier et justifier le CC de temps.",
+              "Identifier et justifier le CC de cause."
+            ]
+          },
+          {
+            "id": "INT-I9",
+            "text": "Les élèves ont-ils compris la consigne ?",
+            "prompt": "Transforme cette interrogation directe en indirecte en commençant par Je me demande. Explique les changements.",
+            "hint": "La question appelle oui ou non.",
+            "correction": "Je me demande si les élèves ont compris la consigne. Si introduit l’interrogative indirecte totale ; le sujet nominal est conservé, le pronom de reprise ils disparaît et le point d’interrogation est remplacé par un point.",
+            "criteria": [
+              "Introduire si.",
+              "Supprimer le pronom de reprise.",
+              "Adapter la ponctuation.",
+              "Identifier la portée totale."
+            ]
+          },
+          {
+            "id": "INT-I10",
+            "text": "Qu’est-ce que tu cherches ?",
+            "prompt": "Transforme en interrogation indirecte après Dis-moi et explique les changements.",
+            "hint": "Le groupe qu’est-ce que devient ce que.",
+            "correction": "Dis-moi ce que tu cherches. Ce que introduit l’interrogative indirecte partielle dans ce contexte ; la construction est-ce que disparaît. La phrase entière est injonctive et se termine ici par un point.",
+            "criteria": [
+              "Construire Dis-moi ce que tu cherches.",
+              "Supprimer est-ce que.",
+              "Identifier la portée partielle et le type injonctif."
+            ]
+          },
+          {
+            "id": "INT-I11",
+            "text": "Tu as retrouvé tes clés ?",
+            "prompt": "Reformule la question dans les registres courant et soutenu, puis compare les constructions.",
+            "hint": "Utilise est-ce que puis l’inversion.",
+            "correction": "Courant : Est-ce que tu as retrouvé tes clés ? Soutenu : As-tu retrouvé tes clés ? La formulation initiale familière conserve l’ordre déclaratif ; la seconde emploie est-ce que et la troisième inverse le sujet pronominal. La portée reste totale.",
+            "criteria": [
+              "Construire la formulation courante.",
+              "Construire la formulation soutenue.",
+              "Comparer les trois constructions.",
+              "Identifier la portée inchangée."
+            ]
+          },
+          {
+            "id": "INT-I12",
+            "text": "À table, une personne demande à son voisin : « Pourrais-tu me passer le pain ? »",
+            "prompt": "Analyse le type, la portée et la visée de la phrase. Reformule-la en phrase injonctive.",
+            "hint": "Distingue la construction grammaticale et l’intention.",
+            "correction": "Type interrogatif, interrogation directe totale. La visée est une demande polie d’action, non une vérification de capacité. Reformulation : Passe-moi le pain, s’il te plaît. Le type devient injonctif.",
+            "criteria": [
+              "Identifier type et portée.",
+              "Justifier la demande polie par le contexte.",
+              "Construire une phrase injonctive."
+            ]
+          },
+          {
+            "id": "INT-I13",
+            "text": "Un personnage, trahi par son ami, s’exclame : « Comment pourrais-je encore lui faire confiance ? »",
+            "prompt": "Analyse la portée et la visée de la question, puis reformule l’affirmation implicite.",
+            "hint": "Le personnage attend-il une méthode ou exprime-t-il son désarroi ?",
+            "correction": "Interrogation directe partielle portant sur la manière. Dans ce contexte, elle peut être oratoire : le personnage affirme indirectement qu’il ne voit plus comment faire confiance à son ami. Reformulation possible : Je ne peux plus lui faire confiance.",
+            "criteria": [
+              "Identifier la portée partielle.",
+              "Justifier la lecture oratoire par le contexte.",
+              "Reformuler l’affirmation implicite."
+            ]
+          },
+          {
+            "id": "INT-I14",
+            "text": "Elle a compris. / Il répond. / Elle viendra.",
+            "prompt": "Transforme les trois phrases en interrogations avec inversion du sujet et justifie l’orthographe.",
+            "hint": "Observe la dernière lettre du verbe conjugué ou de l’auxiliaire.",
+            "correction": "A-t-elle compris ? Répond-il ? Viendra-t-elle ? On ajoute un t euphonique entre a ou viendra et elle, encadré de deux traits d’union. Répond-il ne prend pas de t supplémentaire : le d final se prononce t dans cette inversion. Le trait d’union relie le verbe au pronom.",
+            "criteria": [
+              "Écrire A-t-elle compris ?",
+              "Écrire Répond-il ?",
+              "Écrire Viendra-t-elle ?",
+              "Justifier les traits d’union et le t euphonique."
+            ]
+          },
+          {
+            "id": "INT-I15",
+            "text": "Pourquoi Marie est-elle partie ?",
+            "prompt": "Transforme en interrogation indirecte après J’ignore, puis explique le fonctionnement de l’inversion complexe.",
+            "hint": "Conserve le sujet nominal mais retire son pronom de reprise.",
+            "correction": "J’ignore pourquoi Marie est partie. Dans la directe, Marie est repris par elle après l’auxiliaire est : inversion complexe. Dans l’indirecte, le pronom de reprise disparaît. Pourquoi Marie est partie est une interrogative indirecte partielle, COD de ignore.",
+            "criteria": [
+              "Transformer correctement la phrase.",
+              "Expliquer l’inversion complexe.",
+              "Identifier nature, portée et fonction de la subordonnée."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "INT-A1",
+            "text": "Est-ce que tu connais le nom de cet auteur ? / Quel auteur a écrit ce roman ?",
+            "prompt": "Analyse la construction et la portée des deux interrogations. Justifie par les réponses attendues.",
+            "hint": null,
+            "correction": "La première est directe totale, construite avec est-ce que, et appelle oui ou non. La seconde est directe partielle, introduite par le déterminant interrogatif quel ; elle recherche l’identité de l’auteur. Quel auteur est sujet de a écrit : Victor Hugo a écrit ce roman, par exemple.",
+            "criteria": [
+              "Identifier les deux constructions directes.",
+              "Distinguer les portées et les réponses attendues.",
+              "Identifier quel et la fonction sujet du GN."
+            ]
+          },
+          {
+            "id": "INT-A2",
+            "text": "Je me demande si Paul viendra. / Si Paul vient, nous partirons ensemble.",
+            "prompt": "Compare les deux subordonnées introduites par si : nature, fonction et valeur. Justifie par des manipulations.",
+            "hint": null,
+            "correction": "Si Paul viendra : interrogative indirecte totale, COD de me demande ; question correspondante : Paul viendra-t-il ? Remplacement : Je me le demande. Si Paul vient : conjonctive circonstancielle, CC de condition ; suppression : Nous partirons ensemble ; déplacement : Nous partirons ensemble si Paul vient. Dans les deux cas, si est une conjonction de subordination, mais les subordonnées ont des natures et fonctions différentes.",
+            "criteria": [
+              "Délimiter les deux subordonnées.",
+              "Identifier l’interrogative indirecte totale et son COD.",
+              "Identifier la circonstancielle de condition.",
+              "Justifier par les manipulations adaptées."
+            ]
+          },
+          {
+            "id": "INT-A3",
+            "text": "Je ne sais pas où elle habite. / La ville où elle habite est très ancienne.",
+            "prompt": "Analyse les deux subordonnées et compare la nature et la fonction de où.",
+            "hint": null,
+            "correction": "Où elle habite est dans la première phrase une interrogative indirecte partielle, COD de sais ; où est un adverbe interrogatif, complément de lieu de habite. Question : Où habite-t-elle ? Dans la seconde, où elle habite est une relative épithète de ville ; où est un pronom relatif reprenant ville, complément de lieu de habite. Reconstruction : Elle habite dans cette ville.",
+            "criteria": [
+              "Identifier l’interrogative indirecte et sa fonction.",
+              "Identifier la relative et son antécédent.",
+              "Distinguer adverbe interrogatif et pronom relatif.",
+              "Justifier par question et reconstruction."
+            ]
+          },
+          {
+            "id": "INT-A4",
+            "text": "À qui as-tu confié les documents ?",
+            "prompt": "Analyse complètement l’interrogation, notamment la nature du mot interrogatif et la fonction du groupe qu’il forme. Transforme-la en indirecte après Je voudrais savoir.",
+            "hint": null,
+            "correction": "Interrogation directe partielle avec inversion du sujet pronominal tu. Qui est un pronom interrogatif ; à qui est un groupe prépositionnel COI de as confié : Tu as confié les documents à quelqu’un. Transformation : Je voudrais savoir à qui tu as confié les documents. La subordonnée est une interrogative indirecte partielle, COD de savoir.",
+            "criteria": [
+              "Identifier construction et portée.",
+              "Identifier qui et justifier le COI du groupe.",
+              "Transformer sans inversion pronominale.",
+              "Analyser la subordonnée obtenue."
+            ]
+          },
+          {
+            "id": "INT-A5",
+            "text": "De quel événement parlez-vous ? / Lequel de ces événements évoquez-vous ?",
+            "prompt": "Compare la nature des mots quel et lequel et la fonction des groupes interrogatifs.",
+            "hint": null,
+            "correction": "Quel est un déterminant interrogatif accompagnant événement. De quel événement est COI de parlez : Vous parlez de cet événement. Lequel est un pronom interrogatif ; lequel de ces événements est COD de évoquez : Vous évoquez cet événement. Les deux interrogations sont directes partielles.",
+            "criteria": [
+              "Distinguer déterminant et pronom.",
+              "Délimiter les groupes interrogatifs.",
+              "Justifier le COI et le COD par reconstruction."
+            ]
+          },
+          {
+            "id": "INT-A6",
+            "text": "Lundi, Clara a demandé à Paul : « Viendras-tu chez moi demain ? »",
+            "prompt": "Transpose la question au discours indirect en conservant le verbe introducteur au passé. Explique les modifications.",
+            "hint": null,
+            "correction": "Lundi, Clara a demandé à Paul s’il viendrait chez elle le lendemain. Si introduit l’interrogative indirecte totale, COD de a demandé. Tu devient il (Paul), moi devient elle (Clara), demain devient le lendemain dans ce récit rétrospectif ; le futur devient conditionnel présent, futur dans le passé. L’inversion et les marques du discours direct disparaissent.",
+            "criteria": [
+              "Introduire si et supprimer l’inversion.",
+              "Adapter les pronoms aux référents.",
+              "Adapter le repère temporel et le temps verbal.",
+              "Identifier nature, portée et fonction de la subordonnée."
+            ]
+          },
+          {
+            "id": "INT-A7",
+            "text": "Je me demande ce que les élèves ont retenu.",
+            "prompt": "Transforme cette interrogation indirecte en interrogation directe dans les registres courant et soutenu. Analyse la subordonnée initiale.",
+            "hint": null,
+            "correction": "Courant : Qu’est-ce que les élèves ont retenu ? Soutenu : Qu’ont retenu les élèves ? (inversion du sujet nominal). Ce que les élèves ont retenu est une interrogative indirecte partielle, COD de me demande. Les questions portent sur l’objet de la mémorisation.",
+            "criteria": [
+              "Identifier nature, fonction et portée.",
+              "Construire la question courante.",
+              "Construire une question soutenue avec inversion.",
+              "Conserver l’information recherchée."
+            ]
+          },
+          {
+            "id": "INT-A8",
+            "text": "Un personnage découvre que son ami l’a trompé et lui dit : « Comment pourrais-je encore te croire ? »",
+            "prompt": "Analyse la construction, la portée et la visée de la question. Reformule l’affirmation implicite et précise le type de la phrase obtenue.",
+            "hint": null,
+            "correction": "Interrogation directe partielle, introduite par comment, adverbe interrogatif de manière, avec inversion du sujet je. Dans ce contexte, lecture oratoire possible : le personnage exprime son incapacité à croire encore son ami. Reformulation : Je ne peux plus te croire. La phrase obtenue est déclarative de forme négative.",
+            "criteria": [
+              "Identifier construction et portée.",
+              "Analyser comment et l’inversion.",
+              "Justifier la visée par le contexte.",
+              "Reformuler et identifier type et forme."
+            ]
+          },
+          {
+            "id": "INT-A9",
+            "text": "Les candidates ont réussi. / Elle répondra demain. / Il prend le train.",
+            "prompt": "Transforme en interrogations directes totales avec inversion. Explique les différences de construction et d’orthographe.",
+            "hint": null,
+            "correction": "Les candidates ont-elles réussi ? Inversion complexe : sujet nominal conservé, repris par elles. Répondra-t-elle demain ? Inversion simple avec t euphonique entre répondra et elle, deux traits d’union. Prend-il le train ? Inversion simple ; le d final se prononce t, sans ajout de t. Toutes sont directes totales.",
+            "criteria": [
+              "Construire les trois interrogations.",
+              "Identifier l’inversion complexe.",
+              "Justifier le t euphonique et les traits d’union.",
+              "Justifier l’absence de t ajouté dans prend-il."
+            ]
+          },
+          {
+            "id": "INT-A10",
+            "text": "Je me demande où est le directeur. / Je me demande où est-il.",
+            "prompt": "Indique quelle phrase est correcte et explique pourquoi. Transforme-la en interrogation directe avec deux constructions différentes.",
+            "hint": null,
+            "correction": "Je me demande où est le directeur est correcte : l’inversion du sujet nominal le directeur est possible dans une interrogative indirecte partielle. On peut aussi dire Je me demande où le directeur est, moins naturel ici. Je me demande où est-il est incorrecte en français standard : l’inversion pronominale directe n’est pas admise dans cette subordonnée. Directes : Où est le directeur ? Où le directeur est-il ? La subordonnée correcte est COD de me demande.",
+            "criteria": [
+              "Identifier la phrase correcte.",
+              "Distinguer inversion nominale et pronominale.",
+              "Construire deux interrogations directes.",
+              "Identifier la fonction de la subordonnée."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "la-negation",
