@@ -196,6 +196,191 @@
       "hint": "Rétablis la marque manquante."
     }
   ],
-  "intermediate": [],
+  "intermediate": [
+    {
+      "id": "NEG-I1",
+      "text": "Elle ne chante pas. / Elle n’a pas chanté. / Elle préfère ne pas chanter.",
+      "prompt": "Relève les marques négatives et explique leur place dans chaque phrase.",
+      "hint": "Repère le verbe conjugué, l’auxiliaire et l’infinitif.",
+      "correction": "Ne et pas sont des adverbes de négation. Ils encadrent chante au présent et l’auxiliaire a au passé composé. Ils précèdent ensemble l’infinitif chanter dans la troisième phrase. La négation porte alors sur l’action de chanter, non sur préfère.",
+      "criteria": [
+        "Relever les marques.",
+        "Expliquer la place au temps simple et composé.",
+        "Expliquer la place devant l’infinitif et sa portée."
+      ]
+    },
+    {
+      "id": "NEG-I2",
+      "text": "Elle n’a rencontré personne. / Elle n’a rien compris.",
+      "prompt": "Compare la place, la nature et la fonction de personne et rien.",
+      "hint": "Reconstruis avec quelqu’un et quelque chose.",
+      "correction": "Personne et rien sont des pronoms indéfinis négatifs, COD respectivement de a rencontré et a compris. Personne suit ici le participe passé ; rien se place entre auxiliaire et participe. Les marques négatives ne se placent donc pas toutes de la même façon.",
+      "criteria": [
+        "Identifier les deux pronoms.",
+        "Justifier les deux COD.",
+        "Comparer leur place."
+      ]
+    },
+    {
+      "id": "NEG-I3",
+      "text": "Il ne dort pas. / Il ne dort pas dans sa chambre, mais dans le salon.",
+      "prompt": "Compare la portée des deux négations et justifie.",
+      "hint": "Avec compléments ? Observe mais.",
+      "correction": "La première négation est totale : elle nie Il dort. La seconde est partielle : elle porte sur le complément de lieu dans sa chambre. Le sommeil est affirmé dans un autre lieu.",
+      "criteria": [
+        "Identifier la totale.",
+        "Identifier la partielle.",
+        "Délimiter le complément et justifier par le contraste."
+      ]
+    },
+    {
+      "id": "NEG-I4",
+      "text": "Il ne répond pas rapidement, mais avec lenteur.",
+      "prompt": "Identifie les marques et la portée de la négation. Reformule la phrase sans négation.",
+      "hint": "Quelle information est corrigée après mais ?",
+      "correction": "Ne et pas sont les marques grammaticales. La négation est partielle : elle porte sur rapidement, adverbe CC de manière. Reformulation : Il répond avec lenteur.",
+      "criteria": [
+        "Relever les marques.",
+        "Identifier la portée partielle et le CC de manière.",
+        "Reformuler sans négation."
+      ]
+    },
+    {
+      "id": "NEG-I5",
+      "text": "Il n’a pas lu ce livre.",
+      "prompt": "Propose deux contextes ou prolongements qui rendent la portée de la négation différente.",
+      "hint": "Oppose un autre livre ou une absence complète de lecture.",
+      "correction": "Lecture totale de la proposition Il a lu ce livre : Il n’a pas lu ce livre ; il ne l’a même pas ouvert. Lecture partielle ciblant le COD : Il n’a pas lu ce livre, mais un autre. Le contexte permet de préciser la portée de ne… pas.",
+      "criteria": [
+        "Proposer une lecture totale cohérente.",
+        "Proposer une lecture partielle avec contraste.",
+        "Identifier le constituant visé dans la seconde lecture."
+      ]
+    },
+    {
+      "id": "NEG-I6",
+      "text": "Personne ne répond. / Elle ne voit personne.",
+      "prompt": "Donne la nature et la fonction de personne dans chaque phrase. Justifie.",
+      "hint": "Remplace personne par quelqu’un.",
+      "correction": "Personne est un pronom indéfini négatif dans les deux phrases. Quelqu’un répond : sujet de répond. Elle voit quelqu’un : COD de voit. Les deux négations sont partielles, portant respectivement sur le sujet et le COD.",
+      "criteria": [
+        "Identifier la nature commune.",
+        "Justifier la fonction sujet.",
+        "Justifier la fonction COD.",
+        "Identifier les portées."
+      ]
+    },
+    {
+      "id": "NEG-I7",
+      "text": "Aucun candidat ne manque à l’appel. / Aucun ne manque à l’appel.",
+      "prompt": "Compare la nature et la fonction de aucun dans ces phrases.",
+      "hint": "Observe si aucun accompagne un nom.",
+      "correction": "Dans la première, aucun est un déterminant indéfini négatif du nom candidat ; le GN aucun candidat est sujet de manque. Dans la seconde, aucun est un pronom indéfini négatif, sujet de manque.",
+      "criteria": [
+        "Identifier le déterminant.",
+        "Identifier le pronom.",
+        "Distinguer fonction du GN et fonction du pronom."
+      ]
+    },
+    {
+      "id": "NEG-I8",
+      "text": "Elle ne consulte plus ses messages. / Elle ne consulte jamais ses messages.",
+      "prompt": "Compare le sens des deux négations et la nature de plus et jamais.",
+      "hint": "L’action a-t-elle pu avoir lieu auparavant ?",
+      "correction": "Plus et jamais sont des adverbes négatifs. Ne… plus marque la cessation : elle consultait auparavant ses messages. Ne… jamais exclut les occasions de consultation dans la période envisagée. Les deux négations portent sur un aspect temporel.",
+      "criteria": [
+        "Identifier les adverbes.",
+        "Expliquer la cessation.",
+        "Expliquer l’absence d’occurrences."
+      ]
+    },
+    {
+      "id": "NEG-I9",
+      "text": "Il ne lit que le soir. / Il ne lit pas le soir, mais le matin.",
+      "prompt": "Compare les deux constructions et reformule chacune sans marque négative.",
+      "hint": "Essaie seulement pour la première.",
+      "correction": "Ne… que exprime une restriction portant sur le CC de temps le soir : Il lit seulement le soir. Ne… pas exprime dans la seconde une négation partielle portant sur le soir ; reformulation : Il lit le matin plutôt que le soir.",
+      "criteria": [
+        "Identifier la restriction.",
+        "Identifier la négation partielle.",
+        "Délimiter le CC de temps.",
+        "Reformuler les deux sens."
+      ]
+    },
+    {
+      "id": "NEG-I10",
+      "text": "Elle ne lit ni romans ni nouvelles.",
+      "prompt": "Relève les marques négatives, analyse ni et transforme la phrase en deux propositions négatives coordonnées.",
+      "hint": "Développe chaque élément séparément.",
+      "correction": "Ne et les deux ni marquent la négation. Ni est une conjonction de coordination reliant les GN romans et nouvelles, COD de lit. Transformation : Elle ne lit pas de romans et elle ne lit pas de nouvelles. La négation cible les objets mentionnés.",
+      "criteria": [
+        "Relever les marques.",
+        "Identifier la coordination et les COD.",
+        "Transformer en deux propositions négatives."
+      ]
+    },
+    {
+      "id": "NEG-I11",
+      "text": "Cette décision est injuste. / Cette décision n’est pas juste.",
+      "prompt": "Compare les procédés de négation et la forme grammaticale des phrases.",
+      "hint": "Observe le préfixe puis les adverbes.",
+      "correction": "Injuste contient le préfixe négatif in- : négation lexicale, phrase de forme affirmative. N’est pas juste contient ne et pas : négation grammaticale, phrase de forme négative. Les deux formulations ont ici un sens proche.",
+      "criteria": [
+        "Identifier le préfixe.",
+        "Identifier la négation grammaticale.",
+        "Distinguer les formes affirmative et négative."
+      ]
+    },
+    {
+      "id": "NEG-I12",
+      "text": "Il est impossible de terminer aujourd’hui.",
+      "prompt": "Repère la négation lexicale et reformule avec une négation grammaticale sans changer le sens essentiel.",
+      "hint": "Pars de Il n’est pas possible…",
+      "correction": "Impossible est formé avec le préfixe im-, variante de in- devant p. La phrase est grammaticalement affirmative. Reformulation : Il n’est pas possible de terminer aujourd’hui. Elle est alors de forme négative.",
+      "criteria": [
+        "Identifier im- et le mot de base.",
+        "Identifier la forme affirmative.",
+        "Construire une reformulation négative."
+      ]
+    },
+    {
+      "id": "NEG-I13",
+      "text": "Je ne saurais vous répondre. / Je crains que vous ne répondiez.",
+      "prompt": "Compare la valeur de ne dans les deux phrases. Justifie par une manipulation.",
+      "hint": "Essaie d’ajouter pas dans la première et de supprimer ne dans la seconde.",
+      "correction": "Dans Je ne saurais vous répondre, ne seul a une valeur négative dans un registre soutenu : Je ne pourrais pas vous répondre. Dans Je crains que vous ne répondiez, ne est explétif : Je crains que vous répondiez conserve le sens. Ajouter pas dans cette seconde subordonnée inverserait ce qui est redouté.",
+      "criteria": [
+        "Identifier le ne négatif employé seul.",
+        "Reformuler avec ne… pas.",
+        "Identifier le ne explétif et justifier par suppression."
+      ]
+    },
+    {
+      "id": "NEG-I14",
+      "text": "Je crains qu’il ne vienne. / Je crains qu’il ne vienne pas.",
+      "prompt": "Compare précisément ce que redoute le locuteur dans les deux phrases.",
+      "hint": "Supprime seulement le ne de la première phrase.",
+      "correction": "Dans la première, ne est explétif : le locuteur redoute sa venue. Dans la seconde, ne… pas constitue une négation grammaticale dans la subordonnée : le locuteur redoute son absence. Le verbe principal crains n’est nié dans aucune des deux phrases.",
+      "criteria": [
+        "Identifier le ne explétif.",
+        "Identifier la négation grammaticale.",
+        "Expliquer les deux objets de la crainte.",
+        "Localiser la négation dans la subordonnée."
+      ]
+    },
+    {
+      "id": "NEG-I15",
+      "text": "Tu viens pas ? / Ne viens-tu pas ?",
+      "prompt": "Compare les constructions, les registres et la forme des deux phrases.",
+      "hint": "Observe ne et l’ordre du sujet.",
+      "correction": "Les deux phrases sont de type interrogatif et de forme négative. La première relève du registre familier : omission de ne et ordre sujet-verbe. La seconde relève du registre soutenu : ne… pas et inversion du sujet pronominal. Les deux interrogations sont directes totales.",
+      "criteria": [
+        "Identifier type et forme.",
+        "Comparer les marques et l’inversion.",
+        "Identifier les registres.",
+        "Identifier la portée de l’interrogation."
+      ]
+    }
+  ],
   "autonomous": []
 }
