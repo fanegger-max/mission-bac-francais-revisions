@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "lexique-synonymie",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-synonymie-1",
+            "text": "Le narrateur éprouve une profonde affliction.",
+            "prompt": "Quel nom peut remplacer affliction ?",
+            "answer": "Chagrin",
+            "options": [
+              "Chagrin",
+              "Colère",
+              "Surprise"
+            ],
+            "explanation": "Affliction désigne une grande peine.",
+            "hint": "Observe le sentiment exprimé."
+          },
+          {
+            "id": "LEX-R-G-synonymie-2",
+            "text": "Le personnage demeure impassible devant les reproches.",
+            "prompt": "Quel adjectif conserve le sens ?",
+            "answer": "Imperturbable",
+            "options": [
+              "Indécis",
+              "Impatient",
+              "Imperturbable"
+            ],
+            "explanation": "Impassible et imperturbable évoquent une absence de trouble apparent.",
+            "hint": "Observe sa réaction."
+          },
+          {
+            "id": "LEX-R-G-synonymie-3",
+            "text": "L’auteur dénonce une injustice.",
+            "prompt": "Quel verbe conserve l’idée de critique ?",
+            "answer": "Condamne",
+            "options": [
+              "Dissimule",
+              "Condamne",
+              "Décrit"
+            ],
+            "explanation": "Condamner exprime ici une désapprobation forte.",
+            "hint": "Cherche un jugement négatif."
+          },
+          {
+            "id": "LEX-R-G-synonymie-4",
+            "text": "Un discours succinct",
+            "prompt": "Quel adjectif est le plus proche ?",
+            "answer": "Concis",
+            "options": [
+              "Concis",
+              "Vague",
+              "Complexe"
+            ],
+            "explanation": "Succinct et concis indiquent une expression brève.",
+            "hint": "Pense à la longueur du discours."
+          },
+          {
+            "id": "LEX-R-G-synonymie-5",
+            "text": "Il a commis une bévue.",
+            "prompt": "Quel nom courant conserve le sens ?",
+            "answer": "Erreur",
+            "options": [
+              "Ruse",
+              "Exploit",
+              "Erreur"
+            ],
+            "explanation": "Une bévue est une erreur, souvent due à une maladresse.",
+            "hint": "Pense à une maladresse."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-synonymie-1",
+            "text": "Il contemple le paysage.",
+            "prompt": "Remplacez contemple par un verbe proche et précisez la nuance.",
+            "hint": "Comparez avec regarde.",
+            "correction": "Il observe ou admire le paysage. Contempler suggère un regard prolongé, souvent attentif ou admiratif.",
+            "criteria": [
+              "Je propose un verbe adapté.",
+              "Je précise la nuance."
+            ]
+          },
+          {
+            "id": "LEX-R-I-synonymie-2",
+            "text": "Une demeure / une baraque",
+            "prompt": "Expliquez la différence de registre.",
+            "hint": "Pensez au niveau de langue.",
+            "correction": "Les deux peuvent désigner une habitation, mais demeure est plus soutenu et baraque familier, parfois péjoratif.",
+            "criteria": [
+              "Je relève le sens commun.",
+              "Je distingue les registres."
+            ]
+          },
+          {
+            "id": "LEX-R-I-synonymie-3",
+            "text": "Le héros redoute l’échec.",
+            "prompt": "Reformulez avec un verbe synonyme.",
+            "hint": "Pensez à la peur.",
+            "correction": "Le héros craint l’échec. Redouter peut suggérer une crainte particulièrement forte.",
+            "criteria": [
+              "Je conserve le sens.",
+              "Je respecte la construction."
+            ]
+          },
+          {
+            "id": "LEX-R-I-synonymie-4",
+            "text": "L’auteur souligne le contraste.",
+            "prompt": "Proposez une reformulation adaptée à un commentaire.",
+            "hint": "Pensez à ce qui est mis en évidence.",
+            "correction": "L’auteur met en évidence le contraste ou insiste sur le contraste.",
+            "criteria": [
+              "Je conserve l’idée de mise en relief.",
+              "Je rédige une phrase correcte."
+            ]
+          },
+          {
+            "id": "LEX-R-I-synonymie-5",
+            "text": "Un bruit faible / un argument faible",
+            "prompt": "Trouvez un synonyme de faible dans chaque groupe.",
+            "hint": "Distinguez intensité sonore et solidité du raisonnement.",
+            "correction": "Un bruit peu audible ou léger ; un argument peu convaincant ou fragile.",
+            "criteria": [
+              "Je propose deux synonymes contextualisés.",
+              "Je distingue les sens."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-synonymie-1",
+            "text": "Le personnage murmure, chuchote, bredouille.",
+            "prompt": "Expliquez les différences entre ces verbes de parole.",
+            "hint": null,
+            "correction": "Murmurer et chuchoter évoquent une voix basse ; bredouiller insiste sur une articulation hésitante ou confuse.",
+            "criteria": [
+              "Je relève les sens proches.",
+              "Je distingue les nuances."
+            ]
+          },
+          {
+            "id": "LEX-R-A-synonymie-2",
+            "text": "Le poète exprime sa tristesse. Il exprime aussi son indignation.",
+            "prompt": "Réécrivez en évitant la répétition et en conservant les sentiments.",
+            "hint": null,
+            "correction": "Le poète traduit sa tristesse et manifeste aussi son indignation.",
+            "criteria": [
+              "Je varie les verbes.",
+              "Je conserve les deux sentiments."
+            ]
+          },
+          {
+            "id": "LEX-R-A-synonymie-3",
+            "text": "Le discours est persuasif / convaincant.",
+            "prompt": "Expliquez pourquoi ces adjectifs sont proches sans être toujours interchangeables.",
+            "hint": null,
+            "correction": "Les deux évoquent l’adhésion du destinataire ; persuasif insiste sur la capacité à persuader, convaincant sur la force ou la crédibilité de ce qui emporte l’adhésion.",
+            "criteria": [
+              "Je relève le sens commun.",
+              "Je nuance sans imposer une opposition absolue."
+            ]
+          },
+          {
+            "id": "LEX-R-A-synonymie-4",
+            "text": "Une critique sévère / un hiver sévère",
+            "prompt": "Proposez deux synonymes adaptés et justifiez vos choix.",
+            "hint": null,
+            "correction": "Une critique dure ou rigoureuse ; un hiver rude. Les synonymes dépendent du sens pris par sévère.",
+            "criteria": [
+              "Je propose deux reformulations.",
+              "Je justifie par le contexte."
+            ]
+          },
+          {
+            "id": "LEX-R-A-synonymie-5",
+            "text": "Le protagoniste est mécontent, contrarié, furieux.",
+            "prompt": "Classez ces adjectifs selon une intensité plausible et expliquez votre choix.",
+            "hint": null,
+            "correction": "Mécontent et contrarié expriment un déplaisir dont l’ordre peut varier selon le contexte ; furieux exprime une colère très intense.",
+            "criteria": [
+              "Je distingue furieux des deux autres.",
+              "Je justifie les nuances sans imposer un ordre artificiel."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-antonymie",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-antonymie-1",
+            "text": "Un jugement partial",
+            "prompt": "Quel adjectif exprime le contraire ?",
+            "answer": "Impartial",
+            "options": [
+              "Impartial",
+              "Indulgent",
+              "Précis"
+            ],
+            "explanation": "Impartial signifie qui ne favorise aucun parti.",
+            "hint": "Pense à l’absence de parti pris."
+          },
+          {
+            "id": "LEX-R-G-antonymie-2",
+            "text": "Une attitude hostile",
+            "prompt": "Quel adjectif s’y oppose ?",
+            "answer": "Amicale",
+            "options": [
+              "Discrète",
+              "Prudente",
+              "Amicale"
+            ],
+            "explanation": "Une attitude amicale s’oppose à une attitude hostile.",
+            "hint": "Pense aux relations entre personnes."
+          },
+          {
+            "id": "LEX-R-G-antonymie-3",
+            "text": "Un récit vraisemblable",
+            "prompt": "Quel adjectif exprime le contraire ?",
+            "answer": "Invraisemblable",
+            "options": [
+              "Inachevé",
+              "Invraisemblable",
+              "Imaginaire"
+            ],
+            "explanation": "Invraisemblable signifie qui paraît peu crédible.",
+            "hint": "Distingue crédibilité et fiction."
+          },
+          {
+            "id": "LEX-R-G-antonymie-4",
+            "text": "Un personnage lucide",
+            "prompt": "Quel adjectif s’oppose à lucide dans ce contexte ?",
+            "answer": "Aveuglé",
+            "options": [
+              "Aveuglé",
+              "Attentif",
+              "Sincère"
+            ],
+            "explanation": "Au sens figuré, aveuglé s’oppose à la capacité de juger clairement.",
+            "hint": "Pense à la perception de la réalité."
+          },
+          {
+            "id": "LEX-R-G-antonymie-5",
+            "text": "Une réaction spontanée",
+            "prompt": "Quel adjectif exprime le contraire ?",
+            "answer": "Calculée",
+            "options": [
+              "Rapide",
+              "Émotive",
+              "Calculée"
+            ],
+            "explanation": "Une réaction calculée est préparée ou réfléchie, contrairement à une réaction spontanée.",
+            "hint": "Pense à la préparation."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-antonymie-1",
+            "text": "Un ton élogieux",
+            "prompt": "Proposez un antonyme adapté à une analyse littéraire.",
+            "hint": "Pensez au jugement porté.",
+            "correction": "Un ton dépréciatif ou critique, au sens négatif, s’oppose à un ton élogieux.",
+            "criteria": [
+              "Je propose un adjectif adapté.",
+              "Je distingue éloge et dépréciation."
+            ]
+          },
+          {
+            "id": "LEX-R-I-antonymie-2",
+            "text": "Un tissu léger / une faute légère",
+            "prompt": "Trouvez un antonyme adapté à chaque emploi.",
+            "hint": "Distinguez poids et gravité.",
+            "correction": "Un tissu lourd ; une faute grave.",
+            "criteria": [
+              "Je propose deux antonymes.",
+              "Je tiens compte du contexte."
+            ]
+          },
+          {
+            "id": "LEX-R-I-antonymie-3",
+            "text": "Une parole audible",
+            "prompt": "Formez un antonyme par préfixation.",
+            "hint": "Cherchez un préfixe négatif.",
+            "correction": "Inaudible : le préfixe in- exprime la négation.",
+            "criteria": [
+              "Je forme inaudible.",
+              "Je relève le préfixe."
+            ]
+          },
+          {
+            "id": "LEX-R-I-antonymie-4",
+            "text": "Le personnage dissimule ses intentions.",
+            "prompt": "Réécrivez en exprimant l’action contraire.",
+            "hint": "Pensez à ce qui devient visible.",
+            "correction": "Le personnage révèle ou dévoile ses intentions.",
+            "criteria": [
+              "Je choisis un verbe contraire.",
+              "Je conserve le complément."
+            ]
+          },
+          {
+            "id": "LEX-R-I-antonymie-5",
+            "text": "Un récit objectif / un récit subjectif",
+            "prompt": "Expliquez l’opposition.",
+            "hint": "Pensez à la place du point de vue personnel.",
+            "correction": "Objectif tend à privilégier les faits indépendamment des jugements personnels ; subjectif marque un point de vue personnel.",
+            "criteria": [
+              "Je définis les deux adjectifs.",
+              "Je formule leur opposition."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-antonymie-1",
+            "text": "Le héros paraît humble, mais se montre arrogant.",
+            "prompt": "Analysez l’opposition et son effet.",
+            "hint": null,
+            "correction": "Humble et arrogant s’opposent par le rapport à sa propre valeur. Le contraste entre paraît et se montre révèle un décalage entre apparence et comportement.",
+            "criteria": [
+              "Je relève les adjectifs opposés.",
+              "J’interprète le contraste."
+            ]
+          },
+          {
+            "id": "LEX-R-A-antonymie-2",
+            "text": "Un regard froid / une boisson froide",
+            "prompt": "Proposez un antonyme pour chaque adjectif et justifiez.",
+            "hint": null,
+            "correction": "Un regard chaleureux ; une boisson chaude. Le premier emploi est figuré, le second renvoie à la température.",
+            "criteria": [
+              "Je propose deux antonymes adaptés.",
+              "Je distingue sens figuré et propre."
+            ]
+          },
+          {
+            "id": "LEX-R-A-antonymie-3",
+            "text": "Il n’est pas courageux.",
+            "prompt": "Expliquez pourquoi cette phrase n’équivaut pas nécessairement à Il est lâche.",
+            "hint": null,
+            "correction": "La négation de courageux n’implique pas forcément la lâcheté : des attitudes intermédiaires sont possibles.",
+            "criteria": [
+              "Je distingue négation et antonymie.",
+              "Je reconnais les degrés intermédiaires."
+            ]
+          },
+          {
+            "id": "LEX-R-A-antonymie-4",
+            "text": "Une porte ouverte / une personne ouverte",
+            "prompt": "Trouvez des antonymes adaptés et expliquez les sens.",
+            "hint": null,
+            "correction": "Une porte fermée ; une personne fermée ou peu réceptive. L’opposition est matérielle dans le premier cas et figurée dans le second.",
+            "criteria": [
+              "Je propose les antonymes.",
+              "Je distingue les emplois."
+            ]
+          },
+          {
+            "id": "LEX-R-A-antonymie-5",
+            "text": "Il promet la liberté et impose la servitude.",
+            "prompt": "Analysez le contraste et son intérêt argumentatif.",
+            "hint": null,
+            "correction": "Liberté et servitude s’opposent. Le contraste entre promesse et action souligne une contradiction et peut dénoncer l’hypocrisie du personnage.",
+            "criteria": [
+              "Je relève l’opposition lexicale.",
+              "Je relie le contraste à une interprétation."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
