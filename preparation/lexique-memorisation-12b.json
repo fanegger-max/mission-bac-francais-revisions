@@ -1,0 +1,249 @@
+{
+  "modules": [
+    {
+      "id": "synonymie",
+      "title": "Les synonymes et les nuances de sens",
+      "courseAnchor": "relations-sens",
+      "memorySheet": {
+        "definition": "Les synonymes sont des mots de même classe grammaticale dont les sens sont identiques ou proches dans un contexte donné.",
+        "items": [
+          {
+            "prompt": "Qu’est-ce que deux synonymes ?",
+            "hint": "CLASSE + SENS",
+            "answer": "Deux mots de même classe grammaticale et de sens proches : peur / crainte."
+          },
+          {
+            "prompt": "Les synonymes sont-ils toujours interchangeables ?",
+            "hint": "CONTEXTE",
+            "answer": "Non : une lumière vive peut être intense, mais une personne vive n’est pas nécessairement intense."
+          },
+          {
+            "prompt": "Quelle nuance peut distinguer deux synonymes ?",
+            "hint": "INTENSITÉ",
+            "answer": "Peur / terreur : la terreur est une peur très forte."
+          },
+          {
+            "prompt": "Quelle autre nuance peut distinguer deux synonymes ?",
+            "hint": "REGISTRE",
+            "answer": "Maison / baraque : baraque est familier et peut être dévalorisant."
+          },
+          {
+            "prompt": "Quelle différence entre affirmer et suggérer ?",
+            "hint": "EXPLICITE / IMPLICITE",
+            "answer": "Affirmer : présenter explicitement une idée ; suggérer : la laisser entendre."
+          },
+          {
+            "prompt": "Comment vérifier la pertinence d’un synonyme ?",
+            "hint": "REMPLACEMENT",
+            "answer": "Remplacer le mot dans la phrase et vérifier le sens, le registre et les nuances."
+          }
+        ]
+      }
+    },
+    {
+      "id": "antonymie",
+      "title": "Les antonymes en contexte",
+      "courseAnchor": "relations-sens",
+      "memorySheet": {
+        "definition": "Les antonymes sont des mots de même classe grammaticale dont les sens s’opposent dans un contexte donné.",
+        "items": [
+          {
+            "prompt": "Qu’est-ce que deux antonymes ?",
+            "hint": "SENS OPPOSÉS",
+            "answer": "Deux mots de même classe grammaticale et de sens opposés : chaud / froid."
+          },
+          {
+            "prompt": "Comment former un antonyme par dérivation ?",
+            "hint": "PRÉFIXE",
+            "answer": "Ajouter un préfixe négatif : possible → impossible."
+          },
+          {
+            "prompt": "Un mot a-t-il toujours le même antonyme ?",
+            "hint": "CONTEXTE",
+            "answer": "Non : eau claire / trouble ; discours clair / confus."
+          },
+          {
+            "prompt": "Toutes les oppositions admettent-elles des degrés intermédiaires ?",
+            "hint": "TAILLE / PRÉSENCE",
+            "answer": "Non : grand / petit admettent des degrés ; présent / absent s’excluent dans un contexte donné."
+          },
+          {
+            "prompt": "Qu’est-ce qu’une opposition réciproque ?",
+            "hint": "DEUX POINTS DE VUE",
+            "answer": "Deux termes décrivant une même relation sous deux angles : acheter / vendre."
+          },
+          {
+            "prompt": "Quelle différence entre antonymie et antithèse ?",
+            "hint": "LEXIQUE / FIGURE",
+            "answer": "L’antonymie est une relation de sens ; l’antithèse est une figure qui rapproche des éléments opposés."
+          },
+          {
+            "prompt": "Deux mots opposés dans un texte sont-ils forcément antonymes ?",
+            "hint": "CONTEXTE",
+            "answer": "Non : merveilles / ruines peuvent former un contraste sans être des antonymes lexicaux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hyperonymie",
+      "title": "Les termes génériques et spécifiques",
+      "courseAnchor": "relations-sens",
+      "memorySheet": {
+        "definition": "Un hyperonyme désigne une catégorie générale qui englobe des termes plus spécifiques, ses hyponymes.",
+        "items": [
+          {
+            "prompt": "Qu’est-ce qu’un hyperonyme ?",
+            "hint": "GÉNÉRAL",
+            "answer": "Un terme générique : fleur pour tulipe."
+          },
+          {
+            "prompt": "Qu’est-ce qu’un hyponyme ?",
+            "hint": "SPÉCIFIQUE",
+            "answer": "Un terme désignant une sous-catégorie : tulipe par rapport à fleur."
+          },
+          {
+            "prompt": "Comment vérifier une relation d’hyperonymie ?",
+            "hint": "TOUT X EST UN Y",
+            "answer": "Toute tulipe est une fleur."
+          },
+          {
+            "prompt": "Un mot peut-il être à la fois hyperonyme et hyponyme ?",
+            "hint": "HIÉRARCHIE",
+            "answer": "Oui : oiseau est hyperonyme de moineau et hyponyme d’animal."
+          },
+          {
+            "prompt": "Quelle différence entre hyperonymie et relation partie-tout ?",
+            "hint": "EST UN / FAIT PARTIE",
+            "answer": "Un chêne est un arbre ; une branche fait partie d’un arbre."
+          },
+          {
+            "prompt": "Quel intérêt présente un hyperonyme dans une reprise nominale ?",
+            "hint": "REGROUPER",
+            "answer": "Il évite une répétition ou regroupe des référents : violon et piano → ces instruments."
+          }
+        ]
+      }
+    },
+    {
+      "id": "champ-lexical-identification",
+      "title": "Identifier un champ lexical",
+      "courseAnchor": "relations-sens",
+      "memorySheet": {
+        "definition": "Un champ lexical rassemble des mots associés à un même thème ou domaine de sens.",
+        "items": [
+          {
+            "prompt": "Qu’est-ce qu’un champ lexical ?",
+            "hint": "THÈME COMMUN",
+            "answer": "Un ensemble de mots associés à un thème : mer, naviguer, marin, vague."
+          },
+          {
+            "prompt": "Les mots doivent-ils appartenir à la même classe grammaticale ?",
+            "hint": "NOM / VERBE / ADJECTIF",
+            "answer": "Non : peur, trembler, inquiet."
+          },
+          {
+            "prompt": "Les mots doivent-ils appartenir à la même famille ?",
+            "hint": "RADICAL",
+            "answer": "Non : bateau, voile, naviguer relèvent du même champ lexical."
+          },
+          {
+            "prompt": "Comment reconnaître un champ lexical dans un texte ?",
+            "hint": "RELEVÉ + THÈME",
+            "answer": "Relever plusieurs mots et justifier leur association à un thème commun."
+          },
+          {
+            "prompt": "Le contexte peut-il modifier l’appartenance à un champ lexical ?",
+            "hint": "CARTE",
+            "answer": "Oui : carte, voile et marin évoquent ensemble la navigation."
+          },
+          {
+            "prompt": "Tout mot contribuant à une atmosphère appartient-il au champ lexical de l’émotion ressentie ?",
+            "hint": "SENS / EFFET",
+            "answer": "Non : soleil peut créer une atmosphère joyeuse sans désigner une émotion."
+          }
+        ]
+      }
+    },
+    {
+      "id": "champs-lexicaux-relations",
+      "title": "Mettre en relation plusieurs champs lexicaux",
+      "courseAnchor": "relations-sens",
+      "memorySheet": {
+        "definition": "La mise en relation des champs lexicaux permet de comprendre comment plusieurs domaines de sens s’associent ou s’opposent dans un texte.",
+        "items": [
+          {
+            "prompt": "Comment repérer deux champs lexicaux en opposition ?",
+            "hint": "DEUX ENSEMBLES",
+            "answer": "Relever les indices de chacun : murs, prison / horizon, liberté."
+          },
+          {
+            "prompt": "Deux champs lexicaux sont-ils toujours opposés ?",
+            "hint": "ASSOCIATION",
+            "answer": "Non : musique et souffrance peuvent s’associer pour exprimer la mélancolie."
+          },
+          {
+            "prompt": "Comment interpréter un contraste lexical ?",
+            "hint": "RELEVÉ → EFFET",
+            "answer": "Citer les deux ensembles et expliquer leur opposition : luxe / misère peut souligner une inégalité."
+          },
+          {
+            "prompt": "Comment un champ lexical peut-il renforcer un autre ?",
+            "hint": "ÉMOTION",
+            "answer": "Le vocabulaire de la guerre peut renforcer celui de la peur."
+          },
+          {
+            "prompt": "Comment analyser l’évolution des champs lexicaux ?",
+            "hint": "AVANT / APRÈS",
+            "answer": "Comparer leur présence au fil du texte : inquiétude puis soulagement."
+          },
+          {
+            "prompt": "Faut-il justifier le lien entre deux champs lexicaux ?",
+            "hint": "CONTEXTE",
+            "answer": "Oui : leur association ne suffit pas à prouver une interprétation ; il faut l’expliquer en contexte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "champs-lexicaux-interpretation",
+      "title": "Interpréter les champs lexicaux dans un texte",
+      "courseAnchor": "relations-sens",
+      "memorySheet": {
+        "definition": "Interpréter un champ lexical consiste à expliquer ce que le choix et l’association des mots apportent au sens du texte.",
+        "items": [
+          {
+            "prompt": "Pourquoi un relevé de mots ne suffit-il pas ?",
+            "hint": "EFFET",
+            "answer": "Il faut expliquer leur contribution au sens : le lexique de la peur crée une atmosphère inquiétante."
+          },
+          {
+            "prompt": "Quelles étapes suivre pour analyser un champ lexical ?",
+            "hint": "CITER / NOMMER / INTERPRÉTER",
+            "answer": "Citer les mots, identifier le thème, expliquer leur effet en contexte."
+          },
+          {
+            "prompt": "Comment analyser un emploi figuré dans un champ lexical ?",
+            "hint": "DOMAINE CONCRET",
+            "answer": "Identifier le sens concret et son transfert : un débat s’enflamme évoque le feu pour traduire la vivacité du débat."
+          },
+          {
+            "prompt": "Comment éviter une interprétation trop générale ?",
+            "hint": "INDICES PRÉCIS",
+            "answer": "Relier l’effet aux mots et à la situation, plutôt que dire seulement que le texte est vivant."
+          },
+          {
+            "prompt": "Comment intégrer un relevé dans une phrase d’analyse ?",
+            "hint": "CITATIONS COURTES",
+            "answer": "Les mots « murs », « grille » et « verrou » construisent une impression d’enfermement."
+          },
+          {
+            "prompt": "Comment distinguer jugement du personnage et jugement de l’auteur ?",
+            "hint": "QUI PARLE ?",
+            "answer": "Identifier celui qui emploie les mots évaluatifs ; ne pas attribuer automatiquement son jugement à l’auteur."
+          }
+        ]
+      }
+    }
+  ]
+}
