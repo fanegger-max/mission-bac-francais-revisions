@@ -378,5 +378,132 @@
       ]
     }
   ],
-  "autonomous": []
+  "autonomous": [
+    {
+      "id": "REL-A1",
+      "text": "Les lettres que mon grand-père a écrites sont conservées dans une boîte.",
+      "prompt": "Délimite la relative, identifie son antécédent, donne la nature et la fonction du mot introducteur ainsi que la fonction de la relative. Justifie également l’accord de écrites.",
+      "hint": null,
+      "correction": "Relative : que mon grand-père a écrites, épithète du nom lettres. Que est un pronom relatif dont l’antécédent est lettres. Reconstruction : Mon grand-père a écrit les lettres. Que est COD de a écrites ; placé avant l’auxiliaire avoir, il entraîne l’accord du participe passé au féminin pluriel.",
+      "criteria": [
+        "Délimiter la relative et identifier lettres.",
+        "Identifier que comme pronom relatif COD et justifier par reconstruction.",
+        "Identifier la fonction épithète.",
+        "Justifier l’accord du participe passé."
+      ]
+    },
+    {
+      "id": "REL-A2",
+      "text": "Le château dont les fenêtres donnent sur la rivière appartient à une famille que nous connaissons.",
+      "prompt": "Analyse les deux relatives : limites, antécédent, nature et fonction du pronom, fonction de la subordonnée.",
+      "hint": null,
+      "correction": "Dont les fenêtres donnent sur la rivière : relative épithète de château. Dont est un pronom relatif, complément du nom fenêtres : Les fenêtres du château donnent sur la rivière. Que nous connaissons : relative épithète de famille. Que est un pronom relatif COD de connaissons : Nous connaissons cette famille.",
+      "criteria": [
+        "Délimiter les deux relatives et identifier leurs antécédents.",
+        "Justifier la fonction de dont par reconstruction.",
+        "Justifier la fonction de que par reconstruction.",
+        "Identifier la fonction épithète des deux relatives."
+      ]
+    },
+    {
+      "id": "REL-A3",
+      "text": "Les élèves qui ont terminé leur travail peuvent sortir. / Les élèves, qui ont terminé leur travail, peuvent sortir.",
+      "prompt": "Compare la fonction des relatives et explique précisément la différence de sens entre les deux phrases.",
+      "hint": null,
+      "correction": "Sans virgules : relative déterminative, épithète de élèves ; seuls ceux qui ont terminé peuvent sortir. Avec virgules : relative explicative, en apposition à élèves ; tous les élèves du groupe désigné ont terminé et peuvent sortir. Dans les deux phrases, qui est sujet de ont terminé.",
+      "criteria": [
+        "Identifier la relative déterminative et sa fonction.",
+        "Identifier la relative explicative et sa fonction.",
+        "Expliquer la différence de portée sur le groupe des élèves."
+      ]
+    },
+    {
+      "id": "REL-A4",
+      "text": "La collègue avec laquelle je prépare ce projet connaît le sujet dont nous discutons.",
+      "prompt": "Analyse la nature des pronoms relatifs et la fonction de chacun des groupes relatifs avec laquelle et dont. Justifie par reconstruction.",
+      "hint": null,
+      "correction": "Laquelle est un pronom relatif, antécédent collègue. Je prépare ce projet avec cette collègue : avec laquelle est complément circonstanciel d’accompagnement. Dont est un pronom relatif, antécédent sujet. Nous discutons de ce sujet : dont est COI de discutons.",
+      "criteria": [
+        "Identifier les deux pronoms et leurs antécédents.",
+        "Reconstruire avec cette collègue et identifier l’accompagnement.",
+        "Reconstruire de ce sujet et identifier le COI."
+      ]
+    },
+    {
+      "id": "REL-A5",
+      "text": "Le résultat dont il est satisfait récompense les efforts qu’il a fournis.",
+      "prompt": "Identifie les deux relatives, leur fonction et celle de chaque pronom relatif. Justifie les fonctions des pronoms.",
+      "hint": null,
+      "correction": "Dont il est satisfait : relative épithète de résultat. Il est satisfait du résultat : dont complète l’adjectif satisfait. Qu’il a fournis : relative épithète de efforts. Il a fourni les efforts : que est COD de a fournis.",
+      "criteria": [
+        "Délimiter les deux relatives et leurs antécédents.",
+        "Identifier dont comme complément de l’adjectif satisfait.",
+        "Identifier que comme COD de a fournis.",
+        "Justifier les fonctions par reconstruction et identifier les épithètes."
+      ]
+    },
+    {
+      "id": "REL-A6",
+      "text": "Qui veut réussir doit persévérer. / Le jury récompensera qui aura obtenu le meilleur résultat.",
+      "prompt": "Délimite les relatives substantives, précise leur fonction et celle du pronom qui. Justifie la fonction de chaque relative par remplacement.",
+      "hint": null,
+      "correction": "Qui veut réussir : relative substantive sujet de doit persévérer. Remplacement : Toute personne désireuse de réussir doit persévérer. Qui aura obtenu le meilleur résultat : relative substantive COD de récompensera. Remplacement : Le jury récompensera le meilleur candidat. Dans les deux relatives, qui est sujet du verbe de la subordonnée (veut et aura obtenu).",
+      "criteria": [
+        "Délimiter les deux relatives sans antécédent exprimé.",
+        "Identifier la fonction sujet de la première et la fonction COD de la seconde.",
+        "Justifier par deux remplacements nominaux.",
+        "Identifier la fonction sujet des deux pronoms qui."
+      ]
+    },
+    {
+      "id": "REL-A7",
+      "text": "Je pense que le livre que tu lis explique pourquoi les volcans entrent en éruption.",
+      "prompt": "Délimite les trois subordonnées, indique leur nature et montre leur enchâssement. Analyse les deux occurrences de que.",
+      "hint": null,
+      "correction": "La complétive que le livre que tu lis explique pourquoi les volcans entrent en éruption dépend de pense. Elle contient la relative que tu lis, épithète de livre, et l’interrogative indirecte pourquoi les volcans entrent en éruption, COD de explique. Le premier que est une conjonction de subordination sans fonction dans la complétive ; le second est un pronom relatif COD de lis : Tu lis le livre.",
+      "criteria": [
+        "Délimiter la complétive entière.",
+        "Délimiter la relative et l’interrogative indirecte enchâssées.",
+        "Distinguer les deux que et justifier la fonction du relatif."
+      ]
+    },
+    {
+      "id": "REL-A8",
+      "text": "La nouvelle que le directeur a annoncée a surpris les élèves.",
+      "prompt": "Remplace la relative par une complétive en conservant le nom nouvelle, puis explique le changement de nature de que. Donne un contenu possible à la nouvelle.",
+      "hint": null,
+      "correction": "Exemple : La nouvelle que le lycée fermera demain a surpris les élèves. Dans la phrase initiale, que est un pronom relatif COD de a annoncée : Le directeur a annoncé la nouvelle. Dans la transformation, que est une conjonction de subordination sans fonction dans le lycée fermera demain ; la complétive précise le contenu de la nouvelle.",
+      "criteria": [
+        "Construire une complétive exprimant le contenu de la nouvelle.",
+        "Identifier le que relatif et justifier sa fonction.",
+        "Identifier le que conjonction et expliquer l’absence de fonction dans la complétive."
+      ]
+    },
+    {
+      "id": "REL-A9",
+      "text": "Nous avons visité un musée. Les collections de ce musée retracent l’histoire de la ville. Ce musée se trouve près du port.",
+      "prompt": "Réunis les trois phrases en une seule contenant deux relatives coordonnées. Analyse les pronoms et les relatives.",
+      "hint": null,
+      "correction": "Nous avons visité un musée dont les collections retracent l’histoire de la ville et qui se trouve près du port. Dont est complément du nom collections : Les collections du musée retracent l’histoire de la ville. Qui est sujet de se trouve : Le musée se trouve près du port. Les deux relatives, épithètes de musée, sont coordonnées par et.",
+      "criteria": [
+        "Construire deux relatives coordonnées sans perdre les informations.",
+        "Identifier dont comme complément du nom collections.",
+        "Identifier qui comme sujet de se trouve.",
+        "Identifier la fonction commune des deux relatives."
+      ]
+    },
+    {
+      "id": "REL-A10",
+      "text": "Les romans de cette autrice que nous avons découverts cet été sont passionnants.",
+      "prompt": "Identifie l’antécédent de que en justifiant par l’accord. Modifie ensuite la phrase pour que le pronom relatif reprenne autrice, et explique les changements.",
+      "hint": null,
+      "correction": "Découverts est masculin pluriel : que reprend romans. Nous avons découvert les romans de cette autrice. Que est COD de avons découverts. Transformation : Les romans de cette autrice que nous avons découverte cet été sont passionnants. Découverte est féminin singulier : que reprend autrice. Nous avons découvert cette autrice. La relative reste épithète de son antécédent, mais celui-ci change.",
+      "criteria": [
+        "Identifier romans grâce au masculin pluriel.",
+        "Justifier la fonction COD par reconstruction.",
+        "Transformer découverts en découverte.",
+        "Expliquer le changement d’antécédent et d’accord."
+      ]
+    }
+  ]
 }
