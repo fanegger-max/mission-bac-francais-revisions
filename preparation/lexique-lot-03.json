@@ -1,0 +1,220 @@
+{
+  "modules": [
+    {
+      "id": "synonymie",
+      "title": "Les synonymes et les nuances de sens",
+      "courseAnchor": "relations",
+      "guided": [
+        {
+          "id": "LEX-synonymie-1",
+          "text": "Une lumière vive éclairait la pièce.",
+          "prompt": "Quel adjectif peut remplacer vive dans ce contexte ?",
+          "answer": "intense",
+          "options": [
+            "intense",
+            "rapide",
+            "vivante"
+          ],
+          "explanation": "Vive qualifie ici l’intensité lumineuse. Ses synonymes varient selon le contexte.",
+          "hint": "Observe le nom lumière."
+        },
+        {
+          "id": "LEX-synonymie-2",
+          "text": "Le personnage éprouve de la peur, puis de la terreur.",
+          "prompt": "Quelle différence distingue ces deux noms ?",
+          "answer": "La terreur exprime une peur plus intense.",
+          "options": [
+            "La terreur est moins intense.",
+            "La terreur exprime une peur plus intense.",
+            "Les deux mots sont antonymes."
+          ],
+          "explanation": "Ces mots sont proches par le sens mais diffèrent par leur degré d’intensité.",
+          "hint": "Compare la force des émotions."
+        },
+        {
+          "id": "LEX-synonymie-3",
+          "text": "L’auteur critique les injustices sociales.",
+          "prompt": "Quel verbe exprime plus précisément une condamnation publique ?",
+          "answer": "dénonce",
+          "options": [
+            "décrit",
+            "évoque",
+            "dénonce"
+          ],
+          "explanation": "Dénoncer implique de signaler et de condamner ce que l’on juge répréhensible.",
+          "hint": "Cherche un verbe exprimant un jugement."
+        },
+        {
+          "id": "LEX-synonymie-4",
+          "text": "Il demeure à Lyon.",
+          "prompt": "Quel synonyme de demeure convient ici ?",
+          "answer": "habite",
+          "options": [
+            "habite",
+            "reste immobile",
+            "persiste"
+          ],
+          "explanation": "Demeurer signifie ici habiter, en raison du complément de lieu.",
+          "hint": "Observe à Lyon."
+        },
+        {
+          "id": "LEX-synonymie-5",
+          "text": "Il a commis une erreur. / Il a commis une faute.",
+          "prompt": "Quelle nuance peut apporter faute ?",
+          "answer": "Une idée de responsabilité ou de manquement",
+          "options": [
+            "Une réussite",
+            "Une idée de responsabilité ou de manquement",
+            "Une absence de jugement dans tous les contextes"
+          ],
+          "explanation": "Faute peut impliquer un manquement à une règle ou une responsabilité, alors qu’erreur peut désigner une simple méprise.",
+          "hint": "Pense à une faute morale."
+        }
+      ]
+    },
+    {
+      "id": "antonymie",
+      "title": "Les antonymes en contexte",
+      "courseAnchor": "relations",
+      "guided": [
+        {
+          "id": "LEX-antonymie-1",
+          "text": "Un sac léger. / Une sanction légère.",
+          "prompt": "Quels antonymes conviennent respectivement ?",
+          "answer": "lourd / sévère",
+          "options": [
+            "lourd / sévère",
+            "sévère / lourd",
+            "grave / lumineux"
+          ],
+          "explanation": "Léger désigne le poids dans le premier contexte et la faible gravité de la sanction dans le second.",
+          "hint": "Identifie le sens de chaque adjectif."
+        },
+        {
+          "id": "LEX-antonymie-2",
+          "text": "possible / impossible",
+          "prompt": "Comment l’antonyme est-il formé ?",
+          "answer": "Par préfixation",
+          "options": [
+            "Par suffixation",
+            "Par préfixation",
+            "Par composition"
+          ],
+          "explanation": "Le préfixe im-, variante de in-, exprime ici la négation.",
+          "hint": "Repère l’élément ajouté."
+        },
+        {
+          "id": "LEX-antonymie-3",
+          "text": "chaud / froid",
+          "prompt": "Pourquoi tiède peut-il se situer entre ces deux antonymes ?",
+          "answer": "Ils expriment des degrés opposés sur une échelle.",
+          "options": [
+            "Ils sont synonymes.",
+            "Ils désignent deux catégories sans intermédiaire.",
+            "Ils expriment des degrés opposés sur une échelle."
+          ],
+          "explanation": "Chaud et froid sont des antonymes graduables : des températures intermédiaires existent.",
+          "hint": "Imagine une échelle de température."
+        },
+        {
+          "id": "LEX-antonymie-4",
+          "text": "acheter / vendre",
+          "prompt": "Quelle relation unit ces verbes ?",
+          "answer": "Ils présentent une même transaction selon deux points de vue opposés.",
+          "options": [
+            "Ils présentent une même transaction selon deux points de vue opposés.",
+            "Ils expriment exactement la même action du même agent.",
+            "Ils appartiennent à la même famille morphologique."
+          ],
+          "explanation": "Acheter et vendre sont des antonymes réciproques : l’acheteur et le vendeur occupent des rôles complémentaires.",
+          "hint": "Imagine les deux personnes dans une transaction."
+        },
+        {
+          "id": "LEX-antonymie-5",
+          "text": "Un discours clair. / Une eau claire.",
+          "prompt": "Quels antonymes conviennent respectivement ?",
+          "answer": "confus / trouble",
+          "options": [
+            "trouble / confus",
+            "confus / trouble",
+            "sombre / bruyant"
+          ],
+          "explanation": "Clair signifie compréhensible pour un discours et limpide pour une eau. L’antonyme dépend du sens retenu.",
+          "hint": "Reformule clair dans chaque contexte."
+        }
+      ]
+    },
+    {
+      "id": "hyperonymie",
+      "title": "Les termes génériques et spécifiques",
+      "courseAnchor": "relations",
+      "guided": [
+        {
+          "id": "LEX-hyperonymie-1",
+          "text": "rose, tulipe, marguerite",
+          "prompt": "Quel terme générique englobe ces trois mots ?",
+          "answer": "fleur",
+          "options": [
+            "fleur",
+            "rose",
+            "jardin"
+          ],
+          "explanation": "Fleur est un hyperonyme de rose, tulipe et marguerite. Jardin désigne un lieu, non leur catégorie.",
+          "hint": "Chaque rose est une…"
+        },
+        {
+          "id": "LEX-hyperonymie-2",
+          "text": "animal, mammifère, chat",
+          "prompt": "Quel classement va du plus général au plus spécifique ?",
+          "answer": "animal → mammifère → chat",
+          "options": [
+            "chat → animal → mammifère",
+            "animal → mammifère → chat",
+            "mammifère → chat → animal"
+          ],
+          "explanation": "Chaque chat est un mammifère et chaque mammifère est un animal.",
+          "hint": "Teste la formule chaque X est un Y."
+        },
+        {
+          "id": "LEX-hyperonymie-3",
+          "text": "Le personnage ressent une émotion : de la jalousie.",
+          "prompt": "Quel mot est le terme spécifique ?",
+          "answer": "jalousie",
+          "options": [
+            "émotion",
+            "personnage",
+            "jalousie"
+          ],
+          "explanation": "Jalousie désigne une émotion particulière ; émotion est le terme générique.",
+          "hint": "Quel mot précise la nature du sentiment ?"
+        },
+        {
+          "id": "LEX-hyperonymie-4",
+          "text": "roman, nouvelle, conte",
+          "prompt": "Quel terme générique peut les réunir dans un classement littéraire ?",
+          "answer": "récit",
+          "options": [
+            "récit",
+            "roman",
+            "chapitre"
+          ],
+          "explanation": "Ces formes littéraires relèvent du récit ; un chapitre est une subdivision possible d’une œuvre.",
+          "hint": "Cherche la catégorie commune."
+        },
+        {
+          "id": "LEX-hyperonymie-5",
+          "text": "Un chêne se dressait devant la maison. Cet arbre était centenaire.",
+          "prompt": "Quel rôle joue arbre dans la seconde phrase ?",
+          "answer": "Il reprend chêne par un terme générique.",
+          "options": [
+            "Il introduit nécessairement un autre végétal.",
+            "Il reprend chêne par un terme générique.",
+            "Il reprend chêne par un antonyme."
+          ],
+          "explanation": "Arbre est un hyperonyme de chêne. Cette reprise nominale assure la continuité du texte et évite la répétition.",
+          "hint": "Identifie ce que désigne cet arbre."
+        }
+      ]
+    }
+  ]
+}
