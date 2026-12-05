@@ -1,0 +1,461 @@
+{
+  "guided": [
+    {
+      "id": "TFG1",
+      "text": "Le courrier arrivera lundi.",
+      "prompt": "Quel est le type de cette phrase ?",
+      "answer": "Déclaratif",
+      "options": [
+        "Déclaratif",
+        "Interrogatif",
+        "Injonctif"
+      ],
+      "explanation": "Elle fournit une information.",
+      "hint": "Quelle intention du locuteur ?"
+    },
+    {
+      "id": "TFG2",
+      "text": "À quelle heure commence la séance ?",
+      "prompt": "Quel est le type de cette phrase ?",
+      "answer": "Interrogatif",
+      "options": [
+        "Interrogatif",
+        "Déclaratif",
+        "Injonctif"
+      ],
+      "explanation": "Le mot interrogatif et le point d’interrogation marquent une question.",
+      "hint": "Observe la ponctuation et le début de la phrase."
+    },
+    {
+      "id": "TFG3",
+      "text": "Range tes affaires.",
+      "prompt": "Quel est le type de cette phrase ?",
+      "answer": "Injonctif",
+      "options": [
+        "Injonctif",
+        "Déclaratif",
+        "Interrogatif"
+      ],
+      "explanation": "L’impératif sans sujet exprimé formule un ordre.",
+      "hint": "Observe le mode verbal."
+    },
+    {
+      "id": "TFG4",
+      "text": "Que chacun apporte son matériel !",
+      "prompt": "Quel est le type de cette phrase ?",
+      "answer": "Injonctif",
+      "options": [
+        "Injonctif",
+        "Déclaratif",
+        "Interrogatif"
+      ],
+      "explanation": "Que suivi du subjonctif exprime ici une consigne.",
+      "hint": "Le locuteur demande-t-il une action ?"
+    },
+    {
+      "id": "TFG5",
+      "text": "Ne rien déposer devant cette porte.",
+      "prompt": "Quel est le type de cette phrase ?",
+      "answer": "Injonctif",
+      "options": [
+        "Injonctif",
+        "Déclaratif",
+        "Interrogatif"
+      ],
+      "explanation": "L’infinitif exprime une interdiction.",
+      "hint": "Observe le mode du verbe."
+    },
+    {
+      "id": "TFG6",
+      "text": "Quelle belle journée !",
+      "prompt": "Quel est le type de cette phrase ?",
+      "answer": "Déclaratif",
+      "options": [
+        "Déclaratif",
+        "Interrogatif",
+        "Injonctif"
+      ],
+      "explanation": "La phrase exprime une appréciation, sous forme exclamative.",
+      "hint": "Le locuteur questionne-t-il ou donne-t-il un ordre ?"
+    },
+    {
+      "id": "TFG7",
+      "text": "Nous n’avons reçu aucune réponse.",
+      "prompt": "Quelle forme particulière reconnais-tu ?",
+      "answer": "Négative",
+      "options": [
+        "Négative",
+        "Passive",
+        "Emphatique",
+        "Impersonnelle"
+      ],
+      "explanation": "Ne… aucune marque la négation.",
+      "hint": "Repère les marques de négation."
+    },
+    {
+      "id": "TFG8",
+      "text": "Le pont sera inauguré par la maire.",
+      "prompt": "Quelle forme particulière reconnais-tu ?",
+      "answer": "Passive",
+      "options": [
+        "Passive",
+        "Négative",
+        "Emphatique",
+        "Impersonnelle"
+      ],
+      "explanation": "Être au futur et participe passé ; la maire est complément d’agent.",
+      "hint": "Qui accomplit l’action ?"
+    },
+    {
+      "id": "TFG9",
+      "text": "Il demeure deux places libres.",
+      "prompt": "Quelle forme particulière reconnais-tu ?",
+      "answer": "Impersonnelle",
+      "options": [
+        "Impersonnelle",
+        "Passive",
+        "Emphatique",
+        "Négative"
+      ],
+      "explanation": "Il ne désigne aucun être ni objet.",
+      "hint": "À quoi renvoie il ?"
+    },
+    {
+      "id": "TFG10",
+      "text": "C’est demain que nous déménageons.",
+      "prompt": "Quelle forme particulière reconnais-tu ?",
+      "answer": "Emphatique",
+      "options": [
+        "Emphatique",
+        "Passive",
+        "Impersonnelle",
+        "Négative"
+      ],
+      "explanation": "C’est… que met demain en relief.",
+      "hint": "Repère le présentatif."
+    },
+    {
+      "id": "TFG11",
+      "text": "Ce gâteau, nous l’avons préparé ensemble.",
+      "prompt": "Quel procédé de mise en relief est utilisé ?",
+      "answer": "Détachement avec reprise pronominale",
+      "options": [
+        "Détachement avec reprise pronominale",
+        "Présentatif c’est… que",
+        "Voix passive",
+        "Construction impersonnelle"
+      ],
+      "explanation": "Ce gâteau est détaché et repris par l’.",
+      "hint": "Repère le groupe détaché et son pronom."
+    },
+    {
+      "id": "TFG12",
+      "text": "Comme ce jardin est paisible !",
+      "prompt": "Quelle forme particulière reconnais-tu ?",
+      "answer": "Exclamative",
+      "options": [
+        "Exclamative",
+        "Emphatique",
+        "Passive",
+        "Impersonnelle"
+      ],
+      "explanation": "Comme exclamatif et point d’exclamation.",
+      "hint": "Observe comme et la ponctuation."
+    },
+    {
+      "id": "TFG13",
+      "text": "Les colis n’ont pas été livrés.",
+      "prompt": "Quelles formes particulières se combinent ?",
+      "answer": "Négative et passive",
+      "options": [
+        "Négative et passive",
+        "Négative et impersonnelle",
+        "Passive et emphatique",
+        "Exclamative et passive"
+      ],
+      "explanation": "Ne… pas marque la négation ; être et livré forment le passif.",
+      "hint": "Repère la négation et la construction du verbe."
+    },
+    {
+      "id": "TFG14",
+      "text": "N’est-ce pas Marie qui a téléphoné ?",
+      "prompt": "Quel est le type de cette phrase ?",
+      "answer": "Interrogatif",
+      "options": [
+        "Interrogatif",
+        "Déclaratif",
+        "Injonctif"
+      ],
+      "explanation": "La phrase pose une question, malgré les formes négative et emphatique.",
+      "hint": "Distingue intention et formes."
+    },
+    {
+      "id": "TFG15",
+      "text": "Il ne subsiste aucun doute.",
+      "prompt": "Quelles formes particulières se combinent ?",
+      "answer": "Négative et impersonnelle",
+      "options": [
+        "Négative et impersonnelle",
+        "Négative et passive",
+        "Emphatique et impersonnelle",
+        "Passive et exclamative"
+      ],
+      "explanation": "Il est impersonnel ; ne… aucun marque la négation.",
+      "hint": "Observe le sujet et les déterminants."
+    }
+  ],
+  "intermediate": [
+    {
+      "id": "TFI1",
+      "text": "Vous devez fermer le portail.",
+      "prompt": "Transforme la phrase en phrase de type injonctif en employant l’impératif.",
+      "hint": "Supprime le sujet exprimé.",
+      "correction": "Fermez le portail.",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI2",
+      "text": "Le train dessert cette gare.",
+      "prompt": "Transforme en interrogation de registre soutenu.",
+      "hint": "Inverse le sujet pronominal de reprise.",
+      "correction": "Le train dessert-il cette gare ?",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI3",
+      "text": "Tu as terminé ton exposé.",
+      "prompt": "Transforme en interrogation de registre courant.",
+      "hint": "Utilise est-ce que.",
+      "correction": "Est-ce que tu as terminé ton exposé ?",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI4",
+      "text": "Qu’elle prenne son temps !",
+      "prompt": "Identifie le type et justifie par le mode verbal.",
+      "hint": "Observe que et prenne.",
+      "correction": "Type injonctif : que suivi du subjonctif présent exprime un conseil.",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI5",
+      "text": "Les techniciens réparent la chaudière.",
+      "prompt": "Transforme à la forme passive.",
+      "hint": "Le COD devient sujet.",
+      "correction": "La chaudière est réparée par les techniciens.",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI6",
+      "text": "La fresque a été restaurée par une spécialiste.",
+      "prompt": "Transforme à la forme active en conservant le temps.",
+      "hint": "Le complément d’agent devient sujet.",
+      "correction": "Une spécialiste a restauré la fresque.",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI7",
+      "text": "Il reste quelques biscuits.",
+      "prompt": "Transforme à la forme personnelle.",
+      "hint": "Quel groupe peut devenir sujet ?",
+      "correction": "Quelques biscuits restent.",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI8",
+      "text": "Des problèmes apparaissent régulièrement.",
+      "prompt": "Transforme à la forme impersonnelle.",
+      "hint": "Introduis le sujet il.",
+      "correction": "Il apparaît régulièrement des problèmes.",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI9",
+      "text": "Elle lit encore ce journal.",
+      "prompt": "Transforme à la forme négative en utilisant ne… plus.",
+      "hint": "Remplace encore.",
+      "correction": "Elle ne lit plus ce journal.",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI10",
+      "text": "Ce spectacle est étonnant.",
+      "prompt": "Transforme à la forme exclamative avec un mot exclamatif.",
+      "hint": "Utilise comme.",
+      "correction": "Comme ce spectacle est étonnant !",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI11",
+      "text": "Nora a retrouvé les clés.",
+      "prompt": "Mets le sujet en relief avec un présentatif.",
+      "hint": "C’est… qui.",
+      "correction": "C’est Nora qui a retrouvé les clés.",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI12",
+      "text": "Nous attendons le résultat.",
+      "prompt": "Mets le COD en relief par détachement et reprise pronominale.",
+      "hint": "Quel pronom reprend le résultat ?",
+      "correction": "Le résultat, nous l’attendons.",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI13",
+      "text": "Elle parle de son voyage.",
+      "prompt": "Mets le COI en relief avec un présentatif.",
+      "hint": "Conserve la préposition de.",
+      "correction": "C’est de son voyage qu’elle parle.",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI14",
+      "text": "Ce n’est pas Hugo qui a gagné.",
+      "prompt": "Retrouve une phrase déclarative neutre et affirmative.",
+      "hint": "Supprime la négation et le présentatif.",
+      "correction": "Hugo a gagné.",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    },
+    {
+      "id": "TFI15",
+      "text": "Les invitations ne seront pas envoyées par le secrétariat.",
+      "prompt": "Transforme à la forme active et affirmative, sans changer le temps.",
+      "hint": "Le complément d’agent devient sujet.",
+      "correction": "Le secrétariat enverra les invitations.",
+      "criteria": [
+        "J’ai respecté la consigne et les indices grammaticaux."
+      ]
+    }
+  ],
+  "autonomous": [
+    {
+      "id": "TFA1",
+      "text": "Le comité a retenu cette proposition.",
+      "prompt": "Construis une phrase passive et négative, en conservant le temps.",
+      "hint": null,
+      "correction": "Cette proposition n’a pas été retenue par le comité.",
+      "criteria": [
+        "J’ai identifié ou construit toutes les formes demandées."
+      ]
+    },
+    {
+      "id": "TFA2",
+      "text": "Des incidents surviennent pendant les travaux.",
+      "prompt": "Construis une phrase impersonnelle et négative.",
+      "hint": null,
+      "correction": "Il ne survient aucun incident pendant les travaux.",
+      "criteria": [
+        "J’ai identifié ou construit toutes les formes demandées."
+      ]
+    },
+    {
+      "id": "TFA3",
+      "text": "J’admire ces sculptures.",
+      "prompt": "Mets le COD en relief de deux façons différentes.",
+      "hint": null,
+      "correction": "Ce sont ces sculptures que j’admire. / Ces sculptures, je les admire.",
+      "criteria": [
+        "J’ai identifié ou construit toutes les formes demandées."
+      ]
+    },
+    {
+      "id": "TFA4",
+      "text": "Ce n’est pas par les élèves que le décor a été peint.",
+      "prompt": "Identifie le type et les formes particulières. Justifie chaque réponse.",
+      "hint": null,
+      "correction": "Déclaratif : affirmation négative ; négative : ne… pas ; emphatique : c’est… que ; passive : a été peint.",
+      "criteria": [
+        "J’ai identifié ou construit toutes les formes demandées."
+      ]
+    },
+    {
+      "id": "TFA5",
+      "text": "Ne laissez pas vos sacs ici !",
+      "prompt": "Identifie le type et les formes particulières, puis justifie.",
+      "hint": null,
+      "correction": "Injonctif : impératif présent ; négative : ne… pas ; exclamative : point d’exclamation.",
+      "criteria": [
+        "J’ai identifié ou construit toutes les formes demandées."
+      ]
+    },
+    {
+      "id": "TFA6",
+      "text": "Il ne s’est produit aucun incident.",
+      "prompt": "Retrouve une phrase personnelle et affirmative.",
+      "hint": null,
+      "correction": "Un incident s’est produit. (D’autres formulations affirmatives sont possibles.)",
+      "criteria": [
+        "J’ai identifié ou construit toutes les formes demandées."
+      ]
+    },
+    {
+      "id": "TFA7",
+      "text": "Le guide a présenté cette statue.",
+      "prompt": "Construis une interrogation de registre soutenu à la forme passive.",
+      "hint": null,
+      "correction": "Cette statue a-t-elle été présentée par le guide ?",
+      "criteria": [
+        "J’ai identifié ou construit toutes les formes demandées."
+      ]
+    },
+    {
+      "id": "TFA8",
+      "text": "Nous avons apprécié cette lecture.",
+      "prompt": "Construis une phrase négative et emphatique en détachant le COD.",
+      "hint": null,
+      "correction": "Cette lecture, nous ne l’avons pas appréciée.",
+      "criteria": [
+        "J’ai identifié ou construit toutes les formes demandées."
+      ]
+    },
+    {
+      "id": "TFA9",
+      "text": "Comme il est agréable de se promener ici !",
+      "prompt": "Identifie le type et les formes particulières, puis transforme en phrase personnelle neutre.",
+      "hint": null,
+      "correction": "Déclaratif, exclamative (comme, !), impersonnelle (il sans référent). Se promener ici est agréable.",
+      "criteria": [
+        "J’ai identifié ou construit toutes les formes demandées."
+      ]
+    },
+    {
+      "id": "TFA10",
+      "text": "C’est à son frère que Léon a confié le secret.",
+      "prompt": "Identifie le type et la forme particulière, puis propose une autre mise en relief du même COI.",
+      "hint": null,
+      "correction": "Déclaratif, emphatique par c’est… que. Son frère, Léon lui a confié le secret.",
+      "criteria": [
+        "J’ai identifié ou construit toutes les formes demandées."
+      ]
+    }
+  ]
+}
