@@ -1,0 +1,399 @@
+{
+  "modules": [
+    {
+      "id": "polysemie",
+      "title": "Identifier les différents sens d’un mot",
+      "courseAnchor": "sens-mot",
+      "intermediate": [
+        {
+          "id": "LEX-I-polysemie-1",
+          "text": "La tête du bébé. / La tête du cortège.",
+          "prompt": "Expliquez les deux sens de tête et leur lien.",
+          "hint": "Repérez une position dans l’espace.",
+          "correction": "Dans le premier cas, tête désigne une partie du corps ; dans le second, la partie située à l’avant du cortège. Le lien repose sur la position.",
+          "criteria": [
+            "J’ai expliqué le sens anatomique.",
+            "J’ai expliqué le sens dans le cortège.",
+            "J’ai établi le lien de sens."
+          ]
+        },
+        {
+          "id": "LEX-I-polysemie-2",
+          "text": "Le bras du nageur. / Un bras du fleuve.",
+          "prompt": "Expliquez pourquoi ces emplois illustrent la polysémie.",
+          "hint": "Comparez la forme des deux réalités.",
+          "correction": "Bras désigne un membre du corps ou une branche d’un cours d’eau. L’idée de prolongement ou de ramification relie ces sens.",
+          "criteria": [
+            "J’ai distingué les deux sens.",
+            "J’ai expliqué leur lien."
+          ]
+        },
+        {
+          "id": "LEX-I-polysemie-3",
+          "text": "Une pièce de monnaie. / Une pièce de théâtre. / Une pièce de tissu.",
+          "prompt": "Reformulez le sens de pièce dans chaque expression.",
+          "hint": "Observez les compléments du nom.",
+          "correction": "Pièce désigne respectivement un objet monétaire, une œuvre dramatique et un morceau de tissu. Ces emplois appartiennent au champ sémantique du mot.",
+          "criteria": [
+            "J’ai défini les trois emplois.",
+            "J’ai identifié un même mot employé dans différents sens."
+          ]
+        },
+        {
+          "id": "LEX-I-polysemie-4",
+          "text": "Une glace à la vanille. / La glace recouvre le lac.",
+          "prompt": "Expliquez le lien entre ces deux sens.",
+          "hint": "Pensez au froid.",
+          "correction": "Glace désigne un dessert congelé ou de l’eau solidifiée par le froid. Les deux sens sont liés par l’idée de congélation.",
+          "criteria": [
+            "J’ai défini les deux sens.",
+            "J’ai expliqué le lien lié au froid."
+          ]
+        },
+        {
+          "id": "LEX-I-polysemie-5",
+          "text": "Il a perdu son adresse. / Il a fait preuve d’adresse.",
+          "prompt": "Expliquez les deux sens et dites pourquoi la seule identité graphique ne suffit pas à établir la polysémie.",
+          "hint": "Distinguez lieu et habileté.",
+          "correction": "Adresse désigne ici les indications permettant de localiser quelqu’un ou l’habileté. L’identité graphique ne suffit pas : il faut examiner les liens de sens et, si nécessaire, consulter un dictionnaire.",
+          "criteria": [
+            "J’ai distingué localisation et habileté.",
+            "J’ai expliqué la limite du critère graphique."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champ-semantique",
+      "title": "Champ sémantique, sens propre et sens figuré",
+      "courseAnchor": "sens-mot",
+      "intermediate": [
+        {
+          "id": "LEX-I-champ-semantique-1",
+          "text": "Une source jaillit de la roche. / Une source d’information. / Une source de conflit.",
+          "prompt": "Présentez les trois sens de source et leur lien.",
+          "hint": "Cherchez l’idée d’origine.",
+          "correction": "Source désigne une eau qui jaillit du sol, une origine d’information ou une cause de conflit. Les emplois partagent l’idée d’origine.",
+          "criteria": [
+            "J’ai reformulé les trois sens.",
+            "J’ai identifié l’idée commune d’origine."
+          ]
+        },
+        {
+          "id": "LEX-I-champ-semantique-2",
+          "text": "Le tissu de la robe. / Le tissu musculaire. / Le tissu social.",
+          "prompt": "Distinguez les sens courant, spécialisé et figuré.",
+          "hint": "Comparez textile, biologie et société.",
+          "correction": "Tissu désigne une matière textile, un ensemble organisé de cellules en biologie et, figurément, un réseau de relations sociales.",
+          "criteria": [
+            "J’ai identifié le sens textile.",
+            "J’ai identifié le sens biologique.",
+            "J’ai expliqué le sens figuré social."
+          ]
+        },
+        {
+          "id": "LEX-I-champ-semantique-3",
+          "text": "La clé de la porte. / La clé de l’énigme.",
+          "prompt": "Expliquez le passage du sens concret au sens figuré.",
+          "hint": "Que permet de faire une clé ?",
+          "correction": "La clé ouvre une serrure au sens concret ; au sens figuré, elle désigne l’élément permettant de résoudre l’énigme. L’image repose sur l’idée d’accès.",
+          "criteria": [
+            "J’ai expliqué le sens concret.",
+            "J’ai expliqué le sens figuré.",
+            "J’ai identifié le lien d’accès."
+          ]
+        },
+        {
+          "id": "LEX-I-champ-semantique-4",
+          "text": "Rivière, ruisseau, torrent. / Le courant de la rivière, le courant électrique, un courant littéraire.",
+          "prompt": "Distinguez les deux ensembles et nommez la notion illustrée par chacun.",
+          "hint": "Comptez les mots étudiés dans chaque ensemble.",
+          "correction": "Le premier ensemble réunit plusieurs mots associés aux cours d’eau : champ lexical. Le second présente différents sens du mot courant : champ sémantique.",
+          "criteria": [
+            "J’ai identifié le champ lexical.",
+            "J’ai identifié le champ sémantique.",
+            "J’ai expliqué la différence."
+          ]
+        },
+        {
+          "id": "LEX-I-champ-semantique-5",
+          "text": "Il a semé des graines. / Il a semé le doute.",
+          "prompt": "Expliquez le sens figuré de semer et le lien avec le sens concret.",
+          "hint": "Pensez au début d’un développement.",
+          "correction": "Semer des graines consiste à les répandre pour qu’elles poussent ; semer le doute signifie susciter le doute, qui peut ensuite se développer.",
+          "criteria": [
+            "J’ai expliqué le sens concret.",
+            "J’ai expliqué le sens figuré.",
+            "J’ai justifié le rapprochement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sens-contexte",
+      "title": "Déduire le sens d’un mot en contexte",
+      "courseAnchor": "sens-mot",
+      "intermediate": [
+        {
+          "id": "LEX-I-sens-contexte-1",
+          "text": "Son témoignage était lacunaire : il omettait plusieurs événements essentiels.",
+          "prompt": "Déduisez le sens de lacunaire et citez l’indice qui vous aide.",
+          "hint": "Observez la proposition après les deux-points.",
+          "correction": "Lacunaire signifie incomplet, présentant des manques. L’indice est « il omettait plusieurs événements essentiels ».",
+          "criteria": [
+            "J’ai proposé incomplet ou un équivalent.",
+            "J’ai cité l’indice précis."
+          ]
+        },
+        {
+          "id": "LEX-I-sens-contexte-2",
+          "text": "Il répondit avec véhémence, élevant la voix et frappant la table du poing.",
+          "prompt": "Expliquez véhémence en vous appuyant sur deux indices.",
+          "hint": "Observez les gestes et la voix.",
+          "correction": "La véhémence est une grande force ou vivacité dans l’expression, ici manifestée par la voix élevée et le poing frappant la table.",
+          "criteria": [
+            "J’ai expliqué l’intensité de l’expression.",
+            "J’ai cité la voix élevée.",
+            "J’ai cité le geste du poing."
+          ]
+        },
+        {
+          "id": "LEX-I-sens-contexte-3",
+          "text": "Elle demeurait impassible : ni les cris ni les menaces ne modifiaient l’expression de son visage.",
+          "prompt": "Déduisez le sens d’impassible et justifiez.",
+          "hint": "Observez ce qui ne change pas.",
+          "correction": "Impassible signifie qui ne manifeste pas d’émotion ou de réaction apparente. L’expression du visage reste inchangée malgré les cris et menaces.",
+          "criteria": [
+            "J’ai défini l’absence de réaction apparente.",
+            "J’ai cité l’indice du visage.",
+            "Je n’ai pas affirmé qu’elle ne ressent aucune émotion."
+          ]
+        },
+        {
+          "id": "LEX-I-sens-contexte-4",
+          "text": "Son enthousiasme s’étiolait : chaque jour, il s’intéressait moins au projet.",
+          "prompt": "Reformulez s’étiolait et expliquez son emploi figuré.",
+          "hint": "Observez l’évolution de l’intérêt.",
+          "correction": "S’étioler signifie ici perdre progressivement sa vigueur. Le mot évoque au sens concret un organisme végétal qui dépérit ; l’intérêt diminue peu à peu.",
+          "criteria": [
+            "J’ai identifié l’affaiblissement progressif.",
+            "J’ai cité l’indice temporel ou la diminution de l’intérêt.",
+            "J’ai expliqué l’emploi figuré."
+          ]
+        },
+        {
+          "id": "LEX-I-sens-contexte-5",
+          "text": "Il éluda la question : au lieu de répondre, il changea de sujet.",
+          "prompt": "Déduisez le sens d’éluda et justifiez par le contexte.",
+          "hint": "Comparez la question et la réaction.",
+          "correction": "Éluder signifie éviter de traiter une question. Le personnage change de sujet au lieu de répondre.",
+          "criteria": [
+            "J’ai proposé une définition adaptée.",
+            "J’ai cité le changement de sujet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "denotation-connotation",
+      "title": "Distinguer dénotation et connotation",
+      "courseAnchor": "sens-mot",
+      "intermediate": [
+        {
+          "id": "LEX-I-denotation-connotation-1",
+          "text": "Une voiture / une bagnole.",
+          "prompt": "Expliquez le sens commun et la différence de registre. La seconde appellation est-elle toujours péjorative ?",
+          "hint": "Distinguez ce qui est désigné et la manière de le nommer.",
+          "correction": "Les deux noms peuvent désigner une automobile. Bagnole est familier ; il peut être affectueux, neutre dans un échange familier ou dépréciatif selon le contexte.",
+          "criteria": [
+            "J’ai identifié le référent commun.",
+            "J’ai identifié le registre familier.",
+            "J’ai distingué registre et jugement."
+          ]
+        },
+        {
+          "id": "LEX-I-denotation-connotation-2",
+          "text": "Un loup traverse la forêt. / Ce négociateur est un loup.",
+          "prompt": "Distinguez sens concret, sens figuré et jugement possible.",
+          "hint": "Comparez l’animal et le comportement humain.",
+          "correction": "Le premier loup désigne l’animal. Le second est métaphorique et peut suggérer la férocité ou l’absence de scrupules ; le contexte précis détermine le jugement.",
+          "criteria": [
+            "J’ai identifié le sens concret.",
+            "J’ai identifié l’emploi métaphorique.",
+            "J’ai nuancé la connotation."
+          ]
+        },
+        {
+          "id": "LEX-I-denotation-connotation-3",
+          "text": "Une robe blanche. / Un drapeau blanc brandi pendant les combats.",
+          "prompt": "Expliquez la différence entre couleur et valeur symbolique.",
+          "hint": "Pensez à la situation de guerre.",
+          "correction": "Blanc désigne une couleur dans les deux cas. Dans le second, le drapeau blanc est un signe conventionnel de demande de trêve, de négociation ou de reddition selon la situation.",
+          "criteria": [
+            "J’ai identifié le sens de couleur.",
+            "J’ai expliqué la valeur symbolique liée au contexte."
+          ]
+        },
+        {
+          "id": "LEX-I-denotation-connotation-4",
+          "text": "Un enfant curieux de découvrir le monde. / Un voisin trop curieux qui épie les conversations.",
+          "prompt": "Expliquez les deux jugements associés à curieux.",
+          "hint": "Observez les compléments et trop.",
+          "correction": "Dans le premier contexte, curieux évoque positivement le désir de connaître. Dans le second, il suggère une indiscrétion, renforcée par trop et épie.",
+          "criteria": [
+            "J’ai expliqué le jugement positif.",
+            "J’ai expliqué le jugement négatif.",
+            "J’ai cité un indice contextuel."
+          ]
+        },
+        {
+          "id": "LEX-I-denotation-connotation-5",
+          "text": "Un logement modeste. / Un logement misérable.",
+          "prompt": "Comparez ce que désignent les expressions et le jugement porté sur le logement.",
+          "hint": "Comparez les adjectifs.",
+          "correction": "Les deux expressions désignent un logement, mais modeste évoque des moyens limités sans nécessairement dévaloriser ; misérable insiste sur un état très mauvais ou une grande pauvreté.",
+          "criteria": [
+            "J’ai identifié le référent commun.",
+            "J’ai expliqué la nuance de modeste.",
+            "J’ai expliqué la valeur dépréciative de misérable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connotations-jugement",
+      "title": "Identifier les connotations mélioratives et péjoratives",
+      "courseAnchor": "sens-mot",
+      "intermediate": [
+        {
+          "id": "LEX-I-connotations-jugement-1",
+          "text": "Elle défend ses convictions avec fermeté. / Elle refuse toute discussion avec obstination.",
+          "prompt": "Expliquez les nuances appréciatives des deux noms.",
+          "hint": "Observez les comportements décrits.",
+          "correction": "Fermeté valorise ici la constance ; obstination dévalorise ici le refus de remettre en question sa position. Le jugement dépend du contexte.",
+          "criteria": [
+            "J’ai identifié la valeur positive de fermeté.",
+            "J’ai identifié la valeur négative d’obstination.",
+            "J’ai justifié par le contexte."
+          ]
+        },
+        {
+          "id": "LEX-I-connotations-jugement-2",
+          "text": "Un discours éloquent. / Un discours verbeux.",
+          "prompt": "Comparez les jugements exprimés par les adjectifs.",
+          "hint": "Distinguez efficacité et excès de paroles.",
+          "correction": "Éloquent valorise la capacité à bien s’exprimer ; verbeux critique l’abondance de paroles souvent inutiles.",
+          "criteria": [
+            "J’ai défini éloquent.",
+            "J’ai défini verbeux.",
+            "J’ai distingué les jugements."
+          ]
+        },
+        {
+          "id": "LEX-I-connotations-jugement-3",
+          "text": "Le prétendu spécialiste accumulait les approximations.",
+          "prompt": "Relevez deux indices de dévalorisation et expliquez leur effet.",
+          "hint": "Observez le mot devant spécialiste et le complément du verbe.",
+          "correction": "Prétendu met en doute la compétence annoncée ; approximations, renforcé par accumulait, souligne le manque de précision. Le locuteur discrédite le spécialiste.",
+          "criteria": [
+            "J’ai relevé prétendu.",
+            "J’ai relevé approximations ou accumulait les approximations.",
+            "J’ai expliqué la mise en cause de la compétence."
+          ]
+        },
+        {
+          "id": "LEX-I-connotations-jugement-4",
+          "text": "Le travail est minutieux, rigoureux et soigné.",
+          "prompt": "Identifiez le jugement et expliquez les nuances des trois adjectifs.",
+          "hint": "Distinguez détail, méthode et qualité de réalisation.",
+          "correction": "Le jugement est mélioratif : minutieux souligne l’attention aux détails, rigoureux la précision méthodique, soigné la qualité de réalisation.",
+          "criteria": [
+            "J’ai identifié le jugement mélioratif.",
+            "J’ai expliqué minutieux.",
+            "J’ai expliqué rigoureux et soigné."
+          ]
+        },
+        {
+          "id": "LEX-I-connotations-jugement-5",
+          "text": "« Quelle ponctualité ! » dit-elle à son ami arrivé une heure en retard.",
+          "prompt": "Expliquez le décalage entre le sens apparent et le jugement réel.",
+          "hint": "Comparez les paroles et la situation.",
+          "correction": "Ponctualité valorise normalement le respect de l’heure ; ici le retard contredit l’éloge apparent. Le propos est ironique et reproche le retard.",
+          "criteria": [
+            "J’ai identifié l’éloge apparent.",
+            "J’ai cité le retard.",
+            "J’ai expliqué l’ironie et le reproche."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connotations-litterature",
+      "title": "Interpréter le jugement dans les textes littéraires",
+      "courseAnchor": "sens-mot",
+      "intermediate": [
+        {
+          "id": "LEX-I-connotations-litterature-1",
+          "text": "« Mon enfant, ma sœur, / Songe à la douceur / D’aller là-bas vivre ensemble ! » — Charles Baudelaire, L’Invitation au voyage, Les Fleurs du mal (1857).",
+          "prompt": "Analysez le vocabulaire affectif et l’image du séjour imaginé.",
+          "hint": "Observez les appellations et le nom douceur.",
+          "correction": "Les appellations « mon enfant, ma sœur » expriment une proximité affective ; « douceur » valorise le séjour imaginé, présenté comme une expérience agréable à partager.",
+          "criteria": [
+            "J’ai cité les appellations affectives.",
+            "J’ai analysé douceur.",
+            "J’ai relié ces indices au séjour imaginé."
+          ]
+        },
+        {
+          "id": "LEX-I-connotations-litterature-2",
+          "text": "« Va, je ne te hais point. » — Pierre Corneille, Le Cid, acte III, scène 4 (1637).",
+          "prompt": "Expliquez le sens littéral de la réplique et ce qu’elle peut suggérer dans le contexte amoureux de Chimène et Rodrigue.",
+          "hint": "Distinguez négation de la haine et expression indirecte de l’amour.",
+          "correction": "Chimène nie littéralement haïr Rodrigue. Dans leur contexte amoureux, cette formulation atténuée peut suggérer qu’elle l’aime encore : la litote repose sur le contexte, non sur une connotation positive du verbe haïr.",
+          "criteria": [
+            "J’ai expliqué la négation de la haine.",
+            "J’ai identifié l’amour suggéré par le contexte.",
+            "J’ai distingué sens lexical et effet de litote."
+          ]
+        },
+        {
+          "id": "LEX-I-connotations-litterature-3",
+          "text": "« La raison du plus fort est toujours la meilleure » — Jean de La Fontaine, Le Loup et l’Agneau, Fables, I, 10 (1668).",
+          "prompt": "Expliquez le jugement apparent porté par meilleure et sa remise en question dans la fable, où le loup dévore l’agneau malgré ses arguments.",
+          "hint": "Comparez supériorité apparente et rapport de force.",
+          "correction": "Meilleure semble valoriser la raison du plus fort ; l’issue de la fable montre que cette supériorité tient à la force et non à la justice des arguments. Le jugement apparent est ainsi mis en question.",
+          "criteria": [
+            "J’ai identifié la valeur méliorative apparente.",
+            "J’ai exploité le contexte fourni.",
+            "J’ai expliqué la critique du rapport de force."
+          ]
+        },
+        {
+          "id": "LEX-I-connotations-litterature-4",
+          "text": "« Heureux qui, comme Ulysse, a fait un beau voyage » — Joachim Du Bellay, Les Regrets, sonnet XXXI (1558), orthographe modernisée.",
+          "prompt": "Analysez le jugement porté sur le voyage dans ce vers, sans extrapoler à l’ensemble du sonnet.",
+          "hint": "Observez heureux et beau.",
+          "correction": "Les adjectifs « heureux » et « beau » valorisent respectivement le voyageur et le voyage. Ce vers présente une expérience positive, sans suffire à déterminer le jugement porté dans tout le sonnet.",
+          "criteria": [
+            "J’ai cité heureux et beau.",
+            "J’ai identifié leur valeur positive.",
+            "J’ai limité l’interprétation au vers."
+          ]
+        },
+        {
+          "id": "LEX-I-connotations-litterature-5",
+          "text": "« Le monde est plein de gens qui ne sont pas plus sages » — Jean de La Fontaine, La Grenouille qui se veut faire aussi grosse que le Bœuf, Fables, I, 3 (1668).",
+          "prompt": "Expliquez comment le jugement sur la grenouille s’étend aux humains.",
+          "hint": "Observez monde, gens et la comparaison négative.",
+          "correction": "L’expression « le monde est plein de gens » généralise le jugement ; « ne sont pas plus sages » dévalorise leur comportement en le rapprochant de celui de la grenouille.",
+          "criteria": [
+            "J’ai identifié la généralisation.",
+            "J’ai cité la comparaison négative.",
+            "J’ai expliqué le jugement porté sur les humains."
+          ]
+        }
+      ]
+    }
+  ],
+  "documentaryStatus": "Citations nouvelles à vérifier sur éditions de référence avant publication."
+}
