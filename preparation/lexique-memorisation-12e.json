@@ -1,0 +1,124 @@
+{
+  "modules": [
+    {
+      "id": "lexique-synthese-reperage",
+      "title": "Identifier les procédés lexicaux",
+      "courseAnchor": "relations-sens",
+      "memorySheet": {
+        "definition": "Le repérage lexical consiste à sélectionner les mots pertinents pour l’analyse et à identifier les procédés qui contribuent au sens du texte.",
+        "items": [
+          {
+            "prompt": "Quels mots faut-il relever en priorité ?",
+            "hint": "PERTINENCE",
+            "answer": "Les mots qui contribuent à l’idée étudiée : termes répétés, opposés, évaluatifs ou employés au sens figuré."
+          },
+          {
+            "prompt": "Comment délimiter une citation utile ?",
+            "hint": "MOT + CONTEXTE",
+            "answer": "Citer le mot et, si nécessaire, les éléments qui précisent son emploi : « un accueil glacial »."
+          },
+          {
+            "prompt": "Comment identifier le sens d’un mot dans un extrait ?",
+            "hint": "CONTEXTE",
+            "answer": "Vérifier son emploi dans la phrase : glacial peut qualifier une température ou une attitude."
+          },
+          {
+            "prompt": "Comment distinguer une relation lexicale d’une figure de style ?",
+            "hint": "RELATION / CONSTRUCTION",
+            "answer": "Chaud et froid sont antonymes ; leur rapprochement dans une construction expressive peut former une antithèse."
+          },
+          {
+            "prompt": "Comment repérer une intensification lexicale ?",
+            "hint": "DEGRÉ",
+            "answer": "Observer les mots exprimant une intensité et leurs modificateurs : inquiet, terrifié, absolument terrifié."
+          },
+          {
+            "prompt": "Faut-il nommer un procédé pour chaque mot relevé ?",
+            "hint": "PERTINENCE",
+            "answer": "Non : on peut analyser un choix lexical précis sans lui attribuer une figure de style."
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-synthese-interpretation",
+      "title": "Combiner plusieurs procédés lexicaux",
+      "courseAnchor": "relations-sens",
+      "memorySheet": {
+        "definition": "Interpréter les choix lexicaux consiste à expliquer leur contribution au sens du passage en tenant compte du contexte.",
+        "items": [
+          {
+            "prompt": "Comment passer du repérage à l’interprétation ?",
+            "hint": "POURQUOI CE CHOIX ?",
+            "answer": "Expliquer ce que le mot apporte : « glacial » suggère la froideur des relations dans « un accueil glacial »."
+          },
+          {
+            "prompt": "Comment interpréter une opposition lexicale ?",
+            "hint": "CONTRASTE + ENJEU",
+            "answer": "Identifier les éléments opposés puis expliquer ce que leur contraste souligne : luxe et misère peuvent révéler une inégalité."
+          },
+          {
+            "prompt": "Comment interpréter une métaphore ?",
+            "hint": "DOMAINE SOURCE / CIBLE",
+            "answer": "Identifier l’image et ce qu’elle représente : « un torrent de paroles » suggère un flot verbal abondant et difficile à interrompre."
+          },
+          {
+            "prompt": "Comment interpréter un vocabulaire valorisant ?",
+            "hint": "QUI ? POURQUOI ?",
+            "answer": "Identifier celui qui valorise et son intention : un éloge peut exprimer l’admiration ou servir à flatter."
+          },
+          {
+            "prompt": "Comment analyser plusieurs procédés ensemble ?",
+            "hint": "EFFET COMMUN",
+            "answer": "Expliquer leur contribution commune : répétitions et vocabulaire de la peur peuvent renforcer une impression d’angoisse."
+          },
+          {
+            "prompt": "Comment vérifier qu’une interprétation est justifiée ?",
+            "hint": "INDICES + CONTEXTE",
+            "answer": "S’appuyer sur les mots exacts et la situation ; nuancer les conclusions si plusieurs lectures restent possibles."
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-synthese-redaction",
+      "title": "Rédiger une analyse lexicale",
+      "courseAnchor": "relations-sens",
+      "memorySheet": {
+        "definition": "Une analyse lexicale rédigée articule une idée, des citations précises et une explication de leur contribution au sens du texte.",
+        "items": [
+          {
+            "prompt": "Quels éléments doit contenir une analyse lexicale ?",
+            "hint": "IDÉE / CITATION / EXPLICATION",
+            "answer": "Une idée interprétative, des citations précises et une explication du choix lexical."
+          },
+          {
+            "prompt": "Comment intégrer une citation à sa phrase ?",
+            "hint": "SYNTAXE",
+            "answer": "Insérer le mot cité dans une phrase grammaticale : l’adjectif « glacial » traduit la froideur de l’accueil."
+          },
+          {
+            "prompt": "Comment éviter un simple catalogue de procédés ?",
+            "hint": "LIEN AVEC L’IDÉE",
+            "answer": "Regrouper les observations qui éclairent une même interprétation."
+          },
+          {
+            "prompt": "Comment éviter la paraphrase ?",
+            "hint": "CHOIX DES MOTS",
+            "answer": "Expliquer la nuance ou l’effet du mot plutôt que répéter le contenu du passage."
+          },
+          {
+            "prompt": "Comment formuler une interprétation nuancée ?",
+            "hint": "SUGGÈRE / CONTRIBUE",
+            "answer": "Employer un verbe adapté au degré de certitude : le contraste suggère une tension."
+          },
+          {
+            "prompt": "Comment relire sa réponse ?",
+            "hint": "3 VÉRIFICATIONS",
+            "answer": "Vérifier la précision des citations, la justesse des termes d’analyse et le lien avec l’interprétation."
+          }
+        ]
+      }
+    }
+  ]
+}
