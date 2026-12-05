@@ -1,0 +1,220 @@
+{
+  "modules": [
+    {
+      "id": "denotation-connotation",
+      "title": "Distinguer dénotation et connotation",
+      "courseAnchor": "sens-mot",
+      "guided": [
+        {
+          "id": "LEX-denotation-connotation-1",
+          "text": "Une demeure / une baraque",
+          "prompt": "Quelle différence peut-on observer lorsque ces mots désignent une même habitation ?",
+          "answer": "Ils peuvent suggérer des jugements différents.",
+          "options": [
+            "Ils peuvent suggérer des jugements différents.",
+            "Ils désignent nécessairement deux bâtiments différents.",
+            "Ils sont antonymes."
+          ],
+          "explanation": "Demeure peut suggérer une habitation prestigieuse, tandis que baraque peut évoquer un logement rudimentaire ou dévalorisé. Le contexte précise ces valeurs.",
+          "hint": "Distingue ce qui est désigné et le jugement suggéré."
+        },
+        {
+          "id": "LEX-denotation-connotation-2",
+          "text": "Le renard est un mammifère. / Cet homme est un renard.",
+          "prompt": "Quelle idée est associée au renard dans la seconde phrase ?",
+          "answer": "La ruse",
+          "options": [
+            "La taille de l’animal",
+            "La ruse",
+            "La couleur du pelage"
+          ],
+          "explanation": "Le nom renard est employé métaphoriquement pour évoquer la ruse traditionnellement associée à cet animal.",
+          "hint": "Pense au personnage du renard dans les fables."
+        },
+        {
+          "id": "LEX-denotation-connotation-3",
+          "text": "Il porte un vêtement noir. / Une atmosphère noire pesait sur la maison.",
+          "prompt": "Que suggère noir dans la seconde phrase ?",
+          "answer": "Une ambiance sombre et inquiétante",
+          "options": [
+            "Une couleur matérielle uniquement",
+            "Une ambiance festive",
+            "Une ambiance sombre et inquiétante"
+          ],
+          "explanation": "Noir prend ici un sens figuré associé à une impression négative.",
+          "hint": "Observe le nom atmosphère et le verbe pesait."
+        },
+        {
+          "id": "LEX-denotation-connotation-4",
+          "text": "La colombe est un oiseau. / Une colombe figure sur une affiche pour la paix.",
+          "prompt": "Quelle valeur symbolique prend la colombe sur cette affiche ?",
+          "answer": "La paix",
+          "options": [
+            "La paix",
+            "La violence",
+            "La richesse"
+          ],
+          "explanation": "La colombe désigne un oiseau mais peut également évoquer la paix par convention culturelle.",
+          "hint": "Observe le sujet de l’affiche."
+        },
+        {
+          "id": "LEX-denotation-connotation-5",
+          "text": "Un homme mince. / Un homme maigre.",
+          "prompt": "Pourquoi faut-il tenir compte du contexte pour interpréter ces adjectifs ?",
+          "answer": "Leur valeur appréciative dépend de l’emploi et du jugement exprimé.",
+          "options": [
+            "Ils ont toujours une valeur identique.",
+            "Leur valeur appréciative dépend de l’emploi et du jugement exprimé.",
+            "Ils désignent des réalités opposées."
+          ],
+          "explanation": "Mince peut être valorisant ou neutre ; maigre peut suggérer une insuffisance, sans être nécessairement péjoratif dans tous les contextes.",
+          "hint": "Imagine un portrait admiratif puis un constat médical."
+        }
+      ]
+    },
+    {
+      "id": "connotations-jugement",
+      "title": "Identifier les connotations mélioratives et péjoratives",
+      "courseAnchor": "sens-mot",
+      "guided": [
+        {
+          "id": "LEX-connotations-jugement-1",
+          "text": "Elle gère son argent avec soin : elle est économe. / Elle refuse toute dépense : elle est radine.",
+          "prompt": "Quel adjectif traduit un jugement défavorable ?",
+          "answer": "radine",
+          "options": [
+            "radine",
+            "économe",
+            "Les deux nécessairement"
+          ],
+          "explanation": "Radine dévalorise une personne jugée excessivement attachée à son argent ; économe peut valoriser la prudence.",
+          "hint": "Observe le jugement porté sur la manière de dépenser."
+        },
+        {
+          "id": "LEX-connotations-jugement-2",
+          "text": "Ce jeune homme est audacieux. / Ce jeune homme est téméraire.",
+          "prompt": "Quel adjectif peut suggérer une prise de risque excessive ?",
+          "answer": "téméraire",
+          "options": [
+            "audacieux",
+            "téméraire",
+            "jeune"
+          ],
+          "explanation": "Téméraire suggère souvent un manque de prudence, alors qu’audacieux peut valoriser le courage.",
+          "hint": "Distingue courage et imprudence."
+        },
+        {
+          "id": "LEX-connotations-jugement-3",
+          "text": "Un sourire chaleureux accueillit les visiteurs.",
+          "prompt": "Quel mot contribue à une représentation favorable de l’accueil ?",
+          "answer": "chaleureux",
+          "options": [
+            "visiteurs",
+            "accueillit nécessairement à lui seul",
+            "chaleureux"
+          ],
+          "explanation": "Chaleureux évoque ici la bienveillance et la cordialité.",
+          "hint": "Repère l’adjectif qui qualifie le sourire."
+        },
+        {
+          "id": "LEX-connotations-jugement-4",
+          "text": "Ce prétendu expert débita un flot de sottises.",
+          "prompt": "Quels mots manifestent le plus nettement le jugement négatif ?",
+          "answer": "prétendu, sottises",
+          "options": [
+            "prétendu, sottises",
+            "expert, flot",
+            "ce, un"
+          ],
+          "explanation": "Prétendu met en doute la qualité d’expert ; sottises dévalorise ses propos. Débita renforce également cette impression.",
+          "hint": "Cherche les mots qui discréditent la personne et ses paroles."
+        },
+        {
+          "id": "LEX-connotations-jugement-5",
+          "text": "Quel génie ! Il a encore oublié ses clés.",
+          "prompt": "Pourquoi génie peut-il exprimer ici un jugement défavorable ?",
+          "answer": "Le contexte suggère un emploi ironique.",
+          "options": [
+            "Génie est toujours péjoratif.",
+            "Le contexte suggère un emploi ironique.",
+            "Le mot est un antonyme de clés."
+          ],
+          "explanation": "L’éloge apparent contraste avec l’oubli répété. L’ironie invite à comprendre un reproche plutôt qu’un compliment.",
+          "hint": "Compare le compliment apparent et le comportement décrit."
+        }
+      ]
+    },
+    {
+      "id": "connotations-litterature",
+      "title": "Interpréter le jugement dans les textes littéraires",
+      "courseAnchor": "sens-mot",
+      "guided": [
+        {
+          "id": "LEX-connotations-litterature-1",
+          "text": "« Vous êtes le phénix des hôtes de ces bois. » — Jean de La Fontaine, Le Corbeau et le Renard, Fables, I, 2 (1668).",
+          "prompt": "Quel rôle joue le terme phénix dans les paroles du Renard ?",
+          "answer": "Il valorise excessivement le Corbeau pour le flatter.",
+          "options": [
+            "Il valorise excessivement le Corbeau pour le flatter.",
+            "Il présente une classification scientifique.",
+            "Il exprime ouvertement un reproche."
+          ],
+          "explanation": "Le phénix, oiseau mythique exceptionnel, suggère une supériorité remarquable. Cette valorisation sert la flatterie du Renard.",
+          "hint": "Observe qui parle et à qui."
+        },
+        {
+          "id": "LEX-connotations-litterature-2",
+          "text": "« Un mal qui répand la terreur, / Mal que le Ciel en sa fureur / Inventa pour punir les crimes de la terre » — Jean de La Fontaine, Les Animaux malades de la peste, Fables, VII, 1 (1678).",
+          "prompt": "Quelle représentation du fléau construisent terreur, fureur et punir ?",
+          "answer": "Une menace terrifiante présentée comme un châtiment.",
+          "options": [
+            "Un événement heureux.",
+            "Une menace terrifiante présentée comme un châtiment.",
+            "Une maladie décrite de manière strictement médicale."
+          ],
+          "explanation": "Terreur exprime une peur intense, fureur une colère violente et punir inscrit le fléau dans une logique de châtiment.",
+          "hint": "Relie les mots à la peur et à la sanction."
+        },
+        {
+          "id": "LEX-connotations-litterature-3",
+          "text": "« Là, tout n’est qu’ordre et beauté, / Luxe, calme et volupté. » — Charles Baudelaire, L’Invitation au voyage, Les Fleurs du mal (1857).",
+          "prompt": "Quelle valeur appréciative domine dans ces vers ?",
+          "answer": "Méliorative",
+          "options": [
+            "Péjorative",
+            "Strictement neutre",
+            "Méliorative"
+          ],
+          "explanation": "Beauté, luxe, calme et volupté valorisent le lieu imaginé et contribuent à son idéalisation.",
+          "hint": "Observe les qualités attribuées au lieu."
+        },
+        {
+          "id": "LEX-connotations-litterature-4",
+          "text": "« Ô rage ! ô désespoir ! ô vieillesse ennemie ! » — Pierre Corneille, Le Cid, acte I, scène 4 (1637).",
+          "prompt": "Quel jugement sur la vieillesse traduit l’adjectif ennemie ?",
+          "answer": "Elle est présentée comme un obstacle hostile.",
+          "options": [
+            "Elle est présentée comme un obstacle hostile.",
+            "Elle est célébrée comme une récompense.",
+            "Elle est décrite sans appréciation."
+          ],
+          "explanation": "Ennemie personnifie la vieillesse et la présente comme une force hostile. Rage et désespoir renforcent la souffrance du personnage.",
+          "hint": "Observe le mot qui qualifie vieillesse."
+        },
+        {
+          "id": "LEX-connotations-litterature-5",
+          "text": "« Je fais souvent ce rêve étrange et pénétrant / D’une femme inconnue, et que j’aime, et qui m’aime » — Paul Verlaine, Mon rêve familier, Poèmes saturniens (1866).",
+          "prompt": "Pourquoi étrange ne suffit-il pas à établir un jugement péjoratif sur le rêve ?",
+          "answer": "Le contexte associe le mystère à un amour réciproque.",
+          "options": [
+            "Étrange est toujours un compliment.",
+            "Le contexte associe le mystère à un amour réciproque.",
+            "Le mot signifie nécessairement dangereux."
+          ],
+          "explanation": "Étrange souligne le caractère inhabituel du rêve ; les expressions j’aime et qui m’aime introduisent une dimension affective positive. L’interprétation doit tenir compte de l’ensemble du passage.",
+          "hint": "Observe les expressions qui suivent étrange."
+        }
+      ]
+    }
+  ]
+}
