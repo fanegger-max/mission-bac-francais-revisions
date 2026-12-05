@@ -1,0 +1,206 @@
+{
+  "modules": [
+    {
+      "id": "lexique-synthese-reperage",
+      "title": "Identifier les procédés lexicaux",
+      "courseAnchor": "relations-sens",
+      "autonomous": [
+        {
+          "id": "LEX-A-lexique-synthese-reperage-1",
+          "text": "« Je vis, je meurs ; je me brûle et me noie » — Louise Labé, sonnet VIII (1555), orthographe modernisée.",
+          "prompt": "Identifiez les relations de sens et distinguez les procédés qui les exploitent.",
+          "hint": null,
+          "correction": "Vis et meurs sont antonymes ; brûle et noie construisent une opposition contextuelle entre deux expériences contradictoires. Leur juxtaposition forme des antithèses.",
+          "criteria": [
+            "Je cite les deux couples.",
+            "Je distingue antonymie et opposition contextuelle.",
+            "Je nomme les antithèses."
+          ]
+        },
+        {
+          "id": "LEX-A-lexique-synthese-reperage-2",
+          "text": "« La rue assourdissante autour de moi hurlait. » — Baudelaire, À une passante, Les Fleurs du mal (1861).",
+          "prompt": "Identifiez les procédés lexicaux qui caractérisent la rue.",
+          "hint": null,
+          "correction": "Assourdissante et hurlait évoquent une forte intensité sonore. Le verbe hurler, appliqué à la rue, contribue à une personnification.",
+          "criteria": [
+            "Je cite les deux mots.",
+            "Je caractérise l’intensité sonore.",
+            "Je repère la personnification."
+          ]
+        },
+        {
+          "id": "LEX-A-lexique-synthese-reperage-3",
+          "text": "« Ma jeunesse ne fut qu’un ténébreux orage » — Baudelaire, L’Ennemi, Les Fleurs du mal (1857).",
+          "prompt": "Analysez les emplois lexicaux qui permettent de caractériser la jeunesse.",
+          "hint": null,
+          "correction": "Orage est employé métaphoriquement pour désigner une période troublée ; ténébreux renforce l’image sombre. Le domaine météorologique sert à représenter une expérience personnelle.",
+          "criteria": [
+            "Je cite orage et ténébreux.",
+            "Je distingue domaine concret et emploi figuré.",
+            "Je nomme la métaphore."
+          ]
+        },
+        {
+          "id": "LEX-A-lexique-synthese-reperage-4",
+          "text": "« Homme libre, toujours tu chériras la mer ! » — Baudelaire, L’Homme et la Mer, Les Fleurs du mal (1857).",
+          "prompt": "Analysez le sens du verbe chérir et proposez un remplacement en précisant la nuance perdue.",
+          "hint": null,
+          "correction": "Chérir signifie aimer tendrement, avec un attachement profond. Aimer convient mais ne rend pas nécessairement la même intensité affective.",
+          "criteria": [
+            "Je définis chérir.",
+            "Je propose aimer ou un équivalent pertinent.",
+            "Je précise la nuance affective."
+          ]
+        },
+        {
+          "id": "LEX-A-lexique-synthese-reperage-5",
+          "text": "« Rien n’était si beau, si leste, si brillant, si bien ordonné que les deux armées. » — Voltaire, Candide, chapitre III (1759).",
+          "prompt": "Identifiez le vocabulaire évaluatif et les procédés qui renforcent son effet.",
+          "hint": null,
+          "correction": "Beau, leste, brillant et bien ordonné présentent les armées sous un jour favorable. La répétition de si et l’accumulation intensifient cet éloge apparent.",
+          "criteria": [
+            "Je cite les expressions valorisantes.",
+            "Je repère la répétition de si.",
+            "Je distingue éloge apparent et interprétation globale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexique-synthese-interpretation",
+      "title": "Combiner plusieurs procédés lexicaux",
+      "courseAnchor": "relations-sens",
+      "autonomous": [
+        {
+          "id": "LEX-A-lexique-synthese-interpretation-1",
+          "text": "« Ô rage ! ô désespoir ! ô vieillesse ennemie ! » — Corneille, Le Cid, I, 4 (1637). Don Diègue vient de subir un affront.",
+          "prompt": "Interprétez le choix du vocabulaire en tenant compte de la situation d’énonciation.",
+          "hint": null,
+          "correction": "Rage et désespoir expriment la souffrance de Don Diègue. Ennemie personnifie la vieillesse et la présente comme un obstacle hostile. Le jugement est celui du personnage humilié.",
+          "criteria": [
+            "Je cite les émotions.",
+            "J’interprète ennemie.",
+            "J’attribue le jugement au personnage."
+          ]
+        },
+        {
+          "id": "LEX-A-lexique-synthese-interpretation-2",
+          "text": "« Là, tout n’est qu’ordre et beauté, / Luxe, calme et volupté. » — Baudelaire, L’Invitation au voyage, Les Fleurs du mal (1857).",
+          "prompt": "Expliquez comment l’association des mots construit un idéal.",
+          "hint": null,
+          "correction": "Ordre et calme évoquent l’harmonie ; beauté, luxe et volupté associent plaisir esthétique, richesse et plaisir sensible. Leur accumulation construit un espace idéalisé.",
+          "criteria": [
+            "Je distingue les domaines.",
+            "Je cite les mots pertinents.",
+            "J’interprète leur association."
+          ]
+        },
+        {
+          "id": "LEX-A-lexique-synthese-interpretation-3",
+          "text": "« Vous êtes le phénix des hôtes de ces bois. » — La Fontaine, Le Corbeau et le Renard, Fables I, 2 (1668). Le renard veut obtenir le fromage.",
+          "prompt": "Analysez le rapport entre le choix lexical et l’intention du locuteur.",
+          "hint": null,
+          "correction": "Phénix désigne un être exceptionnel dans cet emploi métaphorique. Le renard valorise le corbeau pour le flatter et obtenir son fromage.",
+          "criteria": [
+            "Je cite phénix.",
+            "J’explique la métaphore valorisante.",
+            "Je relie l’éloge à l’intention du renard."
+          ]
+        },
+        {
+          "id": "LEX-A-lexique-synthese-interpretation-4",
+          "text": "« Les sanglots longs / Des violons / De l’automne / Blessent mon cœur / D’une langueur / Monotone. » — Verlaine, Chanson d’automne, Poèmes saturniens (1866).",
+          "prompt": "Interprétez le rapprochement des domaines lexicaux.",
+          "hint": null,
+          "correction": "Violons évoque la musique ; sanglots, blessent et langueur la souffrance. Leur association fait de la musique automnale l’expression d’une mélancolie intime.",
+          "criteria": [
+            "Je cite le lexique musical.",
+            "Je cite les indices de souffrance.",
+            "J’explique leur rapprochement."
+          ]
+        },
+        {
+          "id": "LEX-A-lexique-synthese-interpretation-5",
+          "text": "« La raison du plus fort est toujours la meilleure » — La Fontaine, Le Loup et l’Agneau, Fables I, 10 (1668). Le loup dévore l’agneau malgré ses arguments.",
+          "prompt": "Interprétez le jugement apparent en tenant compte de l’issue de la fable.",
+          "hint": null,
+          "correction": "Meilleure semble valoriser la raison du plus fort. L’issue montre pourtant que la force impose sa prétendue raison malgré les arguments de l’agneau. La maxime met en évidence la domination plutôt qu’une supériorité morale.",
+          "criteria": [
+            "Je cite meilleure.",
+            "J’exploite l’issue.",
+            "Je distingue domination et légitimité morale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexique-synthese-redaction",
+      "title": "Rédiger une analyse lexicale",
+      "courseAnchor": "relations-sens",
+      "autonomous": [
+        {
+          "id": "LEX-A-lexique-synthese-redaction-1",
+          "text": "« Je ne regarderai ni l’or du soir qui tombe, / Ni les voiles au loin descendant vers Harfleur » — Victor Hugo, Demain, dès l’aube, Les Contemplations (1856). Le poète se rend sur la tombe de sa fille.",
+          "prompt": "Rédigez une analyse du rapport entre le paysage et l’état du locuteur.",
+          "hint": null,
+          "correction": "L’expression métaphorique « l’or du soir » valorise la lumière du paysage. Pourtant, la négation répétée « ni… ni » marque le refus de contempler ces éléments : le deuil détourne le locuteur des beautés du monde.",
+          "criteria": [
+            "J’intègre des citations.",
+            "J’analyse la valorisation du paysage.",
+            "Je relie la négation au deuil."
+          ]
+        },
+        {
+          "id": "LEX-A-lexique-synthese-redaction-2",
+          "text": "« Je fais souvent ce rêve étrange et pénétrant / D’une femme inconnue, et que j’aime, et qui m’aime » — Verlaine, Mon rêve familier, Poèmes saturniens (1866).",
+          "prompt": "Rédigez une analyse nuancée du vocabulaire qui caractérise le rêve.",
+          "hint": null,
+          "correction": "Les adjectifs « étrange » et « pénétrant » soulignent le caractère inhabituel et l’intensité intime du rêve. La répétition du verbe « aimer », dans des constructions réciproques, lui confère une dimension affective qui empêche de réduire « étrange » à une valeur péjorative.",
+          "criteria": [
+            "J’intègre les adjectifs.",
+            "J’analyse la réciprocité affective.",
+            "Je nuance le jugement."
+          ]
+        },
+        {
+          "id": "LEX-A-lexique-synthese-redaction-3",
+          "text": "« Heureux qui, comme Ulysse, a fait un beau voyage » — Du Bellay, Les Regrets, XXXI (1558), orthographe modernisée.",
+          "prompt": "Rédigez une analyse du jugement exprimé dans ce vers sans extrapoler à tout le sonnet.",
+          "hint": null,
+          "correction": "Les adjectifs « heureux » et « beau » valorisent respectivement le voyageur et son voyage. La comparaison avec Ulysse associe cette expérience à une référence héroïque. Ce vers seul ne permet toutefois pas de conclure à un éloge inconditionnel du voyage dans tout le sonnet.",
+          "criteria": [
+            "J’intègre les deux adjectifs.",
+            "J’analyse la comparaison.",
+            "Je limite la portée de mon interprétation."
+          ]
+        },
+        {
+          "id": "LEX-A-lexique-synthese-redaction-4",
+          "text": "« C’est un trou de verdure où chante une rivière » — Arthur Rimbaud, Le Dormeur du val, Cahiers de Douai (1870).",
+          "prompt": "Rédigez une analyse de la représentation de la nature dans ce vers.",
+          "hint": null,
+          "correction": "Le nom « verdure » évoque une végétation abondante, tandis que le verbe « chante », appliqué à la rivière, personnifie la nature et lui confère une présence sonore agréable. Le paysage apparaît ainsi vivant et accueillant.",
+          "criteria": [
+            "J’intègre deux citations.",
+            "J’analyse le choix lexical et la personnification.",
+            "Je caractérise le paysage sans anticiper abusivement la suite."
+          ]
+        },
+        {
+          "id": "LEX-A-lexique-synthese-redaction-5",
+          "text": "« Va, je ne te hais point. » — Corneille, Le Cid, III, 4 (1637). Chimène s’adresse à Rodrigue, qu’elle aime malgré le conflit qui les oppose.",
+          "prompt": "Rédigez une analyse du choix du verbe et de la négation.",
+          "hint": null,
+          "correction": "Le verbe « haïr » désigne un sentiment opposé à l’amour. Sa négation « ne… point », dans ce contexte, permet à Chimène de suggérer son amour sans le déclarer directement : la litote traduit la retenue du personnage.",
+          "criteria": [
+            "Je cite haïr et la négation.",
+            "J’explique le sens implicite en contexte.",
+            "Je nomme la litote et interprète la retenue."
+          ]
+        }
+      ]
+    }
+  ],
+  "documentaryStatus": "Citations et références à contrôler sur éditions de référence avant publication ; réemploi pédagogique volontaire."
+}
