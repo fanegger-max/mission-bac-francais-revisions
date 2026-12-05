@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "lexique-synthese-reperage",
+      "questions": [
+        {
+          "id": "LEX-T-lexique-synthese-reperage-1",
+          "prompt": "Il promettait un avenir radieux, mais ne voyait désormais qu’un avenir sombre. Quelle relation unit radieux et sombre dans ce contexte ?",
+          "answer": "Une antonymie",
+          "distractors": [
+            "Une homophonie",
+            "Une relation de famille de mots"
+          ],
+          "explanation": "Les adjectifs opposent deux représentations de l’avenir, l’une heureuse, l’autre inquiétante.",
+          "topic": "lexique-synthese-reperage"
+        },
+        {
+          "id": "LEX-T-lexique-synthese-reperage-2",
+          "prompt": "Les étals débordaient de pêches, de prunes et d’abricots. Quel procédé lexical rassemble ces trois noms sous le terme fruits ?",
+          "answer": "Une relation entre termes spécifiques et terme générique",
+          "distractors": [
+            "Une polysémie",
+            "Une paronymie"
+          ],
+          "explanation": "Chaque fruit nommé appartient à la catégorie générale des fruits.",
+          "topic": "lexique-synthese-reperage"
+        },
+        {
+          "id": "LEX-T-lexique-synthese-reperage-3",
+          "prompt": "Le doute rongeait peu à peu sa confiance. Quel emploi du verbe ronger observe-t-on ?",
+          "answer": "Un emploi figuré",
+          "distractors": [
+            "Un emploi propre désignant une morsure réelle",
+            "Un emploi homophone"
+          ],
+          "explanation": "Le verbe évoque par analogie une destruction progressive de la confiance.",
+          "topic": "lexique-synthese-reperage"
+        },
+        {
+          "id": "LEX-T-lexique-synthese-reperage-4",
+          "prompt": "Les cloches tintaient, les trompettes retentissaient et les tambours résonnaient. Quel champ lexical domine ?",
+          "answer": "Celui des sons",
+          "distractors": [
+            "Celui des couleurs",
+            "Celui des odeurs"
+          ],
+          "explanation": "Les noms d’instruments et les verbes de perception sonore construisent une évocation auditive.",
+          "topic": "lexique-synthese-reperage"
+        },
+        {
+          "id": "LEX-T-lexique-synthese-reperage-5",
+          "prompt": "Il dénonçait les manœuvres sordides de son rival. Quelle valeur prend sordides ?",
+          "answer": "Une valeur péjorative",
+          "distractors": [
+            "Une valeur méliorative",
+            "Une valeur strictement quantitative"
+          ],
+          "explanation": "Sordides exprime ici une condamnation morale des manœuvres.",
+          "topic": "lexique-synthese-reperage"
+        }
+      ]
+    },
+    {
+      "id": "lexique-synthese-interpretation",
+      "questions": [
+        {
+          "id": "LEX-T-lexique-synthese-interpretation-1",
+          "prompt": "La ville déployait ses avenues majestueuses, ses palais splendides et ses places imposantes. Quels procédés contribuent à sa valorisation ?",
+          "answer": "Le champ lexical de l’architecture et les adjectifs mélioratifs",
+          "distractors": [
+            "L’homophonie et les adjectifs péjoratifs",
+            "La troncation et les antonymes"
+          ],
+          "explanation": "Avenues, palais et places évoquent l’architecture urbaine ; majestueuses, splendides et imposantes soulignent sa grandeur.",
+          "topic": "lexique-synthese-interpretation"
+        },
+        {
+          "id": "LEX-T-lexique-synthese-interpretation-2",
+          "prompt": "Il se croyait au sommet de la gloire ; le voilà précipité dans l’abîme de l’oubli. Quelle interprétation est justifiée ?",
+          "answer": "Les images spatiales opposées représentent le passage du succès à la déchéance.",
+          "distractors": [
+            "Le texte décrit uniquement une chute physique.",
+            "Les termes gloire et oubli expriment le même état."
+          ],
+          "explanation": "Sommet et abîme sont employés au sens figuré ; leur opposition accompagne celle de la gloire et de l’oubli.",
+          "topic": "lexique-synthese-interpretation"
+        },
+        {
+          "id": "LEX-T-lexique-synthese-interpretation-3",
+          "prompt": "Les coupes débordaient, les plats se succédaient, tandis que les invités faméliques restaient derrière la grille. Quel effet produit le lexique ?",
+          "answer": "Il oppose l’abondance du repas à la faim des personnes exclues.",
+          "distractors": [
+            "Il souligne que tous les invités mangent à leur faim.",
+            "Il présente un repas ordinaire sans contraste."
+          ],
+          "explanation": "Débordaient et se succédaient suggèrent l’abondance, tandis que faméliques évoque une faim extrême.",
+          "topic": "lexique-synthese-interpretation"
+        },
+        {
+          "id": "LEX-T-lexique-synthese-interpretation-4",
+          "prompt": "« Quelle délicatesse ! » s’écria-t-elle lorsqu’il révéla publiquement son secret. Comment interpréter le nom délicatesse ?",
+          "answer": "Sa valeur méliorative apparente est détournée par l’ironie.",
+          "distractors": [
+            "Il désigne ici une qualité physique mesurable.",
+            "Il constitue un éloge confirmé par le contexte."
+          ],
+          "explanation": "La révélation publique du secret contredit l’éloge apparent de la délicatesse.",
+          "topic": "lexique-synthese-interpretation"
+        },
+        {
+          "id": "LEX-T-lexique-synthese-interpretation-5",
+          "prompt": "Le tyran étouffait toute protestation, bâillonnait ses opposants et muselait la presse. Quelle interprétation associe les procédés lexicaux ?",
+          "answer": "Les emplois liés à l’empêchement de parler représentent la suppression de la liberté d’expression.",
+          "distractors": [
+            "Les verbes prouvent que tous les opposants portent un bâillon réel.",
+            "Les verbes valorisent le dialogue politique."
+          ],
+          "explanation": "Étouffer, bâillonner et museler convergent vers l’idée de faire taire ; les emplois figurés rendent sensible la répression.",
+          "topic": "lexique-synthese-interpretation"
+        }
+      ]
+    },
+    {
+      "id": "lexique-synthese-redaction",
+      "questions": [
+        {
+          "id": "LEX-T-lexique-synthese-redaction-1",
+          "prompt": "Les façades lépreuses, les escaliers vermoulus et les toits délabrés bordaient la rue. Quelle analyse est la mieux justifiée ?",
+          "answer": "Les adjectifs « lépreuses », « vermoulus » et « délabrés » construisent une image dégradée du quartier.",
+          "distractors": [
+            "Le quartier est triste parce que le narrateur a perdu sa famille.",
+            "Le texte contient des adjectifs intéressants."
+          ],
+          "explanation": "La première analyse cite des indices précis et explique leur effet sans inventer de contexte.",
+          "topic": "lexique-synthese-redaction"
+        },
+        {
+          "id": "LEX-T-lexique-synthese-redaction-2",
+          "prompt": "L’espoir germait en lui et grandissait chaque jour. Quelle analyse convient ?",
+          "answer": "Le verbe « germait », emprunté au lexique végétal et employé au sens figuré, représente la naissance progressive de l’espoir.",
+          "distractors": [
+            "Le verbe « germait » prouve que le personnage cultive un jardin.",
+            "L’auteur utilise une métaphore pour faire joli."
+          ],
+          "explanation": "La réponse identifie le sens figuré, cite le mot et explique l’image de la croissance.",
+          "topic": "lexique-synthese-redaction"
+        },
+        {
+          "id": "LEX-T-lexique-synthese-redaction-3",
+          "prompt": "Les uns célébraient la réforme comme une délivrance ; les autres la dénonçaient comme un désastre. Quelle analyse est pertinente ?",
+          "answer": "L’opposition entre « délivrance » et « désastre », aux connotations respectivement positive et négative, révèle deux jugements opposés sur la réforme.",
+          "distractors": [
+            "Le narrateur approuve nécessairement la réforme.",
+            "Les deux groupes pensent la même chose."
+          ],
+          "explanation": "Les termes cités permettent de distinguer les jugements sans attribuer au narrateur une opinion non exprimée.",
+          "topic": "lexique-synthese-redaction"
+        },
+        {
+          "id": "LEX-T-lexique-synthese-redaction-4",
+          "prompt": "Un murmure parcourut la salle, puis une clameur s’éleva. Quelle analyse rend compte de la nuance lexicale ?",
+          "answer": "Le passage de « murmure » à « clameur » traduit une augmentation de l’intensité sonore.",
+          "distractors": [
+            "Les deux noms sont des synonymes parfaitement interchangeables.",
+            "Le texte décrit une diminution du bruit."
+          ],
+          "explanation": "Les deux noms renvoient à des sons collectifs mais se distinguent par leur intensité.",
+          "topic": "lexique-synthese-redaction"
+        },
+        {
+          "id": "LEX-T-lexique-synthese-redaction-5",
+          "prompt": "Le personnage qualifie son rival de « parasite » qui profite du travail des autres. Quelle analyse est la plus précise ?",
+          "answer": "Le nom « parasite », employé au sens figuré et à valeur péjorative, présente le rival comme quelqu’un qui vit aux dépens d’autrui.",
+          "distractors": [
+            "Le rival est réellement un insecte.",
+            "Le mot « parasite » montre que le narrateur déteste tous les personnages."
+          ],
+          "explanation": "L’analyse relie le mot, son emploi figuré et le jugement du personnage qui parle.",
+          "topic": "lexique-synthese-redaction"
+        }
+      ]
+    }
+  ]
+}
