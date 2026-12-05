@@ -1,0 +1,204 @@
+{
+  "modules": [
+    {
+      "id": "homophonie",
+      "title": "Les homophones",
+      "courseAnchor": "relations-forme",
+      "autonomous": [
+        {
+          "id": "LEX-A-homophonie-1",
+          "text": "Le conte raconte les aventures d’un comte qui règle ses comptes.",
+          "prompt": "Analysez les relations de forme entre conte, comte et comptes, puis expliquez leurs sens.",
+          "hint": null,
+          "correction": "Conte désigne un récit, comte un titre de noblesse, comptes des relevés ou calculs. Ces formes sont homophones mais leurs graphies et leurs sens diffèrent.",
+          "criteria": [
+            "Je relève les trois formes.",
+            "Je distingue leurs sens.",
+            "Je nomme l’homophonie."
+          ]
+        },
+        {
+          "id": "LEX-A-homophonie-2",
+          "text": "Le maire observe la mer avec sa mère.",
+          "prompt": "Expliquez comment le contexte permet de distinguer les trois noms.",
+          "hint": null,
+          "correction": "Maire désigne un élu municipal, mer une étendue d’eau salée, mère un parent. Les déterminants et les relations syntaxiques contribuent à identifier les référents.",
+          "criteria": [
+            "Je définis les trois noms.",
+            "Je nomme l’homophonie.",
+            "J’exploite les indices grammaticaux."
+          ]
+        },
+        {
+          "id": "LEX-A-homophonie-3",
+          "text": "Il faut prendre en compte les arguments du personnage. / Le personnage conte ses aventures.",
+          "prompt": "Expliquez les différences grammaticales et sémantiques entre compte et conte.",
+          "hint": null,
+          "correction": "Compte est un nom dans la locution prendre en compte, qui signifie tenir compte de ; conte est une forme du verbe conter, qui signifie raconter. Les deux formes sont homophones.",
+          "criteria": [
+            "Je distingue nom et verbe.",
+            "J’explique les deux emplois.",
+            "Je nomme la relation de forme."
+          ]
+        },
+        {
+          "id": "LEX-A-homophonie-4",
+          "text": "Le cygne apparaît sur le lac. / Ce geste est un signe de confiance.",
+          "prompt": "Expliquez pourquoi ces mots ne constituent pas une famille malgré leur prononciation commune.",
+          "hint": null,
+          "correction": "Cygne désigne un oiseau ; signe désigne ici une manifestation qui permet de comprendre quelque chose. La prononciation commune ne constitue pas un lien morphologique ou sémantique.",
+          "criteria": [
+            "Je définis les deux mots.",
+            "Je nomme l’homophonie.",
+            "Je distingue homophonie et famille."
+          ]
+        },
+        {
+          "id": "LEX-A-homophonie-5",
+          "text": "Un ver vert se dirige vers un verre.",
+          "prompt": "Analysez le jeu sonore en distinguant les classes grammaticales et les sens.",
+          "hint": null,
+          "correction": "Ver est un nom désignant un animal, vert un adjectif de couleur, vers une préposition de direction et verre un nom désignant ici un récipient. Leur homophonie produit un jeu sonore.",
+          "criteria": [
+            "Je relève les quatre formes.",
+            "Je distingue leurs classes et sens.",
+            "J’explique le jeu sonore."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homographie",
+      "title": "Les homographes",
+      "courseAnchor": "relations-forme",
+      "autonomous": [
+        {
+          "id": "LEX-A-homographie-1",
+          "text": "Le vent souffle de l’est. / Il est arrivé.",
+          "prompt": "Analysez les deux formes est en précisant leur classe, leur sens et leur prononciation.",
+          "hint": null,
+          "correction": "Est est d’abord un nom désignant un point cardinal, puis une forme du verbe être employée comme auxiliaire. Le nom se prononce avec le s et le t, contrairement au verbe dans ce contexte.",
+          "criteria": [
+            "Je distingue nom et auxiliaire.",
+            "Je précise les sens.",
+            "Je distingue homographie et homophonie."
+          ]
+        },
+        {
+          "id": "LEX-A-homographie-2",
+          "text": "Les poules couvent leurs œufs. / Les bâtiments du couvent sont anciens.",
+          "prompt": "Justifiez les différences de classe et de prononciation à partir de la syntaxe.",
+          "hint": null,
+          "correction": "Couvent est d’abord le verbe couver au présent, sujet les poules, puis un nom complément de bâtiments, introduit par du. La graphie est identique mais la prononciation diffère.",
+          "criteria": [
+            "Je reconnais le verbe et son sujet.",
+            "Je reconnais le nom et sa fonction.",
+            "Je nomme l’homographie."
+          ]
+        },
+        {
+          "id": "LEX-A-homographie-3",
+          "text": "Un tour de magie. / Une tour médiévale.",
+          "prompt": "Analysez les indices grammaticaux qui distinguent les deux noms.",
+          "hint": null,
+          "correction": "Le nom masculin tour désigne ici un procédé de prestidigitation ; le nom féminin tour désigne un bâtiment élevé. Les déterminants et les accords permettent de les distinguer ; ils sont homographes et homophones.",
+          "criteria": [
+            "Je distingue les sens.",
+            "Je relève les genres.",
+            "Je nomme les relations de forme."
+          ]
+        },
+        {
+          "id": "LEX-A-homographie-4",
+          "text": "Il convient de se fier à ses preuves. / Il est fier de son résultat.",
+          "prompt": "Analysez les deux emplois de fier.",
+          "hint": null,
+          "correction": "Dans se fier, fier est un infinitif pronominal signifiant faire confiance ; dans est fier, c’est un adjectif attribut du sujet. Les formes sont homographes mais se prononcent différemment.",
+          "criteria": [
+            "Je reconnais l’infinitif.",
+            "Je reconnais l’adjectif attribut.",
+            "Je distingue les prononciations."
+          ]
+        },
+        {
+          "id": "LEX-A-homographie-5",
+          "text": "Le juge siège au tribunal. / Le siège est inconfortable.",
+          "prompt": "Analysez les classes et les fonctions des deux formes siège.",
+          "hint": null,
+          "correction": "Le premier siège est le verbe siéger, dont le juge est sujet ; le second est un nom masculin, sujet de est. Les formes sont homographes et homophones.",
+          "criteria": [
+            "Je distingue verbe et nom.",
+            "Je précise leurs rôles syntaxiques.",
+            "Je nomme les relations de forme."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paronymie",
+      "title": "Les paronymes et la précision lexicale",
+      "courseAnchor": "relations-forme",
+      "autonomous": [
+        {
+          "id": "LEX-A-paronymie-1",
+          "text": "Le narrateur fait illusion à son passé sans le raconter.",
+          "prompt": "Corrigez la confusion lexicale et justifiez votre choix.",
+          "hint": null,
+          "correction": "Il fait allusion à son passé. Une allusion est une référence indirecte ; une illusion est une perception ou une croyance trompeuse.",
+          "criteria": [
+            "Je corrige illusion en allusion.",
+            "Je définis les deux noms.",
+            "Je justifie par le contexte."
+          ]
+        },
+        {
+          "id": "LEX-A-paronymie-2",
+          "text": "Le critique souligne l’imminence de cet écrivain dans le monde littéraire.",
+          "prompt": "Corrigez le mot impropre et expliquez la distinction.",
+          "hint": null,
+          "correction": "Le critique souligne l’éminence de cet écrivain, c’est-à-dire son rang ou sa qualité remarquable. Imminence désigne le caractère de ce qui va survenir très bientôt.",
+          "criteria": [
+            "Je propose éminence.",
+            "Je définis éminence.",
+            "Je distingue imminence."
+          ]
+        },
+        {
+          "id": "LEX-A-paronymie-3",
+          "text": "Le personnage cherche à élucider les questions gênantes en refusant d’y répondre.",
+          "prompt": "Corrigez le verbe et expliquez pourquoi la correction est nécessaire.",
+          "hint": null,
+          "correction": "Il cherche à éluder les questions : il évite de les traiter. Élucider signifie éclaircir ou résoudre ce qui est obscur.",
+          "criteria": [
+            "Je propose éluder.",
+            "Je définis les deux verbes.",
+            "Je justifie par le refus de répondre."
+          ]
+        },
+        {
+          "id": "LEX-A-paronymie-4",
+          "text": "Le témoin a apporté une précision sur les faits. / Le témoin a fait preuve de prévision.",
+          "prompt": "Expliquez les sens de précision et prévision puis rédigez une phrase pertinente pour chacun.",
+          "hint": null,
+          "correction": "Précision désigne ici un détail exact ou complémentaire ; prévision désigne l’anticipation d’un événement. Exemples : Il apporte une précision sur la date. La prévision d’une tempête entraîne l’annulation du voyage.",
+          "criteria": [
+            "Je définis les deux mots.",
+            "Je rédige deux phrases adaptées."
+          ]
+        },
+        {
+          "id": "LEX-A-paronymie-5",
+          "text": "L’auteur dépeint la situation avec une grande compassion. / Il approuve les défauts de son héros avec complaisance.",
+          "prompt": "Comparez les deux noms et expliquez pourquoi ils ne sont pas interchangeables.",
+          "hint": null,
+          "correction": "Compassion désigne la sensibilité à la souffrance d’autrui ; complaisance désigne ici une indulgence excessive envers les défauts. Les mots sont proches par leur forme mais distincts par leur sens.",
+          "criteria": [
+            "Je définis compassion.",
+            "Je définis complaisance.",
+            "Je justifie leur différence en contexte."
+          ]
+        }
+      ]
+    }
+  ]
+}
