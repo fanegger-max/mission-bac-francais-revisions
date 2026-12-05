@@ -88,7 +88,7 @@
         "Pronom interrogatif",
         "Déterminant"
       ],
-      "explanation": "Lequel reprend banc et introduit une relative ; il est précédé de la préposition sur.",
+      "explanation": "Lequel est un pronom relatif qui reprend le nom banc. Il est précédé de la préposition sur ; le groupe sur lequel introduit la relative.",
       "hint": "Observe le lien avec banc."
     },
     {
@@ -374,7 +374,8 @@
       "criteria": [
         "Délimiter la relative substantive.",
         "Constater l’absence d’antécédent exprimé.",
-        "Identifier la fonction sujet de la relative entière."
+        "Identifier la fonction sujet de la relative entière.",
+        "Identifier qui comme sujet de respecte."
       ]
     }
   ],
@@ -420,7 +421,7 @@
     {
       "id": "REL-A4",
       "text": "La collègue avec laquelle je prépare ce projet connaît le sujet dont nous discutons.",
-      "prompt": "Analyse la nature des pronoms relatifs et la fonction de chacun des groupes relatifs avec laquelle et dont. Justifie par reconstruction.",
+      "prompt": "Analyse la nature des pronoms relatifs et la fonction du groupe « avec laquelle » puis celle de « dont ». Justifie par reconstruction.",
       "hint": null,
       "correction": "Laquelle est un pronom relatif, antécédent collègue. Je prépare ce projet avec cette collègue : avec laquelle est complément circonstanciel d’accompagnement. Dont est un pronom relatif, antécédent sujet. Nous discutons de ce sujet : dont est COI de discutons.",
       "criteria": [
@@ -470,7 +471,7 @@
     {
       "id": "REL-A8",
       "text": "La nouvelle que le directeur a annoncée a surpris les élèves.",
-      "prompt": "Remplace la relative par une complétive en conservant le nom nouvelle, puis explique le changement de nature de que. Donne un contenu possible à la nouvelle.",
+      "prompt": "Remplace la relative par une complétive en conservant le nom « nouvelle », puis explique le changement de nature de « que ». Invente un contenu possible pour la nouvelle.",
       "hint": null,
       "correction": "Exemple : La nouvelle que le lycée fermera demain a surpris les élèves. Dans la phrase initiale, que est un pronom relatif COD de a annoncée : Le directeur a annoncé la nouvelle. Dans la transformation, que est une conjonction de subordination sans fonction dans le lycée fermera demain ; la complétive précise le contenu de la nouvelle.",
       "criteria": [
