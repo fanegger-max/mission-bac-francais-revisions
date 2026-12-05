@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "synonymie",
+      "questions": [
+        {
+          "id": "LEX-T-synonymie-1",
+          "prompt": "Un chemin ardu mène au sommet. Quel adjectif remplace ardu ?",
+          "answer": "Difficile",
+          "distractors": [
+            "Large",
+            "Rectiligne"
+          ],
+          "explanation": "Ardu signifie ici difficile à parcourir.",
+          "topic": "synonymie"
+        },
+        {
+          "id": "LEX-T-synonymie-2",
+          "prompt": "Elle nourrit un vif intérêt pour l’histoire. Quel verbe remplace nourrit ?",
+          "answer": "Éprouve",
+          "distractors": [
+            "Alimente matériellement",
+            "Efface"
+          ],
+          "explanation": "Nourrir un intérêt signifie ici éprouver cet intérêt.",
+          "topic": "synonymie"
+        },
+        {
+          "id": "LEX-T-synonymie-3",
+          "prompt": "Il refuse catégoriquement. Quel adverbe conserve le sens ?",
+          "answer": "Fermement",
+          "distractors": [
+            "Timidement",
+            "Rarement"
+          ],
+          "explanation": "Catégoriquement marque un refus ferme.",
+          "topic": "synonymie"
+        },
+        {
+          "id": "LEX-T-synonymie-4",
+          "prompt": "Quel adjectif exprime une fatigue plus intense que fatigué ?",
+          "answer": "Épuisé",
+          "distractors": [
+            "Reposé",
+            "Distrait"
+          ],
+          "explanation": "Épuisé marque un degré supérieur de fatigue.",
+          "topic": "synonymie"
+        },
+        {
+          "id": "LEX-T-synonymie-5",
+          "prompt": "Il saisit la signification du message. Quel verbe convient ?",
+          "answer": "Comprend",
+          "distractors": [
+            "Attrape",
+            "Rédige"
+          ],
+          "explanation": "Saisir signifie ici comprendre.",
+          "topic": "synonymie"
+        }
+      ]
+    },
+    {
+      "id": "antonymie",
+      "questions": [
+        {
+          "id": "LEX-T-antonymie-1",
+          "prompt": "Une décision provisoire. Quel adjectif exprime le contraire de provisoire ?",
+          "answer": "Définitive",
+          "distractors": [
+            "Prudente",
+            "Rapide"
+          ],
+          "explanation": "Provisoire s’oppose à définitif.",
+          "topic": "antonymie"
+        },
+        {
+          "id": "LEX-T-antonymie-2",
+          "prompt": "Un terrain sec. Quel adjectif exprime le contraire de sec ?",
+          "answer": "Humide",
+          "distractors": [
+            "Vaste",
+            "Dur"
+          ],
+          "explanation": "Sec et humide s’opposent par leur teneur en eau.",
+          "topic": "antonymie"
+        },
+        {
+          "id": "LEX-T-antonymie-3",
+          "prompt": "Quel est l’antonyme de généreux lorsqu’on parle d’une personne qui donne volontiers ?",
+          "answer": "Avare",
+          "distractors": [
+            "Courageux",
+            "Sociable"
+          ],
+          "explanation": "Avare désigne une personne peu disposée à donner.",
+          "topic": "antonymie"
+        },
+        {
+          "id": "LEX-T-antonymie-4",
+          "prompt": "Quelle paire exprime une opposition réciproque ?",
+          "answer": "Donner / recevoir",
+          "distractors": [
+            "Ouvert / fermé",
+            "Long / court"
+          ],
+          "explanation": "Le don met en relation celui qui donne et celui qui reçoit.",
+          "topic": "antonymie"
+        },
+        {
+          "id": "LEX-T-antonymie-5",
+          "prompt": "Une réponse explicite. Quel adjectif exprime le contraire ?",
+          "answer": "Implicite",
+          "distractors": [
+            "Exacte",
+            "Détaillée"
+          ],
+          "explanation": "Implicite signifie que le sens doit être déduit.",
+          "topic": "antonymie"
+        }
+      ]
+    },
+    {
+      "id": "hyperonymie",
+      "questions": [
+        {
+          "id": "LEX-T-hyperonymie-1",
+          "prompt": "Quel terme générique englobe marteau, scie et tournevis ?",
+          "answer": "Outil",
+          "distractors": [
+            "Atelier",
+            "Métal"
+          ],
+          "explanation": "Ces trois objets sont des outils.",
+          "topic": "hyperonymie"
+        },
+        {
+          "id": "LEX-T-hyperonymie-2",
+          "prompt": "Quel terme est plus spécifique que vêtement ?",
+          "answer": "Manteau",
+          "distractors": [
+            "Objet",
+            "Tissu"
+          ],
+          "explanation": "Un manteau est une sorte de vêtement.",
+          "topic": "hyperonymie"
+        },
+        {
+          "id": "LEX-T-hyperonymie-3",
+          "prompt": "Un saumon remonta le courant. Ce poisson franchit un obstacle. Quel est le terme générique ?",
+          "answer": "Poisson",
+          "distractors": [
+            "Saumon",
+            "Courant"
+          ],
+          "explanation": "Poisson désigne la catégorie à laquelle appartient le saumon.",
+          "topic": "hyperonymie"
+        },
+        {
+          "id": "LEX-T-hyperonymie-4",
+          "prompt": "Quelle série va du plus général au plus spécifique ?",
+          "answer": "Fruit → agrume → citron",
+          "distractors": [
+            "Citron → fruit → agrume",
+            "Agrume → citron → fruit"
+          ],
+          "explanation": "Le citron est un agrume, lui-même un fruit.",
+          "topic": "hyperonymie"
+        },
+        {
+          "id": "LEX-T-hyperonymie-5",
+          "prompt": "Pourquoi roue n’est-il pas un terme spécifique de voiture ?",
+          "answer": "Une roue est une partie de la voiture.",
+          "distractors": [
+            "Une roue est une sorte de voiture.",
+            "Les deux mots sont synonymes."
+          ],
+          "explanation": "Une relation partie-tout n’est pas une relation de catégorie.",
+          "topic": "hyperonymie"
+        }
+      ]
+    },
+    {
+      "id": "champ-lexical-identification",
+      "questions": [
+        {
+          "id": "LEX-T-champ-lexical-identification-1",
+          "prompt": "Les semences germaient ; le cultivateur labourait puis irriguait ses parcelles. Quel domaine domine ?",
+          "answer": "L’agriculture",
+          "distractors": [
+            "La navigation",
+            "La justice"
+          ],
+          "explanation": "Semences, cultivateur, labourer et irriguer renvoient à l’agriculture.",
+          "topic": "champ-lexical-identification"
+        },
+        {
+          "id": "LEX-T-champ-lexical-identification-2",
+          "prompt": "Le coureur accéléra, franchit la ligne et remporta la médaille. Quel champ lexical domine ?",
+          "answer": "La compétition sportive",
+          "distractors": [
+            "La cuisine",
+            "Le sommeil"
+          ],
+          "explanation": "Coureur, ligne d’arrivée et médaille évoquent la compétition.",
+          "topic": "champ-lexical-identification"
+        },
+        {
+          "id": "LEX-T-champ-lexical-identification-3",
+          "prompt": "Le violoncelle résonnait ; le pianiste suivait la partition. Quel mot appartient au champ lexical de la musique ?",
+          "answer": "Partition",
+          "distractors": [
+            "Suivait",
+            "Le"
+          ],
+          "explanation": "Partition désigne un support de notation musicale.",
+          "topic": "champ-lexical-identification"
+        },
+        {
+          "id": "LEX-T-champ-lexical-identification-4",
+          "prompt": "Quel ensemble forme un champ lexical de la chaleur ?",
+          "answer": "Brûlant, fournaise, canicule",
+          "distractors": [
+            "Brouillard, pluie, nuage",
+            "Glace, givre, gel"
+          ],
+          "explanation": "Brûlant, fournaise et canicule évoquent la chaleur.",
+          "topic": "champ-lexical-identification"
+        },
+        {
+          "id": "LEX-T-champ-lexical-identification-5",
+          "prompt": "Le boulanger pétrit la pâte, la laisse lever et enfourne les miches. Quel verbe évoque la cuisson ?",
+          "answer": "Enfourne",
+          "distractors": [
+            "Laisse",
+            "Pétrit"
+          ],
+          "explanation": "Enfourner signifie mettre au four.",
+          "topic": "champ-lexical-identification"
+        }
+      ]
+    },
+    {
+      "id": "champs-lexicaux-relations",
+      "questions": [
+        {
+          "id": "LEX-T-champs-lexicaux-relations-1",
+          "prompt": "Les vitrines regorgeaient de bijoux ; sur le trottoir, un homme affamé mendiait. Quels domaines s’opposent ?",
+          "answer": "La richesse et la misère",
+          "distractors": [
+            "La vitesse et la lenteur",
+            "La jeunesse et la vieillesse"
+          ],
+          "explanation": "Bijoux et abondance contrastent avec la faim et la mendicité.",
+          "topic": "champs-lexicaux-relations"
+        },
+        {
+          "id": "LEX-T-champs-lexicaux-relations-2",
+          "prompt": "Les pétales s’ouvraient, les bourgeons éclataient et les oiseaux chantaient. Quels domaines s’associent ?",
+          "answer": "La végétation et la vie animale",
+          "distractors": [
+            "La guerre et la paix",
+            "La maladie et la médecine"
+          ],
+          "explanation": "Les végétaux et les oiseaux évoquent ensemble la nature vivante.",
+          "topic": "champs-lexicaux-relations"
+        },
+        {
+          "id": "LEX-T-champs-lexicaux-relations-3",
+          "prompt": "Les applaudissements et les acclamations cessèrent ; des huées et des sifflets retentirent. Quelle relation domine ?",
+          "answer": "Une opposition entre approbation et rejet",
+          "distractors": [
+            "Une synonymie entre tous les mots",
+            "Une relation de partie à tout"
+          ],
+          "explanation": "Les réactions favorables sont remplacées par des manifestations de rejet.",
+          "topic": "champs-lexicaux-relations"
+        },
+        {
+          "id": "LEX-T-champs-lexicaux-relations-4",
+          "prompt": "La fièvre montait, les douleurs persistaient ; les remèdes et les soins le soulageaient. Quels domaines se complètent ?",
+          "answer": "La maladie et le traitement",
+          "distractors": [
+            "La richesse et le commerce",
+            "La mer et le voyage"
+          ],
+          "explanation": "Les soins répondent aux symptômes de la maladie.",
+          "topic": "champs-lexicaux-relations"
+        },
+        {
+          "id": "LEX-T-champs-lexicaux-relations-5",
+          "prompt": "Il rêvait de festins et de mets raffinés, mais ne trouvait qu’une croûte de pain. Quel contraste est construit ?",
+          "answer": "L’abondance rêvée et le manque réel",
+          "distractors": [
+            "Deux repas également abondants",
+            "Deux lieux opposés"
+          ],
+          "explanation": "Le rêve d’abondance contraste avec la pauvreté du repas.",
+          "topic": "champs-lexicaux-relations"
+        }
+      ]
+    },
+    {
+      "id": "champs-lexicaux-interpretation",
+      "questions": [
+        {
+          "id": "LEX-T-champs-lexicaux-interpretation-1",
+          "prompt": "Le grenier était désert, les meubles abandonnés, les portraits couverts de poussière. Quel effet produit ce lexique ?",
+          "answer": "Il suggère un lieu délaissé.",
+          "distractors": [
+            "Il décrit une fête animée.",
+            "Il valorise la modernité du lieu."
+          ],
+          "explanation": "Désert, abandonnés et poussière suggèrent l’absence d’entretien et de présence.",
+          "topic": "champs-lexicaux-interpretation"
+        },
+        {
+          "id": "LEX-T-champs-lexicaux-interpretation-2",
+          "prompt": "Les promesses scintillaient comme des joyaux, mais se révélaient de simples verroteries. Que suggère le lexique des objets précieux ?",
+          "answer": "Une valeur séduisante mais trompeuse",
+          "distractors": [
+            "Une description objective d’un bijoutier",
+            "Une richesse certaine"
+          ],
+          "explanation": "Le contraste entre joyaux et verroteries suggère des promesses sans valeur réelle.",
+          "topic": "champs-lexicaux-interpretation"
+        },
+        {
+          "id": "LEX-T-champs-lexicaux-interpretation-3",
+          "prompt": "Il bondissait, courait, escaladait les rochers sans reprendre haleine. Quel effet produit le lexique du mouvement ?",
+          "answer": "Il souligne l’énergie du personnage.",
+          "distractors": [
+            "Il souligne son immobilité.",
+            "Il décrit sa tristesse."
+          ],
+          "explanation": "Les verbes d’action successifs traduisent une activité intense.",
+          "topic": "champs-lexicaux-interpretation"
+        },
+        {
+          "id": "LEX-T-champs-lexicaux-interpretation-4",
+          "prompt": "Les couloirs du palais étaient un labyrinthe : pièges, détours et impasses l’attendaient. Quelle interprétation est justifiée ?",
+          "answer": "Le lieu apparaît comme un espace où il est difficile de s’orienter et d’avancer.",
+          "distractors": [
+            "Le palais est nécessairement une prison réelle.",
+            "Le personnage connaît parfaitement le chemin."
+          ],
+          "explanation": "Labyrinthe, détours et impasses suggèrent la difficulté du parcours.",
+          "topic": "champs-lexicaux-interpretation"
+        },
+        {
+          "id": "LEX-T-champs-lexicaux-interpretation-5",
+          "prompt": "Sa colère couvait, puis ses reproches jaillirent et embrasèrent la discussion. Quel effet produit le lexique du feu ?",
+          "answer": "Il représente la montée et la propagation de la colère.",
+          "distractors": [
+            "Il prouve qu’un incendie a lieu.",
+            "Il montre que la discussion s’apaise."
+          ],
+          "explanation": "Couvait, jaillirent et embrasèrent donnent une image de l’intensification du conflit.",
+          "topic": "champs-lexicaux-interpretation"
+        }
+      ]
+    }
+  ]
+}
