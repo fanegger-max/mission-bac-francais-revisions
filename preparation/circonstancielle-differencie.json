@@ -1,0 +1,201 @@
+{
+  "guided": [
+    {
+      "id": "CIRC-G1",
+      "text": "Lorsque le soleil se lèvera, nous partirons.",
+      "prompt": "Délimite la subordonnée.",
+      "answer": "Lorsque le soleil se lèvera",
+      "options": [
+        "Lorsque le soleil se lèvera",
+        "le soleil se lèvera",
+        "nous partirons"
+      ],
+      "explanation": "Lorsque est une conjonction de subordination qui appartient à la subordonnée temporelle.",
+      "hint": "Inclus le mot introducteur."
+    },
+    {
+      "id": "CIRC-G2",
+      "text": "Nous avons fermé les fenêtres parce que le vent soufflait.",
+      "prompt": "Délimite la subordonnée.",
+      "answer": "parce que le vent soufflait",
+      "options": [
+        "le vent soufflait",
+        "parce que le vent soufflait",
+        "Nous avons fermé les fenêtres"
+      ],
+      "explanation": "La locution conjonctive parce que introduit la subordonnée entière.",
+      "hint": "Repère les deux verbes conjugués."
+    },
+    {
+      "id": "CIRC-G3",
+      "text": "Nous parlons doucement pour que le bébé puisse dormir.",
+      "prompt": "Quelle valeur exprime la subordonnée ?",
+      "answer": "But",
+      "options": [
+        "Cause",
+        "Conséquence",
+        "But"
+      ],
+      "explanation": "Le sommeil du bébé est l’objectif recherché, non un résultat constaté.",
+      "hint": "Dans quel objectif ?"
+    },
+    {
+      "id": "CIRC-G4",
+      "text": "Si tu viens demain, nous visiterons le musée.",
+      "prompt": "Quelle valeur exprime la subordonnée ?",
+      "answer": "Condition",
+      "options": [
+        "Condition",
+        "Temps",
+        "Cause"
+      ],
+      "explanation": "La visite dépend de la réalisation de l’hypothèse exprimée par si.",
+      "hint": "À quelle condition ?"
+    },
+    {
+      "id": "CIRC-G5",
+      "text": "Bien qu’il soit fatigué, il poursuit sa marche.",
+      "prompt": "Quelle valeur exprime la subordonnée ?",
+      "answer": "Concession",
+      "options": [
+        "Cause",
+        "Concession",
+        "But"
+      ],
+      "explanation": "La fatigue devrait normalement entraîner l’arrêt de la marche, mais celui-ci ne se produit pas.",
+      "hint": "Observe le résultat contraire à celui attendu."
+    },
+    {
+      "id": "CIRC-G6",
+      "text": "Léa préfère la montagne alors que Paul aime la mer.",
+      "prompt": "Quelle valeur exprime la subordonnée ?",
+      "answer": "Opposition",
+      "options": [
+        "Conséquence",
+        "But",
+        "Opposition"
+      ],
+      "explanation": "Alors que oppose ici deux préférences ; aucun obstacle à une conséquence attendue n’est exprimé.",
+      "hint": "Compare les deux préférences."
+    },
+    {
+      "id": "CIRC-G7",
+      "text": "Nous sommes rentrés parce que la nuit tombait.",
+      "prompt": "Quel déplacement conserve la relation de cause ?",
+      "answer": "Parce que la nuit tombait, nous sommes rentrés.",
+      "options": [
+        "Parce que la nuit tombait, nous sommes rentrés.",
+        "Nous sommes parce que la nuit tombait rentrés.",
+        "La nuit tombait parce que nous sommes rentrés."
+      ],
+      "explanation": "La subordonnée entière peut être placée avant la principale sans inverser la cause et son effet.",
+      "hint": "Déplace tout le groupe introduit par parce que."
+    },
+    {
+      "id": "CIRC-G8",
+      "text": "Nous partirons quand le cours sera terminé.",
+      "prompt": "Quel remplacement conserve la valeur temporelle ?",
+      "answer": "Nous partirons à la fin du cours.",
+      "options": [
+        "Nous partirons à cause du cours.",
+        "Nous partirons à la fin du cours.",
+        "Nous partirons pour le cours."
+      ],
+      "explanation": "À la fin du cours est un groupe prépositionnel complément circonstanciel de temps.",
+      "hint": "Cherche un groupe qui indique le moment du départ."
+    },
+    {
+      "id": "CIRC-G9",
+      "text": "Il a beaucoup neigé, si bien que la route est impraticable.",
+      "prompt": "Quel test fonctionne sans changer la construction restante ?",
+      "answer": "La suppression : Il a beaucoup neigé.",
+      "options": [
+        "Le déplacement : Si bien que la route est impraticable, il a beaucoup neigé.",
+        "Le remplacement : Il a beaucoup neigé à cause de la route impraticable.",
+        "La suppression : Il a beaucoup neigé."
+      ],
+      "explanation": "La conséquence non corrélative est supprimable. Le déplacement ne fonctionne pas et le remplacement proposé inverse le rapport logique.",
+      "hint": "Si bien que introduit un résultat."
+    },
+    {
+      "id": "CIRC-G10",
+      "text": "Il parle trop vite pour que nous comprenions ses explications.",
+      "prompt": "Quels éléments forment le système corrélatif ?",
+      "answer": "trop … pour que",
+      "options": [
+        "trop … pour que",
+        "vite … que",
+        "parle … comprenions"
+      ],
+      "explanation": "Trop est un adverbe d’intensité dans la principale, en corrélation avec pour que. La subordonnée exprime une conséquence rendue impossible par l’excès.",
+      "hint": "Cherche l’adverbe d’intensité."
+    },
+    {
+      "id": "CIRC-G11",
+      "text": "Il fait si froid que le lac gèle.",
+      "prompt": "Pourquoi le déplacement de que le lac gèle est-il impossible ?",
+      "answer": "Que dépend du système corrélatif si … que.",
+      "options": [
+        "Toute subordonnée est indéplaçable.",
+        "Que dépend du système corrélatif si … que.",
+        "Le verbe gèle est à l’indicatif."
+      ],
+      "explanation": "Si, adverbe d’intensité dans la principale, appelle ici la subordonnée de conséquence introduite par que. Le déplacement rompt la corrélation.",
+      "hint": "Repère si dans la principale."
+    },
+    {
+      "id": "CIRC-G12",
+      "text": "Nous rentrerons avant que la nuit tombe.",
+      "prompt": "Quel est le mode de tombe ?",
+      "answer": "Subjonctif",
+      "options": [
+        "Indicatif",
+        "Conditionnel",
+        "Subjonctif"
+      ],
+      "explanation": "Avant que impose le subjonctif : la tombée de la nuit est envisagée comme postérieure au retour. La forme tombe est identique à celle de l’indicatif ; la locution permet de trancher.",
+      "hint": "Observe la locution avant que."
+    },
+    {
+      "id": "CIRC-G13",
+      "text": "Nous partirons après que le train sera arrivé.",
+      "prompt": "Quel est le mode de sera arrivé ?",
+      "answer": "Indicatif",
+      "options": [
+        "Indicatif",
+        "Subjonctif",
+        "Impératif"
+      ],
+      "explanation": "Après que se construit avec l’indicatif. Sera arrivé est au futur antérieur : l’arrivée précède le départ.",
+      "hint": "Distingue avant que et après que."
+    },
+    {
+      "id": "CIRC-G14",
+      "text": "Nous répétons pour que chacun puisse réussir.",
+      "prompt": "Pourquoi puisse est-il au subjonctif ?",
+      "answer": "Pour que introduit un objectif envisagé.",
+      "options": [
+        "La réussite est présentée comme un fait constaté.",
+        "Pour que introduit un objectif envisagé.",
+        "Le verbe de la principale est au présent."
+      ],
+      "explanation": "Pour que impose le subjonctif : la réussite est un but recherché, non un résultat affirmé.",
+      "hint": "Identifie la valeur de pour que."
+    },
+    {
+      "id": "CIRC-G15",
+      "text": "Quand la cloche sonne, les élèves sortent et le gardien ferme la grille.",
+      "prompt": "Quelle analyse est correcte ?",
+      "answer": "Quand la cloche sonne : subordonnée circonstancielle de temps, à l’indicatif.",
+      "options": [
+        "Quand la cloche sonne : relative, à l’indicatif.",
+        "Quand la cloche sonne : circonstancielle de cause, au subjonctif.",
+        "Quand la cloche sonne : subordonnée circonstancielle de temps, à l’indicatif."
+      ],
+      "explanation": "Quand introduit une temporelle ; sonne est au présent de l’indicatif. La temporelle initiale peut porter sur les deux actions coordonnées. Un déplacement entre les deux propositions peut modifier cette portée.",
+      "hint": "Identifie le rapport chronologique et le mot introducteur."
+    }
+  ],
+  "intermediate": [],
+  "autonomous": []
+}
