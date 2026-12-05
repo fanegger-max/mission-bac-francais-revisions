@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "lexique-emprunts",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-emprunts-1",
+            "text": "piano",
+            "prompt": "De quelle langue vient ce mot ?",
+            "answer": "Italien",
+            "options": [
+              "Italien",
+              "Espagnol",
+              "Allemand"
+            ],
+            "explanation": "Piano est emprunté à l’italien.",
+            "hint": "Pense au vocabulaire musical."
+          },
+          {
+            "id": "LEX-R-G-emprunts-2",
+            "text": "parking / jardinage / promeneur",
+            "prompt": "Quel mot est un emprunt ?",
+            "answer": "parking",
+            "options": [
+              "jardinage",
+              "promeneur",
+              "parking"
+            ],
+            "explanation": "Parking vient de l’anglais ; les autres sont des dérivés français.",
+            "hint": "Cherche un mot introduit depuis une autre langue."
+          },
+          {
+            "id": "LEX-R-G-emprunts-3",
+            "text": "sieste",
+            "prompt": "De quelle langue vient ce mot ?",
+            "answer": "Espagnol",
+            "options": [
+              "Portugais",
+              "Espagnol",
+              "Italien"
+            ],
+            "explanation": "Sieste vient de l’espagnol siesta.",
+            "hint": "Pense à la péninsule Ibérique."
+          },
+          {
+            "id": "LEX-R-G-emprunts-4",
+            "text": "sponsor",
+            "prompt": "Quel équivalent français convient ?",
+            "answer": "Commanditaire",
+            "options": [
+              "Commanditaire",
+              "Spectateur",
+              "Concurrent"
+            ],
+            "explanation": "Un commanditaire apporte notamment un soutien financier.",
+            "hint": "Pense au financement."
+          },
+          {
+            "id": "LEX-R-G-emprunts-5",
+            "text": "leitmotiv",
+            "prompt": "Que signifie ce mot ?",
+            "answer": "Un motif récurrent",
+            "options": [
+              "Un événement unique",
+              "Une conclusion définitive",
+              "Un motif récurrent"
+            ],
+            "explanation": "Leitmotiv vient de l’allemand et désigne un motif récurrent.",
+            "hint": "Pense à une idée qui revient."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-emprunts-1",
+            "text": "tsunami",
+            "prompt": "Expliquez le sens et l’origine du mot.",
+            "hint": "Pensez au Japon.",
+            "correction": "Tsunami vient du japonais et désigne une série de vagues provoquées par un déplacement important d’eau.",
+            "criteria": [
+              "Je précise l’origine.",
+              "Je définis le mot."
+            ]
+          },
+          {
+            "id": "LEX-R-I-emprunts-2",
+            "text": "interview",
+            "prompt": "Reformulez : La journaliste réalise une interview.",
+            "hint": "Cherchez un équivalent français.",
+            "correction": "La journaliste réalise un entretien. Interview est un emprunt à l’anglais.",
+            "criteria": [
+              "Je propose entretien.",
+              "Je conserve le sens."
+            ]
+          },
+          {
+            "id": "LEX-R-I-emprunts-3",
+            "text": "opéra / chanteur",
+            "prompt": "Distinguez les procédés de formation.",
+            "hint": "Observez le suffixe de chanteur.",
+            "correction": "Opéra est emprunté à l’italien ; chanteur est dérivé de chanter.",
+            "criteria": [
+              "Je reconnais l’emprunt.",
+              "Je reconnais la dérivation."
+            ]
+          },
+          {
+            "id": "LEX-R-I-emprunts-4",
+            "text": "brainstorming",
+            "prompt": "Reformulez : Nous organisons un brainstorming.",
+            "hint": "Pensez à une recherche collective d’idées.",
+            "correction": "Nous organisons une séance de recherche collective d’idées, ou un remue-méninges.",
+            "criteria": [
+              "Je conserve l’idée de recherche collective.",
+              "Je propose une reformulation française."
+            ]
+          },
+          {
+            "id": "LEX-R-I-emprunts-5",
+            "text": "portfolio",
+            "prompt": "Expliquez le sens dans : L’artiste présente son portfolio au jury.",
+            "hint": "Pensez aux réalisations de l’artiste.",
+            "correction": "Le portfolio est ici un dossier présentant une sélection de réalisations de l’artiste.",
+            "criteria": [
+              "Je tiens compte du contexte.",
+              "Je précise le contenu du dossier."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-emprunts-1",
+            "text": "week-end / maisonnette",
+            "prompt": "Comparez les procédés de formation.",
+            "hint": null,
+            "correction": "Week-end est emprunté à l’anglais ; maisonnette est dérivé de maison par suffixation.",
+            "criteria": [
+              "Je reconnais l’emprunt.",
+              "Je relève -ette."
+            ]
+          },
+          {
+            "id": "LEX-R-A-emprunts-2",
+            "text": "des pizzas",
+            "prompt": "Expliquez comment ce nom emprunté s’intègre au français.",
+            "hint": null,
+            "correction": "Pizza vient de l’italien ; le pluriel pizzas suit ici la règle française d’ajout de -s.",
+            "criteria": [
+              "Je précise l’origine.",
+              "Je relève la marque du pluriel."
+            ]
+          },
+          {
+            "id": "LEX-R-A-emprunts-3",
+            "text": "karaoké",
+            "prompt": "Expliquez pourquoi ce mot illustre un emprunt lexical.",
+            "hint": null,
+            "correction": "Le français a adopté le mot japonais karaoké, qui désigne une activité consistant à chanter sur un accompagnement enregistré.",
+            "criteria": [
+              "Je reconnais l’origine japonaise.",
+              "Je définis le mot."
+            ]
+          },
+          {
+            "id": "LEX-R-A-emprunts-4",
+            "text": "football / footballeur",
+            "prompt": "Distinguez les deux étapes de formation.",
+            "hint": null,
+            "correction": "Football est emprunté à l’anglais ; footballeur est formé en français avec le suffixe -eur.",
+            "criteria": [
+              "Je distingue emprunt et dérivation.",
+              "Je relève le suffixe."
+            ]
+          },
+          {
+            "id": "LEX-R-A-emprunts-5",
+            "text": "laser",
+            "prompt": "Expliquez pourquoi ce mot relève de deux procédés.",
+            "hint": null,
+            "correction": "Laser est issu d’un acronyme anglais, emprunté par le français et devenu un nom commun.",
+            "criteria": [
+              "Je reconnais l’acronyme d’origine.",
+              "Je reconnais l’emprunt."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-sigles-abreviations",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-sigles-abreviations-1",
+            "text": "SVT",
+            "prompt": "Que signifie ce sigle ?",
+            "answer": "Sciences de la vie et de la Terre",
+            "options": [
+              "Sciences de la vie et de la Terre",
+              "Sciences du vivant et des techniques",
+              "Sciences de la vie et du temps"
+            ],
+            "explanation": "SVT reprend les initiales des mots principaux.",
+            "hint": "Observe les initiales et pense aux disciplines scolaires."
+          },
+          {
+            "id": "LEX-R-G-sigles-abreviations-2",
+            "text": "RIB / SNCF / DNB",
+            "prompt": "Quel sigle est habituellement prononcé comme un mot ?",
+            "answer": "RIB",
+            "options": [
+              "SNCF",
+              "DNB",
+              "RIB"
+            ],
+            "explanation": "RIB est un acronyme ; les autres sont épelés.",
+            "hint": "Prononce les trois formes."
+          },
+          {
+            "id": "LEX-R-G-sigles-abreviations-3",
+            "text": "labo",
+            "prompt": "Quel est le mot complet ?",
+            "answer": "Laboratoire",
+            "options": [
+              "Laborantin",
+              "Laboratoire",
+              "Laborieux"
+            ],
+            "explanation": "Labo est une troncation de laboratoire.",
+            "hint": "Pense à un lieu de travail scientifique."
+          },
+          {
+            "id": "LEX-R-G-sigles-abreviations-4",
+            "text": "env.",
+            "prompt": "Que signifie cette abréviation devant une quantité ?",
+            "answer": "Environ",
+            "options": [
+              "Environ",
+              "Enveloppe",
+              "Envoi"
+            ],
+            "explanation": "Env. indique une quantité approximative.",
+            "hint": "Pense à une estimation."
+          },
+          {
+            "id": "LEX-R-G-sigles-abreviations-5",
+            "text": "HLM",
+            "prompt": "Que signifie ce sigle ?",
+            "answer": "Habitation à loyer modéré",
+            "options": [
+              "Habitation à location municipale",
+              "Hébergement à loyer maximal",
+              "Habitation à loyer modéré"
+            ],
+            "explanation": "HLM reprend les initiales des mots principaux.",
+            "hint": "Pense au logement."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-sigles-abreviations-1",
+            "text": "OVNI",
+            "prompt": "Expliquez sa formation et sa prononciation.",
+            "hint": "Développez les initiales.",
+            "correction": "Objet volant non identifié : les initiales forment un acronyme prononcé comme un mot.",
+            "criteria": [
+              "Je développe le sigle.",
+              "Je précise sa prononciation."
+            ]
+          },
+          {
+            "id": "LEX-R-I-sigles-abreviations-2",
+            "text": "démo",
+            "prompt": "Retrouvez le mot complet dans : Le vendeur fait une démo du logiciel.",
+            "hint": "Pensez à l’action de montrer.",
+            "correction": "Démo est une troncation de démonstration.",
+            "criteria": [
+              "Je retrouve démonstration.",
+              "Je reconnais la troncation."
+            ]
+          },
+          {
+            "id": "LEX-R-I-sigles-abreviations-3",
+            "text": "CDI",
+            "prompt": "Développez ce sigle dans le contexte scolaire.",
+            "hint": "Pensez aux ressources documentaires.",
+            "correction": "Centre de documentation et d’information.",
+            "criteria": [
+              "Je développe correctement le sigle.",
+              "Je tiens compte du contexte."
+            ]
+          },
+          {
+            "id": "LEX-R-I-sigles-abreviations-4",
+            "text": "chap. / p.",
+            "prompt": "Développez ces abréviations dans une référence bibliographique.",
+            "hint": "Pensez aux divisions d’un livre.",
+            "correction": "Chap. signifie chapitre et p. signifie page.",
+            "criteria": [
+              "Je développe chap.",
+              "Je développe p."
+            ]
+          },
+          {
+            "id": "LEX-R-I-sigles-abreviations-5",
+            "text": "bus",
+            "prompt": "Expliquez la formation de ce mot à partir d’autobus.",
+            "hint": "Observez la partie supprimée.",
+            "correction": "Bus est formé par suppression du début d’autobus : une troncation appelée aphérèse.",
+            "criteria": [
+              "Je retrouve autobus.",
+              "Je précise la partie supprimée."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-sigles-abreviations-1",
+            "text": "ado / BD",
+            "prompt": "Comparez les procédés de formation.",
+            "hint": null,
+            "correction": "Ado est une troncation d’adolescent ou adolescente ; BD est un sigle de bande dessinée.",
+            "criteria": [
+              "Je reconnais la troncation.",
+              "Je reconnais la siglaison."
+            ]
+          },
+          {
+            "id": "LEX-R-A-sigles-abreviations-2",
+            "text": "sida / VTT",
+            "prompt": "Comparez leur formation et leur prononciation.",
+            "hint": null,
+            "correction": "Sida (syndrome d’immunodéficience acquise) est un acronyme prononcé comme un mot ; VTT (vélo tout-terrain) est épelé.",
+            "criteria": [
+              "Je distingue les prononciations.",
+              "Je reconnais deux sigles."
+            ]
+          },
+          {
+            "id": "LEX-R-A-sigles-abreviations-3",
+            "text": "cf.",
+            "prompt": "Expliquez le sens de cette abréviation dans une note.",
+            "hint": null,
+            "correction": "Cf. vient du latin confer et invite à consulter ou comparer une autre référence.",
+            "criteria": [
+              "Je précise la fonction du renvoi.",
+              "Je reconnais une abréviation graphique."
+            ]
+          },
+          {
+            "id": "LEX-R-A-sigles-abreviations-4",
+            "text": "maths / p.",
+            "prompt": "Expliquez pourquoi ces deux réductions ne fonctionnent pas de la même façon.",
+            "hint": null,
+            "correction": "Maths est une troncation de mathématiques utilisable à l’oral ; p. est une abréviation graphique de page.",
+            "criteria": [
+              "Je distingue écrit et oral.",
+              "Je nomme les procédés."
+            ]
+          },
+          {
+            "id": "LEX-R-A-sigles-abreviations-5",
+            "text": "photo / ONU",
+            "prompt": "Comparez les procédés et développez les formes.",
+            "hint": null,
+            "correction": "Photo est une troncation de photographie ; ONU est un acronyme de Organisation des Nations unies.",
+            "criteria": [
+              "Je retrouve photographie.",
+              "Je développe ONU et reconnais l’acronyme."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
