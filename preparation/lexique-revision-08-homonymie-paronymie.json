@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "lexique-homophonie",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-homophonie-1",
+            "text": "Le pêcheur lance sa ligne près du port.",
+            "prompt": "Quel homophone de port désigne un animal ?",
+            "answer": "Porc",
+            "options": [
+              "Porc",
+              "Pore",
+              "Porte"
+            ],
+            "explanation": "Port et porc se prononcent de la même façon ; porc désigne un animal.",
+            "hint": "Prononce les mots."
+          },
+          {
+            "id": "LEX-R-G-homophonie-2",
+            "text": "Un conte merveilleux / un compte bancaire",
+            "prompt": "Quelle relation unit conte et compte ?",
+            "answer": "Homophonie",
+            "options": [
+              "Synonymie",
+              "Antonymie",
+              "Homophonie"
+            ],
+            "explanation": "Ils ont la même prononciation mais des sens et graphies différents.",
+            "hint": "Compare leur prononciation."
+          },
+          {
+            "id": "LEX-R-G-homophonie-3",
+            "text": "Un saut / un seau",
+            "prompt": "Quel mot désigne un récipient ?",
+            "answer": "Seau",
+            "options": [
+              "Sceau",
+              "Seau",
+              "Saut"
+            ],
+            "explanation": "Seau désigne un récipient ; saut une action de sauter et sceau une marque officielle.",
+            "hint": "Pense à un objet qui contient de l’eau."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-homophonie-1",
+            "text": "Un ver de terre / un verre d’eau",
+            "prompt": "Expliquez la relation entre les noms.",
+            "hint": "Comparez graphie et prononciation.",
+            "correction": "Ver et verre sont homophones : même prononciation, graphies et sens différents.",
+            "criteria": [
+              "Je compare les graphies.",
+              "Je précise la prononciation."
+            ]
+          },
+          {
+            "id": "LEX-R-I-homophonie-2",
+            "text": "Un chant / un champ",
+            "prompt": "Expliquez la relation entre ces deux noms.",
+            "hint": "Comparez leur prononciation.",
+            "correction": "Chant et champ sont homophones ; le premier désigne notamment une production vocale, le second un terrain cultivé.",
+            "criteria": [
+              "Je nomme la relation.",
+              "Je distingue les sens."
+            ]
+          },
+          {
+            "id": "LEX-R-I-homophonie-3",
+            "text": "Le cygne traverse le lac. / Il fait un signe de la main.",
+            "prompt": "Expliquez la relation entre cygne et signe.",
+            "hint": "Comparez les sons.",
+            "correction": "Cygne et signe sont homophones, mais désignent respectivement un oiseau et un geste dans ces phrases.",
+            "criteria": [
+              "Je nomme la relation.",
+              "Je distingue les sens."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-homophonie-1",
+            "text": "Le conte raconte une aventure. / Le compte indique un solde.",
+            "prompt": "Expliquez la relation et les indices de sens.",
+            "hint": null,
+            "correction": "Conte et compte sont homophones. Raconte une aventure indique un récit ; solde indique un compte financier.",
+            "criteria": [
+              "Je nomme la relation.",
+              "Je relève les indices."
+            ]
+          },
+          {
+            "id": "LEX-R-A-homophonie-2",
+            "text": "Le pain / le pin",
+            "prompt": "Rédigez deux phrases qui distinguent ces homophones.",
+            "hint": null,
+            "correction": "Le boulanger vend du pain. Un pin pousse dans le jardin.",
+            "criteria": [
+              "Je distingue les sens.",
+              "Je respecte les graphies."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-homographie",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-homographie-1",
+            "text": "Les poules du couvent couvent leurs œufs.",
+            "prompt": "Quelle propriété partagent les deux formes couvent ?",
+            "answer": "Même graphie",
+            "options": [
+              "Même graphie",
+              "Même prononciation",
+              "Même classe grammaticale"
+            ],
+            "explanation": "Le nom couvent et le verbe couvent ont la même graphie mais se prononcent différemment.",
+            "hint": "Lis la phrase à voix haute."
+          },
+          {
+            "id": "LEX-R-G-homographie-2",
+            "text": "Un mousse / une mousse",
+            "prompt": "Quelle différence grammaticale distingue ces noms ?",
+            "answer": "Le genre",
+            "options": [
+              "Le nombre",
+              "La personne",
+              "Le genre"
+            ],
+            "explanation": "Un mousse est un jeune marin ; une mousse peut être une écume.",
+            "hint": "Observe les déterminants."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-homographie-1",
+            "text": "Un avocat plaide. / Il mange un avocat.",
+            "prompt": "Expliquez comment le contexte distingue les deux noms.",
+            "hint": "Observez les verbes.",
+            "correction": "Plaide indique le métier ; mange indique le fruit. Les noms sont homographes et homophones.",
+            "criteria": [
+              "Je relève les indices.",
+              "Je distingue les sens."
+            ]
+          },
+          {
+            "id": "LEX-R-I-homographie-2",
+            "text": "Le livre est ouvert. / Il livre un colis.",
+            "prompt": "Identifiez les classes grammaticales.",
+            "hint": "Repérez le déterminant et le sujet.",
+            "correction": "Livre est un nom dans la première phrase et un verbe dans la seconde.",
+            "criteria": [
+              "Je distingue les classes."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-homographie-1",
+            "text": "Un moule à gâteau / une moule comestible",
+            "prompt": "Analysez la relation entre les noms.",
+            "hint": null,
+            "correction": "Les noms moule sont homographes et homophones ; ils diffèrent par le genre et le sens.",
+            "criteria": [
+              "Je compare graphie et prononciation.",
+              "Je distingue genre et sens."
+            ]
+          },
+          {
+            "id": "LEX-R-A-homographie-2",
+            "text": "Les fils du roi / les fils électriques",
+            "prompt": "Expliquez la différence de prononciation et de sens.",
+            "hint": null,
+            "correction": "Fils au sens de descendants se prononce avec un s final audible ; fils au sens de filaments ne le fait pas. Les formes sont homographes.",
+            "criteria": [
+              "Je distingue les prononciations.",
+              "Je précise les sens."
+            ]
+          },
+          {
+            "id": "LEX-R-A-homographie-3",
+            "text": "Il est fier de son travail. / Il faut se fier à son jugement.",
+            "prompt": "Comparez les formes fier.",
+            "hint": null,
+            "correction": "L’adjectif fier et l’infinitif fier dans se fier ont la même graphie mais des prononciations et classes différentes.",
+            "criteria": [
+              "Je distingue les classes.",
+              "Je reconnais l’homographie."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-paronymie",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-paronymie-1",
+            "text": "Le départ du train est …",
+            "prompt": "Quel adjectif signifie sur le point de se produire ?",
+            "answer": "Imminent",
+            "options": [
+              "Imminent",
+              "Éminent",
+              "Permanent"
+            ],
+            "explanation": "Imminent signifie très proche dans le temps ; éminent signifie remarquable.",
+            "hint": "Pense à la proximité temporelle."
+          },
+          {
+            "id": "LEX-R-G-paronymie-2",
+            "text": "Le personnage fait une … à un événement passé.",
+            "prompt": "Quel mot signifie référence indirecte ?",
+            "answer": "Allusion",
+            "options": [
+              "Illusion",
+              "Élusion",
+              "Allusion"
+            ],
+            "explanation": "Une allusion est une référence indirecte ; une illusion est une perception trompeuse.",
+            "hint": "Pense à une référence."
+          },
+          {
+            "id": "LEX-R-G-paronymie-3",
+            "text": "Le témoin apporte des éléments qui permettent de … son récit.",
+            "prompt": "Quel verbe signifie confirmer par des preuves ?",
+            "answer": "Corroborer",
+            "options": [
+              "Commémorer",
+              "Corroborer",
+              "Collaborer"
+            ],
+            "explanation": "Corroborer signifie confirmer ou renforcer par des éléments.",
+            "hint": "Pense à la confirmation."
+          },
+          {
+            "id": "LEX-R-G-paronymie-4",
+            "text": "Le héros tente de … à la surveillance.",
+            "prompt": "Quel verbe signifie échapper à quelque chose ?",
+            "answer": "Se soustraire",
+            "options": [
+              "Se soustraire",
+              "Se distraire",
+              "S’abstraire"
+            ],
+            "explanation": "Se soustraire à signifie échapper à une contrainte.",
+            "hint": "Observe le complément."
+          },
+          {
+            "id": "LEX-R-G-paronymie-5",
+            "text": "Le discours contient une … du texte original.",
+            "prompt": "Quel mot signifie déformation du sens ?",
+            "answer": "Altération",
+            "options": [
+              "Alternance",
+              "Altercation",
+              "Altération"
+            ],
+            "explanation": "Une altération est une modification, souvent une dégradation.",
+            "hint": "Pense à une modification."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-paronymie-1",
+            "text": "Éruption / irruption",
+            "prompt": "Complétez : Son arrivée soudaine constitue une … dans la salle.",
+            "hint": "Distinguez apparition brutale et phénomène volcanique.",
+            "correction": "Irruption : entrée soudaine. Éruption désigne notamment un phénomène volcanique.",
+            "criteria": [
+              "Je choisis irruption.",
+              "Je distingue les sens."
+            ]
+          },
+          {
+            "id": "LEX-R-I-paronymie-2",
+            "text": "Allocation / allocution",
+            "prompt": "Complétez : Le maire prononce une courte …",
+            "hint": "Pensez à un discours.",
+            "correction": "Allocution : discours bref. Allocation : somme attribuée.",
+            "criteria": [
+              "Je choisis allocution.",
+              "Je distingue les sens."
+            ]
+          },
+          {
+            "id": "LEX-R-I-paronymie-3",
+            "text": "Conjecture / conjoncture",
+            "prompt": "Expliquez la différence entre les deux noms.",
+            "hint": "Distinguez hypothèse et situation.",
+            "correction": "Une conjecture est une hypothèse ; une conjoncture est un ensemble de circonstances.",
+            "criteria": [
+              "Je définis les deux mots."
+            ]
+          },
+          {
+            "id": "LEX-R-I-paronymie-4",
+            "text": "Évoquer / invoquer",
+            "prompt": "Complétez : Le personnage … un souvenir ; il … une excuse.",
+            "hint": "Distinguez rappeler et faire valoir.",
+            "correction": "Évoque un souvenir ; invoque une excuse.",
+            "criteria": [
+              "Je choisis les deux verbes adaptés."
+            ]
+          },
+          {
+            "id": "LEX-R-I-paronymie-5",
+            "text": "Prodige / prodigue",
+            "prompt": "Expliquez la différence dans un enfant prodige et un homme prodigue.",
+            "hint": "Observez la classe et le sens.",
+            "correction": "Prodige désigne ici une personne exceptionnellement douée ; prodigue qualifie quelqu’un qui dépense ou donne sans mesure.",
+            "criteria": [
+              "Je distingue les sens."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-paronymie-1",
+            "text": "L’auteur fait une illusion à un mythe antique.",
+            "prompt": "Corrigez la confusion et justifiez.",
+            "hint": null,
+            "correction": "L’auteur fait une allusion à un mythe antique. Allusion désigne une référence indirecte ; illusion désigne une perception ou croyance trompeuse.",
+            "criteria": [
+              "Je corrige le mot.",
+              "Je distingue les sens."
+            ]
+          },
+          {
+            "id": "LEX-R-A-paronymie-2",
+            "text": "Le danger est éminent.",
+            "prompt": "Corrigez et expliquez la différence.",
+            "hint": null,
+            "correction": "Le danger est imminent. Imminent signifie proche dans le temps ; éminent signifie remarquable ou élevé.",
+            "criteria": [
+              "Je corrige le paronyme.",
+              "Je définis les deux adjectifs."
+            ]
+          },
+          {
+            "id": "LEX-R-A-paronymie-3",
+            "text": "Le texte est empreint de mélancolie. / Il fait un emprunt à un autre auteur.",
+            "prompt": "Expliquez les deux emplois.",
+            "hint": null,
+            "correction": "Empreint de signifie marqué par ; emprunt désigne ici un élément repris à une autre source.",
+            "criteria": [
+              "Je définis les deux formes.",
+              "Je respecte les constructions."
+            ]
+          },
+          {
+            "id": "LEX-R-A-paronymie-4",
+            "text": "Le personnage affecte l’indifférence. / Il effectue un déplacement.",
+            "prompt": "Expliquez les sens et rédigez une nouvelle phrase avec chaque verbe.",
+            "hint": null,
+            "correction": "Affecter signifie ici feindre ; effectuer signifie accomplir. Exemples : Il affecte la surprise. Elle effectue une recherche.",
+            "criteria": [
+              "Je distingue les sens.",
+              "Je rédige deux phrases adaptées."
+            ]
+          },
+          {
+            "id": "LEX-R-A-paronymie-5",
+            "text": "L’auteur réfute une thèse. / Il récuse un arbitre.",
+            "prompt": "Expliquez pourquoi les deux verbes ne sont pas interchangeables ici.",
+            "hint": null,
+            "correction": "Réfuter une thèse consiste à en contester la validité par des arguments ; récuser un arbitre consiste à contester sa qualité ou son aptitude à exercer cette fonction.",
+            "criteria": [
+              "Je distingue les deux actions.",
+              "Je tiens compte des compléments."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
