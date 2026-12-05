@@ -1,0 +1,201 @@
+{
+  "guided": [
+    {
+      "id": "PCG1",
+      "text": "Le train est arrivé à l’heure.",
+      "prompt": "Cette phrase est-elle simple ou complexe ?",
+      "answer": "Simple",
+      "options": [
+        "Simple",
+        "Complexe",
+        "Sans verbe conjugué"
+      ],
+      "explanation": "Est arrivé est un seul verbe au passé composé : la phrase comporte une seule proposition.",
+      "hint": "Repère l’auxiliaire et le participe passé."
+    },
+    {
+      "id": "PCG2",
+      "text": "Le vent souffle et les volets claquent.",
+      "prompt": "Combien de propositions cette phrase comporte-t-elle ?",
+      "answer": "Deux",
+      "options": [
+        "Une",
+        "Deux",
+        "Trois"
+      ],
+      "explanation": "Souffle et claquent sont deux verbes conjugués, chacun noyau d’une proposition.",
+      "hint": "Repère les verbes conjugués."
+    },
+    {
+      "id": "PCG3",
+      "text": "Lina aime lire et dessiner.",
+      "prompt": "Cette phrase est-elle simple ou complexe ?",
+      "answer": "Simple",
+      "options": [
+        "Complexe",
+        "Sans verbe conjugué",
+        "Simple"
+      ],
+      "explanation": "Aime est le seul verbe conjugué ; lire et dessiner sont des infinitifs coordonnés.",
+      "hint": "Distingue les infinitifs du verbe conjugué."
+    },
+    {
+      "id": "PCG4",
+      "text": "Le ciel s’assombrit, les oiseaux se taisent.",
+      "prompt": "Quelle est la première proposition ?",
+      "answer": "Le ciel s’assombrit",
+      "options": [
+        "Le ciel s’assombrit",
+        "Le ciel",
+        "Les oiseaux se taisent"
+      ],
+      "explanation": "Le sujet le ciel et le verbe s’assombrit constituent la première proposition.",
+      "hint": "Repère le premier verbe conjugué et son sujet."
+    },
+    {
+      "id": "PCG5",
+      "text": "Nous partirons lorsque la pluie cessera.",
+      "prompt": "Quelle est la proposition subordonnée ?",
+      "answer": "lorsque la pluie cessera",
+      "options": [
+        "la pluie cessera",
+        "lorsque la pluie cessera",
+        "Nous partirons lorsque"
+      ],
+      "explanation": "Lorsque introduit la subordonnée et appartient à celle-ci.",
+      "hint": "N’oublie pas le mot subordonnant."
+    },
+    {
+      "id": "PCG6",
+      "text": "Le chien aboie ; le chat se cache.",
+      "prompt": "Quelle est la seconde proposition ?",
+      "answer": "le chat se cache",
+      "options": [
+        "le chat",
+        "aboie ; le chat se cache",
+        "le chat se cache"
+      ],
+      "explanation": "La seconde proposition a pour sujet le chat et pour verbe se cache.",
+      "hint": "Observe le point-virgule."
+    },
+    {
+      "id": "PCG7",
+      "text": "Je pense que tu as raison.",
+      "prompt": "Combien de propositions cette phrase comporte-t-elle ?",
+      "answer": "Deux",
+      "options": [
+        "Deux",
+        "Une",
+        "Trois"
+      ],
+      "explanation": "Je pense est la principale ; que tu as raison est la subordonnée.",
+      "hint": "Repère pense et as."
+    },
+    {
+      "id": "PCG8",
+      "text": "La porte s’ouvre, un homme entre.",
+      "prompt": "Comment les deux propositions sont-elles reliées ?",
+      "answer": "Juxtaposition",
+      "options": [
+        "Coordination",
+        "Juxtaposition",
+        "Subordination"
+      ],
+      "explanation": "La virgule sépare les propositions sans mot de liaison.",
+      "hint": "Observe ce qui sépare les deux propositions."
+    },
+    {
+      "id": "PCG9",
+      "text": "Le jour baisse : les rues se vident.",
+      "prompt": "Comment les deux propositions sont-elles reliées ?",
+      "answer": "Juxtaposition",
+      "options": [
+        "Coordination",
+        "Subordination",
+        "Juxtaposition"
+      ],
+      "explanation": "Les deux-points relient ici deux propositions indépendantes sans conjonction.",
+      "hint": "Observe la ponctuation."
+    },
+    {
+      "id": "PCG10",
+      "text": "Elle voulait sortir mais la pluie tombait.",
+      "prompt": "Comment les deux propositions sont-elles reliées ?",
+      "answer": "Coordination",
+      "options": [
+        "Coordination",
+        "Juxtaposition",
+        "Subordination"
+      ],
+      "explanation": "Mais est une conjonction de coordination qui relie deux propositions.",
+      "hint": "Repère le mot de liaison."
+    },
+    {
+      "id": "PCG11",
+      "text": "Paul et Léa préparent le repas.",
+      "prompt": "Que relie la conjonction et ?",
+      "answer": "Deux noms propres",
+      "options": [
+        "Deux propositions",
+        "Deux noms propres",
+        "Deux verbes conjugués"
+      ],
+      "explanation": "Et coordonne Paul et Léa, qui forment ensemble le sujet de préparent.",
+      "hint": "Compte les verbes conjugués."
+    },
+    {
+      "id": "PCG12",
+      "text": "Je rentrerai parce que je suis fatigué.",
+      "prompt": "Comment les deux propositions sont-elles reliées ?",
+      "answer": "Subordination",
+      "options": [
+        "Coordination",
+        "Juxtaposition",
+        "Subordination"
+      ],
+      "explanation": "Parce que introduit une proposition qui dépend de la principale Je rentrerai.",
+      "hint": "Repère le mot qui introduit la seconde proposition."
+    },
+    {
+      "id": "PCG13",
+      "text": "Le livre que tu lis appartient à ma sœur.",
+      "prompt": "Quel mot introduit la proposition subordonnée ?",
+      "answer": "que",
+      "options": [
+        "que",
+        "tu",
+        "à"
+      ],
+      "explanation": "Que est un pronom relatif qui introduit que tu lis.",
+      "hint": "Repère le mot placé juste après livre."
+    },
+    {
+      "id": "PCG14",
+      "text": "Si tu viens, nous préparerons le dîner.",
+      "prompt": "Quelle est la proposition principale ?",
+      "answer": "nous préparerons le dîner",
+      "options": [
+        "Si tu viens",
+        "nous préparerons le dîner",
+        "tu viens"
+      ],
+      "explanation": "La proposition introduite par si dépend de nous préparerons le dîner, même si elle la précède.",
+      "hint": "La principale n’est pas toujours placée en premier."
+    },
+    {
+      "id": "PCG15",
+      "text": "Le soleil se couche et nous rentrons parce qu’il fait froid.",
+      "prompt": "Quelles relations syntaxiques trouve-t-on dans cette phrase ?",
+      "answer": "Coordination et subordination",
+      "options": [
+        "Juxtaposition et coordination",
+        "Juxtaposition et subordination",
+        "Coordination et subordination"
+      ],
+      "explanation": "Et coordonne Le soleil se couche et nous rentrons parce qu’il fait froid ; parce que introduit une subordonnée dépendant de nous rentrons.",
+      "hint": "Repère et puis parce que."
+    }
+  ],
+  "intermediate": [],
+  "autonomous": []
+}
