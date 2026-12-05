@@ -383,5 +383,134 @@
       ]
     }
   ],
-  "autonomous": []
+  "autonomous": [
+    {
+      "id": "INT-A1",
+      "text": "Est-ce que tu connais le nom de cet auteur ? / Quel auteur a écrit ce roman ?",
+      "prompt": "Analyse la construction et la portée des deux interrogations. Justifie par les réponses attendues.",
+      "hint": null,
+      "correction": "La première est directe totale, construite avec est-ce que, et appelle oui ou non. La seconde est directe partielle, introduite par le déterminant interrogatif quel ; elle recherche l’identité de l’auteur. Quel auteur est sujet de a écrit : Victor Hugo a écrit ce roman, par exemple.",
+      "criteria": [
+        "Identifier les deux constructions directes.",
+        "Distinguer les portées et les réponses attendues.",
+        "Identifier quel et la fonction sujet du GN."
+      ]
+    },
+    {
+      "id": "INT-A2",
+      "text": "Je me demande si Paul viendra. / Si Paul vient, nous partirons ensemble.",
+      "prompt": "Compare les deux subordonnées introduites par si : nature, fonction et valeur. Justifie par des manipulations.",
+      "hint": null,
+      "correction": "Si Paul viendra : interrogative indirecte totale, COD de me demande ; question correspondante : Paul viendra-t-il ? Remplacement : Je me le demande. Si Paul vient : conjonctive circonstancielle, CC de condition ; suppression : Nous partirons ensemble ; déplacement : Nous partirons ensemble si Paul vient. Dans les deux cas, si est une conjonction de subordination, mais les subordonnées ont des natures et fonctions différentes.",
+      "criteria": [
+        "Délimiter les deux subordonnées.",
+        "Identifier l’interrogative indirecte totale et son COD.",
+        "Identifier la circonstancielle de condition.",
+        "Justifier par les manipulations adaptées."
+      ]
+    },
+    {
+      "id": "INT-A3",
+      "text": "Je ne sais pas où elle habite. / La ville où elle habite est très ancienne.",
+      "prompt": "Analyse les deux subordonnées et compare la nature et la fonction de où.",
+      "hint": null,
+      "correction": "Où elle habite est dans la première phrase une interrogative indirecte partielle, COD de sais ; où est un adverbe interrogatif, complément de lieu de habite. Question : Où habite-t-elle ? Dans la seconde, où elle habite est une relative épithète de ville ; où est un pronom relatif reprenant ville, complément de lieu de habite. Reconstruction : Elle habite dans cette ville.",
+      "criteria": [
+        "Identifier l’interrogative indirecte et sa fonction.",
+        "Identifier la relative et son antécédent.",
+        "Distinguer adverbe interrogatif et pronom relatif.",
+        "Justifier par question et reconstruction."
+      ]
+    },
+    {
+      "id": "INT-A4",
+      "text": "À qui as-tu confié les documents ?",
+      "prompt": "Analyse complètement l’interrogation, notamment la nature du mot interrogatif et la fonction du groupe qu’il forme. Transforme-la en indirecte après Je voudrais savoir.",
+      "hint": null,
+      "correction": "Interrogation directe partielle avec inversion du sujet pronominal tu. Qui est un pronom interrogatif ; à qui est un groupe prépositionnel COI de as confié : Tu as confié les documents à quelqu’un. Transformation : Je voudrais savoir à qui tu as confié les documents. La subordonnée est une interrogative indirecte partielle, COD de savoir.",
+      "criteria": [
+        "Identifier construction et portée.",
+        "Identifier qui et justifier le COI du groupe.",
+        "Transformer sans inversion pronominale.",
+        "Analyser la subordonnée obtenue."
+      ]
+    },
+    {
+      "id": "INT-A5",
+      "text": "De quel événement parlez-vous ? / Lequel de ces événements évoquez-vous ?",
+      "prompt": "Compare la nature des mots quel et lequel et la fonction des groupes interrogatifs.",
+      "hint": null,
+      "correction": "Quel est un déterminant interrogatif accompagnant événement. De quel événement est COI de parlez : Vous parlez de cet événement. Lequel est un pronom interrogatif ; lequel de ces événements est COD de évoquez : Vous évoquez cet événement. Les deux interrogations sont directes partielles.",
+      "criteria": [
+        "Distinguer déterminant et pronom.",
+        "Délimiter les groupes interrogatifs.",
+        "Justifier le COI et le COD par reconstruction."
+      ]
+    },
+    {
+      "id": "INT-A6",
+      "text": "Lundi, Clara a demandé à Paul : « Viendras-tu chez moi demain ? »",
+      "prompt": "Transpose la question au discours indirect en conservant le verbe introducteur au passé. Explique les modifications.",
+      "hint": null,
+      "correction": "Lundi, Clara a demandé à Paul s’il viendrait chez elle le lendemain. Si introduit l’interrogative indirecte totale, COD de a demandé. Tu devient il (Paul), moi devient elle (Clara), demain devient le lendemain dans ce récit rétrospectif ; le futur devient conditionnel présent, futur dans le passé. L’inversion et les marques du discours direct disparaissent.",
+      "criteria": [
+        "Introduire si et supprimer l’inversion.",
+        "Adapter les pronoms aux référents.",
+        "Adapter le repère temporel et le temps verbal.",
+        "Identifier nature, portée et fonction de la subordonnée."
+      ]
+    },
+    {
+      "id": "INT-A7",
+      "text": "Je me demande ce que les élèves ont retenu.",
+      "prompt": "Transforme cette interrogation indirecte en interrogation directe dans les registres courant et soutenu. Analyse la subordonnée initiale.",
+      "hint": null,
+      "correction": "Courant : Qu’est-ce que les élèves ont retenu ? Soutenu : Qu’ont retenu les élèves ? (inversion du sujet nominal). Ce que les élèves ont retenu est une interrogative indirecte partielle, COD de me demande. Les questions portent sur l’objet de la mémorisation.",
+      "criteria": [
+        "Identifier nature, fonction et portée.",
+        "Construire la question courante.",
+        "Construire une question soutenue avec inversion.",
+        "Conserver l’information recherchée."
+      ]
+    },
+    {
+      "id": "INT-A8",
+      "text": "Un personnage découvre que son ami l’a trompé et lui dit : « Comment pourrais-je encore te croire ? »",
+      "prompt": "Analyse la construction, la portée et la visée de la question. Reformule l’affirmation implicite et précise le type de la phrase obtenue.",
+      "hint": null,
+      "correction": "Interrogation directe partielle, introduite par comment, adverbe interrogatif de manière, avec inversion du sujet je. Dans ce contexte, lecture oratoire possible : le personnage exprime son incapacité à croire encore son ami. Reformulation : Je ne peux plus te croire. La phrase obtenue est déclarative de forme négative.",
+      "criteria": [
+        "Identifier construction et portée.",
+        "Analyser comment et l’inversion.",
+        "Justifier la visée par le contexte.",
+        "Reformuler et identifier type et forme."
+      ]
+    },
+    {
+      "id": "INT-A9",
+      "text": "Les candidates ont réussi. / Elle répondra demain. / Il prend le train.",
+      "prompt": "Transforme en interrogations directes totales avec inversion. Explique les différences de construction et d’orthographe.",
+      "hint": null,
+      "correction": "Les candidates ont-elles réussi ? Inversion complexe : sujet nominal conservé, repris par elles. Répondra-t-elle demain ? Inversion simple avec t euphonique entre répondra et elle, deux traits d’union. Prend-il le train ? Inversion simple ; le d final se prononce t, sans ajout de t. Toutes sont directes totales.",
+      "criteria": [
+        "Construire les trois interrogations.",
+        "Identifier l’inversion complexe.",
+        "Justifier le t euphonique et les traits d’union.",
+        "Justifier l’absence de t ajouté dans prend-il."
+      ]
+    },
+    {
+      "id": "INT-A10",
+      "text": "Je me demande où est le directeur. / Je me demande où est-il.",
+      "prompt": "Indique quelle phrase est correcte et explique pourquoi. Transforme-la en interrogation directe avec deux constructions différentes.",
+      "hint": null,
+      "correction": "Je me demande où est le directeur est correcte : l’inversion du sujet nominal le directeur est possible dans une interrogative indirecte partielle. On peut aussi dire Je me demande où le directeur est, moins naturel ici. Je me demande où est-il est incorrecte en français standard : l’inversion pronominale directe n’est pas admise dans cette subordonnée. Directes : Où est le directeur ? Où le directeur est-il ? La subordonnée correcte est COD de me demande.",
+      "criteria": [
+        "Identifier la phrase correcte.",
+        "Distinguer inversion nominale et pronominale.",
+        "Construire deux interrogations directes.",
+        "Identifier la fonction de la subordonnée."
+      ]
+    }
+  ]
 }
