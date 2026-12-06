@@ -74,7 +74,7 @@
         "intermediate": [
           {
             "id": "LEX-R-I-connotations-jugement-1",
-            "text": "Un discours audacieux / un discours téméraire",
+            "text": "Une décision audacieuse / une décision téméraire",
             "prompt": "Comparez les jugements possibles. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
             "hint": "Pensez à la prise de risque.",
             "correction": "Audacieux peut valoriser le courage ; téméraire suggère souvent un risque excessif. Le contexte peut modifier ces valeurs.",
@@ -97,7 +97,7 @@
           {
             "id": "LEX-R-I-connotations-jugement-3",
             "text": "Le candidat a présenté une proposition absurde.",
-            "prompt": "Réécrivez la phrase sans jugement explicite. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "prompt": "Réécrivez la phrase sans jugement explicite.",
             "hint": "Supprimez l’appréciation sans inventer de faits.",
             "correction": "Le candidat a présenté une proposition.",
             "criteria": [
@@ -271,10 +271,10 @@
           },
           {
             "id": "LEX-R-I-connotations-litterature-2",
-            "text": "« Notre généreux voisin ! » murmura-t-il en découvrant que celui-ci avait gardé toute la récolte.",
+            "text": "« Notre généreux voisin ! » murmura-t-il en découvrant que celui-ci avait gardé toute la récolte, alors qu’il avait promis de la partager avec les habitants du village.",
             "prompt": "Analysez la valeur de généreux. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
             "hint": "Comparez le compliment et l’action.",
-            "correction": "Généreux est mélioratif, mais garder toute la récolte contredit cette qualité. Le compliment peut donc être ironique.",
+            "correction": "Généreux est mélioratif, mais garder toute la récolte malgré la promesse de partage contredit cette qualité. Le compliment peut donc être ironique.",
             "criteria": [
               "Je relève le décalage.",
               "J’explique l’ironie."
@@ -296,7 +296,7 @@
             "text": "Le narrateur désigne successivement le garçon comme un enfant puis comme un intrus.",
             "prompt": "Analysez le changement de désignation. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
             "hint": "Comparez les informations apportées.",
-            "correction": "Enfant indique l’âge ; intrus présente le garçon comme une présence indésirable ou non autorisée. Le changement introduit un jugement d’exclusion.",
+            "correction": "Enfant indique une catégorie d’âge ; intrus présente le garçon comme une présence perçue comme indésirable ou non autorisée. Le changement introduit un jugement d’exclusion.",
             "criteria": [
               "Je compare les mots.",
               "J’explique le changement de perception."
@@ -344,7 +344,7 @@
             "text": "Les lettres de sa mère étaient des ancres dans les jours de tempête.",
             "prompt": "Analysez les associations des deux images. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
             "hint": null,
-            "correction": "Ancres évoque la stabilité et le maintien ; tempête évoque les difficultés. Les lettres apparaissent comme un soutien affectif dans une période troublée.",
+            "correction": "Ancres évoque le maintien d’un repère ; tempête évoque les difficultés. Les lettres apparaissent comme un soutien affectif dans une période troublée.",
             "criteria": [
               "Je cite les images.",
               "J’explique leurs associations.",
