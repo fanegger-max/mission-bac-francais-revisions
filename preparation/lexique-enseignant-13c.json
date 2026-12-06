@@ -49,7 +49,7 @@
         {
           "id": "LEX-PRO-13C-emprunts-5",
           "level": "intermediate",
-          "support": "Le spectacle se termine par un rappel, puis un bis.",
+          "support": "Le public réclame un bis.",
           "prompt": "Recherchez l’origine de bis et expliquez son emploi.",
           "correction": "Latin bis, deux fois ; demande ou exécution d’une répétition.",
           "hint": "Consultez un dictionnaire historique.",
@@ -69,7 +69,7 @@
         {
           "id": "LEX-PRO-13C-emprunts-7",
           "level": "intermediate",
-          "support": "Le conférencier présente son pitch en deux minutes.",
+          "support": "Le conférencier fait un pitch de deux minutes pour présenter son projet.",
           "prompt": "Remplacez l’emprunt par une expression adaptée au contexte scolaire.",
           "correction": "Présentation brève et convaincante, ou présentation synthétique du projet.",
           "hint": "Tenez compte du but de la présentation.",
@@ -175,8 +175,8 @@
           "id": "LEX-PRO-13C-sigles-7",
           "level": "intermediate",
           "support": "Le texte mentionne une ZFE sans autre explication.",
-          "prompt": "Développez le sigle et rédigez une définition accessible.",
-          "correction": "Zone à faibles émissions : zone où la circulation de certains véhicules est restreinte pour réduire la pollution.",
+          "prompt": "Développez le sigle et expliquez son objectif général.",
+          "correction": "Zone à faibles émissions : dispositif visant à réduire les émissions polluantes liées à la circulation.",
           "hint": "Recherchez une source institutionnelle.",
           "editable": true,
           "format": "written"
@@ -289,7 +289,7 @@
         {
           "id": "LEX-PRO-13C-abreviations-8",
           "level": "intermediate",
-          "support": "Le document cite Victor Hugo, Les Misérables, t. II, chap. 3.",
+          "support": "La référence bibliographique indique : t. II, chap. 3.",
           "prompt": "Développez les abréviations et expliquez leur fonction.",
           "correction": "Tome II, chapitre 3 ; elles condensent les indications bibliographiques.",
           "hint": "Repérez les subdivisions de l’œuvre.",
@@ -311,7 +311,7 @@
           "level": "autonomous",
           "support": "Le compte rendu indique : « Les élèves ont étudié la poésie, le théâtre, le roman, etc. »",
           "prompt": "Développez etc. et expliquez pourquoi il peut être préférable de préciser la liste dans un bilan scolaire.",
-          "correction": "Et cetera, expression latine signifiant et les autres choses ; elle laisse la liste ouverte et peut rendre le bilan imprécis.",
+          "correction": "Et cetera (ou et cætera), expression latine signifiant et les autres choses. La liste reste ouverte et non exhaustive.",
           "hint": null,
           "editable": true,
           "format": "written"
