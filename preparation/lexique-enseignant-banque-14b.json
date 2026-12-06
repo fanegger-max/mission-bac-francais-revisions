@@ -1,0 +1,2650 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "accessRestricted": false,
+  "categories": [
+    {
+      "id": "formation",
+      "label": "Formation des mots",
+      "moduleIds": [
+        "prefixes",
+        "suffixes",
+        "derivation",
+        "familles",
+        "composition-populaire",
+        "composition-savante",
+        "emprunts",
+        "sigles",
+        "abreviations"
+      ],
+      "count": 90
+    },
+    {
+      "id": "relations-sens",
+      "label": "Relations de sens",
+      "moduleIds": [
+        "synonymie",
+        "antonymie",
+        "hyperonymie",
+        "champ-lexical-identification",
+        "champs-lexicaux-relations",
+        "champs-lexicaux-interpretation"
+      ],
+      "count": 60
+    },
+    {
+      "id": "relations-forme",
+      "label": "Relations de forme",
+      "moduleIds": [
+        "homophonie",
+        "homographie",
+        "paronymie"
+      ],
+      "count": 30
+    },
+    {
+      "id": "sens-interpretation",
+      "label": "Sens et interprétation",
+      "moduleIds": [
+        "polysemie",
+        "sens-propre-figure",
+        "sens-contexte",
+        "denotation-connotation",
+        "connotations-jugement",
+        "connotations-litterature"
+      ],
+      "count": 60
+    }
+  ],
+  "modules": [
+    {
+      "id": "prefixes",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13A-prefixes-1",
+          "level": "guided",
+          "support": "déverrouiller",
+          "prompt": "Identifiez le préfixe et son sens.",
+          "correction": "dé- inverse l’action de verrouiller.",
+          "hint": "Comparez avec verrouiller.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-2",
+          "level": "guided",
+          "support": "postnatal",
+          "prompt": "Expliquez le sens du préfixe.",
+          "correction": "post- signifie après la naissance.",
+          "hint": "Situez le mot dans le temps.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-3",
+          "level": "guided",
+          "support": "sous-estimer",
+          "prompt": "Expliquez le sens du préfixe.",
+          "correction": "sous- indique une estimation insuffisante.",
+          "hint": "Comparez avec estimer.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-4",
+          "level": "guided",
+          "support": "réaménager",
+          "prompt": "Identifiez le préfixe et son apport.",
+          "correction": "ré- indique un nouvel aménagement.",
+          "hint": "Repérez le verbe de base.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-5",
+          "level": "intermediate",
+          "support": "débrancher",
+          "prompt": "Expliquez le rapport avec brancher.",
+          "correction": "dé- indique l’action inverse.",
+          "hint": "Comparez les actions.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-6",
+          "level": "intermediate",
+          "support": "Une décision irréversible.",
+          "prompt": "Décomposez l’adjectif et expliquez son sens.",
+          "correction": "ir- + réversible : sur laquelle on ne peut revenir. ir- est une variante du préfixe négatif in-.",
+          "hint": "Retirez le préfixe.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-7",
+          "level": "intermediate",
+          "support": "Il a calculé de nouveau le total.",
+          "prompt": "Reformulez avec un verbe préfixé et expliquez le préfixe.",
+          "correction": "Il a recalculé le total. Re- indique la répétition.",
+          "hint": "Cherchez un verbe exprimant la répétition.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-8",
+          "level": "intermediate",
+          "support": "Il surestime ses forces et sous-estime le danger.",
+          "prompt": "Analysez les préfixes et le contraste.",
+          "correction": "sur- marque un excès, sous- une insuffisance ; le jugement est faussé.",
+          "hint": "Comparez les estimations.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-9",
+          "level": "autonomous",
+          "support": "Le narrateur décrit un monde inhumain.",
+          "prompt": "Analysez la formation et la valeur de l’adjectif.",
+          "correction": "in- + humain ; suggère la cruauté ou l’absence d’humanité.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-10",
+          "level": "autonomous",
+          "support": "Le projet est réalisable, mais le délai est irréaliste.",
+          "prompt": "Analysez le préfixe d’irréaliste et expliquez la distinction.",
+          "correction": "ir- + réaliste ; ir- est une variante de in-. Le délai ne tient pas compte des contraintes.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "formation",
+      "source": "lexique-enseignant-13a.json"
+    },
+    {
+      "id": "suffixes",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13A-suffixes-1",
+          "level": "guided",
+          "support": "peureux",
+          "prompt": "Identifiez le suffixe et la classe obtenue.",
+          "correction": "-eux ; adjectif formé sur peur.",
+          "hint": "Comparez avec peur.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-2",
+          "level": "guided",
+          "support": "laverie",
+          "prompt": "Identifiez le suffixe et son sens.",
+          "correction": "-erie ; lieu où l’on lave notamment du linge.",
+          "hint": "Repérez laver.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-3",
+          "level": "guided",
+          "support": "pianiste",
+          "prompt": "Identifiez le suffixe et son apport.",
+          "correction": "-iste désigne une personne qui joue du piano.",
+          "hint": "Comparez avec piano.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-4",
+          "level": "guided",
+          "support": "fillette",
+          "prompt": "Expliquez la nuance du suffixe.",
+          "correction": "-ette : nuance diminutive.",
+          "hint": "Comparez avec fille.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-5",
+          "level": "intermediate",
+          "support": "solidement",
+          "prompt": "Identifiez le suffixe et la classe obtenue.",
+          "correction": "solide + -ment ; adverbe.",
+          "hint": "Repérez l’adjectif.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-6",
+          "level": "intermediate",
+          "support": "Cette tache est lavable.",
+          "prompt": "Expliquez le sens de lavable et de -able.",
+          "correction": "Lav- + -able : qui peut être lavé.",
+          "hint": "Comparez avec laver.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-7",
+          "level": "intermediate",
+          "support": "Le personnage devient inquiet.",
+          "prompt": "Formez le nom du sentiment et identifiez le suffixe.",
+          "correction": "Inquiétude : inquiét- + -ude.",
+          "hint": "Cherchez le nom du sentiment.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-8",
+          "level": "intermediate",
+          "support": "Le critique juge le texte ennuyeux.",
+          "prompt": "Analysez le suffixe et le jugement.",
+          "correction": "Ennuy- (base apparentée à ennui) + -eux ; qui suscite l’ennui, jugement défavorable.",
+          "hint": "Comparez avec ennui.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-9",
+          "level": "autonomous",
+          "support": "Le paysage était désertique, presque sans végétation.",
+          "prompt": "Expliquez l’apport du suffixe -ique.",
+          "correction": "-ique forme un adjectif : qui présente les caractères d’un désert.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-10",
+          "level": "autonomous",
+          "support": "Le personnage parle avec maladresse.",
+          "prompt": "Remplacez avec maladresse par un adverbe et analysez-le.",
+          "correction": "Maladroitement : maladroite + -ment ; adverbe de manière.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "formation",
+      "source": "lexique-enseignant-13a.json"
+    },
+    {
+      "id": "derivation",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13A-derivation-1",
+          "level": "guided",
+          "support": "décoloration",
+          "prompt": "Retrouvez le verbe de base et le suffixe nominal.",
+          "correction": "Décolorer ; -ation.",
+          "hint": "Cherchez le verbe.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-2",
+          "level": "guided",
+          "support": "illogiquement",
+          "prompt": "Proposez une chaîne de formation.",
+          "correction": "Logique → illogique → illogiquement.",
+          "hint": "Cherchez un adjectif intermédiaire.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-3",
+          "level": "guided",
+          "support": "reboisement",
+          "prompt": "Proposez une chaîne de formation.",
+          "correction": "Bois → boiser → reboiser → reboisement.",
+          "hint": "Cherchez le verbe qui désigne l’action de planter de nouveau des arbres.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-4",
+          "level": "guided",
+          "support": "assombrir",
+          "prompt": "Identifiez l’adjectif de base et le sens du verbe.",
+          "correction": "Sombre ; rendre ou devenir plus sombre.",
+          "hint": "Comparez avec sombre.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-5",
+          "level": "intermediate",
+          "support": "désagréablement",
+          "prompt": "Identifiez la base immédiate et la classe.",
+          "correction": "Désagréable ; adverbe.",
+          "hint": "Retirez le suffixe adverbial.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-6",
+          "level": "intermediate",
+          "support": "La salle a été réorganisée. Cette réorganisation a facilité le travail.",
+          "prompt": "Analysez la formation du nom.",
+          "correction": "Organiser → réorganiser → réorganisation.",
+          "hint": "Repérez le verbe.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-7",
+          "level": "intermediate",
+          "support": "Le personnage se montre méfiant. Sa méfiance grandit.",
+          "prompt": "Identifiez la base commune et les classes des deux mots.",
+          "correction": "Base méfi- ; méfiant est un adjectif, méfiance un nom. Ils appartiennent à la famille de se méfier.",
+          "hint": "Cherchez le verbe.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-8",
+          "level": "intermediate",
+          "support": "Le récit évoque l’appauvrissement du village.",
+          "prompt": "Retrouvez l’adjectif de départ et le verbe intermédiaire.",
+          "correction": "Pauvre → appauvrir → appauvrissement.",
+          "hint": "Cherchez le verbe.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-9",
+          "level": "autonomous",
+          "support": "L’auteur dénonce la banalisation de la violence.",
+          "prompt": "Analysez le nom et son sens en contexte.",
+          "correction": "Banal → banaliser → banalisation ; processus par lequel la violence devient ordinaire.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-10",
+          "level": "autonomous",
+          "support": "Le narrateur insiste sur l’impossibilité de fuir.",
+          "prompt": "Proposez une chaîne de formation et expliquez le sens.",
+          "correction": "Possible → impossible → impossibilité ; absence de possibilité de fuir.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "formation",
+      "source": "lexique-enseignant-13a.json"
+    },
+    {
+      "id": "familles",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13B-familles-1",
+          "level": "guided",
+          "support": "Dent, dentiste, dentition, dedans",
+          "prompt": "Identifiez l’intrus et justifiez.",
+          "correction": "Dedans : aucun lien de formation avec dent.",
+          "hint": "Comparez les sens.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-2",
+          "level": "guided",
+          "support": "Plume, plumage, plumer, plumier",
+          "prompt": "Expliquez le lien entre ces mots.",
+          "correction": "Tous sont apparentés à plume : ensemble de plumes, enlever les plumes, étui à instruments d’écriture.",
+          "hint": "Repérez le radical.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-3",
+          "level": "guided",
+          "support": "Neige, neigeux, enneiger, nuage",
+          "prompt": "Identifiez l’intrus.",
+          "correction": "Nuage : même domaine météorologique, mais autre famille.",
+          "hint": "Distinguez famille et champ lexical.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-4",
+          "level": "guided",
+          "support": "Lumière, lumineux, illuminer",
+          "prompt": "Expliquez leur parenté.",
+          "correction": "Origine latine apparentée et sens lié à la lumière ; variantes du radical.",
+          "hint": "Repérez les variantes lumin- et lumi- et comparez les sens.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-5",
+          "level": "intermediate",
+          "support": "Le jardin est fleuri ; la floraison commence.",
+          "prompt": "Relevez deux mots apparentés et leur base de référence.",
+          "correction": "Fleuri et floraison : famille de fleur, variantes fleur- et flor-.",
+          "hint": "Cherchez le nom commun.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-6",
+          "level": "intermediate",
+          "support": "Le voyageur longe un chemin pierreux.",
+          "prompt": "Proposez trois mots de la famille de pierre, de classes différentes.",
+          "correction": "Pierreux (adjectif), pierrier (nom), empierrer (verbe).",
+          "hint": "Variez les classes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-7",
+          "level": "intermediate",
+          "support": "Le personnage éprouve de la honte.",
+          "prompt": "Construisez une famille de trois mots et expliquez leurs sens.",
+          "correction": "Honte : sentiment de gêne ou d’humiliation ; honteux : qui éprouve ou suscite la honte ; honteusement : d’une manière honteuse.",
+          "hint": "Cherchez un adjectif et un adverbe.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-8",
+          "level": "intermediate",
+          "support": "Le ciel s’éclaircit tandis que la pièce demeure obscure.",
+          "prompt": "Relevez un mot de la famille de clair et proposez deux autres mots apparentés.",
+          "correction": "S’éclaircit ; clarté, éclairage, clairement sont possibles.",
+          "hint": "Repérez le verbe lié à la lumière.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-9",
+          "level": "autonomous",
+          "support": "Le récit oppose la liberté du héros à son enfermement.",
+          "prompt": "Construisez deux familles lexicales et expliquez leur opposition.",
+          "correction": "Libre, libérer, libération ; enfermer, enfermé, enfermement. Autonomie contre privation de liberté.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-10",
+          "level": "autonomous",
+          "support": "Le personnage se souvient de son enfance, mais sa mémoire lui échappe.",
+          "prompt": "Proposez deux mots de la famille de mémoire et deux mots du même champ lexical hors de cette famille.",
+          "correction": "Mémoriser, mémorisation ; souvenir, oubli. Parenté morphologique dans le premier groupe, sémantique dans le second.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "formation",
+      "source": "lexique-enseignant-13b.json"
+    },
+    {
+      "id": "composition-populaire",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13B-composition-populaire-1",
+          "level": "guided",
+          "support": "Presse-agrumes",
+          "prompt": "Identifiez les éléments et leur classe.",
+          "correction": "Presse : forme de presser ; agrumes : nom.",
+          "hint": "Repérez les mots autonomes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-2",
+          "level": "guided",
+          "support": "Chou-fleur",
+          "prompt": "Identifiez les deux éléments et leur classe.",
+          "correction": "Chou et fleur : deux noms.",
+          "hint": "Décomposez le mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-3",
+          "level": "guided",
+          "support": "Après-midi",
+          "prompt": "Identifiez les éléments et expliquez le sens.",
+          "correction": "Après : préposition ; midi : nom. Partie de la journée après midi.",
+          "hint": "Situez le moment.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-4",
+          "level": "guided",
+          "support": "Aigre-doux",
+          "prompt": "Identifiez les classes et expliquez le sens.",
+          "correction": "Deux adjectifs associant deux qualités gustatives ou figurées.",
+          "hint": "Comparez les qualités.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-5",
+          "level": "intermediate",
+          "support": "Un tire-bouchon",
+          "prompt": "Expliquez la formation et la fonction.",
+          "correction": "Tire (verbe) + bouchon (nom) ; sert à retirer un bouchon.",
+          "hint": "Reliez le verbe à l’usage.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-6",
+          "level": "intermediate",
+          "support": "Un garde-manger",
+          "prompt": "Décomposez le nom et expliquez son sens.",
+          "correction": "Garde + manger, qui désigne ici la nourriture ; meuble ou lieu de conservation des aliments.",
+          "hint": "Cherchez la fonction.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-7",
+          "level": "intermediate",
+          "support": "Le laissez-passer est obligatoire.",
+          "prompt": "Analysez la composition et le sens.",
+          "correction": "Laissez (impératif) + passer (infinitif) ; document autorisant le passage.",
+          "hint": "Imaginez la situation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-8",
+          "level": "intermediate",
+          "support": "Un coffre-fort protège les documents.",
+          "prompt": "Analysez les classes des éléments et le sens.",
+          "correction": "Coffre : nom ; fort : adjectif. Coffre sécurisé.",
+          "hint": "Distinguez objet et caractéristique.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-9",
+          "level": "autonomous",
+          "support": "Le personnage est qualifié de trouble-fête.",
+          "prompt": "Analysez la formation et la valeur du terme.",
+          "correction": "Trouble (verbe) + fête (nom) ; personne qui perturbe la joie collective, jugement défavorable.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-10",
+          "level": "autonomous",
+          "support": "Le narrateur parle d’un va-et-vient incessant.",
+          "prompt": "Analysez la composition et l’effet.",
+          "correction": "Va et vient : formes verbales reliées par et ; mouvement répété, renforcé par incessant.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "formation",
+      "source": "lexique-enseignant-13b.json"
+    },
+    {
+      "id": "composition-savante",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13B-composition-savante-1",
+          "level": "guided",
+          "support": "Hydrothérapie",
+          "prompt": "Identifiez les éléments savants et leur sens.",
+          "correction": "Hydro- : eau ; -thérapie : traitement. Usage thérapeutique de l’eau.",
+          "hint": "Pensez à hydratation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-2",
+          "level": "guided",
+          "support": "Géothermie",
+          "prompt": "Décomposez le mot et expliquez son sens.",
+          "correction": "Géo- : terre ; -thermie : chaleur. Chaleur du sous-sol.",
+          "hint": "Comparez géographie et thermique.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-3",
+          "level": "guided",
+          "support": "Microbiologie",
+          "prompt": "Identifiez les trois éléments.",
+          "correction": "Micro- : petit ; bio- : vie ; -logie : étude. Étude des micro-organismes.",
+          "hint": "Éléments possibles : micro- (petit), macro- (grand), bio- (vie), géo- (terre), -logie (étude), -mètre (mesure).",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-4",
+          "level": "guided",
+          "support": "Orthophonie",
+          "prompt": "Identifiez les éléments et expliquez le domaine.",
+          "correction": "Ortho- : droit, correct ; -phonie : voix, son. Le sens actuel dépasse la correction de la voix : discipline concernant notamment les troubles du langage et de la communication.",
+          "hint": "Comparez orthographe et phonétique.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-5",
+          "level": "intermediate",
+          "support": "Un thermomètre",
+          "prompt": "Expliquez les éléments savants et leur rapport à la fonction.",
+          "correction": "Thermo- : chaleur ; -mètre : instrument de mesure. Mesure la température.",
+          "hint": "Repérez l’élément lié à la mesure.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-6",
+          "level": "intermediate",
+          "support": "Le musée présente une collection de photographies.",
+          "prompt": "Analysez les éléments de photographie.",
+          "correction": "Photo- : lumière ; -graphie : écriture, représentation. Technique de production d’images par la lumière.",
+          "hint": "Pensez à photosynthèse.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-7",
+          "level": "intermediate",
+          "support": "Le chercheur étudie les inscriptions anciennes : l’épigraphie.",
+          "prompt": "Analysez les éléments et le domaine.",
+          "correction": "Épi- : sur ; -graphie : écriture. Étude des inscriptions.",
+          "hint": "Éléments possibles : épi- (sur), hypo- (sous), -graphie (écriture), -logie (étude).",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-8",
+          "level": "intermediate",
+          "support": "Une autobiographie raconte la vie de son auteur.",
+          "prompt": "Identifiez les trois éléments et justifiez le sens.",
+          "correction": "Auto- : soi-même ; bio- : vie ; -graphie : écriture. Récit de sa propre vie.",
+          "hint": "Repérez qui écrit et de qui il parle.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-9",
+          "level": "autonomous",
+          "support": "Le texte dénonce une vision anthropocentrique du monde.",
+          "prompt": "Analysez les éléments et expliquez la notion.",
+          "correction": "Anthropo- : être humain ; centr- : centre ; -ique : suffixe adjectival. Vision plaçant l’être humain au centre.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-10",
+          "level": "autonomous",
+          "support": "Le récit imagine une société technocratique.",
+          "prompt": "Analysez les éléments et le sens.",
+          "correction": "Techno- : technique ; -cratie : pouvoir ; -ique : suffixe adjectival. Société où le pouvoir est largement exercé par des spécialistes techniques.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "formation",
+      "source": "lexique-enseignant-13b.json"
+    },
+    {
+      "id": "emprunts",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13C-emprunts-1",
+          "level": "guided",
+          "support": "Goulasch",
+          "prompt": "À l’aide d’un dictionnaire, retrouvez la langue à laquelle le français a emprunté ce nom.",
+          "correction": "Le hongrois, gulyás.",
+          "hint": "Consultez la rubrique étymologie.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-2",
+          "level": "guided",
+          "support": "Kiosque",
+          "prompt": "Recherchez la langue d’emprunt immédiate et distinguez-la de l’origine plus ancienne.",
+          "correction": "Le français a emprunté le mot au turc köşk, lui-même issu du persan.",
+          "hint": "Repérez les étapes indiquées dans le dictionnaire.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-3",
+          "level": "guided",
+          "support": "Soprano",
+          "prompt": "Retrouvez la langue d’emprunt et le domaine d’emploi.",
+          "correction": "Italien ; musique, notamment chant.",
+          "hint": "Consultez la rubrique étymologie.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-4",
+          "level": "guided",
+          "support": "Le journaliste évoque un tsunami médiatique.",
+          "prompt": "Recherchez l’origine du nom tsunami et expliquez son emploi dans cette phrase.",
+          "correction": "Emprunt au japonais ; emploi figuré désignant un déferlement médiatique.",
+          "hint": "Distinguez origine et sens en contexte.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-5",
+          "level": "intermediate",
+          "support": "Le public réclame un bis.",
+          "prompt": "Recherchez l’origine de bis et expliquez son emploi.",
+          "correction": "Latin bis, deux fois ; demande ou exécution d’une répétition.",
+          "hint": "Consultez un dictionnaire historique.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-6",
+          "level": "intermediate",
+          "support": "Le restaurant propose un brunch le dimanche.",
+          "prompt": "Recherchez la formation du mot dans sa langue d’origine et proposez une explication française.",
+          "correction": "Anglais, mot-valise de breakfast et lunch ; repas combinant petit-déjeuner et déjeuner.",
+          "hint": "Recherchez les deux mots sources.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-7",
+          "level": "intermediate",
+          "support": "Le conférencier fait un pitch de deux minutes pour présenter son projet.",
+          "prompt": "Remplacez l’emprunt par une expression adaptée au contexte scolaire.",
+          "correction": "Présentation brève et convaincante, ou présentation synthétique du projet.",
+          "hint": "Tenez compte du but de la présentation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-8",
+          "level": "intermediate",
+          "support": "Un manga raconte les aventures d’un jeune héros.",
+          "prompt": "Recherchez l’origine du nom et expliquez pourquoi bande dessinée ne restitue pas toujours toutes ses nuances.",
+          "correction": "Emprunt au japonais ; en français, désigne généralement une bande dessinée japonaise ou relevant de cette tradition.",
+          "hint": "Comparez le terme générique et le terme spécialisé.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-9",
+          "level": "autonomous",
+          "support": "Le rapport dénonce le dumping social.",
+          "prompt": "Recherchez l’origine du mot dumping et expliquez l’expression en contexte.",
+          "correction": "Emprunt à l’anglais ; dumping social désigne notamment la recherche d’un avantage économique par des conditions sociales moins protectrices.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-10",
+          "level": "autonomous",
+          "support": "Le critique oppose le suspense à la surprise.",
+          "prompt": "Recherchez l’histoire du mot suspense et expliquez la distinction dans un récit.",
+          "correction": "Emprunt à l’anglais suspense, apparenté historiquement au français suspens ; attente anxieuse d’un événement contre effet inattendu.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "formation",
+      "source": "lexique-enseignant-13c.json"
+    },
+    {
+      "id": "sigles",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13C-sigles-1",
+          "level": "guided",
+          "support": "Le professeur prépare une sortie avec le FSE.",
+          "prompt": "Développez le sigle scolaire.",
+          "correction": "Foyer socio-éducatif.",
+          "hint": "Consultez une source scolaire.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-2",
+          "level": "guided",
+          "support": "Le lycée propose la spécialité HGGSP.",
+          "prompt": "Développez le sigle.",
+          "correction": "Histoire-géographie, géopolitique et sciences politiques.",
+          "hint": "Consultez les intitulés officiels.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-3",
+          "level": "guided",
+          "support": "La mairie publie son PLU.",
+          "prompt": "Recherchez le développement du sigle.",
+          "correction": "Plan local d’urbanisme.",
+          "hint": "Consultez une source institutionnelle.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-4",
+          "level": "guided",
+          "support": "Le patient passe une IRM.",
+          "prompt": "Développez le sigle et indiquez son mode de prononciation.",
+          "correction": "Imagerie par résonance magnétique ; lettres prononcées séparément.",
+          "hint": "Distinguez lettres et syllabes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-5",
+          "level": "intermediate",
+          "support": "Le collège organise une réunion du CVC.",
+          "prompt": "Recherchez le développement du sigle dans ce contexte.",
+          "correction": "Conseil de la vie collégienne.",
+          "hint": "Consultez une source scolaire.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-6",
+          "level": "intermediate",
+          "support": "L’UNESCO et le CNRS soutiennent des projets scientifiques ou culturels.",
+          "prompt": "Comparez la prononciation des deux sigles.",
+          "correction": "UNESCO se prononce comme un mot (acronyme) ; CNRS lettre par lettre.",
+          "hint": "Lisez les deux sigles à voix haute.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-7",
+          "level": "intermediate",
+          "support": "Le texte mentionne une ZFE sans autre explication.",
+          "prompt": "Développez le sigle et expliquez son objectif général.",
+          "correction": "Zone à faibles émissions : dispositif visant à réduire les émissions polluantes liées à la circulation.",
+          "hint": "Recherchez une source institutionnelle.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-8",
+          "level": "intermediate",
+          "support": "Le dossier indique : « Le règlement intérieur (RI) s’applique à tous. »",
+          "prompt": "Expliquez l’intérêt de cette présentation.",
+          "correction": "Le développement à la première occurrence rend le sigle compréhensible ; RI peut ensuite être utilisé seul.",
+          "hint": "Pensez au lecteur qui découvre le document.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-9",
+          "level": "autonomous",
+          "support": "Dans un article, le sigle EPS apparaît sans contexte.",
+          "prompt": "Expliquez pourquoi son interprétation peut être incertaine et donnez deux développements possibles.",
+          "correction": "Éducation physique et sportive ; établissement public de santé. Le domaine permet de choisir.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-10",
+          "level": "autonomous",
+          "support": "Le conseil de la vie lycéenne se réunit lundi. Le conseil de la vie lycéenne présentera ses propositions mardi.",
+          "prompt": "Réécrivez en introduisant correctement un sigle.",
+          "correction": "Le conseil de la vie lycéenne (CVL) se réunit lundi. Le CVL présentera ses propositions mardi.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "formation",
+      "source": "lexique-enseignant-13c.json"
+    },
+    {
+      "id": "abreviations",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13C-abreviations-1",
+          "level": "guided",
+          "support": "Mme Dupont",
+          "prompt": "Développez l’abréviation.",
+          "correction": "Madame Dupont.",
+          "hint": "Il s’agit d’un titre de civilité.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-2",
+          "level": "guided",
+          "support": "chap. IV",
+          "prompt": "Développez l’abréviation.",
+          "correction": "Chapitre IV.",
+          "hint": "Pensez à la division d’un livre.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-3",
+          "level": "guided",
+          "support": "p. 42",
+          "prompt": "Développez l’abréviation dans une référence.",
+          "correction": "Page 42.",
+          "hint": "Repérez l’information bibliographique.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-4",
+          "level": "guided",
+          "support": "Un ado lit dans le bus.",
+          "prompt": "Retrouvez la forme complète du nom ado.",
+          "correction": "Adolescent ; adolescente selon le contexte. Ado est une troncation.",
+          "hint": "Cherchez le mot de même sens plus long.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-5",
+          "level": "intermediate",
+          "support": "Le prof distribue les documents.",
+          "prompt": "Remplacez le mot tronqué par sa forme complète et précisez le registre.",
+          "correction": "Le professeur distribue les documents. Prof relève d’un usage familier ou courant informel.",
+          "hint": "Pensez à une rédaction formelle.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-6",
+          "level": "intermediate",
+          "support": "Le laboratoire utilise un micro pour enregistrer les voix.",
+          "prompt": "Retrouvez le mot complet et identifiez le procédé.",
+          "correction": "Microphone ; troncation par suppression de la fin du mot.",
+          "hint": "Tenez compte de la fonction de l’objet.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-7",
+          "level": "intermediate",
+          "support": "Le rendez-vous est fixé à 14 h, au bât. B.",
+          "prompt": "Développez les formes abrégées et distinguez symbole et abréviation.",
+          "correction": "14 heures, bâtiment B ; h est un symbole d’unité, bât. une abréviation graphique.",
+          "hint": "Observez notamment la présence du point.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-8",
+          "level": "intermediate",
+          "support": "La référence bibliographique indique : t. II, chap. 3.",
+          "prompt": "Développez les abréviations et expliquez leur fonction.",
+          "correction": "Tome II, chapitre 3 ; elles condensent les indications bibliographiques.",
+          "hint": "Repérez les subdivisions de l’œuvre.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-9",
+          "level": "autonomous",
+          "support": "Dans un courriel au proviseur : « Bjr, je vous envoie les docs demandés. »",
+          "prompt": "Réécrivez dans un registre adapté et expliquez les modifications.",
+          "correction": "Bonjour, je vous transmets les documents demandés. Bjr est une abréviation graphique informelle, docs une troncation familière.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-10",
+          "level": "autonomous",
+          "support": "Le compte rendu indique : « Les élèves ont étudié la poésie, le théâtre, le roman, etc. »",
+          "prompt": "Développez etc. et expliquez pourquoi il peut être préférable de préciser la liste dans un bilan scolaire.",
+          "correction": "Et cetera (ou et cætera), expression latine signifiant et les autres choses. La liste reste ouverte et non exhaustive.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "formation",
+      "source": "lexique-enseignant-13c.json"
+    },
+    {
+      "id": "synonymie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13D-synonymie-1",
+          "level": "guided",
+          "support": "Le témoin relate les événements.",
+          "prompt": "Remplacez relate par un synonyme adapté.",
+          "correction": "Raconte, rapporte.",
+          "hint": "Cherchez un verbe désignant le récit de faits.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-2",
+          "level": "guided",
+          "support": "Une remarque pertinente",
+          "prompt": "Proposez un synonyme de pertinente.",
+          "correction": "Judicieuse, appropriée.",
+          "hint": "Dans quel cas une remarque aide-t-elle à résoudre un problème ?",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-3",
+          "level": "guided",
+          "support": "Le héros demeure perplexe devant cette énigme.",
+          "prompt": "Choisissez le mot le plus proche de perplexe : déconcerté, furieux ou indifférent. Justifiez.",
+          "correction": "Déconcerté : le héros ne sait que penser.",
+          "hint": "Identifiez son état d’incertitude.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-4",
+          "level": "guided",
+          "support": "Le professeur examine attentivement le dossier.",
+          "prompt": "Remplacez examine par un verbe de sens proche.",
+          "correction": "Étudie, analyse.",
+          "hint": "Conservez l’idée d’une observation attentive.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-5",
+          "level": "intermediate",
+          "support": "L’auteur dit que le pouvoir est injuste.",
+          "prompt": "Reformulez la phrase de deux manières avec des verbes plus précis et expliquez leur nuance.",
+          "correction": "L’auteur affirme que le pouvoir est injuste ; l’auteur dénonce l’injustice du pouvoir. Affirmer marque une prise de position ; dénoncer exprime une condamnation.",
+          "hint": "Distinguez affirmation et jugement.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-6",
+          "level": "intermediate",
+          "support": "Le personnage regarde furtivement derrière lui.",
+          "prompt": "Proposez une reformulation conservant l’idée de discrétion.",
+          "correction": "Le personnage jette discrètement un coup d’œil derrière lui.",
+          "hint": "Imaginez un regard que le personnage cherche à dissimuler.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-7",
+          "level": "intermediate",
+          "support": "Le récit est captivant, mais son dénouement est prévisible.",
+          "prompt": "Proposez un synonyme de chaque adjectif en conservant le contraste.",
+          "correction": "Passionnant ou prenant ; attendu ou facile à anticiper.",
+          "hint": "Conservez le jugement positif puis la réserve.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-8",
+          "level": "intermediate",
+          "support": "Le discours du personnage est violent.",
+          "prompt": "Proposez deux adjectifs plus précis selon que le discours contient des insultes ou des menaces.",
+          "correction": "Injurieux ou insultant dans le premier cas ; menaçant dans le second.",
+          "hint": "Distinguez les deux formes de violence verbale.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-9",
+          "level": "autonomous",
+          "support": "Le poète montre sa tristesse. Il montre aussi son attachement au passé.",
+          "prompt": "Réécrivez en évitant la répétition de montre et en précisant les deux idées.",
+          "correction": "Le poète exprime sa tristesse et manifeste son attachement au passé. Autres formulations pertinentes acceptées.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-10",
+          "level": "autonomous",
+          "support": "Le personnage refuse de répondre, puis conteste l’accusation.",
+          "prompt": "Expliquez pourquoi refuse et conteste ne sont pas interchangeables et proposez un synonyme contextualisé de chacun.",
+          "correction": "Refuser de répondre : ne pas accepter de répondre ; contester l’accusation : la rejeter ou la remettre en cause.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "relations-sens",
+      "source": "lexique-enseignant-13d.json"
+    },
+    {
+      "id": "antonymie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13D-antonymie-1",
+          "level": "guided",
+          "support": "Une réponse équivoque",
+          "prompt": "Proposez un adjectif ou une expression adjectivale de sens contraire.",
+          "correction": "Univoque, sans ambiguïté, claire selon le contexte.",
+          "hint": "La réponse permet plusieurs interprétations.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-2",
+          "level": "guided",
+          "support": "Une récolte abondante",
+          "prompt": "Remplacez abondante par un antonyme.",
+          "correction": "Maigre ou faible. Peu abondante est une reformulation négative, non un antonyme lexical.",
+          "hint": "Imaginez une récolte insuffisante.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-3",
+          "level": "guided",
+          "support": "Le passage est accessible aux débutants.",
+          "prompt": "Proposez un antonyme d’accessible dans ce contexte.",
+          "correction": "Difficile d’accès, inaccessible.",
+          "hint": "Pensez à la difficulté de compréhension.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-4",
+          "level": "guided",
+          "support": "Un geste spontané",
+          "prompt": "Proposez un adjectif de sens opposé.",
+          "correction": "Calculé, prémédité, réfléchi selon le contexte.",
+          "hint": "Opposez l’absence de préparation à la préparation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-5",
+          "level": "intermediate",
+          "support": "Le narrateur décrit une lumière diffuse, puis une lumière intense.",
+          "prompt": "Ces adjectifs sont-ils des antonymes stricts ? Justifiez.",
+          "correction": "Non : diffuse concerne la répartition de la lumière ; intense concerne sa force. Une lumière peut être diffuse et intense.",
+          "hint": "Vérifiez si les deux qualités peuvent coexister.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-6",
+          "level": "intermediate",
+          "support": "Le personnage accueille son rival avec froideur.",
+          "prompt": "Remplacez froideur par un antonyme adapté et expliquez le changement.",
+          "correction": "Chaleur, cordialité ; l’accueil devient bienveillant.",
+          "hint": "Il s’agit d’une attitude, non d’une température.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-7",
+          "level": "intermediate",
+          "support": "L’orateur minimise les risques.",
+          "prompt": "Remplacez minimise par un verbe de sens opposé et expliquez la nuance.",
+          "correction": "Exagère ou surestime les risques : leur attribue une importance excessive.",
+          "hint": "Opposez diminution et augmentation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-8",
+          "level": "intermediate",
+          "support": "Le récit oppose une existence précaire à une vie stable.",
+          "prompt": "Expliquez l’opposition et proposez une autre paire d’adjectifs adaptée.",
+          "correction": "Précaire : incertaine, fragile ; stable : durable, assurée. Par exemple incertaine / assurée.",
+          "hint": "Pensez à la sécurité dans la durée.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-9",
+          "level": "autonomous",
+          "support": "Le héros est tantôt docile, tantôt rebelle.",
+          "prompt": "Analysez l’opposition et expliquez ce qu’elle révèle du comportement du héros.",
+          "correction": "Docile : disposé à obéir ; rebelle : qui résiste à l’autorité. L’alternance suggère un comportement changeant.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-10",
+          "level": "autonomous",
+          "support": "Le texte oppose le silence imposé à la parole libérée.",
+          "prompt": "Expliquez les oppositions lexicales et leur portée possible.",
+          "correction": "Silence/parole s’opposent dans ce contexte ; imposé/libérée suggèrent contrainte et émancipation. Le texte peut valoriser la liberté d’expression.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "relations-sens",
+      "source": "lexique-enseignant-13d.json"
+    },
+    {
+      "id": "hyperonymie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13D-hyperonymie-1",
+          "level": "guided",
+          "support": "Chêne, hêtre, bouleau",
+          "prompt": "Proposez un terme générique.",
+          "correction": "Arbre.",
+          "hint": "Cherchez une catégorie commune.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-2",
+          "level": "guided",
+          "support": "Violoncelle, harpe, guitare",
+          "prompt": "Proposez le terme générique le plus précis.",
+          "correction": "Instrument à cordes.",
+          "hint": "Identifiez leur mode de production du son.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-3",
+          "level": "guided",
+          "support": "Écharpe, bonnet, gants",
+          "prompt": "Proposez un terme générique adapté à un inventaire hivernal.",
+          "correction": "Accessoires vestimentaires d’hiver, ou vêtements et accessoires d’hiver.",
+          "hint": "Cherchez leur usage commun.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-4",
+          "level": "guided",
+          "support": "Soprano, alto, ténor, basse",
+          "prompt": "Proposez un terme générique.",
+          "correction": "Types de voix chantées (ou catégories de voix).",
+          "hint": "Pensez au classement des voix dans un chœur.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-5",
+          "level": "intermediate",
+          "support": "Le jardin contient des tulipes, des iris et des pivoines.",
+          "prompt": "Remplacez l’énumération par un terme générique et indiquez ce que la phrase perd.",
+          "correction": "Le jardin contient des plantes à fleurs (ou des fleurs). La phrase perd les noms précis.",
+          "hint": "Cherchez une catégorie commune.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-6",
+          "level": "intermediate",
+          "support": "Le personnage prend un objet dans sa poche.",
+          "prompt": "Remplacez objet par trois termes plus précis et expliquez l’effet de chaque choix.",
+          "correction": "Une clé suggère un accès ; une lettre, un message ; une montre, le temps. Autres objets plausibles acceptés.",
+          "hint": "Imaginez trois suites possibles du récit.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-7",
+          "level": "intermediate",
+          "support": "La journaliste rencontre un médecin, une infirmière et un kinésithérapeute.",
+          "prompt": "Proposez un terme générique commun et justifiez.",
+          "correction": "Professionnels de santé : tous exercent une profession de santé.",
+          "hint": "Cherchez le domaine professionnel.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-8",
+          "level": "intermediate",
+          "support": "Le narrateur évoque un meuble, puis précise qu’il s’agit d’une commode.",
+          "prompt": "Expliquez la relation entre les deux noms et l’effet de la précision.",
+          "correction": "Meuble est l’hyperonyme de commode ; la précision aide à visualiser l’objet.",
+          "hint": "Distinguez catégorie et élément de cette catégorie.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-9",
+          "level": "autonomous",
+          "support": "Dans sa copie, un élève écrit : « L’auteur utilise des choses pour convaincre. »",
+          "prompt": "Remplacez choses par un terme générique pertinent, puis donnez trois exemples précis.",
+          "correction": "Procédés argumentatifs : exemple, argument d’autorité, concession. D’autres procédés pertinents sont acceptés.",
+          "hint": null,
+          "editable": true,
+          "format": "written",
+          "tags": [
+            "expression-ecrite"
+          ]
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-10",
+          "level": "autonomous",
+          "support": "Les personnages habitent respectivement une demeure, une masure et un palais.",
+          "prompt": "Proposez un hyperonyme commun et expliquez pourquoi il ne suffit pas à restituer les différences entre les trois termes.",
+          "correction": "Habitation ou bâtiment d’habitation. Demeure désigne une habitation, masure suggère la vétusté ou la pauvreté, palais évoque grandeur et prestige.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "relations-sens",
+      "source": "lexique-enseignant-13d.json"
+    },
+    {
+      "id": "champ-lexical-identification",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-1",
+          "level": "guided",
+          "support": "Les rameurs saisirent leurs avirons et dirigèrent la barque vers la rive.",
+          "prompt": "Relevez quatre termes appartenant au champ lexical de la navigation.",
+          "correction": "Rameurs, avirons, barque, rive.",
+          "hint": "Repérez les personnes, les objets et le lieu.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-2",
+          "level": "guided",
+          "support": "La farine couvrait le pétrin ; les pâtons attendaient près du four.",
+          "prompt": "Identifiez le champ lexical dominant et relevez trois indices.",
+          "correction": "La boulangerie : farine, pétrin, pâtons, four.",
+          "hint": "Cherchez une activité commune.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-3",
+          "level": "guided",
+          "support": "Elle hésitait, doutait de sa décision et demeurait indécise.",
+          "prompt": "Identifiez le champ lexical et distinguez-le d’une famille de mots.",
+          "correction": "L’incertitude : hésitait, doutait, indécise. Ces mots ne partagent pas tous un radical.",
+          "hint": "Comparez le sens et la forme.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-4",
+          "level": "guided",
+          "support": "Les projecteurs éclairaient les comédiens tandis que le rideau se levait.",
+          "prompt": "Identifiez le domaine lexical dominant.",
+          "correction": "Le spectacle théâtral : projecteurs, comédiens, rideau.",
+          "hint": "Imaginez le lieu.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-5",
+          "level": "intermediate",
+          "support": "Le juge interrogea le prévenu ; les témoins attendaient le verdict.",
+          "prompt": "Relevez les termes liés à la justice et classez-les selon leur rôle.",
+          "correction": "Juge, prévenu, témoins : personnes ; interrogea : action judiciaire en contexte ; verdict : décision.",
+          "hint": "Distinguez personnes, actions et décisions.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-6",
+          "level": "intermediate",
+          "support": "Les vitres ruisselaient, les gouttières débordaient et des flaques envahissaient la cour.",
+          "prompt": "Identifiez un champ lexical sans vous limiter aux noms.",
+          "correction": "L’eau ou la pluie : ruisselaient, gouttières, débordaient, flaques.",
+          "hint": "Observez aussi les verbes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-7",
+          "level": "intermediate",
+          "support": "La foule scandait des slogans, brandissait des pancartes et réclamait des réformes.",
+          "prompt": "Identifiez le champ lexical dominant et proposez deux mots qui pourraient le compléter.",
+          "correction": "La manifestation ou la revendication collective ; cortège, protestation, par exemple.",
+          "hint": "Cherchez l’activité collective.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-8",
+          "level": "intermediate",
+          "support": "Il comptait ses pièces, vérifiait ses factures et redoutait ses dettes.",
+          "prompt": "Identifiez le champ lexical dominant et un sentiment associé.",
+          "correction": "L’argent : pièces, factures, dettes, comptait en contexte ; inquiétude exprimée par redoutait.",
+          "hint": "Distinguez le domaine et l’émotion.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-9",
+          "level": "autonomous",
+          "support": "Le jardinier taillait les haies, arrosait les semis et rempotait les jeunes plants.",
+          "prompt": "Relevez et classez les mots du champ lexical du jardinage selon leur classe grammaticale.",
+          "correction": "Noms : jardinier, haies, semis, plants ; verbes : taillait, arrosait, rempotait.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-10",
+          "level": "autonomous",
+          "support": "Le couloir était désert. Aucun pas, aucune voix ne troublait l’immobilité des lieux.",
+          "prompt": "Identifiez le champ lexical dominant en distinguant les termes explicites et les éléments niés.",
+          "correction": "Désert et immobilité évoquent l’absence et l’absence de mouvement. Pas et voix désignent des manifestations de présence, niées par aucun, aucune et ne.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "relations-sens",
+      "source": "lexique-enseignant-13e.json"
+    },
+    {
+      "id": "champs-lexicaux-relations",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-1",
+          "level": "guided",
+          "support": "Les tambours résonnaient et les danseurs tourbillonnaient ; derrière les murs, des malades gémissaient.",
+          "prompt": "Identifiez deux champs lexicaux en contraste. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "La fête : tambours, danseurs, tourbillonnaient ; la souffrance : malades, gémissaient.",
+          "hint": "Comparez les deux espaces.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-2",
+          "level": "guided",
+          "support": "Les rafales de vent soufflaient avec violence ; les marins réduisaient la voilure et manœuvraient le navire.",
+          "prompt": "Identifiez deux champs lexicaux complémentaires. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Vent : rafales, vent, soufflaient ; navigation : marins, voilure, manœuvraient, navire.",
+          "hint": "Cherchez les phénomènes naturels et les éléments du bateau.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-3",
+          "level": "guided",
+          "support": "Les chaînes cliquetaient, mais le prisonnier rêvait d’horizons ouverts et de chemins sans barrières.",
+          "prompt": "Identifiez deux champs lexicaux opposés. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Enfermement : chaînes, prisonnier ; liberté : horizons ouverts, chemins sans barrières.",
+          "hint": "Observez le contraste introduit par mais.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-4",
+          "level": "guided",
+          "support": "Le médecin examinait la plaie, préparait le pansement et rassurait le blessé.",
+          "prompt": "Distinguez les termes de la blessure et ceux du soin. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Blessure : plaie, blessé ; soin : médecin, examinait, pansement, rassurait.",
+          "hint": "Distinguez le problème et les actions pour y remédier.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-5",
+          "level": "intermediate",
+          "support": "Des machines grondaient, des engrenages tournaient ; au-delà de l’usine, les oiseaux chantaient dans les arbres.",
+          "prompt": "Analysez la relation entre les deux champs lexicaux. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Industrie : machines, engrenages, usine ; nature : oiseaux, arbres, chantaient. Juxtaposition de deux univers.",
+          "hint": "Comparez les lieux et les sons.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-6",
+          "level": "intermediate",
+          "support": "Il accumulait les diplômes et les distinctions, mais multipliait les échecs et les déceptions dans sa vie personnelle.",
+          "prompt": "Analysez les deux champs lexicaux et leur opposition. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Réussite : diplômes, distinctions ; échec : échecs, déceptions. Contraste entre réussite reconnue et difficultés personnelles.",
+          "hint": "Repérez les deux domaines de sa vie.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-7",
+          "level": "intermediate",
+          "support": "Les soldats déposèrent leurs armes, puis les négociateurs signèrent un accord de paix.",
+          "prompt": "Montrez comment les champs lexicaux évoluent au fil de la phrase. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Guerre : soldats, armes ; paix et négociation : négociateurs, accord, paix. Déposer les armes marque la transition.",
+          "hint": "Observez puis et les actions.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-8",
+          "level": "intermediate",
+          "support": "Les invités admiraient les dorures et les lustres ; les domestiques frottaient les sols et portaient les plateaux.",
+          "prompt": "Analysez le contraste entre les univers lexicaux. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Luxe : dorures, lustres ; travail domestique : domestiques, frottaient, portaient, plateaux. Admiraient traduit l’attitude des invités.",
+          "hint": "Distinguez les activités des deux groupes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-9",
+          "level": "autonomous",
+          "support": "Les discours promettaient l’égalité, la justice et la fraternité ; les décisions imposaient exclusions, privilèges et sanctions arbitraires.",
+          "prompt": "Analysez la confrontation des champs lexicaux et son intérêt. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Idéaux égalitaires : égalité, justice, fraternité ; inégalité et arbitraire : exclusions, privilèges, sanctions arbitraires. Le contraste révèle l’écart entre promesses et actes.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-10",
+          "level": "autonomous",
+          "support": "Les branches bourgeonnaient et les graines germaient, tandis que le vieillard évoquait ses forces déclinantes et ses années perdues.",
+          "prompt": "Analysez les champs lexicaux et proposez une interprétation de leur rapprochement. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Renouveau végétal : bourgeonnaient, graines, germaient ; vieillissement et perte : vieillard, forces déclinantes, années perdues. Le contraste peut souligner la différence entre cycles naturels et vieillissement humain.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "relations-sens",
+      "source": "lexique-enseignant-13e.json"
+    },
+    {
+      "id": "champs-lexicaux-interpretation",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-1",
+          "level": "guided",
+          "support": "La serrure résistait, les barreaux fermaient la fenêtre et le verrou condamnait la porte.",
+          "prompt": "Identifiez le champ lexical et expliquez l’impression produite. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Enfermement : serrure, barreaux, verrou, fermaient, condamnait. Impression d’impossibilité de sortir.",
+          "hint": "Repérez les obstacles.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-2",
+          "level": "guided",
+          "support": "Le parquet craquait, les marches grinçaient et un volet claquait dans la nuit.",
+          "prompt": "Identifiez le champ lexical sonore et expliquez son effet possible. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Craquait, grinçaient, claquait : bruits distincts dont la succession nocturne peut créer une tension.",
+          "hint": "Imaginez la scène dans l’obscurité.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-3",
+          "level": "guided",
+          "support": "Les bouquets embaumaient, les fruits mûrs parfumaient la salle et une odeur de miel flottait dans l’air.",
+          "prompt": "Identifiez le champ lexical sensoriel et expliquez son effet. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Odorat : embaumaient, parfumaient, odeur ; impression de douceur et d’abondance sensorielle.",
+          "hint": "Distinguez ce que l’on pourrait voir, entendre ou sentir.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-4",
+          "level": "guided",
+          "support": "Les secondes s’étiraient, l’attente se prolongeait et chaque minute semblait interminable.",
+          "prompt": "Expliquez comment le champ lexical du temps traduit une perception subjective. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Secondes, minute, attente, s’étiraient, interminable : durée ressentie comme excessive, impression de lenteur.",
+          "hint": "Distinguez temps mesuré et temps ressenti.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-5",
+          "level": "intermediate",
+          "support": "Le directeur distribuait les ordres, exigeait le silence et menaçait de sanctions.",
+          "prompt": "Analysez le champ lexical de l’autorité et la représentation du directeur. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Ordres et exigeait montrent que le directeur impose sa volonté ; menaçait et sanctions indiquent que son pouvoir repose sur la crainte d’une punition.",
+          "hint": "Observez les verbes et les moyens de pression.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-6",
+          "level": "intermediate",
+          "support": "Les lettres jaunies, les photographies fanées et les cartes postales décolorées encombraient le tiroir.",
+          "prompt": "Analysez les champs lexicaux du passé et de l’altération. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Lettres, photographies et cartes postales sont des traces du passé ; jaunies, fanées, décolorées marquent leur altération.",
+          "hint": "Associez les objets à leurs adjectifs.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-7",
+          "level": "intermediate",
+          "support": "Ses paroles piquaient, griffaient et laissaient des blessures invisibles.",
+          "prompt": "Expliquez comment le champ lexical de la blessure caractérise la parole. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Piquaient, griffaient, blessures : vocabulaire de l’atteinte physique transposé à la parole, qui apparaît comme source de souffrance morale.",
+          "hint": "Distinguez blessure physique et morale.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-8",
+          "level": "intermediate",
+          "support": "Les arguments s’enchaînaient, les preuves s’accumulaient et les objections étaient réfutées.",
+          "prompt": "Analysez le champ lexical de l’argumentation et l’image du raisonnement. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Arguments, preuves, objections, réfutées : démarche argumentative structurée ; s’enchaînaient et s’accumulaient suggèrent progression et accumulation.",
+          "hint": "Repérez les étapes du raisonnement.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-9",
+          "level": "autonomous",
+          "support": "Dans la ville, les façades étincelaient, les vitrines scintillaient et les enseignes flamboyaient. Pourtant, les passants se croisaient sans un regard.",
+          "prompt": "Analysez le champ lexical dominant et le contraste final. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Étincelaient, scintillaient, flamboyaient évoquent la lumière. Sans un regard suggère l’indifférence ; l’éclat des lieux contraste avec la froideur des relations.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-10",
+          "level": "autonomous",
+          "support": "Il pesait chaque mot, calculait ses silences et mesurait ses compliments avant de parler.",
+          "prompt": "Analysez le champ lexical de la mesure et proposez une interprétation de l’attitude du personnage. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Pesait, calculait, mesurait : vocabulaire de la mesure appliqué à la parole. Il suggère une attitude réfléchie, prudente ou stratégique ; le contexte ne permet pas d’affirmer une intention manipulatrice.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "relations-sens",
+      "source": "lexique-enseignant-13e.json"
+    },
+    {
+      "id": "homophonie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13F-homophonie-1",
+          "level": "guided",
+          "support": "Le promeneur traverse un champ / un chant de blé.",
+          "prompt": "Choisissez le nom adapté et définissez les deux mots.",
+          "correction": "Champ : terrain cultivé ; chant : production vocale musicale.",
+          "hint": "Pensez au lieu.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-2",
+          "level": "guided",
+          "support": "Le jardinier plante un chêne / une chaîne.",
+          "prompt": "Choisissez le nom adapté et expliquez la différence.",
+          "correction": "Chêne : arbre ; chaîne : suite de maillons. Les deux noms se prononcent de la même façon.",
+          "hint": "Identifiez ce qui peut pousser.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-3",
+          "level": "guided",
+          "support": "Le maire / la mer inaugure la bibliothèque.",
+          "prompt": "Choisissez le mot adapté et expliquez son sens.",
+          "correction": "Le maire : personne qui dirige la municipalité ; la mer : étendue d’eau salée.",
+          "hint": "Identifiez la personne.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-4",
+          "level": "guided",
+          "support": "Le pêcheur répare son filet près d’un banc / ban de sable.",
+          "prompt": "Choisissez le nom adapté.",
+          "correction": "Banc : amas de sable ; ban : proclamation publique, notamment.",
+          "hint": "Pensez au relief du littoral.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-5",
+          "level": "intermediate",
+          "support": "Le navigateur consulte les cartes du port / du porc.",
+          "prompt": "Choisissez le nom adapté et définissez les deux mots.",
+          "correction": "Port : lieu aménagé pour les navires ; porc : animal.",
+          "hint": "Pensez au lieu maritime.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-6",
+          "level": "intermediate",
+          "support": "Le personnage exprime ses maux par des mots.",
+          "prompt": "Expliquez la relation entre les deux noms et le sens de la phrase.",
+          "correction": "Maux et mots sont homophones ; les premiers désignent des souffrances, les seconds des unités de langue. Le personnage verbalise sa souffrance.",
+          "hint": "Comparez prononciation et sens.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-7",
+          "level": "intermediate",
+          "support": "Le pêcheur a pris une sole ; le danseur pose le pied sur le sol.",
+          "prompt": "Expliquez la différence de sens et la relation phonique.",
+          "correction": "Sole : poisson ; sol : surface sur laquelle on marche. Homophones.",
+          "hint": "Lisez les noms à voix haute.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-8",
+          "level": "intermediate",
+          "support": "Le boulanger vend du pain ; le peintre représente un pin.",
+          "prompt": "Expliquez la relation entre les deux noms.",
+          "correction": "Pain : aliment ; pin : arbre. Homophones de graphies différentes.",
+          "hint": "Comparez les sons.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-9",
+          "level": "autonomous",
+          "support": "Il ressent le poids des responsabilités. Elle écosse les petits pois.",
+          "prompt": "Expliquez le sens des deux noms et leur relation.",
+          "correction": "Poids : charge, ici figurée ; pois : graine comestible. Homophones de sens distincts.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-10",
+          "level": "autonomous",
+          "support": "Un élève écrit : « Le personnage conserve la foie malgré les épreuves. »",
+          "prompt": "Corrigez le nom et expliquez la confusion.",
+          "correction": "Le personnage conserve la foi malgré les épreuves. Foi : croyance ou confiance ; foie : organe.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "relations-forme",
+      "source": "lexique-enseignant-13f.json"
+    },
+    {
+      "id": "homographie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13F-homographie-1",
+          "level": "guided",
+          "support": "Le mousse nettoie le pont ; la mousse recouvre les rochers.",
+          "prompt": "Distinguez le sens et le genre des deux noms.",
+          "correction": "Le mousse : jeune marin ; la mousse : végétal. Même graphie, même prononciation, sens et genres distincts.",
+          "hint": "Observez les déterminants.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-2",
+          "level": "guided",
+          "support": "Un livre de poésie / une livre de beurre",
+          "prompt": "Expliquez le sens des deux noms.",
+          "correction": "Livre masculin : ouvrage ; livre féminin : unité de masse, correspondant dans l’usage français courant à 500 g.",
+          "hint": "Observez le genre.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-3",
+          "level": "guided",
+          "support": "Le poêle chauffe la pièce ; la poêle sert à cuire les aliments.",
+          "prompt": "Distinguez les deux noms.",
+          "correction": "Le poêle : appareil de chauffage ; la poêle : ustensile de cuisson. Même graphie, genres différents.",
+          "hint": "Observez les articles.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-4",
+          "level": "guided",
+          "support": "Le page accompagne le roi ; la page est déchirée.",
+          "prompt": "Distinguez les deux noms.",
+          "correction": "Le page : jeune serviteur ; la page : face d’un feuillet. Homonymes de genres différents.",
+          "hint": "Observez les déterminants.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-5",
+          "level": "intermediate",
+          "support": "Le résident connaît le quartier ; ils résident près du parc.",
+          "prompt": "Comparez les classes et la prononciation de résident.",
+          "correction": "Nom /ʁezidɑ̃/, finale comme dans dent ; verbe /ʁezid/, finale comme dans vide. Homographes.",
+          "hint": "Lisez à voix haute.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-6",
+          "level": "intermediate",
+          "support": "Le président préside la séance ; ils président à tour de rôle.",
+          "prompt": "Comparez président dans les deux emplois.",
+          "correction": "Nom /pʁezidɑ̃/, finale comme dans dent ; verbe /pʁezid/, prononcé comme préside.",
+          "hint": "Identifiez les classes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-7",
+          "level": "intermediate",
+          "support": "Le car attend devant le lycée, car la sortie commence bientôt.",
+          "prompt": "Distinguez les classes et les sens de car.",
+          "correction": "Nom : véhicule ; conjonction de coordination : introduit une explication. Homographes et homophones.",
+          "hint": "Observez le rôle dans la phrase.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-8",
+          "level": "intermediate",
+          "support": "La ferme est isolée ; elle ferme la porte.",
+          "prompt": "Analysez les deux occurrences de ferme.",
+          "correction": "Nom désignant une exploitation agricole ; verbe fermer. Même graphie et prononciation, classes et sens distincts.",
+          "hint": "Repérez le déterminant et le sujet.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-9",
+          "level": "autonomous",
+          "support": "Le sens du mot est obscur ; je sens une odeur de fumée.",
+          "prompt": "Distinguez les deux formes et expliquez leur relation.",
+          "correction": "Sens : nom, signification, s final prononcé ; sens : verbe sentir, s final muet. Homographes.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-10",
+          "level": "autonomous",
+          "support": "Le palais du roi est immense ; le palais du patient est irrité.",
+          "prompt": "Expliquez les deux sens et la relation entre les mots.",
+          "correction": "Palais : résidence prestigieuse ; palais : partie supérieure de la bouche. Homonymes de même graphie et prononciation.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "relations-forme",
+      "source": "lexique-enseignant-13f.json"
+    },
+    {
+      "id": "paronymie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13F-paronymie-1",
+          "level": "guided",
+          "support": "Le personnage éprouve de l’affection / de l’infection pour son frère.",
+          "prompt": "Choisissez le mot adapté et définissez les deux noms.",
+          "correction": "Affection : attachement ; infection : invasion et multiplication d’agents infectieux.",
+          "hint": "Pensez au sentiment.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-2",
+          "level": "guided",
+          "support": "Le discours contient une digression / une digestion.",
+          "prompt": "Choisissez le mot adapté et expliquez la différence.",
+          "correction": "Digression : écart par rapport au sujet ; digestion : transformation des aliments.",
+          "hint": "Pensez à la progression du discours.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-3",
+          "level": "guided",
+          "support": "Le juge prononce une sentence / une séance.",
+          "prompt": "Choisissez le mot adapté.",
+          "correction": "Sentence : décision judiciaire ; séance : réunion ou période consacrée à une activité.",
+          "hint": "Observez le verbe et le métier du sujet.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-4",
+          "level": "guided",
+          "support": "Le candidat montre une réelle aptitude / attitude à résoudre des problèmes complexes.",
+          "prompt": "Choisissez le mot adapté et définissez les deux noms.",
+          "correction": "Aptitude : capacité ; attitude : manière de se comporter.",
+          "hint": "Distinguez manière d’agir et capacité.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-5",
+          "level": "intermediate",
+          "support": "Le rapport doit recenser tous les dommages : il propose une description exhaustive / exténuante.",
+          "prompt": "Choisissez l’adjectif adapté et justifiez.",
+          "correction": "Exhaustive : qui couvre tous les éléments ; exténuante : qui épuise.",
+          "hint": "Distinguez totalité et fatigue.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-6",
+          "level": "intermediate",
+          "support": "Le personnage cherche à éluder / élucider la question pour ne pas répondre.",
+          "prompt": "Choisissez le verbe et expliquez la différence.",
+          "correction": "Éluder : éviter ; élucider : éclaircir, résoudre.",
+          "hint": "Observez le but du personnage.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-7",
+          "level": "intermediate",
+          "support": "L’orateur réfute / récuse un argument en démontrant qu’il est faux.",
+          "prompt": "Choisissez le verbe le plus précis et justifiez.",
+          "correction": "Réfuter est le plus précis ici : démontrer la fausseté. Récuser signifie rejeter ou contester ; certains emplois se recouvrent.",
+          "hint": "Distinguez démonstration et rejet.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-8",
+          "level": "intermediate",
+          "support": "Une atmosphère oppressante dans une pièce sans fenêtre. Un régime oppressif qui interdit toute critique.",
+          "prompt": "Expliquez la nuance entre les adjectifs.",
+          "correction": "Oppressante : qui provoque une sensation d’angoisse ou d’étouffement ; oppressive : qui exerce une oppression, notamment sociale ou politique. Des recouvrements existent.",
+          "hint": "Distinguez sensation et domination.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-9",
+          "level": "autonomous",
+          "support": "Un élève écrit : « Le personnage a commis une effraction en roulant trop vite. »",
+          "prompt": "Corrigez le nom et expliquez la différence entre les deux paronymes.",
+          "correction": "Infraction : violation d’une règle ou de la loi ; effraction : notamment rupture ou forcement d’un dispositif de fermeture.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-10",
+          "level": "autonomous",
+          "support": "Le personnage invoque / évoque un prétexte pour justifier son absence.",
+          "prompt": "Choisissez le verbe le plus précis et expliquez la nuance.",
+          "correction": "Invoquer : avancer comme justification ; évoquer : mentionner.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "relations-forme",
+      "source": "lexique-enseignant-13f.json"
+    },
+    {
+      "id": "polysemie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13G-polysemie-1",
+          "level": "guided",
+          "support": "Le médecin ausculte le patient. Le journaliste ausculte la société.",
+          "prompt": "Expliquez les deux emplois de « ausculter » et leur lien de sens.",
+          "correction": "Examiner médicalement ; examiner attentivement la société. Dans les deux cas, un examen vise à comprendre un fonctionnement.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-2",
+          "level": "guided",
+          "support": "La clé ouvre le portail. Cette découverte est la clé de l’énigme.",
+          "prompt": "Expliquez les deux emplois de « clé » et leur lien de sens.",
+          "correction": "Instrument ouvrant une serrure ; élément permettant de résoudre une difficulté. Dans les deux cas, accès à un lieu ou à une solution.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-3",
+          "level": "guided",
+          "support": "Le jardinier taille la haie. Le sculpteur taille le marbre.",
+          "prompt": "Expliquez les deux emplois de « tailler » et leur lien de sens.",
+          "correction": "Couper les branches ; travailler la pierre. Dans les deux cas, enlever de la matière pour donner une forme.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-4",
+          "level": "guided",
+          "support": "Le train suit une ligne droite. Elle écrit une ligne de son journal.",
+          "prompt": "Expliquez les deux emplois de « ligne » et leur lien de sens.",
+          "correction": "Trajectoire rectiligne ; rangée de mots écrits. Les deux évoquent une disposition allongée.",
+          "hint": "Comparez la forme des deux lignes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-5",
+          "level": "intermediate",
+          "support": "Le professeur relève une erreur. Le coureur relève la tête.",
+          "prompt": "Reformulez les deux emplois de relever en contexte.",
+          "correction": "Signaler ou repérer ; redresser.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-6",
+          "level": "intermediate",
+          "support": "Le gel fissure le mur. Cette dispute fissure leur confiance.",
+          "prompt": "Comparez les deux emplois de fissurer.",
+          "correction": "Créer une fente matérielle ; fragiliser la confiance. Idée commune de rupture.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-7",
+          "level": "intermediate",
+          "support": "Le tissu est fin. Son analyse est fine.",
+          "prompt": "Expliquez les deux emplois de « fin » et leur lien de sens.",
+          "correction": "Peu épais ; subtil ou nuancé. La finesse matérielle évoque ici la subtilité intellectuelle.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-8",
+          "level": "intermediate",
+          "support": "Le musicien joue une pièce. Le mécanicien remplace une pièce.",
+          "prompt": "Expliquez les deux sens de pièce et proposez un troisième emploi.",
+          "correction": "Composition musicale ; élément d’un mécanisme ; par exemple pièce de monnaie ou pièce d’un logement.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-9",
+          "level": "autonomous",
+          "support": "Le médecin suit le cours de la maladie. Le géographe étudie le cours du fleuve.",
+          "prompt": "Expliquez les deux emplois de « cours » et leur lien de sens. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Évolution de la maladie ; trajet du fleuve. Idée commune de déroulement ou de progression.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-10",
+          "level": "autonomous",
+          "support": "Le critique parle de la construction du roman, tandis que le maçon achève la construction du mur.",
+          "prompt": "Expliquez les deux emplois de « construction » et leur lien de sens. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Organisation narrative ; réalisation matérielle d’un ouvrage. Dans les deux cas, organiser des éléments pour former un ensemble.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "sens-interpretation",
+      "source": "lexique-enseignant-13g.json"
+    },
+    {
+      "id": "sens-propre-figure",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-1",
+          "level": "guided",
+          "support": "La bougie éclaire la pièce. Cet exemple éclaire le raisonnement.",
+          "prompt": "Repérez l’emploi figuré, reformulez-le et expliquez l’image qui le motive.",
+          "correction": "Le second emploi signifie rendre plus compréhensible ; la lumière représente la compréhension.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-2",
+          "level": "guided",
+          "support": "Le chat bondit sur la table. Le prix du billet bondit.",
+          "prompt": "Repérez l’emploi figuré, reformulez-le et expliquez l’image qui le motive.",
+          "correction": "Le second emploi signifie augmenter brusquement ; le mouvement physique représente une variation de prix.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-3",
+          "level": "guided",
+          "support": "Le menuisier rabote une planche. Le budget a été raboté.",
+          "prompt": "Repérez l’emploi figuré, reformulez-le et expliquez l’image qui le motive.",
+          "correction": "Le second emploi signifie réduire le budget ; l’enlèvement de matière représente une diminution.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-4",
+          "level": "guided",
+          "support": "Le soleil réchauffe la terrasse. Son sourire réchauffe les cœurs.",
+          "prompt": "Repérez l’emploi figuré, reformulez-le et expliquez l’image qui le motive.",
+          "correction": "Le second emploi signifie réconforter ; la chaleur physique représente le bien-être affectif.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-5",
+          "level": "intermediate",
+          "support": "Une épaisse brume enveloppait la vallée. Un mystère enveloppait cette disparition.",
+          "prompt": "Expliquez le sens figuré de « envelopper » et l’image qui le motive.",
+          "correction": "Entourer physiquement ; entourer d’incertitude. L’image suggère que la vérité est difficile à percevoir.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-6",
+          "level": "intermediate",
+          "support": "Les reproches du père écrasaient son fils.",
+          "prompt": "Expliquez le sens figuré de « écraser » et l’image qui le motive.",
+          "correction": "Accabler ; le poids physique évoque une pression morale.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-7",
+          "level": "intermediate",
+          "support": "Le débat s’enlise dans des détails secondaires.",
+          "prompt": "Expliquez le sens figuré de « s’enliser » et l’image qui le motive.",
+          "correction": "Ne plus progresser ; image d’un déplacement bloqué dans un sol meuble.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-8",
+          "level": "intermediate",
+          "support": "La nouvelle a ravivé une ancienne querelle.",
+          "prompt": "Expliquez le sens figuré de « raviver » et l’image qui le motive.",
+          "correction": "Relancer une querelle atténuée ; rendre de nouveau vif, comme un feu.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-9",
+          "level": "autonomous",
+          "support": "Le personnage tisse patiemment un réseau d’alliances.",
+          "prompt": "Expliquez le sens figuré de « tisser » et l’image qui le motive. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Tisser désigne la construction de relations ; patiemment souligne la progression, réseau suggère l’organisation des liens.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-10",
+          "level": "autonomous",
+          "support": "Le silence du père creusait un fossé entre les deux frères.",
+          "prompt": "Expliquez le sens figuré de « creuser un fossé » et l’image qui le motive. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Accentuer leur éloignement relationnel ; l’obstacle physique représente la séparation affective.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "sens-interpretation",
+      "source": "lexique-enseignant-13g.json"
+    },
+    {
+      "id": "sens-contexte",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13G-sens-contexte-1",
+          "level": "guided",
+          "support": "Le chemin était escarpé : il fallait s’aider des mains pour gravir la pente.",
+          "prompt": "Déduisez le sens de « escarpé » en contexte et justifiez votre réponse.",
+          "correction": "Très pentu ; « s’aider des mains pour gravir la pente ».",
+          "hint": "Observez la difficulté du déplacement.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-2",
+          "level": "guided",
+          "support": "Le discours était décousu : les idées se succédaient sans lien logique.",
+          "prompt": "Déduisez le sens de « décousu » en contexte et justifiez votre réponse.",
+          "correction": "Mal organisé, incohérent ; « sans lien logique ».",
+          "hint": "Examinez l’enchaînement des idées.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-3",
+          "level": "guided",
+          "support": "Elle demeura impassible : ni les insultes ni les compliments ne modifièrent son expression.",
+          "prompt": "Déduisez le sens de « impassible » en contexte et justifiez votre réponse.",
+          "correction": "Qui ne manifeste pas d’émotion ; « ne modifièrent son expression ».",
+          "hint": "Observez les réactions du personnage.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-4",
+          "level": "guided",
+          "support": "Le terrain était aride ; aucune plante ne poussait sur cette terre desséchée.",
+          "prompt": "Déduisez le sens de « aride » en contexte et justifiez votre réponse.",
+          "correction": "Très sec ; « terre desséchée ».",
+          "hint": "Observez l’état du sol.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-5",
+          "level": "intermediate",
+          "support": "Le témoin se montra évasif : il répondit sans donner de date ni de nom.",
+          "prompt": "Déduisez le sens de « évasif » en contexte et justifiez votre réponse.",
+          "correction": "Qui évite de donner des précisions ; « sans donner de date ni de nom ».",
+          "hint": "Repérez les informations manquantes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-6",
+          "level": "intermediate",
+          "support": "Son enthousiasme fut éphémère : dès le lendemain, il abandonna le projet.",
+          "prompt": "Déduisez le sens de « éphémère » en contexte et justifiez votre réponse.",
+          "correction": "De courte durée ; « dès le lendemain ».",
+          "hint": "Repérez les indications temporelles.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-7",
+          "level": "intermediate",
+          "support": "Le propriétaire se montrait inflexible : malgré les demandes répétées, il refusait toute modification du contrat.",
+          "prompt": "Déduisez le sens de « inflexible » en contexte et justifiez votre réponse.",
+          "correction": "Qui ne cède pas ; « refusait toute modification » malgré les demandes.",
+          "hint": "Observez la réaction aux demandes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-8",
+          "level": "intermediate",
+          "support": "Le narrateur décrit un logement insalubre : les murs sont moisis et l’eau potable manque.",
+          "prompt": "Déduisez le sens de « insalubre » en contexte et justifiez votre réponse.",
+          "correction": "Nuisible à la santé ou contraire à l’hygiène ; murs moisis et manque d’eau potable.",
+          "hint": "Examinez les conditions d’hygiène.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-9",
+          "level": "autonomous",
+          "support": "Le personnage accueillit la proposition avec défiance. Il exigea des garanties avant de signer.",
+          "prompt": "Reformulez défiance et citez un indice précis.",
+          "correction": "Méfiance, manque de confiance ; l’exigence de garanties indique une réserve, sans prouver une hostilité personnelle.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-10",
+          "level": "autonomous",
+          "support": "Le discours semblait conciliant : l’orateur reconnaissait les objections de ses adversaires et proposait un compromis.",
+          "prompt": "Définissez conciliant, relevez deux indices et expliquez la nuance de semblait.",
+          "correction": "Disposé à rechercher un accord : reconnaissance des objections et proposition de compromis. Semblait introduit une réserve sur la sincérité.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "sens-interpretation",
+      "source": "lexique-enseignant-13g.json"
+    },
+    {
+      "id": "denotation-connotation",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-1",
+          "level": "guided",
+          "support": "Une silhouette élancée / une silhouette décharnée",
+          "prompt": "Comparez les caractéristiques physiques et les valeurs associées.",
+          "correction": "Élancée : mince et de proportions allongées, suggérant l’élégance ; décharnée : très maigre, évoquant une maigreur excessive.",
+          "hint": "Distinguez caractéristique et appréciation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-2",
+          "level": "guided",
+          "support": "Un parfum / une puanteur",
+          "prompt": "Comparez les deux noms et leur valeur habituelle.",
+          "correction": "Les deux noms désignent des odeurs. Agréable et répugnant font partie de leur sens usuel et expriment une appréciation opposée.",
+          "hint": "Comparez les sensations.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-3",
+          "level": "guided",
+          "support": "Le personnage retrouve son logis après des années d’errance.",
+          "prompt": "Expliquez le sens de logis et les associations possibles en contexte.",
+          "correction": "Lieu où l’on habite ; le retour après l’errance peut évoquer la stabilité et la sécurité.",
+          "hint": "Observez le contraste avec errance.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-4",
+          "level": "guided",
+          "support": "Une voix cristalline",
+          "prompt": "Expliquez le sens de l’adjectif et les associations qu’il suggère.",
+          "correction": "Cristalline signifie ici claire ; l’image du cristal peut suggérer pureté et délicatesse.",
+          "hint": "Pensez aux propriétés du cristal.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-5",
+          "level": "intermediate",
+          "support": "La chambre était un havre de paix après le tumulte de la rue.",
+          "prompt": "Expliquez le sens figuré de havre et les valeurs associées.",
+          "correction": "Refuge tranquille ; le contraste avec le tumulte suggère protection et apaisement.",
+          "hint": "Comparez les deux lieux.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-6",
+          "level": "intermediate",
+          "support": "Le portrait présente un homme frêle, puis insiste sur sa détermination.",
+          "prompt": "Expliquez le sens de frêle et montrez comment le contexte nuance ses associations.",
+          "correction": "Frêle signifie de constitution délicate ou fragile ; la détermination empêche d’assimiler fragilité physique et faiblesse morale.",
+          "hint": "Distinguez physique et caractère.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-7",
+          "level": "intermediate",
+          "support": "Dans le récit, le seuil de la maison marque le début d’une vie nouvelle.",
+          "prompt": "Distinguez le sens concret de seuil et sa valeur symbolique possible.",
+          "correction": "Partie inférieure de l’ouverture d’une porte ; le passage peut symboliser une transition vers une nouvelle existence.",
+          "hint": "Observez début et nouvelle.",
+          "editable": true,
+          "format": "written",
+          "tags": [
+            "symbolique"
+          ]
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-8",
+          "level": "intermediate",
+          "support": "Le personnage décrit son quartier comme une ruche où chacun s’affaire.",
+          "prompt": "Expliquez le sens propre de ruche et ce que la comparaison suggère du quartier.",
+          "correction": "Habitat des abeilles ; la comparaison suggère une activité collective intense, sans prouver une harmonie parfaite.",
+          "hint": "Distinguez l’objet et son emploi dans le texte.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-9",
+          "level": "autonomous",
+          "support": "Pour l’un, la montagne évoquait l’aventure ; pour l’autre, elle rappelait un accident.",
+          "prompt": "Expliquez pourquoi un même mot peut susciter des associations différentes. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "La montagne conserve son sens géographique ; aventure suggère découverte, accident rappelle un danger. Les associations dépendent de l’expérience.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-10",
+          "level": "autonomous",
+          "support": "La fenêtre ouverte laissait entrer le jour ; le prisonnier y voyait la promesse d’un départ.",
+          "prompt": "Distinguez la réalité décrite et la valeur symbolique de la fenêtre. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Ouverture matérielle laissant entrer la lumière ; pour le prisonnier, elle représente une possibilité de liberté, comme le montre la promesse d’un départ.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "sens-interpretation",
+      "source": "lexique-enseignant-13h.json"
+    },
+    {
+      "id": "connotations-jugement",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-1",
+          "level": "guided",
+          "support": "Un raisonnement rigoureux / un raisonnement confus",
+          "prompt": "Identifiez le jugement porté dans chaque expression.",
+          "correction": "Rigoureux valorise la précision et la cohérence ; confus exprime un jugement défavorable en soulignant le manque de clarté.",
+          "hint": "Comparez les qualités du raisonnement.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-2",
+          "level": "guided",
+          "support": "Un comportement mesquin",
+          "prompt": "Expliquez le sens et la valeur de l’adjectif.",
+          "correction": "Mesquin signifie notamment qui manque de générosité ou de grandeur morale ; valeur péjorative.",
+          "hint": "Identifiez le jugement moral.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-3",
+          "level": "guided",
+          "support": "Un geste altruiste",
+          "prompt": "Expliquez le jugement associé à cet adjectif.",
+          "correction": "Qui témoigne d’un souci du bien d’autrui ; généralement mélioratif.",
+          "hint": "Pensez à la personne qui bénéficie du geste.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-4",
+          "level": "guided",
+          "support": "Une déclaration péremptoire",
+          "prompt": "Expliquez le sens de l’adjectif et la réserve qu’il peut exprimer.",
+          "correction": "Affirmée avec assurance, sans admettre la discussion ; peut suggérer une attitude autoritaire.",
+          "hint": "Pensez à la place laissée au désaccord.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-5",
+          "level": "intermediate",
+          "support": "Le chroniqueur qualifie la proposition de saugrenue.",
+          "prompt": "Reformulez le jugement dans un vocabulaire plus neutre.",
+          "correction": "Le chroniqueur estime que la proposition est inhabituelle et peu adaptée à la situation.",
+          "hint": "Conservez le point de vue du chroniqueur.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-6",
+          "level": "intermediate",
+          "support": "Le rapport décrit une baisse des dépenses ; le tract dénonce des coupes brutales.",
+          "prompt": "Comparez les formulations et les jugements.",
+          "correction": "Baisse des dépenses décrit une diminution ; coupes brutales présente cette diminution comme sévère et dommageable.",
+          "hint": "Repérez les termes évaluatifs.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-7",
+          "level": "intermediate",
+          "support": "Ses amis louent sa ténacité ; ses adversaires lui reprochent son entêtement.",
+          "prompt": "Expliquez comment le choix des noms traduit des points de vue différents.",
+          "correction": "Ténacité valorise la persévérance ; entêtement critique le refus de céder.",
+          "hint": "Identifiez qui porte chaque jugement.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-8",
+          "level": "intermediate",
+          "support": "Le journaliste écrit : « Une réforme prétendument indispensable. »",
+          "prompt": "Expliquez la valeur de prétendument.",
+          "correction": "Prétendument met à distance l’affirmation du caractère indispensable de la réforme.",
+          "hint": "Distinguez affirmation et mise à distance.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-9",
+          "level": "autonomous",
+          "support": "Le critique salue une œuvre inventive, tandis que son confrère déplore ses extravagances.",
+          "prompt": "Analysez les jugements opposés et leur rapport possible à une même originalité. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Inventive valorise la créativité ; extravagances déprécie des écarts jugés excessifs. Une même originalité peut recevoir des appréciations opposées.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-10",
+          "level": "autonomous",
+          "support": "Le narrateur appelle les manifestants des citoyens engagés ; son adversaire les qualifie d’agitateurs.",
+          "prompt": "Analysez la manière dont les désignations orientent le jugement du lecteur. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Citoyens engagés valorise la participation civique ; agitateurs suggère une volonté de troubler l’ordre. Les désignations révèlent des points de vue, non des faits établis.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "sens-interpretation",
+      "source": "lexique-enseignant-13h.json"
+    },
+    {
+      "id": "connotations-litterature",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-1",
+          "level": "guided",
+          "support": "« Quelle discrétion ! » murmura-t-elle à celui qui venait de révéler son secret à toute la salle.",
+          "prompt": "Expliquez pourquoi le compliment apparent est ironique. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "La révélation publique contredit la discrétion louée ; le compliment exprime un reproche.",
+          "hint": "Comparez les paroles et les actes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-2",
+          "level": "guided",
+          "support": "Le narrateur décrit les mains calleuses de l’ouvrier.",
+          "prompt": "Expliquez ce que l’adjectif peut suggérer en contexte. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Callosités liées notamment au frottement ; ici elles peuvent évoquer un travail manuel répété.",
+          "hint": "Reliez le détail physique au métier.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-3",
+          "level": "guided",
+          "support": "Le personnage appelle sa chambre son royaume.",
+          "prompt": "Expliquez les associations suggérées par cette désignation. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Royaume évoque le pouvoir d’un souverain ; la chambre peut être un espace où le personnage se sent maître.",
+          "hint": "Comparez la taille du lieu et le pouvoir évoqué.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-4",
+          "level": "guided",
+          "support": "« Un accueil royal », pensa-t-il devant la porte qu’on venait de lui claquer au nez.",
+          "prompt": "Expliquez la valeur ironique de royal. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Royal évoque un accueil exceptionnellement généreux ; la porte claquée contredit cette valeur et révèle le reproche.",
+          "hint": "Repérez la contradiction.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-5",
+          "level": "intermediate",
+          "support": "Le narrateur désigne le fonctionnaire comme un rouage de l’administration.",
+          "prompt": "Analysez l’image et les associations qu’elle suggère. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Rouage désigne une pièce d’un mécanisme ; appliqué à une personne, il peut suggérer un rôle fonctionnel et une autonomie limitée.",
+          "hint": "Comparez personne et machine.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-6",
+          "level": "intermediate",
+          "support": "Le personnage contemple les ruines de son ancienne demeure et parle d’un tombeau de souvenirs.",
+          "prompt": "Expliquez l’image et sa portée affective. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Tombeau évoque mort et disparition ; associé aux souvenirs et aux ruines, il suggère la perte d’un passé précieux.",
+          "hint": "Reliez les mots au passé du personnage.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-7",
+          "level": "intermediate",
+          "support": "« Notre généreux voisin », disait-elle, après qu’il eut refusé de prêter le moindre outil, lui qui se vantait de toujours rendre service.",
+          "prompt": "Analysez le décalage entre le qualificatif et le comportement. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Généreux valorise normalement le partage ; le refus de prêter le moindre outil crée un décalage ironique et suggère un reproche.",
+          "hint": "Comparez l’adjectif et le refus.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-8",
+          "level": "intermediate",
+          "support": "Le poète oppose les voix étouffées aux paroles qui jaillissent enfin.",
+          "prompt": "Analysez les associations des deux expressions. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Étouffées évoque une parole empêchée ; jaillissent suggère une libération soudaine et énergique. Enfin renforce l’idée d’une attente terminée.",
+          "hint": "Observez les images de contrainte et de mouvement.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-9",
+          "level": "autonomous",
+          "support": "Le narrateur décrit les notables comme les gardiens de la tradition, puis évoque les portes qu’ils ferment aux nouveaux venus.",
+          "prompt": "Analysez l’ambivalence de la désignation gardiens. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Gardiens peut valoriser la protection d’un héritage ; les portes fermées suggèrent l’exclusion et éventuellement une résistance au changement.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-10",
+          "level": "autonomous",
+          "support": "Il appelait son silence de la prudence ; elle y voyait de la lâcheté.",
+          "prompt": "Analysez les deux désignations et les jugements qu’elles révèlent. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Prudence valorise la précaution ; lâcheté condamne le manque de courage. Deux jugements sur le même silence.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ],
+      "categoryId": "sens-interpretation",
+      "source": "lexique-enseignant-13h.json"
+    }
+  ],
+  "proposedCapabilities": {
+    "selectIndividual": true,
+    "editPrompt": true,
+    "deletePrompt": true,
+    "editSupport": true,
+    "toggleHint": true,
+    "insertIntoPathway": true,
+    "printStudentAndCorrectionSeparately": true
+  },
+  "limitations": [
+    "Capabilities are proposed, not implemented.",
+    "Public staging repository; not access controlled.",
+    "Lexicographic and WordPress checks pending."
+  ]
+}
