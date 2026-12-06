@@ -135,7 +135,7 @@
             "text": "porte-bagages, repose-pieds",
             "prompt": "Comparez la structure et le sens des deux composés.",
             "hint": null,
-            "correction": "Les deux associent une forme verbale et un nom. Le premier sert à porter des bagages, le second à reposer les pieds.",
+            "correction": "Les deux associent une forme verbale et un nom. Le premier sert à porter des bagages, le second à poser ou soutenir les pieds.",
             "criteria": [
               "Je relève les éléments.",
               "Je reconnais la structure commune.",
@@ -276,7 +276,7 @@
           },
           {
             "id": "LEX-R-I-composition-savante-2",
-            "text": "baromètre : baro- (pression), -mètre (mesure)",
+            "text": "baromètre : baro- (poids, pression), -mètre (instrument de mesure)",
             "prompt": "Expliquez le sens du nom.",
             "hint": "Pensez à un instrument météorologique.",
             "correction": "Le baromètre mesure la pression atmosphérique.",
@@ -322,7 +322,7 @@
         "autonomous": [
           {
             "id": "LEX-R-A-composition-savante-1",
-            "text": "aérophobie, claustrophobie (aéro- : air ; claustro- : espace clos ; -phobie : peur)",
+            "text": "aérophobie, claustrophobie",
             "prompt": "Comparez les deux mots et précisez leurs sens usuels.",
             "hint": null,
             "correction": "Les deux contiennent -phobie. Aérophobie désigne notamment la peur des voyages en avion ; claustrophobie la peur des espaces clos.",
@@ -333,8 +333,8 @@
           },
           {
             "id": "LEX-R-A-composition-savante-2",
-            "text": "mycologie, mycologue (myco- : champignon ; -logie : étude ; -logue : spécialiste)",
-            "prompt": "Comparez les deux formations et leurs classes de sens.",
+            "text": "mycologie, mycologue",
+            "prompt": "Comparez la formation et le sens des deux noms.",
             "hint": null,
             "correction": "La mycologie est l’étude des champignons ; un mycologue est un spécialiste de cette discipline.",
             "criteria": [
@@ -344,7 +344,7 @@
           },
           {
             "id": "LEX-R-A-composition-savante-3",
-            "text": "insectivore, granivore (-vore : qui mange ; insecti- : insecte ; grani- : grain)",
+            "text": "insectivore, granivore",
             "prompt": "Comparez la formation et le régime alimentaire désigné.",
             "hint": null,
             "correction": "Insectivore désigne un animal qui se nourrit d’insectes ; granivore un animal qui se nourrit de graines. -vore est commun aux deux formations.",
@@ -355,7 +355,7 @@
           },
           {
             "id": "LEX-R-A-composition-savante-4",
-            "text": "héliocentrique, géocentrique (hélio- : soleil ; géo- : terre)",
+            "text": "héliocentrique, géocentrique",
             "prompt": "Expliquez l’opposition entre les deux adjectifs.",
             "hint": null,
             "correction": "Héliocentrique signifie centré sur le Soleil ; géocentrique signifie centré sur la Terre. L’élément initial indique le centre choisi.",
@@ -366,10 +366,10 @@
           },
           {
             "id": "LEX-R-A-composition-savante-5",
-            "text": "tachycardie, bradycardie (tachy- : rapide ; brady- : lent ; -cardie : rythme cardiaque)",
+            "text": "tachycardie, bradycardie",
             "prompt": "Expliquez la différence de sens à partir des éléments.",
             "hint": null,
-            "correction": "Tachycardie désigne un rythme cardiaque anormalement rapide ; bradycardie un rythme cardiaque lent. Les éléments initiaux s’opposent.",
+            "correction": "Tachy- signifie rapide, brady- lent et -cardie renvoie au cœur. La tachycardie désigne une fréquence cardiaque anormalement rapide ; la bradycardie une fréquence lente.",
             "criteria": [
               "Je relève tachy- et brady-.",
               "Je précise le domaine cardiaque.",
