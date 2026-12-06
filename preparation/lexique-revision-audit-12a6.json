@@ -1,0 +1,29 @@
+{
+  "structuralCheck": {
+    "count": 330,
+    "unique": 330,
+    "invalid": 0,
+    "levels": {
+      "guided": 110,
+      "intermediate": 110,
+      "autonomous": 110
+    },
+    "criteriaPresent": 220
+  },
+  "updated": [
+    "LEX-R-I-derivation-3",
+    "LEX-R-I-derivation-2",
+    "LEX-R-A-polysemie-5",
+    "LEX-R-I-composition-savante-4"
+  ],
+  "sources": [
+    "https://www.cnrtl.fr/definition/BANC"
+  ],
+  "remaining": [
+    "Contrôle exhaustif des explications et critères",
+    "Vérification lexicographique des autres termes et emprunts",
+    "Comparaison WordPress",
+    "Contrôle après dernières modifications",
+    "Consolidation"
+  ]
+}
