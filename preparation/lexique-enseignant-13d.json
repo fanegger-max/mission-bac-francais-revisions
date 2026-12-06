@@ -22,7 +22,7 @@
           "support": "Une remarque pertinente",
           "prompt": "Proposez un synonyme de pertinente.",
           "correction": "Judicieuse, appropriée.",
-          "hint": "La remarque est adaptée à la situation.",
+          "hint": "Dans quel cas une remarque aide-t-elle à résoudre un problème ?",
           "editable": true,
           "format": "written"
         },
@@ -30,8 +30,8 @@
           "id": "LEX-PRO-13D-synonymie-3",
           "level": "guided",
           "support": "Le héros demeure perplexe devant cette énigme.",
-          "prompt": "Choisissez le mot le plus proche de perplexe : hésitant, furieux ou indifférent. Justifiez.",
-          "correction": "Hésitant est le plus proche : le héros ne sait que penser. Les deux mots ne sont pas parfaitement équivalents.",
+          "prompt": "Choisissez le mot le plus proche de perplexe : déconcerté, furieux ou indifférent. Justifiez.",
+          "correction": "Déconcerté : le héros ne sait que penser.",
           "hint": "Identifiez son état d’incertitude.",
           "editable": true,
           "format": "written"
@@ -50,8 +50,8 @@
           "id": "LEX-PRO-13D-synonymie-5",
           "level": "intermediate",
           "support": "L’auteur dit que le pouvoir est injuste.",
-          "prompt": "Remplacez dit par deux verbes possibles et expliquez leur nuance.",
-          "correction": "Affirme insiste sur la prise de position ; dénonce ajoute une condamnation de l’injustice.",
+          "prompt": "Reformulez la phrase de deux manières avec des verbes plus précis et expliquez leur nuance.",
+          "correction": "L’auteur affirme que le pouvoir est injuste ; l’auteur dénonce l’injustice du pouvoir. Affirmer marque une prise de position ; dénoncer exprime une condamnation.",
           "hint": "Distinguez affirmation et jugement.",
           "editable": true,
           "format": "written"
@@ -62,7 +62,7 @@
           "support": "Le personnage regarde furtivement derrière lui.",
           "prompt": "Proposez une reformulation conservant l’idée de discrétion.",
           "correction": "Le personnage jette discrètement un coup d’œil derrière lui.",
-          "hint": "Conservez le sens de furtivement.",
+          "hint": "Imaginez un regard que le personnage cherche à dissimuler.",
           "editable": true,
           "format": "written"
         },
@@ -101,7 +101,7 @@
           "level": "autonomous",
           "support": "Le personnage refuse de répondre, puis conteste l’accusation.",
           "prompt": "Expliquez pourquoi refuse et conteste ne sont pas interchangeables et proposez un synonyme contextualisé de chacun.",
-          "correction": "Refuser de répondre : ne pas accepter de répondre ; contester l’accusation : la mettre en cause ou la récuser. Les actions diffèrent.",
+          "correction": "Refuser de répondre : ne pas accepter de répondre ; contester l’accusation : la rejeter ou la remettre en cause.",
           "hint": null,
           "editable": true,
           "format": "written"
@@ -115,7 +115,7 @@
           "id": "LEX-PRO-13D-antonymie-1",
           "level": "guided",
           "support": "Une réponse équivoque",
-          "prompt": "Proposez un adjectif de sens contraire.",
+          "prompt": "Proposez un adjectif ou une expression adjectivale de sens contraire.",
           "correction": "Univoque, sans ambiguïté, claire selon le contexte.",
           "hint": "La réponse permet plusieurs interprétations.",
           "editable": true,
@@ -126,7 +126,7 @@
           "level": "guided",
           "support": "Une récolte abondante",
           "prompt": "Remplacez abondante par un antonyme.",
-          "correction": "Maigre, faible, peu abondante.",
+          "correction": "Maigre ou faible. Peu abondante est une reformulation négative, non un antonyme lexical.",
           "hint": "Imaginez une récolte insuffisante.",
           "editable": true,
           "format": "written"
@@ -176,7 +176,7 @@
           "level": "intermediate",
           "support": "L’orateur minimise les risques.",
           "prompt": "Remplacez minimise par un verbe de sens opposé et expliquez la nuance.",
-          "correction": "Exagère ou amplifie les risques ; il leur attribue une importance plus grande.",
+          "correction": "Exagère ou surestime les risques : leur attribue une importance excessive.",
           "hint": "Opposez diminution et augmentation.",
           "editable": true,
           "format": "written"
@@ -261,7 +261,7 @@
           "level": "intermediate",
           "support": "Le jardin contient des tulipes, des iris et des pivoines.",
           "prompt": "Remplacez l’énumération par un terme générique et indiquez ce que la phrase perd.",
-          "correction": "Le jardin contient des fleurs. La phrase perd la précision des espèces ou types de fleurs.",
+          "correction": "Le jardin contient des plantes à fleurs (ou des fleurs). La phrase perd les noms précis.",
           "hint": "Cherchez une catégorie commune.",
           "editable": true,
           "format": "written"
@@ -304,12 +304,15 @@
           "correction": "Procédés argumentatifs : exemple, argument d’autorité, concession. D’autres procédés pertinents sont acceptés.",
           "hint": null,
           "editable": true,
-          "format": "written"
+          "format": "written",
+          "tags": [
+            "expression-ecrite"
+          ]
         },
         {
           "id": "LEX-PRO-13D-hyperonymie-10",
           "level": "autonomous",
-          "support": "Le récit mentionne successivement une demeure, une masure et un palais.",
+          "support": "Les personnages habitent respectivement une demeure, une masure et un palais.",
           "prompt": "Proposez un hyperonyme commun et expliquez pourquoi il ne suffit pas à restituer les différences entre les trois termes.",
           "correction": "Habitation ou bâtiment d’habitation. Demeure désigne une habitation, masure suggère la vétusté ou la pauvreté, palais évoque grandeur et prestige.",
           "hint": null,
