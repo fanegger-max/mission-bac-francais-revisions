@@ -298,10 +298,10 @@
           },
           {
             "id": "LEX-R-I-composition-savante-4",
-            "text": "pyromanie : pyro- (feu), -manie (impulsion ou obsession)",
+            "text": "pyromanie : pyro- (feu), -manie (tendance compulsive)",
             "prompt": "Expliquez le lien entre les éléments et le sens du mot.",
             "hint": "Pensez à une impulsion liée au feu.",
-            "correction": "La pyromanie désigne un trouble caractérisé par des impulsions à allumer des incendies.",
+            "correction": "Pyro- renvoie au feu. La pyromanie est un trouble impliquant des impulsions répétées à provoquer des incendies ; le mot ne désigne pas toute conduite incendiaire.",
             "criteria": [
               "Je relève les deux éléments.",
               "Je précise le lien avec les incendies."
