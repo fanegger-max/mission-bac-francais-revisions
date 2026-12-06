@@ -33,7 +33,7 @@
           },
           {
             "id": "LEX-R-G-homophonie-3",
-            "text": "Un saut / un seau",
+            "text": "Un saut / un seau / un sceau",
             "prompt": "Quel mot désigne un récipient ?",
             "answer": "Seau",
             "options": [
@@ -83,10 +83,10 @@
         "autonomous": [
           {
             "id": "LEX-R-A-homophonie-1",
-            "text": "Le conte raconte une aventure. / Le compte indique un solde.",
-            "prompt": "Expliquez la relation et les indices de sens.",
+            "text": "Le coût du voyage / un coup de vent",
+            "prompt": "Expliquez la relation entre les deux noms et leurs sens.",
             "hint": null,
-            "correction": "Conte et compte sont homophones. Raconte une aventure indique un récit ; solde indique un compte financier.",
+            "correction": "Coût et coup sont homophones. Coût désigne le prix du voyage ; coup de vent désigne une manifestation soudaine du vent.",
             "criteria": [
               "Je nomme la relation.",
               "Je relève les indices."
@@ -225,7 +225,7 @@
               "Allusion"
             ],
             "explanation": "Une allusion est une référence indirecte ; une illusion est une perception trompeuse.",
-            "hint": "Pense à une référence."
+            "hint": "Repère la construction faire une … à."
           },
           {
             "id": "LEX-R-G-paronymie-3",
@@ -238,7 +238,7 @@
               "Collaborer"
             ],
             "explanation": "Corroborer signifie confirmer ou renforcer par des éléments.",
-            "hint": "Pense à la confirmation."
+            "hint": "Observe le rôle des éléments apportés par le témoin."
           },
           {
             "id": "LEX-R-G-paronymie-4",
@@ -271,7 +271,7 @@
           {
             "id": "LEX-R-I-paronymie-1",
             "text": "Éruption / irruption",
-            "prompt": "Complétez : Son arrivée soudaine constitue une … dans la salle.",
+            "prompt": "Complétez : Il fit … dans la salle.",
             "hint": "Distinguez apparition brutale et phénomène volcanique.",
             "correction": "Irruption : entrée soudaine. Éruption désigne notamment un phénomène volcanique.",
             "criteria": [
@@ -294,7 +294,7 @@
             "id": "LEX-R-I-paronymie-3",
             "text": "Conjecture / conjoncture",
             "prompt": "Expliquez la différence entre les deux noms.",
-            "hint": "Distinguez hypothèse et situation.",
+            "hint": "Imaginez une phrase pour chacun des deux noms.",
             "correction": "Une conjecture est une hypothèse ; une conjoncture est un ensemble de circonstances.",
             "criteria": [
               "Je définis les deux mots."
@@ -304,7 +304,7 @@
             "id": "LEX-R-I-paronymie-4",
             "text": "Évoquer / invoquer",
             "prompt": "Complétez : Le personnage … un souvenir ; il … une excuse.",
-            "hint": "Distinguez rappeler et faire valoir.",
+            "hint": "Observez les compléments des verbes.",
             "correction": "Évoque un souvenir ; invoque une excuse.",
             "criteria": [
               "Je choisis les deux verbes adaptés."
