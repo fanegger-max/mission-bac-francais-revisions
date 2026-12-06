@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "id": "prefixes",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13A-prefixes-1",
+          "level": "guided",
+          "support": "déverrouiller",
+          "prompt": "Identifiez le préfixe et son sens.",
+          "correction": "dé- inverse l’action de verrouiller.",
+          "hint": "Comparez avec verrouiller.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-2",
+          "level": "guided",
+          "support": "postnatal",
+          "prompt": "Expliquez le sens du préfixe.",
+          "correction": "post- signifie après la naissance.",
+          "hint": "Situez le mot dans le temps.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-3",
+          "level": "guided",
+          "support": "sous-estimer",
+          "prompt": "Expliquez le sens du préfixe.",
+          "correction": "sous- indique une estimation insuffisante.",
+          "hint": "Comparez avec estimer.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-4",
+          "level": "guided",
+          "support": "réaménager",
+          "prompt": "Identifiez le préfixe et son apport.",
+          "correction": "ré- indique un nouvel aménagement.",
+          "hint": "Repérez le verbe de base.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-5",
+          "level": "intermediate",
+          "support": "débrancher",
+          "prompt": "Expliquez le rapport avec brancher.",
+          "correction": "dé- indique l’action inverse.",
+          "hint": "Comparez les actions.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-6",
+          "level": "intermediate",
+          "support": "Une décision irréversible.",
+          "prompt": "Décomposez l’adjectif et expliquez son sens.",
+          "correction": "ir- + réversible : sur laquelle on ne peut revenir.",
+          "hint": "Retirez le préfixe.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-7",
+          "level": "intermediate",
+          "support": "Le témoin a mal interprété les propos.",
+          "prompt": "Reformulez avec un verbe préfixé et analysez-le.",
+          "correction": "Il a méinterprété les propos ; mé- indique une erreur.",
+          "hint": "Cherchez un préfixe exprimant une erreur.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-8",
+          "level": "intermediate",
+          "support": "Il surestime ses forces et sous-estime le danger.",
+          "prompt": "Analysez les préfixes et le contraste.",
+          "correction": "sur- marque un excès, sous- une insuffisance ; le jugement est faussé.",
+          "hint": "Comparez les estimations.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-9",
+          "level": "autonomous",
+          "support": "Le narrateur décrit un monde inhumain.",
+          "prompt": "Analysez la formation et la valeur de l’adjectif.",
+          "correction": "in- + humain ; suggère la cruauté ou l’absence d’humanité.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-prefixes-10",
+          "level": "autonomous",
+          "support": "Le projet est réalisable, mais le délai est irréaliste.",
+          "prompt": "Analysez le préfixe d’irréaliste et expliquez la distinction.",
+          "correction": "ir- + réaliste ; le projet peut être réalisé mais le délai ne tient pas compte des contraintes.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "suffixes",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13A-suffixes-1",
+          "level": "guided",
+          "support": "peureux",
+          "prompt": "Identifiez le suffixe et la classe obtenue.",
+          "correction": "-eux ; adjectif formé sur peur.",
+          "hint": "Comparez avec peur.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-2",
+          "level": "guided",
+          "support": "laverie",
+          "prompt": "Identifiez le suffixe et son sens.",
+          "correction": "-erie ; lieu où l’on lave notamment du linge.",
+          "hint": "Repérez laver.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-3",
+          "level": "guided",
+          "support": "pianiste",
+          "prompt": "Identifiez le suffixe et son apport.",
+          "correction": "-iste désigne une personne qui joue du piano.",
+          "hint": "Comparez avec piano.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-4",
+          "level": "guided",
+          "support": "fillette",
+          "prompt": "Expliquez la nuance du suffixe.",
+          "correction": "-ette : nuance diminutive.",
+          "hint": "Comparez avec fille.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-5",
+          "level": "intermediate",
+          "support": "solidement",
+          "prompt": "Identifiez le suffixe et la classe obtenue.",
+          "correction": "solide + -ment ; adverbe.",
+          "hint": "Repérez l’adjectif.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-6",
+          "level": "intermediate",
+          "support": "Le matériau est friable.",
+          "prompt": "Expliquez le sens de l’adjectif et de -able.",
+          "correction": "Qui peut facilement s’effriter ; -able exprime une possibilité.",
+          "hint": "Pensez à la fragilité.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-7",
+          "level": "intermediate",
+          "support": "Le personnage devient inquiet.",
+          "prompt": "Formez le nom du sentiment et identifiez le suffixe.",
+          "correction": "Inquiétude : inquiét- + -ude.",
+          "hint": "Cherchez le nom du sentiment.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-8",
+          "level": "intermediate",
+          "support": "Le critique juge le texte prétentieux.",
+          "prompt": "Analysez le suffixe et le jugement.",
+          "correction": "-eux sur une base apparentée à prétention ; jugement défavorable.",
+          "hint": "Comparez avec prétention.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-9",
+          "level": "autonomous",
+          "support": "Le village semblait désertique.",
+          "prompt": "Expliquez l’apport du suffixe -ique.",
+          "correction": "Qui présente les caractères d’un désert ; suggère ici la désolation.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-suffixes-10",
+          "level": "autonomous",
+          "support": "Le personnage parle avec maladresse.",
+          "prompt": "Remplacez avec maladresse par un adverbe et analysez-le.",
+          "correction": "Maladroitement : maladroite + -ment ; adverbe de manière.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "derivation",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13A-derivation-1",
+          "level": "guided",
+          "support": "décoloration",
+          "prompt": "Retrouvez le verbe de base et le suffixe nominal.",
+          "correction": "Décolorer ; -ation.",
+          "hint": "Cherchez le verbe.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-2",
+          "level": "guided",
+          "support": "illogiquement",
+          "prompt": "Proposez une chaîne de formation.",
+          "correction": "Logique → illogique → illogiquement.",
+          "hint": "Cherchez un adjectif intermédiaire.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-3",
+          "level": "guided",
+          "support": "reboisement",
+          "prompt": "Proposez une chaîne de formation.",
+          "correction": "Bois → boiser → reboiser → reboisement.",
+          "hint": "Repérez reboiser.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-4",
+          "level": "guided",
+          "support": "assombrir",
+          "prompt": "Identifiez l’adjectif de base et le sens du verbe.",
+          "correction": "Sombre ; rendre ou devenir plus sombre.",
+          "hint": "Comparez avec sombre.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-5",
+          "level": "intermediate",
+          "support": "désagréablement",
+          "prompt": "Identifiez la base immédiate et la classe.",
+          "correction": "Désagréable ; adverbe.",
+          "hint": "Retirez le suffixe adverbial.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-6",
+          "level": "intermediate",
+          "support": "La salle a été réorganisée. Cette réorganisation a facilité le travail.",
+          "prompt": "Analysez la formation du nom.",
+          "correction": "Organiser → réorganiser → réorganisation.",
+          "hint": "Repérez le verbe.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-7",
+          "level": "intermediate",
+          "support": "Le personnage se montre méfiant. Sa méfiance grandit.",
+          "prompt": "Identifiez la base verbale commune et les classes des deux mots.",
+          "correction": "Se méfier ; méfiant adjectif, méfiance nom.",
+          "hint": "Cherchez le verbe.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-8",
+          "level": "intermediate",
+          "support": "Le récit évoque l’appauvrissement du village.",
+          "prompt": "Retrouvez l’adjectif de départ et le verbe intermédiaire.",
+          "correction": "Pauvre → appauvrir → appauvrissement.",
+          "hint": "Cherchez le verbe.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-9",
+          "level": "autonomous",
+          "support": "L’auteur dénonce la banalisation de la violence.",
+          "prompt": "Analysez le nom et son sens en contexte.",
+          "correction": "Banal → banaliser → banalisation ; processus par lequel la violence devient ordinaire.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13A-derivation-10",
+          "level": "autonomous",
+          "support": "Le narrateur insiste sur l’impossibilité de fuir.",
+          "prompt": "Proposez une chaîne de formation et expliquez le sens.",
+          "correction": "Possible → impossible → impossibilité ; absence de possibilité de fuir.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    }
+  ]
+}
