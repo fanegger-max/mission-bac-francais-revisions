@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "id": "emprunts",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13C-emprunts-1",
+          "level": "guided",
+          "support": "Goulasch",
+          "prompt": "À l’aide d’un dictionnaire, retrouvez la langue à laquelle le français a emprunté ce nom.",
+          "correction": "Le hongrois, gulyás.",
+          "hint": "Consultez la rubrique étymologie.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-2",
+          "level": "guided",
+          "support": "Kiosque",
+          "prompt": "Recherchez la langue d’emprunt immédiate et distinguez-la de l’origine plus ancienne.",
+          "correction": "Le français a emprunté le mot au turc köşk, lui-même issu du persan.",
+          "hint": "Repérez les étapes indiquées dans le dictionnaire.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-3",
+          "level": "guided",
+          "support": "Soprano",
+          "prompt": "Retrouvez la langue d’emprunt et le domaine d’emploi.",
+          "correction": "Italien ; musique, notamment chant.",
+          "hint": "Consultez la rubrique étymologie.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-4",
+          "level": "guided",
+          "support": "Le journaliste évoque un tsunami médiatique.",
+          "prompt": "Recherchez l’origine du nom tsunami et expliquez son emploi dans cette phrase.",
+          "correction": "Emprunt au japonais ; emploi figuré désignant un déferlement médiatique.",
+          "hint": "Distinguez origine et sens en contexte.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-5",
+          "level": "intermediate",
+          "support": "Le spectacle se termine par un rappel, puis un bis.",
+          "prompt": "Recherchez l’origine de bis et expliquez son emploi.",
+          "correction": "Latin bis, deux fois ; demande ou exécution d’une répétition.",
+          "hint": "Consultez un dictionnaire historique.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-6",
+          "level": "intermediate",
+          "support": "Le restaurant propose un brunch le dimanche.",
+          "prompt": "Recherchez la formation du mot dans sa langue d’origine et proposez une explication française.",
+          "correction": "Anglais, mot-valise de breakfast et lunch ; repas combinant petit-déjeuner et déjeuner.",
+          "hint": "Recherchez les deux mots sources.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-7",
+          "level": "intermediate",
+          "support": "Le conférencier présente son pitch en deux minutes.",
+          "prompt": "Remplacez l’emprunt par une expression adaptée au contexte scolaire.",
+          "correction": "Présentation brève et convaincante, ou présentation synthétique du projet.",
+          "hint": "Tenez compte du but de la présentation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-8",
+          "level": "intermediate",
+          "support": "Un manga raconte les aventures d’un jeune héros.",
+          "prompt": "Recherchez l’origine du nom et expliquez pourquoi bande dessinée ne restitue pas toujours toutes ses nuances.",
+          "correction": "Emprunt au japonais ; en français, désigne généralement une bande dessinée japonaise ou relevant de cette tradition.",
+          "hint": "Comparez le terme générique et le terme spécialisé.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-9",
+          "level": "autonomous",
+          "support": "Le rapport dénonce le dumping social.",
+          "prompt": "Recherchez l’origine du mot dumping et expliquez l’expression en contexte.",
+          "correction": "Emprunt à l’anglais ; dumping social désigne notamment la recherche d’un avantage économique par des conditions sociales moins protectrices.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-emprunts-10",
+          "level": "autonomous",
+          "support": "Le critique oppose le suspense à la surprise.",
+          "prompt": "Recherchez l’histoire du mot suspense et expliquez la distinction dans un récit.",
+          "correction": "Emprunt à l’anglais suspense, apparenté historiquement au français suspens ; attente anxieuse d’un événement contre effet inattendu.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "sigles",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13C-sigles-1",
+          "level": "guided",
+          "support": "Le professeur prépare une sortie avec le FSE.",
+          "prompt": "Développez le sigle scolaire.",
+          "correction": "Foyer socio-éducatif.",
+          "hint": "Consultez une source scolaire.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-2",
+          "level": "guided",
+          "support": "Le lycée propose la spécialité HGGSP.",
+          "prompt": "Développez le sigle.",
+          "correction": "Histoire-géographie, géopolitique et sciences politiques.",
+          "hint": "Consultez les intitulés officiels.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-3",
+          "level": "guided",
+          "support": "La mairie publie son PLU.",
+          "prompt": "Recherchez le développement du sigle.",
+          "correction": "Plan local d’urbanisme.",
+          "hint": "Consultez une source institutionnelle.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-4",
+          "level": "guided",
+          "support": "Le patient passe une IRM.",
+          "prompt": "Développez le sigle et indiquez son mode de prononciation.",
+          "correction": "Imagerie par résonance magnétique ; lettres prononcées séparément.",
+          "hint": "Distinguez lettres et syllabes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-5",
+          "level": "intermediate",
+          "support": "Le collège organise une réunion du CVC.",
+          "prompt": "Recherchez le développement du sigle dans ce contexte.",
+          "correction": "Conseil de la vie collégienne.",
+          "hint": "Consultez une source scolaire.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-6",
+          "level": "intermediate",
+          "support": "L’UNESCO et le CNRS soutiennent des projets scientifiques ou culturels.",
+          "prompt": "Comparez la prononciation des deux sigles.",
+          "correction": "UNESCO se prononce comme un mot (acronyme) ; CNRS lettre par lettre.",
+          "hint": "Lisez les deux sigles à voix haute.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-7",
+          "level": "intermediate",
+          "support": "Le texte mentionne une ZFE sans autre explication.",
+          "prompt": "Développez le sigle et rédigez une définition accessible.",
+          "correction": "Zone à faibles émissions : zone où la circulation de certains véhicules est restreinte pour réduire la pollution.",
+          "hint": "Recherchez une source institutionnelle.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-8",
+          "level": "intermediate",
+          "support": "Le dossier indique : « Le règlement intérieur (RI) s’applique à tous. »",
+          "prompt": "Expliquez l’intérêt de cette présentation.",
+          "correction": "Le développement à la première occurrence rend le sigle compréhensible ; RI peut ensuite être utilisé seul.",
+          "hint": "Pensez au lecteur qui découvre le document.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-9",
+          "level": "autonomous",
+          "support": "Dans un article, le sigle EPS apparaît sans contexte.",
+          "prompt": "Expliquez pourquoi son interprétation peut être incertaine et donnez deux développements possibles.",
+          "correction": "Éducation physique et sportive ; établissement public de santé. Le domaine permet de choisir.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-sigles-10",
+          "level": "autonomous",
+          "support": "Le conseil de la vie lycéenne se réunit lundi. Le conseil de la vie lycéenne présentera ses propositions mardi.",
+          "prompt": "Réécrivez en introduisant correctement un sigle.",
+          "correction": "Le conseil de la vie lycéenne (CVL) se réunit lundi. Le CVL présentera ses propositions mardi.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "abreviations",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13C-abreviations-1",
+          "level": "guided",
+          "support": "Mme Dupont",
+          "prompt": "Développez l’abréviation.",
+          "correction": "Madame Dupont.",
+          "hint": "Il s’agit d’un titre de civilité.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-2",
+          "level": "guided",
+          "support": "chap. IV",
+          "prompt": "Développez l’abréviation.",
+          "correction": "Chapitre IV.",
+          "hint": "Pensez à la division d’un livre.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-3",
+          "level": "guided",
+          "support": "p. 42",
+          "prompt": "Développez l’abréviation dans une référence.",
+          "correction": "Page 42.",
+          "hint": "Repérez l’information bibliographique.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-4",
+          "level": "guided",
+          "support": "Un ado lit dans le bus.",
+          "prompt": "Retrouvez la forme complète du nom ado.",
+          "correction": "Adolescent ; adolescente selon le contexte. Ado est une troncation.",
+          "hint": "Cherchez le mot de même sens plus long.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-5",
+          "level": "intermediate",
+          "support": "Le prof distribue les documents.",
+          "prompt": "Remplacez le mot tronqué par sa forme complète et précisez le registre.",
+          "correction": "Le professeur distribue les documents. Prof relève d’un usage familier ou courant informel.",
+          "hint": "Pensez à une rédaction formelle.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-6",
+          "level": "intermediate",
+          "support": "Le laboratoire utilise un micro pour enregistrer les voix.",
+          "prompt": "Retrouvez le mot complet et identifiez le procédé.",
+          "correction": "Microphone ; troncation par suppression de la fin du mot.",
+          "hint": "Tenez compte de la fonction de l’objet.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-7",
+          "level": "intermediate",
+          "support": "Le rendez-vous est fixé à 14 h, au bât. B.",
+          "prompt": "Développez les formes abrégées et distinguez symbole et abréviation.",
+          "correction": "14 heures, bâtiment B ; h est un symbole d’unité, bât. une abréviation graphique.",
+          "hint": "Observez notamment la présence du point.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-8",
+          "level": "intermediate",
+          "support": "Le document cite Victor Hugo, Les Misérables, t. II, chap. 3.",
+          "prompt": "Développez les abréviations et expliquez leur fonction.",
+          "correction": "Tome II, chapitre 3 ; elles condensent les indications bibliographiques.",
+          "hint": "Repérez les subdivisions de l’œuvre.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-9",
+          "level": "autonomous",
+          "support": "Dans un courriel au proviseur : « Bjr, je vous envoie les docs demandés. »",
+          "prompt": "Réécrivez dans un registre adapté et expliquez les modifications.",
+          "correction": "Bonjour, je vous transmets les documents demandés. Bjr est une abréviation graphique informelle, docs une troncation familière.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13C-abreviations-10",
+          "level": "autonomous",
+          "support": "Le compte rendu indique : « Les élèves ont étudié la poésie, le théâtre, le roman, etc. »",
+          "prompt": "Développez etc. et expliquez pourquoi il peut être préférable de préciser la liste dans un bilan scolaire.",
+          "correction": "Et cetera, expression latine signifiant et les autres choses ; elle laisse la liste ouverte et peut rendre le bilan imprécis.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    }
+  ]
+}
