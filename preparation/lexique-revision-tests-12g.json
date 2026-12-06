@@ -1,0 +1,307 @@
+{
+  "count": 330,
+  "unique": 330,
+  "series": 66,
+  "missingDomIds": [],
+  "duplicateDomIds": [],
+  "coverage": [
+    {
+      "category": "formation",
+      "level": "guided",
+      "mode": "all-correct",
+      "covered": 40,
+      "total": 40,
+      "sessions": 8
+    },
+    {
+      "category": "formation",
+      "level": "guided",
+      "mode": "all-wrong",
+      "covered": 40,
+      "total": 40,
+      "sessions": 13
+    },
+    {
+      "category": "formation",
+      "level": "guided",
+      "mode": "mixed",
+      "covered": 40,
+      "total": 40,
+      "sessions": 13
+    },
+    {
+      "category": "formation",
+      "level": "intermediate",
+      "mode": "all-correct",
+      "covered": 40,
+      "total": 40,
+      "sessions": 8
+    },
+    {
+      "category": "formation",
+      "level": "intermediate",
+      "mode": "all-wrong",
+      "covered": 40,
+      "total": 40,
+      "sessions": 13
+    },
+    {
+      "category": "formation",
+      "level": "intermediate",
+      "mode": "mixed",
+      "covered": 40,
+      "total": 40,
+      "sessions": 13
+    },
+    {
+      "category": "formation",
+      "level": "autonomous",
+      "mode": "all-correct",
+      "covered": 40,
+      "total": 40,
+      "sessions": 8
+    },
+    {
+      "category": "formation",
+      "level": "autonomous",
+      "mode": "all-wrong",
+      "covered": 40,
+      "total": 40,
+      "sessions": 13
+    },
+    {
+      "category": "formation",
+      "level": "autonomous",
+      "mode": "mixed",
+      "covered": 40,
+      "total": 40,
+      "sessions": 13
+    },
+    {
+      "category": "relations-sens",
+      "level": "guided",
+      "mode": "all-correct",
+      "covered": 30,
+      "total": 30,
+      "sessions": 6
+    },
+    {
+      "category": "relations-sens",
+      "level": "guided",
+      "mode": "all-wrong",
+      "covered": 30,
+      "total": 30,
+      "sessions": 10
+    },
+    {
+      "category": "relations-sens",
+      "level": "guided",
+      "mode": "mixed",
+      "covered": 30,
+      "total": 30,
+      "sessions": 10
+    },
+    {
+      "category": "relations-sens",
+      "level": "intermediate",
+      "mode": "all-correct",
+      "covered": 30,
+      "total": 30,
+      "sessions": 6
+    },
+    {
+      "category": "relations-sens",
+      "level": "intermediate",
+      "mode": "all-wrong",
+      "covered": 30,
+      "total": 30,
+      "sessions": 10
+    },
+    {
+      "category": "relations-sens",
+      "level": "intermediate",
+      "mode": "mixed",
+      "covered": 30,
+      "total": 30,
+      "sessions": 10
+    },
+    {
+      "category": "relations-sens",
+      "level": "autonomous",
+      "mode": "all-correct",
+      "covered": 30,
+      "total": 30,
+      "sessions": 6
+    },
+    {
+      "category": "relations-sens",
+      "level": "autonomous",
+      "mode": "all-wrong",
+      "covered": 30,
+      "total": 30,
+      "sessions": 10
+    },
+    {
+      "category": "relations-sens",
+      "level": "autonomous",
+      "mode": "mixed",
+      "covered": 30,
+      "total": 30,
+      "sessions": 10
+    },
+    {
+      "category": "relations-forme",
+      "level": "guided",
+      "mode": "all-correct",
+      "covered": 10,
+      "total": 10,
+      "sessions": 2
+    },
+    {
+      "category": "relations-forme",
+      "level": "guided",
+      "mode": "all-wrong",
+      "covered": 10,
+      "total": 10,
+      "sessions": 3
+    },
+    {
+      "category": "relations-forme",
+      "level": "guided",
+      "mode": "mixed",
+      "covered": 10,
+      "total": 10,
+      "sessions": 3
+    },
+    {
+      "category": "relations-forme",
+      "level": "intermediate",
+      "mode": "all-correct",
+      "covered": 10,
+      "total": 10,
+      "sessions": 2
+    },
+    {
+      "category": "relations-forme",
+      "level": "intermediate",
+      "mode": "all-wrong",
+      "covered": 10,
+      "total": 10,
+      "sessions": 3
+    },
+    {
+      "category": "relations-forme",
+      "level": "intermediate",
+      "mode": "mixed",
+      "covered": 10,
+      "total": 10,
+      "sessions": 3
+    },
+    {
+      "category": "relations-forme",
+      "level": "autonomous",
+      "mode": "all-correct",
+      "covered": 10,
+      "total": 10,
+      "sessions": 2
+    },
+    {
+      "category": "relations-forme",
+      "level": "autonomous",
+      "mode": "all-wrong",
+      "covered": 10,
+      "total": 10,
+      "sessions": 3
+    },
+    {
+      "category": "relations-forme",
+      "level": "autonomous",
+      "mode": "mixed",
+      "covered": 10,
+      "total": 10,
+      "sessions": 3
+    },
+    {
+      "category": "sens-interpretation",
+      "level": "guided",
+      "mode": "all-correct",
+      "covered": 30,
+      "total": 30,
+      "sessions": 6
+    },
+    {
+      "category": "sens-interpretation",
+      "level": "guided",
+      "mode": "all-wrong",
+      "covered": 30,
+      "total": 30,
+      "sessions": 10
+    },
+    {
+      "category": "sens-interpretation",
+      "level": "guided",
+      "mode": "mixed",
+      "covered": 30,
+      "total": 30,
+      "sessions": 10
+    },
+    {
+      "category": "sens-interpretation",
+      "level": "intermediate",
+      "mode": "all-correct",
+      "covered": 30,
+      "total": 30,
+      "sessions": 6
+    },
+    {
+      "category": "sens-interpretation",
+      "level": "intermediate",
+      "mode": "all-wrong",
+      "covered": 30,
+      "total": 30,
+      "sessions": 10
+    },
+    {
+      "category": "sens-interpretation",
+      "level": "intermediate",
+      "mode": "mixed",
+      "covered": 30,
+      "total": 30,
+      "sessions": 10
+    },
+    {
+      "category": "sens-interpretation",
+      "level": "autonomous",
+      "mode": "all-correct",
+      "covered": 30,
+      "total": 30,
+      "sessions": 6
+    },
+    {
+      "category": "sens-interpretation",
+      "level": "autonomous",
+      "mode": "all-wrong",
+      "covered": 30,
+      "total": 30,
+      "sessions": 10
+    },
+    {
+      "category": "sens-interpretation",
+      "level": "autonomous",
+      "mode": "mixed",
+      "covered": 30,
+      "total": 30,
+      "sessions": 10
+    }
+  ],
+  "allCovered": true,
+  "links": true,
+  "dashboard": true,
+  "export": true,
+  "import": true,
+  "limitations": [
+    "Simulation de la sélection, pas exécution du navigateur",
+    "Import/export et affichage contrôlés statiquement uniquement",
+    "Pas de test des autres modules ni de comparaison WordPress"
+  ]
+}
