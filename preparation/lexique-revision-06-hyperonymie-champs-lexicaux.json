@@ -37,9 +37,9 @@
             "prompt": "Quel terme est plus spécifique ?",
             "answer": "Indignation",
             "options": [
-              "Sentiment et émotion",
+              "Raisonnement",
               "Indignation",
-              "Réaction"
+              "Objet"
             ],
             "explanation": "L’indignation est une émotion particulière.",
             "hint": "Cherche un exemple précis."
@@ -98,7 +98,7 @@
             "text": "Métaphore, comparaison, personnification",
             "prompt": "Proposez un terme générique.",
             "hint": "Pensez aux outils d’analyse littéraire.",
-            "correction": "Figures de style, ou plus précisément figures d’analogie dans cette série.",
+            "correction": "Figures de style ; figures d’analogie peut aussi convenir selon la classification étudiée.",
             "criteria": [
               "Je propose une catégorie pertinente."
             ]
@@ -222,7 +222,7 @@
               "Brumeux",
               "Brouillard"
             ],
-            "explanation": "Brumeux est dérivé de brume ; les autres peuvent partager un champ lexical.",
+            "explanation": "Brumeux appartient à la famille de brume par sa formation. Nuage et brouillard relèvent du même domaine lexical sans appartenir à cette famille.",
             "hint": "Cherche une base commune."
           },
           {
@@ -248,7 +248,7 @@
               "Ennui",
               "Peur"
             ],
-            "explanation": "Les réactions physiques et la menace évoquent la peur.",
+            "explanation": "Trembler, pâlir et reculer devant une menace suggèrent la peur ; ces manifestations ne la prouvent pas isolément.",
             "hint": "Observe les réactions du personnage."
           }
         ],
@@ -323,7 +323,7 @@
             "text": "La salle s’assombrit ; les silhouettes disparurent dans la pénombre.",
             "prompt": "Identifiez le champ lexical dominant sans vous limiter aux noms.",
             "hint": null,
-            "correction": "Obscurité : s’assombrit, disparurent, pénombre ; silhouettes contribue à cette évocation.",
+            "correction": "S’assombrit et pénombre relèvent directement de l’obscurité ; disparurent et silhouettes renforcent cette impression dans le contexte.",
             "criteria": [
               "Je relève plusieurs classes grammaticales.",
               "Je nomme le domaine."
