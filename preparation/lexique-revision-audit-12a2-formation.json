@@ -1,0 +1,87 @@
+{
+  "scope": "Relecture des 120 exercices de formation des mots, lots 01 à 04",
+  "status": "propositions à appliquer",
+  "findings": [
+    {
+      "id": "LEX-R-G-suffixes-2",
+      "issue": "Indice fragile trompeur",
+      "proposal": "Compare cassable et incassable."
+    },
+    {
+      "id": "LEX-R-I-familles-2",
+      "issue": "Indice donne le sens",
+      "proposal": "Comparez les domaines d’emploi des trois mots."
+    },
+    {
+      "id": "LEX-R-I-emprunts-1",
+      "issue": "Indice donne origine",
+      "proposal": "Cherchez les deux informations demandées dans un dictionnaire étymologique."
+    },
+    {
+      "id": "LEX-R-I-emprunts-4",
+      "issue": "Indice donne reformulation",
+      "proposal": "Dans quel but les participants se réunissent-ils ?"
+    },
+    {
+      "id": "LEX-R-I-composition-savante-2",
+      "issue": "baro- sens étymologique",
+      "proposal": "baro- : poids, pression ; -mètre : instrument de mesure"
+    },
+    {
+      "id": "LEX-R-A-composition-savante-5",
+      "issue": "-cardie ne signifie pas rythme cardiaque isolément",
+      "proposal": "-cardie : relatif au cœur ; préciser que les termes désignent des fréquences cardiaques rapides ou lentes."
+    },
+    {
+      "id": "LEX-R-A-composition-savante-1",
+      "issue": "Aide intégrée au texte autonome",
+      "proposal": "Déplacer les définitions vers une ressource facultative ou les retirer si elles ont été étudiées."
+    },
+    {
+      "id": "LEX-R-A-composition-savante-2",
+      "issue": "classes de sens formulation obscure",
+      "proposal": "Comparez la formation et le sens des deux noms."
+    },
+    {
+      "id": "LEX-R-A-composition-savante-3",
+      "issue": "Aide intégrée au texte autonome",
+      "proposal": "Retirer les gloses si les éléments ont été étudiés."
+    },
+    {
+      "id": "LEX-R-A-composition-savante-4",
+      "issue": "Aide intégrée au texte autonome",
+      "proposal": "Retirer les gloses si les éléments ont été étudiés."
+    },
+    {
+      "id": "LEX-R-A-composition-populaire-1",
+      "issue": "Formulation correction",
+      "proposal": "Le second sert à poser ou à soutenir les pieds."
+    },
+    {
+      "id": "LEX-R-A-sigles-abreviations-5",
+      "issue": "Développement ONU",
+      "proposal": "Organisation des Nations unies (sans de devant le développement)."
+    },
+    {
+      "id": "LEX-R-I-derivation-3",
+      "issue": "Segmentation à harmoniser",
+      "proposal": "Préciser radical déménag- et suffixe -ement ; harmoniser avec les autres analyses."
+    },
+    {
+      "id": "LEX-R-I-derivation-2",
+      "issue": "Segmentation à harmoniser",
+      "proposal": "Expliciter la convention de segmentation des noms en -issement."
+    },
+    {
+      "id": "LEX-R-I-composition-savante-4",
+      "issue": "Définition clinique simplifiée",
+      "proposal": "Distinguer le sens des éléments du sens clinique ; vérification documentaire requise."
+    }
+  ],
+  "remaining": [
+    "Relecture des 210 exercices restants",
+    "Vérification lexicographique des termes savants et étymologies",
+    "Comparaison WordPress",
+    "Application des corrections et tests"
+  ]
+}
