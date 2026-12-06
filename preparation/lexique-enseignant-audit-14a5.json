@@ -1,0 +1,18 @@
+{
+  "count": 240,
+  "uniqueIds": 240,
+  "levels": {
+    "guided": 96,
+    "intermediate": 96,
+    "autonomous": 48
+  },
+  "invalid": [],
+  "overlaps": [],
+  "dups": [],
+  "modified": 91,
+  "pending": [
+    "Étymologies goulasch, kiosque, suspense ; définition institutionnelle ZFE.",
+    "Relecture post-modification, contrôle des quasi-doublons et comparaison WordPress.",
+    "Intégration espace enseignant non effectuée."
+  ]
+}
