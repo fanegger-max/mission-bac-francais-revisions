@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "id": "familles",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13B-familles-1",
+          "level": "guided",
+          "support": "Dent, dentiste, dentition, dedans",
+          "prompt": "Identifiez l’intrus et justifiez.",
+          "correction": "Dedans : aucun lien de formation avec dent.",
+          "hint": "Comparez les sens.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-2",
+          "level": "guided",
+          "support": "Plume, plumage, plumer, plumier",
+          "prompt": "Expliquez le lien entre ces mots.",
+          "correction": "Tous sont apparentés à plume : ensemble de plumes, enlever les plumes, étui à instruments d’écriture.",
+          "hint": "Repérez le radical.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-3",
+          "level": "guided",
+          "support": "Neige, neigeux, enneiger, nuage",
+          "prompt": "Identifiez l’intrus.",
+          "correction": "Nuage : même domaine météorologique, mais autre famille.",
+          "hint": "Distinguez famille et champ lexical.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-4",
+          "level": "guided",
+          "support": "Lumière, lumineux, illuminer",
+          "prompt": "Expliquez leur parenté.",
+          "correction": "Origine latine apparentée et sens lié à la lumière ; variantes du radical.",
+          "hint": "Comparez forme et sens.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-5",
+          "level": "intermediate",
+          "support": "Le jardin est fleuri ; la floraison commence.",
+          "prompt": "Relevez deux mots apparentés et leur base de référence.",
+          "correction": "Fleuri et floraison : famille de fleur, variantes fleur- et flor-.",
+          "hint": "Cherchez le nom commun.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-6",
+          "level": "intermediate",
+          "support": "Le voyageur longe un chemin pierreux.",
+          "prompt": "Proposez trois mots de la famille de pierre, de classes différentes.",
+          "correction": "Pierreux (adjectif), pierrier (nom), empierrer (verbe).",
+          "hint": "Variez les classes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-7",
+          "level": "intermediate",
+          "support": "Le personnage éprouve de la honte.",
+          "prompt": "Construisez une famille de trois mots et expliquez leurs sens.",
+          "correction": "Honte, honteux, honteusement : sentiment, adjectif, adverbe de manière.",
+          "hint": "Cherchez un adjectif et un adverbe.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-8",
+          "level": "intermediate",
+          "support": "Le ciel s’éclaircit tandis que la pièce demeure obscure.",
+          "prompt": "Relevez un mot de la famille de clair et proposez deux autres mots apparentés.",
+          "correction": "S’éclaircit ; clarté, éclairage, clairement sont possibles.",
+          "hint": "Repérez le verbe lié à la lumière.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-9",
+          "level": "autonomous",
+          "support": "Le récit oppose la liberté du héros à son enfermement.",
+          "prompt": "Construisez deux familles lexicales et expliquez leur opposition.",
+          "correction": "Libre, libérer, libération ; enfermer, enfermé, enfermement. Autonomie contre privation de liberté.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-familles-10",
+          "level": "autonomous",
+          "support": "Le personnage se souvient de son enfance, mais sa mémoire lui échappe.",
+          "prompt": "Proposez deux mots de la famille de mémoire et deux mots du même champ lexical hors de cette famille.",
+          "correction": "Mémoriser, mémorisation ; souvenir, oubli. Parenté morphologique dans le premier groupe, sémantique dans le second.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "composition-populaire",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13B-composition-populaire-1",
+          "level": "guided",
+          "support": "Presse-agrumes",
+          "prompt": "Identifiez les éléments et leur classe.",
+          "correction": "Presse : forme de presser ; agrumes : nom.",
+          "hint": "Repérez les mots autonomes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-2",
+          "level": "guided",
+          "support": "Chou-fleur",
+          "prompt": "Identifiez les deux éléments et leur classe.",
+          "correction": "Chou et fleur : deux noms.",
+          "hint": "Décomposez le mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-3",
+          "level": "guided",
+          "support": "Après-midi",
+          "prompt": "Identifiez les éléments et expliquez le sens.",
+          "correction": "Après : préposition ; midi : nom. Partie de la journée après midi.",
+          "hint": "Situez le moment.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-4",
+          "level": "guided",
+          "support": "Aigre-doux",
+          "prompt": "Identifiez les classes et expliquez le sens.",
+          "correction": "Deux adjectifs associant deux qualités gustatives ou figurées.",
+          "hint": "Comparez les qualités.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-5",
+          "level": "intermediate",
+          "support": "Un tire-bouchon",
+          "prompt": "Expliquez la formation et la fonction.",
+          "correction": "Tire (verbe) + bouchon (nom) ; sert à retirer un bouchon.",
+          "hint": "Reliez le verbe à l’usage.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-6",
+          "level": "intermediate",
+          "support": "Un garde-manger",
+          "prompt": "Décomposez le nom et expliquez son sens.",
+          "correction": "Garde + manger (infinitif substantivé) ; lieu ou meuble de conservation des aliments.",
+          "hint": "Cherchez la fonction.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-7",
+          "level": "intermediate",
+          "support": "Le laissez-passer est obligatoire.",
+          "prompt": "Analysez la composition et le sens.",
+          "correction": "Laissez (impératif) + passer (infinitif) ; document autorisant le passage.",
+          "hint": "Imaginez la situation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-8",
+          "level": "intermediate",
+          "support": "Un coffre-fort protège les documents.",
+          "prompt": "Analysez les classes des éléments et le sens.",
+          "correction": "Coffre : nom ; fort : adjectif. Coffre sécurisé.",
+          "hint": "Distinguez objet et caractéristique.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-9",
+          "level": "autonomous",
+          "support": "Le personnage est qualifié de trouble-fête.",
+          "prompt": "Analysez la formation et la valeur du terme.",
+          "correction": "Trouble (verbe) + fête (nom) ; personne qui perturbe la joie collective, jugement défavorable.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-populaire-10",
+          "level": "autonomous",
+          "support": "Le narrateur parle d’un va-et-vient incessant.",
+          "prompt": "Analysez la composition et l’effet.",
+          "correction": "Va et vient : formes verbales reliées par et ; mouvement répété, renforcé par incessant.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "composition-savante",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13B-composition-savante-1",
+          "level": "guided",
+          "support": "Hydrothérapie",
+          "prompt": "Identifiez les éléments savants et leur sens.",
+          "correction": "Hydro- : eau ; -thérapie : traitement. Usage thérapeutique de l’eau.",
+          "hint": "Pensez à hydratation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-2",
+          "level": "guided",
+          "support": "Géothermie",
+          "prompt": "Décomposez le mot et expliquez son sens.",
+          "correction": "Géo- : terre ; -thermie : chaleur. Chaleur du sous-sol.",
+          "hint": "Comparez géographie et thermique.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-3",
+          "level": "guided",
+          "support": "Microbiologie",
+          "prompt": "Identifiez les trois éléments.",
+          "correction": "Micro- : petit ; bio- : vie ; -logie : étude. Étude des micro-organismes.",
+          "hint": "Repérez trois éléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-4",
+          "level": "guided",
+          "support": "Orthophonie",
+          "prompt": "Identifiez les éléments et expliquez le domaine.",
+          "correction": "Ortho- : droit, correct ; -phonie : voix, son. Discipline concernant notamment les troubles du langage et de la communication.",
+          "hint": "Comparez orthographe et phonétique.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-5",
+          "level": "intermediate",
+          "support": "Un appareil mesure la température : un thermomètre.",
+          "prompt": "Expliquez les éléments savants et leur rapport à la fonction.",
+          "correction": "Thermo- : chaleur ; -mètre : instrument de mesure. Mesure la température.",
+          "hint": "Repérez l’élément lié à la mesure.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-6",
+          "level": "intermediate",
+          "support": "Le musée présente une collection de photographies.",
+          "prompt": "Analysez les éléments de photographie.",
+          "correction": "Photo- : lumière ; -graphie : écriture, représentation. Technique de production d’images par la lumière.",
+          "hint": "Pensez à photosynthèse.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-7",
+          "level": "intermediate",
+          "support": "Le chercheur étudie les inscriptions anciennes : l’épigraphie.",
+          "prompt": "Analysez les éléments et le domaine.",
+          "correction": "Épi- : sur ; -graphie : écriture. Étude des inscriptions.",
+          "hint": "Reliez graphie à écriture.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-8",
+          "level": "intermediate",
+          "support": "Une autobiographie raconte la vie de son auteur.",
+          "prompt": "Identifiez les trois éléments et justifiez le sens.",
+          "correction": "Auto- : soi-même ; bio- : vie ; -graphie : écriture. Récit de sa propre vie.",
+          "hint": "Repérez qui écrit et de qui il parle.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-9",
+          "level": "autonomous",
+          "support": "Le texte dénonce une vision anthropocentrique du monde.",
+          "prompt": "Analysez les éléments et expliquez la notion.",
+          "correction": "Anthropo- : être humain ; centr- : centre ; -ique : suffixe adjectival. Vision plaçant l’être humain au centre.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13B-composition-savante-10",
+          "level": "autonomous",
+          "support": "Le récit imagine une société technocratique.",
+          "prompt": "Analysez les éléments et le sens.",
+          "correction": "Techno- : technique ; -cratie : pouvoir ; -ique : suffixe adjectival. Société où le pouvoir est largement exercé par des spécialistes techniques.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    }
+  ]
+}
