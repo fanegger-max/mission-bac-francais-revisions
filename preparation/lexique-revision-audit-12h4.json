@@ -1,0 +1,40 @@
+{
+  "oldCount": 130,
+  "newCount": 330,
+  "matches": [
+    {
+      "old": "LEX-emprunts-4",
+      "new": "LEX-R-A-emprunts-4",
+      "text": "football / footballeur",
+      "samePrompt": false,
+      "oldPrompt": "Quel procédé forme footballeur à partir de football ?",
+      "newPrompt": "Distinguez les deux étapes de formation."
+    },
+    {
+      "old": "LEX-denotation-connotation-1",
+      "new": "LEX-R-I-synonymie-2",
+      "text": "Une demeure / une baraque",
+      "samePrompt": false,
+      "oldPrompt": "Quelle différence peut-on observer lorsque ces mots désignent une même habitation ?",
+      "newPrompt": "Expliquez la différence de registre."
+    },
+    {
+      "old": "LEX-hyperonymie-4",
+      "new": "LEX-R-G-hyperonymie-4",
+      "text": "Roman, nouvelle, conte",
+      "samePrompt": false,
+      "oldPrompt": "Quel terme générique peut les réunir dans un classement littéraire ?",
+      "newPrompt": "Quel terme les englobe le mieux ?"
+    },
+    {
+      "old": "LEX-homographie-1",
+      "new": "LEX-R-G-homographie-1",
+      "text": "Les poules du couvent couvent leurs œufs.",
+      "samePrompt": false,
+      "oldPrompt": "Comment se distinguent les deux emplois de couvent ?",
+      "newPrompt": "Quelle propriété partagent les deux formes couvent ?"
+    }
+  ],
+  "exact": 0,
+  "scope": "Huit lots sources guidés, non publication WordPress vérifiée ; égalité normalisée des supports et consignes uniquement."
+}
