@@ -55,7 +55,7 @@
               "La disparition de quelque chose"
             ],
             "explanation": "Une source est notamment un point d’origine, matériel ou non.",
-            "hint": "Cherche ce dont quelque chose provient."
+            "hint": "Compare les deux compléments du nom."
           },
           {
             "id": "LEX-R-G-polysemie-5",
@@ -141,10 +141,10 @@
           },
           {
             "id": "LEX-R-A-polysemie-2",
-            "text": "Il défend son ami. / Il défend une idée. / Il défend l’entrée de la salle.",
+            "text": "Il défend son ami. / Il défend une idée. / Le règlement défend aux visiteurs d’entrer dans la salle.",
             "prompt": "Expliquez les trois emplois du verbe.",
             "hint": null,
-            "correction": "Il protège son ami, soutient une idée et interdit l’entrée de la salle. Le contexte et le complément déterminent le sens.",
+            "correction": "Défendre signifie protéger son ami, soutenir une idée, puis interdire aux visiteurs d’entrer. Les compléments et le contexte distinguent les sens.",
             "criteria": [
               "Je distingue trois emplois.",
               "Je m’appuie sur les compléments."
@@ -283,7 +283,7 @@
             "id": "LEX-R-I-champ-semantique-3",
             "text": "Une blessure au bras / une blessure d’amour-propre",
             "prompt": "Distinguez les deux sens.",
-            "hint": "Comparez souffrance physique et morale.",
+            "hint": "Comparez les compléments du nom blessure.",
             "correction": "La première est une lésion physique ; la seconde une souffrance morale liée à une atteinte à l’estime de soi.",
             "criteria": [
               "Je distingue les deux emplois."
@@ -337,13 +337,13 @@
           },
           {
             "id": "LEX-R-A-champ-semantique-3",
-            "text": "La nouvelle se propagea comme une traînée de poudre.",
-            "prompt": "Expliquez le sens de l’expression et le rôle de la comparaison.",
+            "text": "La nouvelle enflamma les conversations.",
+            "prompt": "Expliquez le sens figuré du verbe et son effet.",
             "hint": null,
-            "correction": "La nouvelle circule très rapidement. La comparaison avec une traînée de poudre qui s’enflamme souligne la rapidité de sa diffusion.",
+            "correction": "Enflammer signifie au sens propre mettre en feu ; ici la nouvelle rend les conversations passionnées ou animées.",
             "criteria": [
-              "Je reformule le sens.",
-              "J’explique la comparaison."
+              "Je distingue les deux sens.",
+              "J’explique l’effet de l’image."
             ]
           },
           {
