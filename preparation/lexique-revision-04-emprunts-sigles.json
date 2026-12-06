@@ -76,7 +76,7 @@
             "id": "LEX-R-I-emprunts-1",
             "text": "tsunami",
             "prompt": "Expliquez le sens et l’origine du mot.",
-            "hint": "Pensez au Japon.",
+            "hint": "Consultez la rubrique étymologique d’un dictionnaire.",
             "correction": "Tsunami vient du japonais et désigne une série de vagues provoquées par un déplacement important d’eau.",
             "criteria": [
               "Je précise l’origine.",
@@ -109,7 +109,7 @@
             "id": "LEX-R-I-emprunts-4",
             "text": "brainstorming",
             "prompt": "Reformulez : Nous organisons un brainstorming.",
-            "hint": "Pensez à une recherche collective d’idées.",
+            "hint": "Dans quel but les participants se réunissent-ils ?",
             "correction": "Nous organisons une séance de recherche collective d’idées, ou un remue-méninges.",
             "criteria": [
               "Je conserve l’idée de recherche collective.",
@@ -364,7 +364,7 @@
             "text": "photo / ONU",
             "prompt": "Comparez les procédés et développez les formes.",
             "hint": null,
-            "correction": "Photo est une troncation de photographie ; ONU est un acronyme de Organisation des Nations unies.",
+            "correction": "Photo est une troncation de photographie ; ONU est un acronyme formé sur les initiales d’Organisation des Nations unies.",
             "criteria": [
               "Je retrouve photographie.",
               "Je développe ONU et reconnais l’acronyme."
