@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "status": "review-proposals",
+  "scope": [
+    "13G",
+    "13H"
+  ],
+  "reviewed": 60,
+  "findings": [
+    {
+      "id": "LEX-PRO-13G-polysemie-1",
+      "issue": "Lien de sens absent de la correction.",
+      "proposal": "Préciser que les deux emplois impliquent un examen attentif visant à comprendre un fonctionnement."
+    },
+    {
+      "id": "LEX-PRO-13G-polysemie-2",
+      "issue": "Lien de sens implicite seulement.",
+      "proposal": "La clé matérielle permet un accès ; la clé de l’énigme permet d’accéder à sa solution."
+    },
+    {
+      "id": "LEX-PRO-13G-polysemie-3",
+      "issue": "Lien commun non formulé.",
+      "proposal": "Dans les deux cas, enlever de la matière pour donner une forme."
+    },
+    {
+      "id": "LEX-PRO-13G-polysemie-4",
+      "issue": "Lien commun non formulé.",
+      "proposal": "Les deux emplois évoquent une disposition ou un tracé allongé ; adapter l’indice à la forme."
+    },
+    {
+      "id": "LEX-PRO-13G-polysemie-5",
+      "issue": "Lien historique difficile à établir pour un élève.",
+      "proposal": "Demander de distinguer les sens en contexte sans imposer une explication étymologique."
+    },
+    {
+      "id": "LEX-PRO-13G-polysemie-6",
+      "issue": "Deux lexèmes de classes différentes, plutôt que deux emplois du même mot.",
+      "proposal": "Support : « Le gel fissure le mur. Cette dispute fissure leur confiance. » Comparer les deux emplois de fissurer."
+    },
+    {
+      "id": "LEX-PRO-13G-polysemie-7",
+      "issue": "Lien de sens absent.",
+      "proposal": "Expliquer le passage de la finesse matérielle à la subtilité intellectuelle, sans imposer une histoire du mot."
+    },
+    {
+      "id": "LEX-PRO-13G-polysemie-8",
+      "issue": "Lien entre pièce musicale et mécanique peu transparent.",
+      "proposal": "Demander les deux sens et un troisième emploi, sans exiger une filiation historique."
+    },
+    {
+      "id": "LEX-PRO-13G-polysemie-10",
+      "issue": "Lien de sens à expliciter.",
+      "proposal": "Dans les deux cas, assembler ou organiser des éléments pour former un ensemble."
+    },
+    {
+      "id": "LEX-PRO-13G-sens-propre-figure-1",
+      "issue": "Consigne ne demande pas explicitement de distinguer les deux emplois.",
+      "proposal": "Pour les quatre premiers exercices, demander de repérer l’emploi figuré puis de le reformuler et expliquer l’image."
+    },
+    {
+      "id": "LEX-PRO-13G-sens-propre-figure-9",
+      "issue": "Correction ne mobilise pas patiemment.",
+      "proposal": "Citer « patiemment » pour justifier la construction progressive et « réseau » pour l’organisation des liens."
+    },
+    {
+      "id": "LEX-PRO-13G-sens-contexte-1",
+      "issue": "Indice générique répété dans les huit exercices guidés/intermédiaires.",
+      "proposal": "Personnaliser les huit indices : déplacement, lien entre idées, réaction du visage, état du sol, informations manquantes, durée, réaction aux demandes, conditions d’hygiène."
+    },
+    {
+      "id": "LEX-PRO-13G-sens-contexte-9",
+      "issue": "Justification redondante dans la consigne.",
+      "proposal": "Demander de reformuler défiance puis de citer un indice précis ; conserver la réserve sur l’hostilité."
+    },
+    {
+      "id": "LEX-PRO-13G-sens-contexte-10",
+      "issue": "Justification redondante et correction ne commente pas semblait.",
+      "proposal": "Demander de définir conciliant, relever deux indices et expliquer la nuance de « semblait »."
+    },
+    {
+      "id": "LEX-PRO-13H-denotation-connotation-1",
+      "issue": "Les différences de sens ne se limitent pas aux connotations.",
+      "proposal": "Distinguer élancée (mince et de proportions allongées) et décharnée (très maigre), puis les appréciations associées."
+    },
+    {
+      "id": "LEX-PRO-13H-denotation-connotation-2",
+      "issue": "Agréable et répugnant font partie du sens lexical, pas seulement de la connotation.",
+      "proposal": "Présenter comme comparaison de sens et de valeur évaluative ; ajouter un exemple de même référent décrit différemment."
+    },
+    {
+      "id": "LEX-PRO-13H-denotation-connotation-4",
+      "issue": "Sens figuré et associations confondus.",
+      "proposal": "Distinguer clarté de la voix, image du cristal et impression de pureté ou délicatesse."
+    },
+    {
+      "id": "LEX-PRO-13H-denotation-connotation-7",
+      "issue": "Valeur symbolique plutôt que connotation lexicale stricte.",
+      "proposal": "Ajouter un tag symbolique ; conserver la distinction entre objet concret et interprétation contextuelle."
+    },
+    {
+      "id": "LEX-PRO-13H-denotation-connotation-8",
+      "issue": "Comparaison explicite avec comme, pas emploi figuré direct du nom.",
+      "proposal": "Demander le sens propre de ruche et ce que la comparaison suggère du quartier."
+    },
+    {
+      "id": "LEX-PRO-13H-connotations-jugement-1",
+      "issue": "Correction maladroite : confus ne dévalorise pas le manque de clarté, il le signale.",
+      "proposal": "Confus exprime un jugement défavorable sur le raisonnement en soulignant son manque de clarté."
+    },
+    {
+      "id": "LEX-PRO-13H-connotations-jugement-5",
+      "issue": "Reformulation neutre à préciser.",
+      "proposal": "« Le chroniqueur estime que la proposition est inhabituelle et peu adaptée à la situation. » Conserver l’attribution du jugement."
+    },
+    {
+      "id": "LEX-PRO-13H-connotations-jugement-7",
+      "issue": "Opiniâtre peut être mélioratif ; contraste trop dépendant des locuteurs.",
+      "proposal": "Préciser « ses adversaires lui reprochent son entêtement opiniâtre » ou choisir « obstiné » dans un contexte explicitement critique."
+    },
+    {
+      "id": "LEX-PRO-13H-connotations-jugement-8",
+      "issue": "Soi-disant appliqué à une chose est contesté dans l’usage normatif.",
+      "proposal": "Préférer « Une réforme prétendument indispensable » ; expliquer la mise à distance."
+    },
+    {
+      "id": "LEX-PRO-13H-connotations-litterature-3",
+      "issue": "Royaume n’évoque pas nécessairement autonomie en soi.",
+      "proposal": "Le royaume évoque le pouvoir d’un souverain ; la chambre peut être un espace où le personnage se sent maître."
+    },
+    {
+      "id": "LEX-PRO-13H-connotations-litterature-7",
+      "issue": "Refus isolé ne prouve pas l’ironie ; exemple proche d’un exercice du moteur.",
+      "proposal": "Renforcer le contexte par « lui qui se vantait de toujours rendre service » ou remplacer par un autre compliment ironique après comparaison."
+    },
+    {
+      "id": "LEX-PRO-13H-connotations-litterature-9",
+      "issue": "Conservatisme ne découle pas nécessairement du seul refus des nouveaux venus.",
+      "proposal": "Retenir protection de l’héritage et exclusion ; présenter la résistance au changement comme hypothèse."
+    },
+    {
+      "id": "LEX-PRO-13H-connotations-litterature-10",
+      "issue": "Exemple thématiquement proche du moteur (délivrance/abandon).",
+      "proposal": "Comparer les supports et, si nécessaire, remplacer par « Il appelait son silence de la prudence ; elle y voyait de la lâcheté. »"
+    }
+  ],
+  "limitations": [
+    "Propositions non appliquées ; certaines concernent plusieurs exercices.",
+    "Pas de vérification lexicographique externe ni de comparaison exhaustive WordPress."
+  ]
+}
