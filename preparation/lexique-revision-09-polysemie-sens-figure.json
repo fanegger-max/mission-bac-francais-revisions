@@ -177,10 +177,10 @@
             "text": "Le banc du jardin / le banc de poissons",
             "prompt": "Expliquez pourquoi la simple identité de graphie ne suffit pas à établir une relation de polysémie.",
             "hint": null,
-            "correction": "Le premier désigne un siège, le second un groupe de poissons. Pour établir une polysémie plutôt qu’une homonymie, il faut rechercher un lien entre les sens et consulter au besoin un dictionnaire ; la graphie seule ne suffit pas.",
+            "correction": "Le premier désigne un siège, le second un groupe de poissons. Le TLFi rassemble ces emplois sous une même entrée et rattache historiquement le second à l’idée de masse ou de couche. La graphie seule ne suffit donc pas : il faut examiner les liens entre les sens.",
             "criteria": [
-              "Je distingue les sens.",
-              "Je justifie la nécessité d’examiner leur relation."
+              "Je distingue les deux sens.",
+              "J’explique pourquoi la graphie seule ne suffit pas."
             ]
           }
         ]
