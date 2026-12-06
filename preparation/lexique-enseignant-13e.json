@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "id": "champ-lexical-identification",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-1",
+          "level": "guided",
+          "support": "Les rameurs saisirent leurs avirons et dirigèrent la barque vers la rive.",
+          "prompt": "Relevez quatre termes appartenant au champ lexical de la navigation.",
+          "correction": "Rameurs, avirons, barque, rive.",
+          "hint": "Repérez les personnes, les objets et le lieu.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-2",
+          "level": "guided",
+          "support": "La farine couvrait le pétrin ; les pâtons attendaient près du four.",
+          "prompt": "Identifiez le champ lexical dominant et relevez trois indices.",
+          "correction": "La boulangerie : farine, pétrin, pâtons, four.",
+          "hint": "Cherchez une activité commune.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-3",
+          "level": "guided",
+          "support": "Elle hésitait, doutait de sa décision et demeurait indécise.",
+          "prompt": "Identifiez le champ lexical et distinguez-le d’une famille de mots.",
+          "correction": "L’incertitude : hésitait, doutait, indécise. Ces mots ne partagent pas tous un radical.",
+          "hint": "Comparez le sens et la forme.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-4",
+          "level": "guided",
+          "support": "Les projecteurs éclairaient les comédiens tandis que le rideau se levait.",
+          "prompt": "Identifiez le domaine lexical dominant.",
+          "correction": "Le spectacle théâtral : projecteurs, comédiens, rideau.",
+          "hint": "Imaginez le lieu.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-5",
+          "level": "intermediate",
+          "support": "Le juge interrogea le prévenu ; les témoins attendaient le verdict.",
+          "prompt": "Relevez les termes liés à la justice et classez-les selon leur rôle.",
+          "correction": "Juge, prévenu, témoins : personnes ; interrogea : action judiciaire en contexte ; verdict : décision.",
+          "hint": "Distinguez personnes, actions et décisions.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-6",
+          "level": "intermediate",
+          "support": "Les vitres ruisselaient, les gouttières débordaient et des flaques envahissaient la cour.",
+          "prompt": "Identifiez un champ lexical sans vous limiter aux noms.",
+          "correction": "L’eau ou la pluie : ruisselaient, gouttières, débordaient, flaques.",
+          "hint": "Observez aussi les verbes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-7",
+          "level": "intermediate",
+          "support": "La foule scandait des slogans, brandissait des pancartes et réclamait des réformes.",
+          "prompt": "Identifiez le champ lexical dominant et proposez deux mots qui pourraient le compléter.",
+          "correction": "La manifestation ou la revendication collective ; cortège, protestation, par exemple.",
+          "hint": "Cherchez l’activité collective.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-8",
+          "level": "intermediate",
+          "support": "Il comptait ses pièces, vérifiait ses factures et redoutait ses dettes.",
+          "prompt": "Identifiez le champ lexical dominant et un sentiment associé.",
+          "correction": "L’argent : pièces, factures, dettes, comptait en contexte ; inquiétude exprimée par redoutait.",
+          "hint": "Distinguez le domaine et l’émotion.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-9",
+          "level": "autonomous",
+          "support": "Le jardinier taillait les haies, arrosait les semis et rempotait les jeunes plants.",
+          "prompt": "Relevez et classez les mots du champ lexical du jardinage selon leur classe grammaticale.",
+          "correction": "Noms : jardinier, haies, semis, plants ; verbes : taillait, arrosait, rempotait.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champ-lexical-identification-10",
+          "level": "autonomous",
+          "support": "Le couloir était désert. Aucun pas, aucune voix ne troublait l’immobilité des lieux.",
+          "prompt": "Identifiez le champ lexical dominant en distinguant les termes explicites et les éléments niés.",
+          "correction": "Absence et immobilité : désert, immobilité, aucun/aucune. Pas et voix évoquent des manifestations de présence, ici niées.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "champs-lexicaux-relations",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-1",
+          "level": "guided",
+          "support": "Les tambours résonnaient et les danseurs tourbillonnaient ; derrière les murs, des malades gémissaient.",
+          "prompt": "Identifiez deux champs lexicaux en contraste. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "La fête : tambours, danseurs, tourbillonnaient ; la souffrance : malades, gémissaient.",
+          "hint": "Comparez les deux espaces.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-2",
+          "level": "guided",
+          "support": "Le vent gonflait les voiles ; les vagues soulevaient le navire.",
+          "prompt": "Identifiez deux champs lexicaux complémentaires. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Le vent : vent, gonflait en contexte ; la navigation maritime : voiles, vagues, navire. Ils décrivent une même scène.",
+          "hint": "Cherchez les phénomènes naturels et les éléments du bateau.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-3",
+          "level": "guided",
+          "support": "Les chaînes cliquetaient, mais le prisonnier rêvait d’horizons ouverts et de chemins sans barrières.",
+          "prompt": "Identifiez deux champs lexicaux opposés. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Enfermement : chaînes, prisonnier ; liberté : horizons ouverts, chemins sans barrières.",
+          "hint": "Observez le contraste introduit par mais.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-4",
+          "level": "guided",
+          "support": "Le médecin examinait la plaie, préparait le pansement et rassurait le blessé.",
+          "prompt": "Distinguez les termes de la blessure et ceux du soin. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Blessure : plaie, blessé ; soin : médecin, examinait, pansement, rassurait.",
+          "hint": "Distinguez le problème et les actions pour y remédier.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-5",
+          "level": "intermediate",
+          "support": "Des machines grondaient, des engrenages tournaient ; au-delà de l’usine, les oiseaux chantaient dans les arbres.",
+          "prompt": "Analysez la relation entre les deux champs lexicaux. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Industrie : machines, engrenages, usine ; nature : oiseaux, arbres, chantaient. Juxtaposition de deux univers.",
+          "hint": "Comparez les lieux et les sons.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-6",
+          "level": "intermediate",
+          "support": "Il accumulait les diplômes et les distinctions, mais multipliait les échecs et les déceptions dans sa vie personnelle.",
+          "prompt": "Analysez les deux champs lexicaux et leur opposition. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Réussite : diplômes, distinctions ; échec : échecs, déceptions. Contraste entre réussite reconnue et difficultés personnelles.",
+          "hint": "Repérez les deux domaines de sa vie.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-7",
+          "level": "intermediate",
+          "support": "Les soldats déposèrent leurs armes, puis les négociateurs signèrent un accord de paix.",
+          "prompt": "Montrez comment les champs lexicaux évoluent au fil de la phrase. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Guerre : soldats, armes ; paix et négociation : négociateurs, accord, paix. Déposer les armes marque la transition.",
+          "hint": "Observez puis et les actions.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-8",
+          "level": "intermediate",
+          "support": "Les invités admiraient les dorures et les lustres ; les domestiques frottaient les sols et portaient les plateaux.",
+          "prompt": "Analysez le contraste entre les univers lexicaux. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Luxe : dorures, lustres, admiraient ; travail domestique : domestiques, frottaient, portaient, plateaux. Contraste entre jouissance du décor et travail.",
+          "hint": "Distinguez les activités des deux groupes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-9",
+          "level": "autonomous",
+          "support": "Les discours promettaient l’égalité, la justice et la fraternité ; les décisions imposaient exclusions, privilèges et sanctions arbitraires.",
+          "prompt": "Analysez la confrontation des champs lexicaux et son intérêt. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Idéaux égalitaires : égalité, justice, fraternité ; inégalité et arbitraire : exclusions, privilèges, sanctions arbitraires. Le contraste révèle l’écart entre promesses et actes.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-relations-10",
+          "level": "autonomous",
+          "support": "Les branches bourgeonnaient et les graines germaient, tandis que le vieillard évoquait ses forces déclinantes et ses années perdues.",
+          "prompt": "Analysez les champs lexicaux et proposez une interprétation de leur rapprochement. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Renouveau végétal : bourgeonnaient, graines, germaient ; vieillissement et perte : vieillard, forces déclinantes, années perdues. Le contraste peut souligner la différence entre cycles naturels et vieillissement humain.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "champs-lexicaux-interpretation",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-1",
+          "level": "guided",
+          "support": "La serrure résistait, les barreaux fermaient la fenêtre et le verrou condamnait la porte.",
+          "prompt": "Identifiez le champ lexical et expliquez l’impression produite. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Enfermement : serrure, barreaux, verrou, fermaient, condamnait. Impression d’impossibilité de sortir.",
+          "hint": "Repérez les obstacles.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-2",
+          "level": "guided",
+          "support": "Le parquet craquait, les marches grinçaient et un volet claquait dans la nuit.",
+          "prompt": "Identifiez le champ lexical sonore et expliquez son effet possible. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Craquait, grinçaient, claquait : bruits secs ou inquiétants ; ils peuvent créer une atmosphère de tension.",
+          "hint": "Imaginez la scène dans l’obscurité.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-3",
+          "level": "guided",
+          "support": "Les bouquets embaumaient, les fruits mûrs parfumaient la salle et une odeur de miel flottait dans l’air.",
+          "prompt": "Identifiez le champ lexical sensoriel et expliquez son effet. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Odorat : embaumaient, parfumaient, odeur ; impression de douceur et d’abondance sensorielle.",
+          "hint": "Identifiez le sens sollicité.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-4",
+          "level": "guided",
+          "support": "Les secondes s’étiraient, l’attente se prolongeait et chaque minute semblait interminable.",
+          "prompt": "Expliquez comment le champ lexical du temps traduit une perception subjective. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Secondes, minute, attente, s’étiraient, interminable : durée ressentie comme excessive, impression de lenteur.",
+          "hint": "Distinguez temps mesuré et temps ressenti.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-5",
+          "level": "intermediate",
+          "support": "Le directeur distribuait les ordres, exigeait le silence et menaçait de sanctions.",
+          "prompt": "Analysez le champ lexical de l’autorité et la représentation du directeur. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Ordres, exigeait, menaçait, sanctions : autorité coercitive, directeur présenté comme autoritaire.",
+          "hint": "Observez les verbes et les moyens de pression.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-6",
+          "level": "intermediate",
+          "support": "Les lettres jaunies, les photographies fanées et les souvenirs effacés encombraient le tiroir.",
+          "prompt": "Analysez les champs lexicaux du passé et de l’altération. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Lettres, photographies, souvenirs évoquent le passé ; jaunies, fanées, effacés marquent l’altération. Le passage du temps fragilise les traces du passé.",
+          "hint": "Associez les objets à leurs adjectifs.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-7",
+          "level": "intermediate",
+          "support": "Ses paroles piquaient, griffaient et laissaient des blessures invisibles.",
+          "prompt": "Expliquez comment le champ lexical de la blessure caractérise la parole. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Piquaient, griffaient, blessures : vocabulaire de l’atteinte physique transposé à la parole, qui apparaît comme source de souffrance morale.",
+          "hint": "Distinguez blessure physique et morale.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-8",
+          "level": "intermediate",
+          "support": "Les arguments s’enchaînaient, les preuves s’accumulaient et les objections étaient réfutées.",
+          "prompt": "Analysez le champ lexical de l’argumentation et l’image du raisonnement. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Arguments, preuves, objections, réfutées : démarche argumentative structurée ; s’enchaînaient et s’accumulaient suggèrent progression et accumulation.",
+          "hint": "Repérez les étapes du raisonnement.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-9",
+          "level": "autonomous",
+          "support": "Dans la ville, les façades étincelaient, les vitrines scintillaient et les enseignes flamboyaient. Pourtant, personne ne regardait les passants.",
+          "prompt": "Analysez le champ lexical dominant et le contraste final. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Lumière : étincelaient, scintillaient, flamboyaient ; éclat visuel opposé à l’indifférence envers les personnes. Le contraste peut suggérer une critique des apparences.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13E-champs-lexicaux-interpretation-10",
+          "level": "autonomous",
+          "support": "Il pesait chaque mot, calculait ses silences et mesurait ses compliments avant de parler.",
+          "prompt": "Analysez le champ lexical de la mesure et proposez une interprétation de l’attitude du personnage. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Pesait, calculait, mesurait : vocabulaire de la mesure appliqué à la parole. Il suggère une attitude réfléchie, prudente ou stratégique ; le contexte ne permet pas d’affirmer une intention manipulatrice.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    }
+  ]
+}
