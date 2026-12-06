@@ -1,0 +1,1362 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate-mapping",
+  "glossary": {
+    "repository": "fanegger-max/mission-bac-francais-ressources",
+    "index": "glossaire/index.json",
+    "version": 2,
+    "indexEntries": 891
+  },
+  "terms": [
+    {
+      "term": "préfixe",
+      "entries": []
+    },
+    {
+      "term": "suffixe",
+      "entries": []
+    },
+    {
+      "term": "dérivation",
+      "entries": []
+    },
+    {
+      "term": "radical",
+      "entries": []
+    },
+    {
+      "term": "famille de mots",
+      "entries": []
+    },
+    {
+      "term": "composition",
+      "entries": []
+    },
+    {
+      "term": "emprunt",
+      "entries": []
+    },
+    {
+      "term": "sigle",
+      "entries": []
+    },
+    {
+      "term": "abréviation",
+      "entries": []
+    },
+    {
+      "term": "synonyme",
+      "entries": []
+    },
+    {
+      "term": "antonyme",
+      "entries": []
+    },
+    {
+      "term": "hyperonyme",
+      "entries": []
+    },
+    {
+      "term": "hyponyme",
+      "entries": []
+    },
+    {
+      "term": "champ lexical",
+      "entries": [
+        {
+          "id": "champ-lexical-01",
+          "statut": "valide",
+          "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+        }
+      ]
+    },
+    {
+      "term": "homophone",
+      "entries": []
+    },
+    {
+      "term": "homographe",
+      "entries": []
+    },
+    {
+      "term": "paronyme",
+      "entries": []
+    },
+    {
+      "term": "polysémie",
+      "entries": []
+    },
+    {
+      "term": "sens propre",
+      "entries": [
+        {
+          "id": "sens-propre-01",
+          "statut": "valide",
+          "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+        }
+      ]
+    },
+    {
+      "term": "sens figuré",
+      "entries": [
+        {
+          "id": "sens-figure-01",
+          "statut": "valide",
+          "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+        }
+      ]
+    },
+    {
+      "term": "dénotation",
+      "entries": []
+    },
+    {
+      "term": "connotation",
+      "entries": [
+        {
+          "id": "connotation-01",
+          "statut": "valide",
+          "fichier": "entrees/musset-consolidation-lot-01.json"
+        }
+      ]
+    },
+    {
+      "term": "mélioratif",
+      "entries": [
+        {
+          "id": "melioratif-01",
+          "statut": "valide",
+          "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+        }
+      ]
+    },
+    {
+      "term": "péjoratif",
+      "entries": [
+        {
+          "id": "pejoratif-01",
+          "statut": "valide",
+          "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+        }
+      ]
+    },
+    {
+      "term": "modalisation",
+      "entries": []
+    },
+    {
+      "term": "pertinent",
+      "entries": [
+        {
+          "id": "pertinent-01",
+          "statut": "valide",
+          "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+        }
+      ]
+    },
+    {
+      "term": "perplexe",
+      "entries": []
+    },
+    {
+      "term": "furtivement",
+      "entries": []
+    },
+    {
+      "term": "équivoque",
+      "entries": []
+    },
+    {
+      "term": "précaire",
+      "entries": []
+    },
+    {
+      "term": "docile",
+      "entries": []
+    },
+    {
+      "term": "réfuter",
+      "entries": [
+        {
+          "id": "refuter-01",
+          "statut": "valide",
+          "fichier": "entrees/fontenelle-consolidation-lot-05.json"
+        }
+      ]
+    },
+    {
+      "term": "récuser",
+      "entries": []
+    },
+    {
+      "term": "éluder",
+      "entries": []
+    },
+    {
+      "term": "élucider",
+      "entries": []
+    },
+    {
+      "term": "invoquer",
+      "entries": [
+        {
+          "id": "invoquer-01",
+          "statut": "valide",
+          "fichier": "entrees/musset-consolidation-lot-07.json"
+        }
+      ]
+    },
+    {
+      "term": "évoquer",
+      "entries": []
+    },
+    {
+      "term": "infraction",
+      "entries": []
+    },
+    {
+      "term": "effraction",
+      "entries": []
+    },
+    {
+      "term": "oppressant",
+      "entries": []
+    },
+    {
+      "term": "oppressif",
+      "entries": []
+    },
+    {
+      "term": "escarpé",
+      "entries": []
+    },
+    {
+      "term": "décousu",
+      "entries": []
+    },
+    {
+      "term": "impassible",
+      "entries": []
+    },
+    {
+      "term": "aride",
+      "entries": []
+    },
+    {
+      "term": "évasif",
+      "entries": [
+        {
+          "id": "evasif-01",
+          "statut": "valide",
+          "fichier": "entrees/musset-consolidation-lot-01.json"
+        }
+      ]
+    },
+    {
+      "term": "éphémère",
+      "entries": [
+        {
+          "id": "ephemere-01",
+          "statut": "valide",
+          "fichier": "entrees/fontenelle-consolidation-lot-01.json"
+        }
+      ]
+    },
+    {
+      "term": "inflexible",
+      "entries": []
+    },
+    {
+      "term": "insalubre",
+      "entries": []
+    },
+    {
+      "term": "défiance",
+      "entries": []
+    },
+    {
+      "term": "conciliant",
+      "entries": []
+    },
+    {
+      "term": "mesquin",
+      "entries": [
+        {
+          "id": "mesquin-01",
+          "statut": "valide",
+          "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+        }
+      ]
+    },
+    {
+      "term": "altruiste",
+      "entries": []
+    },
+    {
+      "term": "péremptoire",
+      "entries": [
+        {
+          "id": "peremptoire-01",
+          "statut": "valide",
+          "fichier": "entrees/musset-consolidation-lot-01.json"
+        }
+      ]
+    },
+    {
+      "term": "saugrenu",
+      "entries": []
+    },
+    {
+      "term": "ténacité",
+      "entries": []
+    },
+    {
+      "term": "entêtement",
+      "entries": []
+    },
+    {
+      "term": "prétendument",
+      "entries": []
+    },
+    {
+      "term": "prudence",
+      "entries": []
+    },
+    {
+      "term": "lâcheté",
+      "entries": []
+    },
+    {
+      "term": "dénoncer",
+      "entries": [
+        {
+          "id": "denoncer-01",
+          "statut": "valide",
+          "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+        }
+      ]
+    },
+    {
+      "term": "affirmer",
+      "entries": []
+    },
+    {
+      "term": "surestimer",
+      "entries": []
+    },
+    {
+      "term": "minimiser",
+      "entries": []
+    },
+    {
+      "term": "accabler",
+      "entries": [
+        {
+          "id": "accabler-01",
+          "statut": "valide",
+          "fichier": "entrees/musset-consolidation-lot-04.json"
+        }
+      ]
+    },
+    {
+      "term": "demeure",
+      "entries": [
+        {
+          "id": "demeure-01",
+          "statut": "valide",
+          "fichier": "entrees/entrainements-litteraires-lot-01.json"
+        }
+      ]
+    },
+    {
+      "term": "masure",
+      "entries": []
+    },
+    {
+      "term": "havre",
+      "entries": []
+    },
+    {
+      "term": "frêle",
+      "entries": []
+    },
+    {
+      "term": "callosité",
+      "entries": []
+    },
+    {
+      "term": "rouage",
+      "entries": []
+    }
+  ],
+  "exerciseLinks": [
+    {
+      "exerciseId": "LEX-PRO-13A-prefixes-1",
+      "candidates": [
+        {
+          "term": "préfixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-prefixes-2",
+      "candidates": [
+        {
+          "term": "préfixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-prefixes-3",
+      "candidates": [
+        {
+          "term": "préfixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-prefixes-4",
+      "candidates": [
+        {
+          "term": "préfixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-prefixes-7",
+      "candidates": [
+        {
+          "term": "préfixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-prefixes-10",
+      "candidates": [
+        {
+          "term": "préfixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-suffixes-1",
+      "candidates": [
+        {
+          "term": "suffixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-suffixes-2",
+      "candidates": [
+        {
+          "term": "suffixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-suffixes-3",
+      "candidates": [
+        {
+          "term": "suffixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-suffixes-4",
+      "candidates": [
+        {
+          "term": "suffixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-suffixes-5",
+      "candidates": [
+        {
+          "term": "suffixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-suffixes-7",
+      "candidates": [
+        {
+          "term": "suffixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-suffixes-8",
+      "candidates": [
+        {
+          "term": "suffixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-suffixes-9",
+      "candidates": [
+        {
+          "term": "suffixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13A-derivation-1",
+      "candidates": [
+        {
+          "term": "suffixe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13B-familles-8",
+      "candidates": [
+        {
+          "term": "demeure",
+          "ids": [
+            "demeure-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13B-familles-10",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13B-composition-populaire-7",
+      "candidates": [
+        {
+          "term": "composition",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13B-composition-populaire-10",
+      "candidates": [
+        {
+          "term": "composition",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-emprunts-2",
+      "candidates": [
+        {
+          "term": "emprunt",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-emprunts-3",
+      "candidates": [
+        {
+          "term": "emprunt",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-emprunts-7",
+      "candidates": [
+        {
+          "term": "emprunt",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-sigles-1",
+      "candidates": [
+        {
+          "term": "sigle",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-sigles-2",
+      "candidates": [
+        {
+          "term": "sigle",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-sigles-3",
+      "candidates": [
+        {
+          "term": "sigle",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-sigles-4",
+      "candidates": [
+        {
+          "term": "sigle",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-sigles-5",
+      "candidates": [
+        {
+          "term": "sigle",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-sigles-7",
+      "candidates": [
+        {
+          "term": "sigle",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-sigles-9",
+      "candidates": [
+        {
+          "term": "sigle",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-sigles-10",
+      "candidates": [
+        {
+          "term": "sigle",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-abreviations-1",
+      "candidates": [
+        {
+          "term": "abréviation",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-abreviations-2",
+      "candidates": [
+        {
+          "term": "abréviation",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-abreviations-3",
+      "candidates": [
+        {
+          "term": "abréviation",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13C-abreviations-7",
+      "candidates": [
+        {
+          "term": "abréviation",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-synonymie-1",
+      "candidates": [
+        {
+          "term": "synonyme",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-synonymie-2",
+      "candidates": [
+        {
+          "term": "synonyme",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-synonymie-3",
+      "candidates": [
+        {
+          "term": "perplexe",
+          "ids": []
+        },
+        {
+          "term": "demeure",
+          "ids": [
+            "demeure-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-synonymie-6",
+      "candidates": [
+        {
+          "term": "furtivement",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-synonymie-7",
+      "candidates": [
+        {
+          "term": "synonyme",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-synonymie-10",
+      "candidates": [
+        {
+          "term": "synonyme",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-antonymie-1",
+      "candidates": [
+        {
+          "term": "équivoque",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-antonymie-2",
+      "candidates": [
+        {
+          "term": "antonyme",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-antonymie-3",
+      "candidates": [
+        {
+          "term": "antonyme",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-antonymie-6",
+      "candidates": [
+        {
+          "term": "antonyme",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-antonymie-8",
+      "candidates": [
+        {
+          "term": "précaire",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-antonymie-9",
+      "candidates": [
+        {
+          "term": "docile",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-hyperonymie-9",
+      "candidates": [
+        {
+          "term": "pertinent",
+          "ids": [
+            "pertinent-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13D-hyperonymie-10",
+      "candidates": [
+        {
+          "term": "hyperonyme",
+          "ids": []
+        },
+        {
+          "term": "demeure",
+          "ids": [
+            "demeure-01"
+          ]
+        },
+        {
+          "term": "masure",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champ-lexical-identification-1",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champ-lexical-identification-2",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champ-lexical-identification-3",
+      "candidates": [
+        {
+          "term": "famille de mots",
+          "ids": []
+        },
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champ-lexical-identification-6",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champ-lexical-identification-7",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champ-lexical-identification-8",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champ-lexical-identification-9",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champ-lexical-identification-10",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champs-lexicaux-interpretation-1",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champs-lexicaux-interpretation-2",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champs-lexicaux-interpretation-3",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champs-lexicaux-interpretation-4",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champs-lexicaux-interpretation-5",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champs-lexicaux-interpretation-7",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champs-lexicaux-interpretation-8",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champs-lexicaux-interpretation-9",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13E-champs-lexicaux-interpretation-10",
+      "candidates": [
+        {
+          "term": "champ lexical",
+          "ids": [
+            "champ-lexical-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13F-paronymie-6",
+      "candidates": [
+        {
+          "term": "éluder",
+          "ids": []
+        },
+        {
+          "term": "élucider",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13F-paronymie-8",
+      "candidates": [
+        {
+          "term": "oppressif",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13F-paronymie-9",
+      "candidates": [
+        {
+          "term": "effraction",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-propre-figure-5",
+      "candidates": [
+        {
+          "term": "sens figuré",
+          "ids": [
+            "sens-figure-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-propre-figure-6",
+      "candidates": [
+        {
+          "term": "sens figuré",
+          "ids": [
+            "sens-figure-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-propre-figure-7",
+      "candidates": [
+        {
+          "term": "sens figuré",
+          "ids": [
+            "sens-figure-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-propre-figure-8",
+      "candidates": [
+        {
+          "term": "sens figuré",
+          "ids": [
+            "sens-figure-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-propre-figure-9",
+      "candidates": [
+        {
+          "term": "sens figuré",
+          "ids": [
+            "sens-figure-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-propre-figure-10",
+      "candidates": [
+        {
+          "term": "sens figuré",
+          "ids": [
+            "sens-figure-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-contexte-1",
+      "candidates": [
+        {
+          "term": "escarpé",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-contexte-2",
+      "candidates": [
+        {
+          "term": "décousu",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-contexte-3",
+      "candidates": [
+        {
+          "term": "impassible",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-contexte-4",
+      "candidates": [
+        {
+          "term": "aride",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-contexte-5",
+      "candidates": [
+        {
+          "term": "évasif",
+          "ids": [
+            "evasif-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-contexte-6",
+      "candidates": [
+        {
+          "term": "éphémère",
+          "ids": [
+            "ephemere-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-contexte-7",
+      "candidates": [
+        {
+          "term": "inflexible",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-contexte-8",
+      "candidates": [
+        {
+          "term": "insalubre",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-contexte-9",
+      "candidates": [
+        {
+          "term": "défiance",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13G-sens-contexte-10",
+      "candidates": [
+        {
+          "term": "conciliant",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13H-denotation-connotation-5",
+      "candidates": [
+        {
+          "term": "sens figuré",
+          "ids": [
+            "sens-figure-01"
+          ]
+        },
+        {
+          "term": "havre",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13H-denotation-connotation-6",
+      "candidates": [
+        {
+          "term": "frêle",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13H-denotation-connotation-8",
+      "candidates": [
+        {
+          "term": "sens propre",
+          "ids": [
+            "sens-propre-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13H-connotations-jugement-2",
+      "candidates": [
+        {
+          "term": "mesquin",
+          "ids": [
+            "mesquin-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13H-connotations-jugement-3",
+      "candidates": [
+        {
+          "term": "altruiste",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13H-connotations-jugement-4",
+      "candidates": [
+        {
+          "term": "péremptoire",
+          "ids": [
+            "peremptoire-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13H-connotations-jugement-7",
+      "candidates": [
+        {
+          "term": "ténacité",
+          "ids": []
+        },
+        {
+          "term": "entêtement",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13H-connotations-jugement-8",
+      "candidates": [
+        {
+          "term": "prétendument",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13H-connotations-litterature-5",
+      "candidates": [
+        {
+          "term": "rouage",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13H-connotations-litterature-6",
+      "candidates": [
+        {
+          "term": "demeure",
+          "ids": [
+            "demeure-01"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseId": "LEX-PRO-13H-connotations-litterature-10",
+      "candidates": [
+        {
+          "term": "prudence",
+          "ids": []
+        },
+        {
+          "term": "lâcheté",
+          "ids": []
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "resolveById": true,
+    "copyDefinitions": false,
+    "showDuringExercise": false,
+    "showAfterCorrection": true,
+    "teacherCanEnable": true
+  },
+  "limitations": [
+    "Selected priority terms only; exact normalized matching, not lemmatization or sense disambiguation.",
+    "Candidate links require pedagogical validation; no glossary entries or application code modified."
+  ]
+}
