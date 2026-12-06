@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "lexique-connotations-jugement",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-connotations-jugement-1",
+            "text": "Le critique qualifie le spectacle de remarquable.",
+            "prompt": "Quel jugement exprime cet adjectif ?",
+            "answer": "Favorable",
+            "options": [
+              "Favorable",
+              "Défavorable",
+              "Neutre"
+            ],
+            "explanation": "Remarquable exprime ici une appréciation positive.",
+            "hint": "Observe l’appréciation."
+          },
+          {
+            "id": "LEX-R-G-connotations-jugement-2",
+            "text": "Une bâtisse sordide",
+            "prompt": "Quelle valeur prend sordide ?",
+            "answer": "Péjorative",
+            "options": [
+              "Méliorative",
+              "Neutre",
+              "Péjorative"
+            ],
+            "explanation": "Sordide suggère un état repoussant.",
+            "hint": "Pense au jugement porté."
+          },
+          {
+            "id": "LEX-R-G-connotations-jugement-3",
+            "text": "Un homme économe / un homme radin",
+            "prompt": "Quel terme est familier et péjoratif ?",
+            "answer": "Radin",
+            "options": [
+              "Homme",
+              "Radin",
+              "Économe"
+            ],
+            "explanation": "Radin déprécie une personne jugée trop attachée à son argent.",
+            "hint": "Compare les appréciations."
+          },
+          {
+            "id": "LEX-R-G-connotations-jugement-4",
+            "text": "Le rapport indique que la salle mesure vingt mètres carrés.",
+            "prompt": "Quelle formulation est essentiellement neutre ?",
+            "answer": "La salle mesure vingt mètres carrés",
+            "options": [
+              "La salle mesure vingt mètres carrés",
+              "La salle est lamentable",
+              "La salle est splendide"
+            ],
+            "explanation": "La mesure fournit une information sans appréciation explicite.",
+            "hint": "Distingue mesure et jugement."
+          },
+          {
+            "id": "LEX-R-G-connotations-jugement-5",
+            "text": "Il qualifie cette décision d’aberrante.",
+            "prompt": "Quel jugement exprime aberrante ?",
+            "answer": "Une forte désapprobation",
+            "options": [
+              "Une admiration",
+              "Une simple indication de date",
+              "Une forte désapprobation"
+            ],
+            "explanation": "Aberrante présente la décision comme contraire à la raison.",
+            "hint": "Observe la force du terme."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-connotations-jugement-1",
+            "text": "Un discours audacieux / un discours téméraire",
+            "prompt": "Comparez les jugements possibles. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": "Pensez à la prise de risque.",
+            "correction": "Audacieux peut valoriser le courage ; téméraire suggère souvent un risque excessif. Le contexte peut modifier ces valeurs.",
+            "criteria": [
+              "Je distingue les nuances.",
+              "Je tiens compte du contexte."
+            ]
+          },
+          {
+            "id": "LEX-R-I-connotations-jugement-2",
+            "text": "Le journaliste décrit une manifestation comme un rassemblement, puis comme un attroupement.",
+            "prompt": "Expliquez la différence de perception possible. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": "Comparez la manière de désigner la foule.",
+            "correction": "Rassemblement est relativement neutre ; attroupement peut suggérer un groupe désordonné ou gênant selon le contexte.",
+            "criteria": [
+              "Je compare les désignations.",
+              "Je nuance le jugement."
+            ]
+          },
+          {
+            "id": "LEX-R-I-connotations-jugement-3",
+            "text": "Le candidat a présenté une proposition absurde.",
+            "prompt": "Réécrivez la phrase sans jugement explicite. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": "Supprimez l’appréciation sans inventer de faits.",
+            "correction": "Le candidat a présenté une proposition.",
+            "criteria": [
+              "Je conserve le fait.",
+              "Je retire le jugement."
+            ]
+          },
+          {
+            "id": "LEX-R-I-connotations-jugement-4",
+            "text": "Un travail minutieux / un travail laborieux",
+            "prompt": "Expliquez les nuances dans une appréciation scolaire. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": "Distinguez soin et difficulté.",
+            "correction": "Minutieux valorise généralement le soin ; laborieux peut insister sur la difficulté ou le manque d’aisance, sans être toujours péjoratif.",
+            "criteria": [
+              "Je distingue les nuances.",
+              "Je ne généralise pas."
+            ]
+          },
+          {
+            "id": "LEX-R-I-connotations-jugement-5",
+            "text": "Le narrateur parle d’un prétendu expert.",
+            "prompt": "Expliquez le jugement porté par prétendu. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": "Pensez au doute sur la qualité annoncée.",
+            "correction": "Prétendu met en doute la qualité d’expert et suggère une distance critique.",
+            "criteria": [
+              "Je relève le mot.",
+              "J’explique le jugement."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-connotations-jugement-1",
+            "text": "Le directeur présente la réduction des effectifs comme une rationalisation ; les salariés parlent de suppressions de postes.",
+            "prompt": "Comparez les formulations et leurs effets. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": null,
+            "correction": "Rationalisation suggère une organisation plus efficace et peut atténuer la perception des conséquences ; suppressions de postes insiste sur les emplois supprimés. Les formulations orientent la perception de la décision.",
+            "criteria": [
+              "Je cite les formulations.",
+              "J’explique les points de vue sans inventer leurs intentions."
+            ]
+          },
+          {
+            "id": "LEX-R-A-connotations-jugement-2",
+            "text": "Ce brillant organisateur avait oublié de réserver la salle.",
+            "prompt": "Analysez la valeur de brillant. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": null,
+            "correction": "Brillant est habituellement mélioratif, mais l’oubli essentiel crée un décalage qui permet une lecture ironique.",
+            "criteria": [
+              "Je précise la valeur habituelle.",
+              "Je justifie l’ironie par le contexte."
+            ]
+          },
+          {
+            "id": "LEX-R-A-connotations-jugement-3",
+            "text": "Le personnage est obstiné, dit son rival ; déterminé, affirme son amie.",
+            "prompt": "Analysez les deux jugements. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": null,
+            "correction": "Obstiné suggère une persistance excessive ; déterminé valorise la volonté. Les deux désignations révèlent des appréciations différentes d’une attitude proche.",
+            "criteria": [
+              "Je cite les adjectifs.",
+              "Je relie les nuances aux points de vue."
+            ]
+          },
+          {
+            "id": "LEX-R-A-connotations-jugement-4",
+            "text": "Le critique évoque une intrigue indigente et des dialogues insipides.",
+            "prompt": "Analysez le jugement et reformulez les adjectifs. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": null,
+            "correction": "Indigente signifie ici pauvre en contenu ; insipides signifie sans intérêt ou sans saveur au figuré. Les deux adjectifs déprécient l’œuvre.",
+            "criteria": [
+              "Je reformule les deux mots.",
+              "J’identifie le jugement."
+            ]
+          },
+          {
+            "id": "LEX-R-A-connotations-jugement-5",
+            "text": "Il entra dans une pièce de douze mètres carrés, qu’il qualifia aussitôt de placard.",
+            "prompt": "Distinguez information et appréciation. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": null,
+            "correction": "Douze mètres carrés fournit une mesure ; placard est une désignation figurée qui suggère que le personnage juge la pièce trop petite.",
+            "criteria": [
+              "Je distingue fait et appréciation.",
+              "J’explique l’image."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-connotations-litterature",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-connotations-litterature-1",
+            "text": "Le vieillard était le pilier de la famille.",
+            "prompt": "Que suggère pilier ?",
+            "answer": "Un soutien essentiel",
+            "options": [
+              "Un soutien essentiel",
+              "Un obstacle permanent",
+              "Une personne indifférente"
+            ],
+            "explanation": "Le pilier soutient une construction ; l’image évoque un soutien familial.",
+            "hint": "Pense à la fonction d’un pilier."
+          },
+          {
+            "id": "LEX-R-G-connotations-litterature-2",
+            "text": "Le personnage nomme son adversaire une vipère après une trahison.",
+            "prompt": "Quelle association domine ?",
+            "answer": "La perfidie",
+            "options": [
+              "La générosité",
+              "La maladresse",
+              "La perfidie"
+            ],
+            "explanation": "La vipère évoque ici la perfidie, en lien avec la trahison.",
+            "hint": "Observe la situation."
+          },
+          {
+            "id": "LEX-R-G-connotations-litterature-3",
+            "text": "« Quelle délicatesse ! » dit-elle après avoir reçu une remarque blessante.",
+            "prompt": "Comment comprendre délicatesse ?",
+            "answer": "Comme une appréciation ironique",
+            "options": [
+              "Comme une description physique",
+              "Comme une appréciation ironique",
+              "Comme un compliment sincère certain"
+            ],
+            "explanation": "La remarque blessante contredit le compliment apparent.",
+            "hint": "Compare paroles et situation."
+          },
+          {
+            "id": "LEX-R-G-connotations-litterature-4",
+            "text": "Le narrateur décrit la bibliothèque comme un trésor.",
+            "prompt": "Que suggère cette image ?",
+            "answer": "La grande valeur accordée aux livres",
+            "options": [
+              "La grande valeur accordée aux livres",
+              "Le prix exact des livres",
+              "Le désordre des rayons"
+            ],
+            "explanation": "Trésor exprime une valeur précieuse qui peut être intellectuelle ou affective.",
+            "hint": "Pense à ce qui est précieux."
+          },
+          {
+            "id": "LEX-R-G-connotations-litterature-5",
+            "text": "Il appelait son bureau sa forteresse et refusait toute visite.",
+            "prompt": "Quelle association est renforcée par le contexte ?",
+            "answer": "La protection et l’isolement",
+            "options": [
+              "La convivialité",
+              "La fragilité",
+              "La protection et l’isolement"
+            ],
+            "explanation": "Forteresse évoque un espace protégé ; le refus des visites renforce l’isolement.",
+            "hint": "Observe le refus des visites."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-connotations-litterature-1",
+            "text": "Le narrateur qualifie les flatteurs de parasites.",
+            "prompt": "Expliquez les connotations du nom. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": "Pensez à un organisme vivant aux dépens d’un autre.",
+            "correction": "Parasites suggère que les flatteurs profitent d’autrui ; cette désignation figurée les dévalorise.",
+            "criteria": [
+              "Je précise le sens figuré.",
+              "J’explique le jugement."
+            ]
+          },
+          {
+            "id": "LEX-R-I-connotations-litterature-2",
+            "text": "« Notre généreux voisin ! » murmura-t-il en découvrant que celui-ci avait gardé toute la récolte.",
+            "prompt": "Analysez la valeur de généreux. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": "Comparez le compliment et l’action.",
+            "correction": "Généreux est mélioratif, mais garder toute la récolte contredit cette qualité. Le compliment peut donc être ironique.",
+            "criteria": [
+              "Je relève le décalage.",
+              "J’explique l’ironie."
+            ]
+          },
+          {
+            "id": "LEX-R-I-connotations-litterature-3",
+            "text": "Le personnage parle de sa ville natale comme d’un port d’attache.",
+            "prompt": "Expliquez les associations de cette expression. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": "Pensez au retour et à la stabilité.",
+            "correction": "Le port d’attache évoque un lieu auquel on revient et auquel on appartient ; l’expression suggère un lien affectif avec la ville.",
+            "criteria": [
+              "Je précise l’image.",
+              "J’explique les associations."
+            ]
+          },
+          {
+            "id": "LEX-R-I-connotations-litterature-4",
+            "text": "Le narrateur désigne successivement le garçon comme un enfant puis comme un intrus.",
+            "prompt": "Analysez le changement de désignation. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": "Comparez les informations apportées.",
+            "correction": "Enfant indique l’âge ; intrus présente le garçon comme une présence indésirable ou non autorisée. Le changement introduit un jugement d’exclusion.",
+            "criteria": [
+              "Je compare les mots.",
+              "J’explique le changement de perception."
+            ]
+          },
+          {
+            "id": "LEX-R-I-connotations-litterature-5",
+            "text": "La maison, autrefois un refuge, lui semblait désormais une prison.",
+            "prompt": "Analysez les connotations opposées. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": "Repérez les marques du changement.",
+            "correction": "Refuge évoque la protection ; prison évoque l’enfermement. Autrefois et désormais soulignent l’évolution du regard du personnage.",
+            "criteria": [
+              "Je cite les deux noms.",
+              "J’explique l’évolution."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-connotations-litterature-1",
+            "text": "Il contemplait les tours de verre, ces monuments de la réussite ; elle n’y voyait que des cages suspendues.",
+            "prompt": "Analysez les deux représentations de la ville. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": null,
+            "correction": "Monuments de la réussite valorise les tours comme signes de succès ; cages suspendues les associe à l’enfermement. Le contraste révèle deux points de vue opposés sur les mêmes bâtiments.",
+            "criteria": [
+              "Je cite les désignations.",
+              "J’interprète leurs connotations.",
+              "Je distingue les points de vue."
+            ]
+          },
+          {
+            "id": "LEX-R-A-connotations-litterature-2",
+            "text": "« Un modèle de ponctualité ! » lança-t-elle à celui qui arrivait une heure après le rendez-vous.",
+            "prompt": "Analysez le jugement implicite. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": null,
+            "correction": "Modèle de ponctualité constitue un éloge apparent contredit par le retard d’une heure. L’ironie exprime implicitement un reproche.",
+            "criteria": [
+              "Je relève l’éloge apparent.",
+              "Je cite l’indice contradictoire.",
+              "J’explicite le reproche."
+            ]
+          },
+          {
+            "id": "LEX-R-A-connotations-litterature-3",
+            "text": "Les lettres de sa mère étaient des ancres dans les jours de tempête.",
+            "prompt": "Analysez les associations des deux images. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": null,
+            "correction": "Ancres évoque la stabilité et le maintien ; tempête évoque les difficultés. Les lettres apparaissent comme un soutien affectif dans une période troublée.",
+            "criteria": [
+              "Je cite les images.",
+              "J’explique leurs associations.",
+              "Je relie les images."
+            ]
+          },
+          {
+            "id": "LEX-R-A-connotations-litterature-4",
+            "text": "Le narrateur appelle le courtisan un caméléon : devant chaque ministre, il adoptait une opinion différente.",
+            "prompt": "Analysez la portée de cette désignation. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": null,
+            "correction": "Le caméléon évoque la capacité de changer d’apparence ; l’adoption d’opinions différentes selon les ministres suggère une adaptation intéressée. La désignation peut dénoncer l’opportunisme.",
+            "criteria": [
+              "Je relève l’image.",
+              "Je justifie par le comportement.",
+              "Je nuance l’interprétation."
+            ]
+          },
+          {
+            "id": "LEX-R-A-connotations-litterature-5",
+            "text": "Le personnage décrivait son départ comme une délivrance ; sa sœur parlait d’un abandon.",
+            "prompt": "Analysez les connotations et le conflit de points de vue. Appuyez-vous précisément sur des éléments tirés du texte lorsque vous justifiez votre réponse.",
+            "hint": null,
+            "correction": "Délivrance associe le départ à la fin d’une contrainte ; abandon évoque la rupture d’un lien et peut suggérer un reproche. Les mots révèlent deux perceptions opposées du même événement.",
+            "criteria": [
+              "Je cite les termes.",
+              "J’explique les associations.",
+              "Je relie les mots aux personnages."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
