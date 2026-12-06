@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "lexique-sens-contexte",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-sens-contexte-1",
+            "text": "Il demeurait circonspect : avant de répondre, il examinait chaque preuve.",
+            "prompt": "Que signifie circonspect ?",
+            "answer": "Prudent",
+            "options": [
+              "Prudent",
+              "Enthousiaste",
+              "Distrait"
+            ],
+            "explanation": "L’examen des preuves avant de répondre indique la prudence.",
+            "hint": "Observe son comportement."
+          },
+          {
+            "id": "LEX-R-G-sens-contexte-2",
+            "text": "Le remède fut inefficace : les symptômes persistèrent.",
+            "prompt": "Que signifie persistèrent ?",
+            "answer": "Continuèrent",
+            "options": [
+              "Disparurent",
+              "Diminuèrent nécessairement",
+              "Continuèrent"
+            ],
+            "explanation": "L’inefficacité du remède indique que les symptômes continuent.",
+            "hint": "Observe les deux propositions."
+          },
+          {
+            "id": "LEX-R-G-sens-contexte-3",
+            "text": "Contrairement à son frère expansif, elle était taciturne et parlait rarement.",
+            "prompt": "Que signifie taciturne ?",
+            "answer": "Peu bavarde",
+            "options": [
+              "Imprudente",
+              "Peu bavarde",
+              "Très joyeuse"
+            ],
+            "explanation": "Parlait rarement et l’opposition avec expansif éclairent le sens.",
+            "hint": "Repère l’opposition."
+          },
+          {
+            "id": "LEX-R-G-sens-contexte-4",
+            "text": "La récolte fut médiocre, si bien que les paysans vendirent très peu de blé.",
+            "prompt": "Que signifie médiocre ici ?",
+            "answer": "Peu satisfaisante",
+            "options": [
+              "Peu satisfaisante",
+              "Exceptionnelle",
+              "Tardive"
+            ],
+            "explanation": "La faible quantité vendue suggère une récolte peu satisfaisante.",
+            "hint": "Observe la conséquence."
+          },
+          {
+            "id": "LEX-R-G-sens-contexte-5",
+            "text": "Il éluda la question en parlant d’un autre sujet.",
+            "prompt": "Que signifie éluda ?",
+            "answer": "Évita de répondre à",
+            "options": [
+              "Répéta",
+              "Approfondit",
+              "Évita de répondre à"
+            ],
+            "explanation": "Le changement de sujet indique qu’il évite la question.",
+            "hint": "Observe ce qu’il fait."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-sens-contexte-1",
+            "text": "La demeure était vétuste : les planchers menaçaient de céder et les murs se fissuraient.",
+            "prompt": "Déduisez le sens de vétuste et citez deux indices.",
+            "hint": "Observez l’état des lieux.",
+            "correction": "Vétuste signifie dégradé par l’ancienneté. Les planchers menacent de céder et les murs se fissurent.",
+            "criteria": [
+              "Je propose un sens adapté.",
+              "Je cite deux indices."
+            ]
+          },
+          {
+            "id": "LEX-R-I-sens-contexte-2",
+            "text": "Il accueillit la proposition avec réticence, hésitant à donner son accord.",
+            "prompt": "Reformulez réticence et justifiez.",
+            "hint": "Observez la seconde partie.",
+            "correction": "La réticence est une réserve ou une hésitation à accepter ; hésitant à donner son accord constitue un indice.",
+            "criteria": [
+              "Je reformule.",
+              "Je cite l’indice."
+            ]
+          },
+          {
+            "id": "LEX-R-I-sens-contexte-3",
+            "text": "Loin de s’apaiser, la querelle s’exacerba : les insultes devinrent plus violentes.",
+            "prompt": "Déduisez le sens de s’exacerba.",
+            "hint": "Repérez l’opposition et l’évolution.",
+            "correction": "S’exacerber signifie s’intensifier ; loin de s’apaiser et plus violentes le montrent.",
+            "criteria": [
+              "Je reformule.",
+              "Je relève les indices."
+            ]
+          },
+          {
+            "id": "LEX-R-I-sens-contexte-4",
+            "text": "Le passage était exigu : deux personnes ne pouvaient s’y croiser.",
+            "prompt": "Expliquez exigu à partir du contexte.",
+            "hint": "Pensez à l’espace disponible.",
+            "correction": "Exigu signifie très étroit ou de dimensions insuffisantes ; l’impossibilité de se croiser le montre.",
+            "criteria": [
+              "Je définis le mot.",
+              "Je justifie."
+            ]
+          },
+          {
+            "id": "LEX-R-I-sens-contexte-5",
+            "text": "Il se montrait inflexible : malgré les supplications, il maintenait sa décision.",
+            "prompt": "Déduisez le sens de l’adjectif.",
+            "hint": "Observez la concession.",
+            "correction": "Inflexible signifie qui refuse de céder ; malgré les supplications et maintenait sa décision le montrent.",
+            "criteria": [
+              "Je propose un sens.",
+              "Je cite les indices."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-sens-contexte-1",
+            "text": "Les deux témoignages divergeaient : l’un situait la rencontre au matin, l’autre au soir.",
+            "prompt": "Déduisez le sens de divergeaient et expliquez votre démarche.",
+            "hint": null,
+            "correction": "Diverger signifie différer ou ne pas concorder. L’opposition entre matin et soir fournit un exemple concret.",
+            "criteria": [
+              "Je reformule.",
+              "J’explique l’indice."
+            ]
+          },
+          {
+            "id": "LEX-R-A-sens-contexte-2",
+            "text": "Son discours était émaillé de références antiques : il citait Homère, Virgile et Ovide.",
+            "prompt": "Expliquez émaillé de dans ce contexte.",
+            "hint": null,
+            "correction": "Émaillé de signifie parsemé ou enrichi de références ; l’énumération des auteurs illustre ces références.",
+            "criteria": [
+              "Je reformule.",
+              "Je cite un indice."
+            ]
+          },
+          {
+            "id": "LEX-R-A-sens-contexte-3",
+            "text": "Elle ne réfutait pas l’objection : elle la concédait avant de reprendre son argumentation.",
+            "prompt": "Déduisez le sens de concédait et justifiez.",
+            "hint": null,
+            "correction": "Concéder signifie admettre ou reconnaître un point. L’opposition avec réfuter et la reprise de l’argumentation éclairent le sens.",
+            "criteria": [
+              "Je propose un sens.",
+              "J’explique l’opposition."
+            ]
+          },
+          {
+            "id": "LEX-R-A-sens-contexte-4",
+            "text": "Il affectait une assurance parfaite, mais ses mains tremblaient et sa voix hésitait.",
+            "prompt": "Déduisez le sens de affectait et justifiez.",
+            "hint": null,
+            "correction": "Affecter signifie ici afficher ou feindre. Mais et les signes physiques de nervosité suggèrent un décalage entre apparence et état intérieur.",
+            "criteria": [
+              "Je reformule.",
+              "Je cite des indices précis."
+            ]
+          },
+          {
+            "id": "LEX-R-A-sens-contexte-5",
+            "text": "Le personnage resta interdit devant cette révélation.",
+            "prompt": "Proposez un sens plausible et indiquez ce que le contexte ne permet pas de déterminer.",
+            "hint": null,
+            "correction": "Interdit signifie ici stupéfait ou déconcerté. La révélation suggère la surprise, mais ne permet pas de déterminer exactement son émotion ni sa cause précise.",
+            "criteria": [
+              "Je propose un sens contextualisé.",
+              "Je distingue indice et certitude."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lexique-denotation-connotation",
+      "differentiatedPractice": {
+        "guided": [
+          {
+            "id": "LEX-R-G-denotation-connotation-1",
+            "text": "Un foyer / un logement",
+            "prompt": "Quel mot évoque plus facilement la chaleur familiale ?",
+            "answer": "Foyer",
+            "options": [
+              "Foyer",
+              "Logement",
+              "Les deux nécessairement autant"
+            ],
+            "explanation": "Foyer peut évoquer l’intimité familiale ; logement désigne plus directement un lieu d’habitation.",
+            "hint": "Distingue lieu et associations affectives."
+          },
+          {
+            "id": "LEX-R-G-denotation-connotation-2",
+            "text": "Une colombe figure sur une affiche pacifiste.",
+            "prompt": "Quelle association domine dans ce contexte ?",
+            "answer": "La paix",
+            "options": [
+              "La richesse",
+              "La vitesse",
+              "La paix"
+            ],
+            "explanation": "La colombe peut symboliser la paix, notamment sur une affiche pacifiste.",
+            "hint": "Observe le contexte."
+          },
+          {
+            "id": "LEX-R-G-denotation-connotation-3",
+            "text": "Il traversa un désert de béton.",
+            "prompt": "Quelle association le mot désert suggère-t-il ici ?",
+            "answer": "La solitude ou le manque de vie",
+            "options": [
+              "Une abondance végétale",
+              "La solitude ou le manque de vie",
+              "Une présence certaine de sable"
+            ],
+            "explanation": "Désert suggère ici un espace urbain dépourvu de vie ou de chaleur humaine.",
+            "hint": "Observe le rapprochement avec béton."
+          },
+          {
+            "id": "LEX-R-G-denotation-connotation-4",
+            "text": "Le récit évoque les chaînes d’un peuple soumis.",
+            "prompt": "Quelle valeur symbolique prennent les chaînes ?",
+            "answer": "L’oppression",
+            "options": [
+              "L’oppression",
+              "La fête",
+              "La prospérité"
+            ],
+            "explanation": "Les chaînes évoquent la privation de liberté.",
+            "hint": "Observe soumis."
+          },
+          {
+            "id": "LEX-R-G-denotation-connotation-5",
+            "text": "Un jardin secret",
+            "prompt": "Quelle association domine dans cette expression ?",
+            "answer": "L’intimité personnelle",
+            "options": [
+              "Le jardinage obligatoire",
+              "La propriété commerciale",
+              "L’intimité personnelle"
+            ],
+            "explanation": "Le jardin secret représente un domaine intime préservé des autres.",
+            "hint": "Pense à ce que l’on garde pour soi."
+          }
+        ],
+        "intermediate": [
+          {
+            "id": "LEX-R-I-denotation-connotation-1",
+            "text": "Une maison / un refuge",
+            "prompt": "Comparez le sens et les associations de ces noms dans un récit où un personnage fuit un danger.",
+            "hint": "Pensez à la protection.",
+            "correction": "Maison désigne un bâtiment d’habitation ; refuge insiste sur la protection et peut évoquer la sécurité.",
+            "criteria": [
+              "Je distingue les sens.",
+              "J’explique les associations."
+            ]
+          },
+          {
+            "id": "LEX-R-I-denotation-connotation-2",
+            "text": "Une cage est dessinée autour d’un personnage.",
+            "prompt": "Distinguez le sens concret de cage et sa valeur symbolique possible.",
+            "hint": "Pensez à la liberté.",
+            "correction": "Une cage est un dispositif d’enfermement ; elle peut symboliser la captivité ou l’absence de liberté.",
+            "criteria": [
+              "Je donne le sens concret.",
+              "Je propose une valeur symbolique."
+            ]
+          },
+          {
+            "id": "LEX-R-I-denotation-connotation-3",
+            "text": "Il retrouva enfin ses racines.",
+            "prompt": "Expliquez le sens concret de racines et les associations de cet emploi figuré.",
+            "hint": "Pensez à l’origine et à l’attachement.",
+            "correction": "Les racines fixent et nourrissent une plante ; ici elles évoquent les origines, l’appartenance et l’attachement.",
+            "criteria": [
+              "Je distingue les emplois.",
+              "Je précise les associations."
+            ]
+          },
+          {
+            "id": "LEX-R-I-denotation-connotation-4",
+            "text": "La chambre était un cocon.",
+            "prompt": "Expliquez le sens du nom et les associations qu’il suscite ici.",
+            "hint": "Pensez à une enveloppe protectrice.",
+            "correction": "Un cocon est une enveloppe produite par certaines larves ; l’image évoque ici la protection, l’intimité et éventuellement l’isolement.",
+            "criteria": [
+              "Je donne le sens concret.",
+              "J’interprète l’image."
+            ]
+          },
+          {
+            "id": "LEX-R-I-denotation-connotation-5",
+            "text": "Une route s’ouvre devant le personnage au moment où il quitte sa famille.",
+            "prompt": "Expliquez la valeur symbolique possible de la route.",
+            "hint": "Pensez à l’avenir.",
+            "correction": "La route désigne un espace de circulation ; elle peut symboliser un nouveau départ, l’avenir ou l’autonomie.",
+            "criteria": [
+              "Je distingue sens concret et symbole.",
+              "Je justifie par la situation."
+            ]
+          }
+        ],
+        "autonomous": [
+          {
+            "id": "LEX-R-A-denotation-connotation-1",
+            "text": "Il revint dans cette maison, berceau de tous ses souvenirs.",
+            "prompt": "Analysez le sens et les connotations du mot berceau.",
+            "hint": null,
+            "correction": "Le berceau est un petit lit pour nourrisson ; au figuré, il désigne ici le lieu d’origine des souvenirs. Il évoque l’enfance, les origines et éventuellement la tendresse.",
+            "criteria": [
+              "Je distingue les sens.",
+              "J’explique les associations."
+            ]
+          },
+          {
+            "id": "LEX-R-A-denotation-connotation-2",
+            "text": "Le narrateur appelle la ville une jungle où chacun lutte pour survivre.",
+            "prompt": "Analysez les associations du mot jungle dans ce contexte.",
+            "hint": null,
+            "correction": "Jungle désigne une végétation tropicale dense ou le milieu correspondant. Ici, lutte et survivre orientent les associations vers la compétition et le danger ; la métaphore construit une vision hostile de la ville.",
+            "criteria": [
+              "Je précise le sens.",
+              "Je cite les indices.",
+              "J’interprète."
+            ]
+          },
+          {
+            "id": "LEX-R-A-denotation-connotation-3",
+            "text": "Le blanc du drap mortuaire / le blanc de la robe de mariée",
+            "prompt": "Montrez pourquoi une même couleur peut susciter des associations différentes.",
+            "hint": null,
+            "correction": "Le blanc désigne la même couleur, mais le drap mortuaire peut évoquer la mort et le deuil, tandis que la robe de mariée peut évoquer la célébration ou, selon les traditions, la pureté. Les associations dépendent du contexte culturel.",
+            "criteria": [
+              "Je distingue couleur et associations.",
+              "Je tiens compte du contexte."
+            ]
+          },
+          {
+            "id": "LEX-R-A-denotation-connotation-4",
+            "text": "La nuit enveloppait enfin le fugitif et le protégeait des regards.",
+            "prompt": "Expliquez pourquoi la nuit ne possède pas ici nécessairement une connotation inquiétante.",
+            "hint": null,
+            "correction": "La nuit désigne la période d’obscurité. Enveloppait et protégeait orientent ici ses associations vers la protection et la sécurité plutôt que vers la menace.",
+            "criteria": [
+              "Je distingue sens et connotation.",
+              "Je cite les indices."
+            ]
+          },
+          {
+            "id": "LEX-R-A-denotation-connotation-5",
+            "text": "Au loin, une frontière se dessinait : pour elle, c’était une promesse ; pour lui, une menace.",
+            "prompt": "Analysez les connotations contrastées du mot frontière.",
+            "hint": null,
+            "correction": "La frontière délimite un territoire. Promesse lui associe ici l’espoir, menace le danger. Les associations varient selon le point de vue des personnages.",
+            "criteria": [
+              "Je donne le sens commun.",
+              "Je cite les deux indices.",
+              "J’explique le rôle du point de vue."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
