@@ -89,7 +89,7 @@
             "text": "élargissement",
             "prompt": "Identifiez la base verbale immédiate et le suffixe.",
             "hint": "Cherchez le verbe qui signifie rendre plus large.",
-            "correction": "Élargissement est formé sur élargir avec le suffixe -issement.",
+            "correction": "Élargissement est formé sur élargir. On peut analyser la finale -issement comme un suffixe nominal, ou distinguer le radical élargiss- et -ement selon la convention retenue.",
             "criteria": [
               "Je relève élargir.",
               "Je relève -issement."
@@ -100,7 +100,7 @@
             "text": "déménagement",
             "prompt": "Expliquez la formation à partir de déménager.",
             "hint": "Repérez ce qui transforme le verbe en nom.",
-            "correction": "Le suffixe -ment forme le nom déménagement sur déménager.",
+            "correction": "Le nom déménagement est formé sur le verbe déménager : radical déménag- et suffixe -ement.",
             "criteria": [
               "Je relève -ment.",
               "Je distingue verbe et nom."
@@ -280,7 +280,7 @@
             "id": "LEX-R-I-familles-2",
             "text": "œil, oculaire, oculiste",
             "prompt": "Expliquez leur parenté malgré les différences de forme.",
-            "hint": "Ocul- renvoie à l’œil.",
+            "hint": "Comparez les domaines d’emploi des trois mots.",
             "correction": "Ces mots sont apparentés historiquement au latin oculus ; ils renvoient à l’œil.",
             "criteria": [
               "Je relève la parenté historique.",
