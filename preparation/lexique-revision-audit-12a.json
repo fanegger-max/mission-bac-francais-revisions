@@ -1,0 +1,204 @@
+{
+  "count": 330,
+  "levels": {
+    "guided": 110,
+    "intermediate": 110,
+    "autonomous": 110
+  },
+  "duplicateIds": [],
+  "duplicateTexts": [],
+  "duplicateItems": [],
+  "invalid": [],
+  "modules": [
+    {
+      "id": "lexique-prefixes",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-suffixes",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-derivation",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-familles",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-composition-populaire",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-composition-savante",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-emprunts",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-sigles-abreviations",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-synonymie",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-antonymie",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-hyperonymie",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-champ-lexical-identification",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-champs-lexicaux-relations",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-champs-lexicaux-interpretation",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-homophonie",
+      "counts": {
+        "guided": 3,
+        "intermediate": 3,
+        "autonomous": 2
+      }
+    },
+    {
+      "id": "lexique-homographie",
+      "counts": {
+        "guided": 2,
+        "intermediate": 2,
+        "autonomous": 3
+      }
+    },
+    {
+      "id": "lexique-paronymie",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-polysemie",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-champ-semantique",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-sens-contexte",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-denotation-connotation",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-connotations-jugement",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    },
+    {
+      "id": "lexique-connotations-litterature",
+      "counts": {
+        "guided": 5,
+        "intermediate": 5,
+        "autonomous": 5
+      }
+    }
+  ],
+  "answerPositions": {
+    "0": 62,
+    "1": 16,
+    "2": 32
+  },
+  "scope": "Contrôles structurels et doublons textuels internes ; relecture pédagogique intégrale et comparaison WordPress non effectuées."
+}
