@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "id": "denotation-connotation",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-1",
+          "level": "guided",
+          "support": "Une silhouette élancée / une silhouette décharnée",
+          "prompt": "Comparez les caractéristiques physiques et les valeurs associées.",
+          "correction": "Les deux expressions évoquent la minceur ; élancée suggère l’élégance, décharnée une maigreur excessive.",
+          "hint": "Distinguez caractéristique et appréciation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-2",
+          "level": "guided",
+          "support": "Un parfum / une puanteur",
+          "prompt": "Comparez les deux noms et leur valeur habituelle.",
+          "correction": "Tous deux désignent des odeurs ; parfum évoque généralement une odeur agréable, puanteur une odeur répugnante.",
+          "hint": "Comparez les sensations.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-3",
+          "level": "guided",
+          "support": "Le personnage retrouve son logis après des années d’errance.",
+          "prompt": "Expliquez le sens de logis et les associations possibles en contexte.",
+          "correction": "Lieu où l’on habite ; le retour après l’errance peut évoquer la stabilité et la sécurité.",
+          "hint": "Observez le contraste avec errance.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-4",
+          "level": "guided",
+          "support": "Une voix cristalline",
+          "prompt": "Expliquez le sens de l’adjectif et les associations qu’il suggère.",
+          "correction": "Appliqué à une voix, cristalline signifie claire et pure ; le cristal évoque transparence et finesse.",
+          "hint": "Pensez aux propriétés du cristal.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-5",
+          "level": "intermediate",
+          "support": "La chambre était un havre de paix après le tumulte de la rue.",
+          "prompt": "Expliquez le sens figuré de havre et les valeurs associées.",
+          "correction": "Refuge tranquille ; le contraste avec le tumulte suggère protection et apaisement.",
+          "hint": "Comparez les deux lieux.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-6",
+          "level": "intermediate",
+          "support": "Le portrait présente un homme frêle, puis insiste sur sa détermination.",
+          "prompt": "Expliquez le sens de frêle et montrez comment le contexte nuance ses associations.",
+          "correction": "Frêle signifie de constitution délicate ou fragile ; la détermination empêche d’assimiler fragilité physique et faiblesse morale.",
+          "hint": "Distinguez physique et caractère.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-7",
+          "level": "intermediate",
+          "support": "Dans le récit, le seuil de la maison marque le début d’une vie nouvelle.",
+          "prompt": "Distinguez le sens concret de seuil et sa valeur symbolique possible.",
+          "correction": "Partie inférieure de l’ouverture d’une porte ; le passage peut symboliser une transition vers une nouvelle existence.",
+          "hint": "Observez début et nouvelle.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-8",
+          "level": "intermediate",
+          "support": "Le personnage décrit son quartier comme une ruche où chacun s’affaire.",
+          "prompt": "Distinguez le sens propre, le sens figuré et les associations suggérées.",
+          "correction": "Habitat des abeilles ; lieu très animé au figuré ; chacun s’affaire suggère activité collective, sans prouver une harmonie parfaite.",
+          "hint": "Distinguez l’objet et son emploi dans le texte.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-9",
+          "level": "autonomous",
+          "support": "Pour l’un, la montagne évoquait l’aventure ; pour l’autre, elle rappelait un accident.",
+          "prompt": "Expliquez pourquoi un même mot peut susciter des associations différentes. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "La montagne conserve son sens géographique ; aventure suggère découverte, accident rappelle un danger. Les associations dépendent de l’expérience.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-denotation-connotation-10",
+          "level": "autonomous",
+          "support": "La fenêtre ouverte laissait entrer le jour ; le prisonnier y voyait la promesse d’un départ.",
+          "prompt": "Distinguez la réalité décrite et la valeur symbolique de la fenêtre. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Ouverture matérielle laissant entrer la lumière ; pour le prisonnier, elle représente une possibilité de liberté, comme le montre la promesse d’un départ.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "connotations-jugement",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-1",
+          "level": "guided",
+          "support": "Un raisonnement rigoureux / un raisonnement confus",
+          "prompt": "Identifiez le jugement porté dans chaque expression.",
+          "correction": "Rigoureux valorise la précision et la cohérence ; confus dévalorise le manque de clarté.",
+          "hint": "Comparez les qualités du raisonnement.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-2",
+          "level": "guided",
+          "support": "Un comportement mesquin",
+          "prompt": "Expliquez le sens et la valeur de l’adjectif.",
+          "correction": "Mesquin signifie notamment qui manque de générosité ou de grandeur morale ; valeur péjorative.",
+          "hint": "Identifiez le jugement moral.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-3",
+          "level": "guided",
+          "support": "Un geste altruiste",
+          "prompt": "Expliquez le jugement associé à cet adjectif.",
+          "correction": "Qui témoigne d’un souci du bien d’autrui ; généralement mélioratif.",
+          "hint": "Pensez à la personne qui bénéficie du geste.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-4",
+          "level": "guided",
+          "support": "Une déclaration péremptoire",
+          "prompt": "Expliquez le sens de l’adjectif et la réserve qu’il peut exprimer.",
+          "correction": "Affirmée avec assurance, sans admettre la discussion ; peut suggérer une attitude autoritaire.",
+          "hint": "Pensez à la place laissée au désaccord.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-5",
+          "level": "intermediate",
+          "support": "Le chroniqueur qualifie la proposition de saugrenue.",
+          "prompt": "Reformulez le jugement dans un vocabulaire plus neutre.",
+          "correction": "La proposition lui paraît étrange ou peu raisonnable ; saugrenue exprime un jugement dépréciatif.",
+          "hint": "Conservez le point de vue du chroniqueur.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-6",
+          "level": "intermediate",
+          "support": "Le rapport décrit une baisse des dépenses ; le tract dénonce des coupes brutales.",
+          "prompt": "Comparez les formulations et les jugements.",
+          "correction": "Baisse des dépenses décrit une diminution ; coupes brutales présente cette diminution comme sévère et dommageable.",
+          "hint": "Repérez les termes évaluatifs.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-7",
+          "level": "intermediate",
+          "support": "Le personnage est présenté comme tenace par ses amis et opiniâtre par ses adversaires.",
+          "prompt": "Expliquez comment le choix des adjectifs traduit des points de vue différents.",
+          "correction": "Les deux évoquent la persistance ; tenace peut valoriser la détermination, opiniâtre peut suggérer un entêtement. Ces valeurs dépendent du contexte.",
+          "hint": "Identifiez qui porte chaque jugement.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-8",
+          "level": "intermediate",
+          "support": "Le journaliste écrit : « Une réforme soi-disant indispensable. »",
+          "prompt": "Expliquez la valeur de soi-disant dans cette formulation.",
+          "correction": "L’expression met à distance le caractère indispensable de la réforme et suggère un doute sur cette affirmation.",
+          "hint": "Distinguez affirmation et mise à distance.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-9",
+          "level": "autonomous",
+          "support": "Le critique salue une œuvre inventive, tandis que son confrère déplore ses extravagances.",
+          "prompt": "Analysez les jugements opposés et leur rapport possible à une même originalité. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Inventive valorise la créativité ; extravagances déprécie des écarts jugés excessifs. Une même originalité peut recevoir des appréciations opposées.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-jugement-10",
+          "level": "autonomous",
+          "support": "Le narrateur appelle les manifestants des citoyens engagés ; son adversaire les qualifie d’agitateurs.",
+          "prompt": "Analysez la manière dont les désignations orientent le jugement du lecteur. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Citoyens engagés valorise la participation civique ; agitateurs suggère une volonté de troubler l’ordre. Les désignations révèlent des points de vue, non des faits établis.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "connotations-litterature",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-1",
+          "level": "guided",
+          "support": "« Quelle discrétion ! » murmura-t-elle à celui qui venait de révéler son secret à toute la salle.",
+          "prompt": "Expliquez pourquoi le compliment apparent est ironique. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "La révélation publique contredit la discrétion louée ; le compliment exprime un reproche.",
+          "hint": "Comparez les paroles et les actes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-2",
+          "level": "guided",
+          "support": "Le narrateur décrit les mains calleuses de l’ouvrier.",
+          "prompt": "Expliquez ce que l’adjectif peut suggérer en contexte. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Callosités liées notamment au frottement ; ici elles peuvent évoquer un travail manuel répété.",
+          "hint": "Reliez le détail physique au métier.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-3",
+          "level": "guided",
+          "support": "Le personnage appelle sa chambre son royaume.",
+          "prompt": "Expliquez les associations suggérées par cette désignation. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Royaume évoque pouvoir et autonomie ; la chambre peut représenter un espace où le personnage se sent maître de ses choix.",
+          "hint": "Comparez la taille du lieu et le pouvoir évoqué.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-4",
+          "level": "guided",
+          "support": "« Un accueil royal », pensa-t-il devant la porte qu’on venait de lui claquer au nez.",
+          "prompt": "Expliquez la valeur ironique de royal. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Royal évoque un accueil exceptionnellement généreux ; la porte claquée contredit cette valeur et révèle le reproche.",
+          "hint": "Repérez la contradiction.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-5",
+          "level": "intermediate",
+          "support": "Le narrateur désigne le fonctionnaire comme un rouage de l’administration.",
+          "prompt": "Analysez l’image et les associations qu’elle suggère. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Rouage désigne une pièce d’un mécanisme ; appliqué à une personne, il peut suggérer un rôle fonctionnel et une autonomie limitée.",
+          "hint": "Comparez personne et machine.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-6",
+          "level": "intermediate",
+          "support": "Le personnage contemple les ruines de son ancienne demeure et parle d’un tombeau de souvenirs.",
+          "prompt": "Expliquez l’image et sa portée affective. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Tombeau évoque mort et disparition ; associé aux souvenirs et aux ruines, il suggère la perte d’un passé précieux.",
+          "hint": "Reliez les mots au passé du personnage.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-7",
+          "level": "intermediate",
+          "support": "« Notre généreux voisin », disait-elle, après qu’il eut refusé de prêter le moindre outil.",
+          "prompt": "Analysez le décalage entre le qualificatif et le comportement. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Généreux valorise normalement le partage ; le refus de prêter le moindre outil crée un décalage ironique et suggère un reproche.",
+          "hint": "Comparez l’adjectif et le refus.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-8",
+          "level": "intermediate",
+          "support": "Le poète oppose les voix étouffées aux paroles qui jaillissent enfin.",
+          "prompt": "Analysez les associations des deux expressions. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Étouffées évoque une parole empêchée ; jaillissent suggère une libération soudaine et énergique. Enfin renforce l’idée d’une attente terminée.",
+          "hint": "Observez les images de contrainte et de mouvement.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-9",
+          "level": "autonomous",
+          "support": "Le narrateur décrit les notables comme les gardiens de la tradition, puis évoque les portes qu’ils ferment aux nouveaux venus.",
+          "prompt": "Analysez l’ambivalence de la désignation gardiens. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Gardiens peut valoriser la protection d’un héritage ; les portes fermées suggèrent aussi exclusion et conservatisme. Le contexte nuance la valeur initiale.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13H-connotations-litterature-10",
+          "level": "autonomous",
+          "support": "Elle nommait son départ une délivrance ; sa sœur parlait d’une désertion.",
+          "prompt": "Analysez les deux désignations et les jugements qu’elles révèlent. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Délivrance suggère la fin d’une contrainte et valorise le départ ; désertion évoque l’abandon d’un devoir et le condamne. Les termes révèlent deux perspectives sur le même événement.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    }
+  ]
+}
