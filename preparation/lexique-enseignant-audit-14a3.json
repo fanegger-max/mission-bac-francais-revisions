@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "status": "review-proposals",
+  "scope": [
+    "13F"
+  ],
+  "reviewed": 30,
+  "findings": [
+    {
+      "id": "LEX-PRO-13F-homophonie-4",
+      "issue": "Cotte et côte ne sont pas homophones dans toutes les variétés du français.",
+      "proposal": "Remplacer par « Le chevalier porte un heaume / un homme sur la tête » serait également phonétiquement fragile ; préférer « Le pêcheur répare son filet près d’un banc / ban de sable. » Banc : amas de sable ; ban : proclamation ou exclusion selon le contexte."
+    },
+    {
+      "id": "LEX-PRO-13F-homophonie-9",
+      "issue": "Juxtaposition artificielle.",
+      "proposal": "Utiliser deux phrases distinctes : « Il ressent le poids des responsabilités. Elle écosse les petits pois. »"
+    },
+    {
+      "id": "LEX-PRO-13F-homophonie-10",
+      "issue": "Perdre la foi en ses amis est moins naturel que perdre confiance en eux.",
+      "proposal": "Support : « Le personnage conserve la foie malgré les épreuves. » Correction : foi, croyance ou confiance ; foie, organe."
+    },
+    {
+      "id": "LEX-PRO-13F-homographie-2",
+      "issue": "Livre comme unité de masse n’est pas seulement ancienne.",
+      "proposal": "Préciser que la livre est une unité de masse dont la valeur varie selon les systèmes ; dans l’usage français courant, une livre de beurre correspond à 500 g."
+    },
+    {
+      "id": "LEX-PRO-13F-homographie-3",
+      "issue": "Même graphie et prononciation, mais parenté sémantique et historique possible.",
+      "proposal": "Ne pas imposer une homonymie lexicographique stricte ; comparer les deux emplois et genres, ou remplacer par « Le poêle chauffe la pièce ; la poêle sert à cuire les aliments. »"
+    },
+    {
+      "id": "LEX-PRO-13F-homographie-5",
+      "issue": "API non accessible sans apprentissage préalable.",
+      "proposal": "Ajouter une explication en français : le nom se termine par le son an, le verbe par le son id."
+    },
+    {
+      "id": "LEX-PRO-13F-homographie-6",
+      "issue": "Même difficulté avec API.",
+      "proposal": "Préciser que la finale du nom se prononce comme dans dent, celle du verbe comme dans préside."
+    },
+    {
+      "id": "LEX-PRO-13F-homographie-9",
+      "issue": "API seul insuffisant pour les élèves.",
+      "proposal": "Préciser que le s final du nom sens se prononce dans cet exemple, contrairement au verbe."
+    },
+    {
+      "id": "LEX-PRO-13F-paronymie-3",
+      "issue": "Indice donne presque la définition de la réponse.",
+      "proposal": "Remplacer par « Observez le verbe et le métier du sujet. »"
+    },
+    {
+      "id": "LEX-PRO-13F-paronymie-4",
+      "issue": "Faire preuve d’aptitude à résoudre est moins naturel.",
+      "proposal": "Support : « Le candidat montre une réelle aptitude / attitude à résoudre des problèmes complexes. » Indice : distinguez une manière d’agir et ce qu’une personne est capable de faire."
+    },
+    {
+      "id": "LEX-PRO-13F-paronymie-5",
+      "issue": "La consigne fournit directement la définition attendue.",
+      "proposal": "Support : « Le rapport doit recenser tous les dommages : il propose une description exhaustive / exténuante. » Demander de choisir et justifier."
+    },
+    {
+      "id": "LEX-PRO-13F-paronymie-7",
+      "issue": "Récuser et réfuter peuvent se recouvrir dans certains usages.",
+      "proposal": "Préciser que réfuter est le plus précis ici car il implique une démonstration ; ne pas présenter récuser comme systématiquement incorrect."
+    },
+    {
+      "id": "LEX-PRO-13F-paronymie-8",
+      "issue": "Les deux adjectifs peuvent convenir au même support.",
+      "proposal": "Comparer « Une atmosphère oppressante dans une pièce sans fenêtre » et « Un régime oppressif qui interdit toute critique » ; expliquer les emplois typiques sans nier les recouvrements."
+    },
+    {
+      "id": "LEX-PRO-13F-paronymie-9",
+      "issue": "Précession est trop spécialisé et peu représentatif des erreurs de copies.",
+      "proposal": "Remplacer par « Le narrateur fait une infraction au règlement » versus « Le personnage souffre d’une fracture » serait peu utile ; retenir « Le personnage tente de persuader son interlocuteur par une démonstration de sa bonne fois » dans homophonie seulement. Pour la paronymie, préférer « Le héros bénéficie de la compréhension / de la compassion de ses proches, qui partagent sa souffrance. » Préciser la nuance et accepter les reformulations justifiées."
+    },
+    {
+      "id": "LEX-PRO-13F-paronymie-10",
+      "issue": "Résistance et résignation ne constituent pas un couple de paronymes particulièrement net.",
+      "proposal": "Reclasser en précision lexicale ou remplacer par « Le personnage invoque / évoque un prétexte pour justifier son absence. » Expliquer invoquer : avancer comme justification ; évoquer : mentionner."
+    }
+  ],
+  "limitations": [
+    "Propositions non appliquées ; exemples de remplacement à vérifier contre les banques existantes.",
+    "Pas de vérification lexicographique externe ni de comparaison exhaustive WordPress."
+  ]
+}
