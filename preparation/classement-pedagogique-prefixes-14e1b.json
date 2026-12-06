@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "module": "prefixes",
+  "audience": "teacher",
+  "groups": [
+    {
+      "id": "re-repetition",
+      "label": "re-, ré- : répétition",
+      "exerciseIds": [
+        "LEX-PRO-13A-prefixes-4",
+        "LEX-PRO-13A-prefixes-7",
+        "LEX-R-G-prefixes-1",
+        "LEX-R-A-prefixes-4"
+      ]
+    },
+    {
+      "id": "in-negation",
+      "label": "in-, il-, ir- : négation",
+      "exerciseIds": [
+        "LEX-PRO-13A-prefixes-6",
+        "LEX-PRO-13A-prefixes-9",
+        "LEX-PRO-13A-prefixes-10",
+        "LEX-R-A-prefixes-5"
+      ]
+    },
+    {
+      "id": "mal-me",
+      "label": "mal-, mé- : opposition ou négation",
+      "exerciseIds": [
+        "LEX-R-G-prefixes-2",
+        "LEX-R-I-prefixes-2"
+      ]
+    },
+    {
+      "id": "de-inversion",
+      "label": "dé-, dés- : action inverse",
+      "exerciseIds": [
+        "LEX-PRO-13A-prefixes-1",
+        "LEX-PRO-13A-prefixes-5",
+        "LEX-R-I-prefixes-4",
+        "LEX-R-A-prefixes-3"
+      ]
+    },
+    {
+      "id": "des-opposition",
+      "label": "dés- : refus ou opposition",
+      "exerciseIds": [
+        "LEX-R-G-prefixes-5",
+        "LEX-R-A-prefixes-3"
+      ]
+    },
+    {
+      "id": "pre-post",
+      "label": "pré-, post- : temps",
+      "exerciseIds": [
+        "LEX-PRO-13A-prefixes-2",
+        "LEX-R-I-prefixes-5"
+      ]
+    },
+    {
+      "id": "sur-sous",
+      "label": "sur-, sous- : excès et insuffisance",
+      "exerciseIds": [
+        "LEX-PRO-13A-prefixes-3",
+        "LEX-PRO-13A-prefixes-8"
+      ]
+    },
+    {
+      "id": "uni-bi",
+      "label": "uni-, bi- : quantité",
+      "exerciseIds": [
+        "LEX-R-I-prefixes-1",
+        "LEX-R-A-prefixes-1"
+      ]
+    },
+    {
+      "id": "hyper-hypo",
+      "label": "hyper-, hypo- : degré",
+      "exerciseIds": [
+        "LEX-R-A-prefixes-2"
+      ]
+    },
+    {
+      "id": "extra-trans",
+      "label": "extra-, trans- : espace",
+      "exerciseIds": [
+        "LEX-R-G-prefixes-3",
+        "LEX-R-I-prefixes-3",
+        "LEX-R-A-prefixes-4"
+      ]
+    },
+    {
+      "id": "co",
+      "label": "co- : ensemble",
+      "exerciseIds": [
+        "LEX-R-G-prefixes-4"
+      ]
+    }
+  ],
+  "uniqueExerciseCount": 25,
+  "policy": {
+    "deduplicateSelectionBy": "exerciseId",
+    "studentGroupLabels": false,
+    "keepWholeExercise": true
+  },
+  "limitations": [
+    "Classement des préfixes uniquement ; pas de modification des exercices ni du prototype."
+  ]
+}
