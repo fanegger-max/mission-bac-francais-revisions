@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "id": "synonymie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13D-synonymie-1",
+          "level": "guided",
+          "support": "Le témoin relate les événements.",
+          "prompt": "Remplacez relate par un synonyme adapté.",
+          "correction": "Raconte, rapporte.",
+          "hint": "Cherchez un verbe désignant le récit de faits.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-2",
+          "level": "guided",
+          "support": "Une remarque pertinente",
+          "prompt": "Proposez un synonyme de pertinente.",
+          "correction": "Judicieuse, appropriée.",
+          "hint": "La remarque est adaptée à la situation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-3",
+          "level": "guided",
+          "support": "Le héros demeure perplexe devant cette énigme.",
+          "prompt": "Choisissez le mot le plus proche de perplexe : hésitant, furieux ou indifférent. Justifiez.",
+          "correction": "Hésitant est le plus proche : le héros ne sait que penser. Les deux mots ne sont pas parfaitement équivalents.",
+          "hint": "Identifiez son état d’incertitude.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-4",
+          "level": "guided",
+          "support": "Le professeur examine attentivement le dossier.",
+          "prompt": "Remplacez examine par un verbe de sens proche.",
+          "correction": "Étudie, analyse.",
+          "hint": "Conservez l’idée d’une observation attentive.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-5",
+          "level": "intermediate",
+          "support": "L’auteur dit que le pouvoir est injuste.",
+          "prompt": "Remplacez dit par deux verbes possibles et expliquez leur nuance.",
+          "correction": "Affirme insiste sur la prise de position ; dénonce ajoute une condamnation de l’injustice.",
+          "hint": "Distinguez affirmation et jugement.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-6",
+          "level": "intermediate",
+          "support": "Le personnage regarde furtivement derrière lui.",
+          "prompt": "Proposez une reformulation conservant l’idée de discrétion.",
+          "correction": "Le personnage jette discrètement un coup d’œil derrière lui.",
+          "hint": "Conservez le sens de furtivement.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-7",
+          "level": "intermediate",
+          "support": "Le récit est captivant, mais son dénouement est prévisible.",
+          "prompt": "Proposez un synonyme de chaque adjectif en conservant le contraste.",
+          "correction": "Passionnant ou prenant ; attendu ou facile à anticiper.",
+          "hint": "Conservez le jugement positif puis la réserve.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-8",
+          "level": "intermediate",
+          "support": "Le discours du personnage est violent.",
+          "prompt": "Proposez deux adjectifs plus précis selon que le discours contient des insultes ou des menaces.",
+          "correction": "Injurieux ou insultant dans le premier cas ; menaçant dans le second.",
+          "hint": "Distinguez les deux formes de violence verbale.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-9",
+          "level": "autonomous",
+          "support": "Le poète montre sa tristesse. Il montre aussi son attachement au passé.",
+          "prompt": "Réécrivez en évitant la répétition de montre et en précisant les deux idées.",
+          "correction": "Le poète exprime sa tristesse et manifeste son attachement au passé. Autres formulations pertinentes acceptées.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-synonymie-10",
+          "level": "autonomous",
+          "support": "Le personnage refuse de répondre, puis conteste l’accusation.",
+          "prompt": "Expliquez pourquoi refuse et conteste ne sont pas interchangeables et proposez un synonyme contextualisé de chacun.",
+          "correction": "Refuser de répondre : ne pas accepter de répondre ; contester l’accusation : la mettre en cause ou la récuser. Les actions diffèrent.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "antonymie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13D-antonymie-1",
+          "level": "guided",
+          "support": "Une réponse équivoque",
+          "prompt": "Proposez un adjectif de sens contraire.",
+          "correction": "Univoque, sans ambiguïté, claire selon le contexte.",
+          "hint": "La réponse permet plusieurs interprétations.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-2",
+          "level": "guided",
+          "support": "Une récolte abondante",
+          "prompt": "Remplacez abondante par un antonyme.",
+          "correction": "Maigre, faible, peu abondante.",
+          "hint": "Imaginez une récolte insuffisante.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-3",
+          "level": "guided",
+          "support": "Le passage est accessible aux débutants.",
+          "prompt": "Proposez un antonyme d’accessible dans ce contexte.",
+          "correction": "Difficile d’accès, inaccessible.",
+          "hint": "Pensez à la difficulté de compréhension.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-4",
+          "level": "guided",
+          "support": "Un geste spontané",
+          "prompt": "Proposez un adjectif de sens opposé.",
+          "correction": "Calculé, prémédité, réfléchi selon le contexte.",
+          "hint": "Opposez l’absence de préparation à la préparation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-5",
+          "level": "intermediate",
+          "support": "Le narrateur décrit une lumière diffuse, puis une lumière intense.",
+          "prompt": "Ces adjectifs sont-ils des antonymes stricts ? Justifiez.",
+          "correction": "Non : diffuse concerne la répartition de la lumière ; intense concerne sa force. Une lumière peut être diffuse et intense.",
+          "hint": "Vérifiez si les deux qualités peuvent coexister.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-6",
+          "level": "intermediate",
+          "support": "Le personnage accueille son rival avec froideur.",
+          "prompt": "Remplacez froideur par un antonyme adapté et expliquez le changement.",
+          "correction": "Chaleur, cordialité ; l’accueil devient bienveillant.",
+          "hint": "Il s’agit d’une attitude, non d’une température.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-7",
+          "level": "intermediate",
+          "support": "L’orateur minimise les risques.",
+          "prompt": "Remplacez minimise par un verbe de sens opposé et expliquez la nuance.",
+          "correction": "Exagère ou amplifie les risques ; il leur attribue une importance plus grande.",
+          "hint": "Opposez diminution et augmentation.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-8",
+          "level": "intermediate",
+          "support": "Le récit oppose une existence précaire à une vie stable.",
+          "prompt": "Expliquez l’opposition et proposez une autre paire d’adjectifs adaptée.",
+          "correction": "Précaire : incertaine, fragile ; stable : durable, assurée. Par exemple incertaine / assurée.",
+          "hint": "Pensez à la sécurité dans la durée.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-9",
+          "level": "autonomous",
+          "support": "Le héros est tantôt docile, tantôt rebelle.",
+          "prompt": "Analysez l’opposition et expliquez ce qu’elle révèle du comportement du héros.",
+          "correction": "Docile : disposé à obéir ; rebelle : qui résiste à l’autorité. L’alternance suggère un comportement changeant.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-antonymie-10",
+          "level": "autonomous",
+          "support": "Le texte oppose le silence imposé à la parole libérée.",
+          "prompt": "Expliquez les oppositions lexicales et leur portée possible.",
+          "correction": "Silence/parole s’opposent dans ce contexte ; imposé/libérée suggèrent contrainte et émancipation. Le texte peut valoriser la liberté d’expression.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "hyperonymie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13D-hyperonymie-1",
+          "level": "guided",
+          "support": "Chêne, hêtre, bouleau",
+          "prompt": "Proposez un terme générique.",
+          "correction": "Arbre.",
+          "hint": "Cherchez une catégorie commune.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-2",
+          "level": "guided",
+          "support": "Violoncelle, harpe, guitare",
+          "prompt": "Proposez le terme générique le plus précis.",
+          "correction": "Instrument à cordes.",
+          "hint": "Identifiez leur mode de production du son.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-3",
+          "level": "guided",
+          "support": "Écharpe, bonnet, gants",
+          "prompt": "Proposez un terme générique adapté à un inventaire hivernal.",
+          "correction": "Accessoires vestimentaires d’hiver, ou vêtements et accessoires d’hiver.",
+          "hint": "Cherchez leur usage commun.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-4",
+          "level": "guided",
+          "support": "Colère, joie, peur",
+          "prompt": "Proposez un terme générique.",
+          "correction": "Émotion.",
+          "hint": "Ces mots désignent des états affectifs.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-5",
+          "level": "intermediate",
+          "support": "Le jardin contient des tulipes, des iris et des pivoines.",
+          "prompt": "Remplacez l’énumération par un terme générique et indiquez ce que la phrase perd.",
+          "correction": "Le jardin contient des fleurs. La phrase perd la précision des espèces ou types de fleurs.",
+          "hint": "Cherchez une catégorie commune.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-6",
+          "level": "intermediate",
+          "support": "Le personnage prend un objet dans sa poche.",
+          "prompt": "Remplacez objet par trois termes plus précis et expliquez l’effet de chaque choix.",
+          "correction": "Une clé suggère un accès ; une lettre, un message ; une montre, le temps. Autres objets plausibles acceptés.",
+          "hint": "Imaginez trois suites possibles du récit.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-7",
+          "level": "intermediate",
+          "support": "La journaliste rencontre un médecin, une infirmière et un kinésithérapeute.",
+          "prompt": "Proposez un terme générique commun et justifiez.",
+          "correction": "Professionnels de santé : tous exercent une profession de santé.",
+          "hint": "Cherchez le domaine professionnel.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-8",
+          "level": "intermediate",
+          "support": "Le narrateur évoque un meuble, puis précise qu’il s’agit d’une commode.",
+          "prompt": "Expliquez la relation entre les deux noms et l’effet de la précision.",
+          "correction": "Meuble est l’hyperonyme de commode ; la précision aide à visualiser l’objet.",
+          "hint": "Distinguez catégorie et élément de cette catégorie.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-9",
+          "level": "autonomous",
+          "support": "Dans sa copie, un élève écrit : « L’auteur utilise des choses pour convaincre. »",
+          "prompt": "Remplacez choses par un terme générique pertinent, puis donnez trois exemples précis.",
+          "correction": "Procédés argumentatifs : exemple, argument d’autorité, concession. D’autres procédés pertinents sont acceptés.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13D-hyperonymie-10",
+          "level": "autonomous",
+          "support": "Le récit mentionne successivement une demeure, une masure et un palais.",
+          "prompt": "Proposez un hyperonyme commun et expliquez pourquoi il ne suffit pas à restituer les différences entre les trois termes.",
+          "correction": "Habitation ou bâtiment d’habitation. Demeure désigne une habitation, masure suggère la vétusté ou la pauvreté, palais évoque grandeur et prestige.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    }
+  ]
+}
