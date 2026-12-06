@@ -1661,13 +1661,13 @@
           },
           {
             "id": "LEX-R-I-synonymie-2",
-            "text": "Une demeure / une baraque",
-            "prompt": "Expliquez la différence de registre.",
-            "hint": "Pensez au niveau de langue.",
-            "correction": "Les deux peuvent désigner une habitation, mais demeure est plus soutenu et baraque familier, parfois péjoratif.",
+            "text": "Un travail / un boulot",
+            "prompt": "Expliquez la différence de registre entre ces deux noms.",
+            "hint": "Dans quelle situation de communication emploieriez-vous chaque mot ?",
+            "correction": "Les deux noms peuvent désigner une activité professionnelle. Travail appartient au registre courant ; boulot appartient au registre familier.",
             "criteria": [
-              "Je relève le sens commun.",
-              "Je distingue les registres."
+              "Je relève le sens commun dans le contexte professionnel.",
+              "J'identifie le registre courant de travail et le registre familier de boulot."
             ]
           },
           {
@@ -1998,16 +1998,16 @@
           },
           {
             "id": "LEX-R-G-hyperonymie-4",
-            "text": "Roman, nouvelle, conte",
-            "prompt": "Quel terme les englobe le mieux ?",
-            "answer": "Récit littéraire",
+            "text": "Sonnet, ode, ballade",
+            "prompt": "Quel terme générique peut désigner ces trois formes dans un recueil de poésie ?",
+            "answer": "Poème",
             "options": [
-              "Récit littéraire",
-              "Chapitre",
-              "Narrateur"
+              "Strophe",
+              "Poème",
+              "Vers"
             ],
-            "explanation": "Ces genres relèvent du récit littéraire.",
-            "hint": "Distingue le texte de ses éléments."
+            "explanation": "Le sonnet, l’ode et la ballade sont des formes de poèmes. La strophe et le vers sont des éléments qui peuvent les constituer.",
+            "hint": "Cherchez le nom qui désigne le texte entier."
           },
           {
             "id": "LEX-R-G-hyperonymie-5",
@@ -2810,16 +2810,16 @@
         "guided": [
           {
             "id": "LEX-R-G-homographie-1",
-            "text": "Les poules du couvent couvent leurs œufs.",
-            "prompt": "Quelle propriété partagent les deux formes couvent ?",
+            "text": "Les fils du couturier rangent les fils de soie.",
+            "prompt": "Quelle propriété partagent les deux formes « fils » ?",
             "answer": "Même graphie",
             "options": [
-              "Même graphie",
               "Même prononciation",
-              "Même classe grammaticale"
+              "Même sens",
+              "Même graphie"
             ],
-            "explanation": "Le nom couvent et le verbe couvent ont la même graphie mais se prononcent différemment.",
-            "hint": "Lis la phrase à voix haute."
+            "explanation": "Fils (enfants masculins, prononcé /fis/) et fils (brins, prononcé /fil/) s’écrivent de la même façon mais se prononcent différemment : ce sont des homographes.",
+            "hint": "Lisez la phrase à voix haute et observez les lettres."
           },
           {
             "id": "LEX-R-G-homographie-2",
