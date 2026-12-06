@@ -101,7 +101,7 @@
           "level": "autonomous",
           "support": "Le couloir était désert. Aucun pas, aucune voix ne troublait l’immobilité des lieux.",
           "prompt": "Identifiez le champ lexical dominant en distinguant les termes explicites et les éléments niés.",
-          "correction": "Absence et immobilité : désert, immobilité, aucun/aucune. Pas et voix évoquent des manifestations de présence, ici niées.",
+          "correction": "Désert et immobilité évoquent l’absence et l’absence de mouvement. Pas et voix désignent des manifestations de présence, niées par aucun, aucune et ne.",
           "hint": null,
           "editable": true,
           "format": "written"
@@ -124,9 +124,9 @@
         {
           "id": "LEX-PRO-13E-champs-lexicaux-relations-2",
           "level": "guided",
-          "support": "Le vent gonflait les voiles ; les vagues soulevaient le navire.",
+          "support": "Les rafales de vent soufflaient avec violence ; les marins réduisaient la voilure et manœuvraient le navire.",
           "prompt": "Identifiez deux champs lexicaux complémentaires. Appuyez-vous précisément sur des éléments tirés du texte.",
-          "correction": "Le vent : vent, gonflait en contexte ; la navigation maritime : voiles, vagues, navire. Ils décrivent une même scène.",
+          "correction": "Vent : rafales, vent, soufflaient ; navigation : marins, voilure, manœuvraient, navire.",
           "hint": "Cherchez les phénomènes naturels et les éléments du bateau.",
           "editable": true,
           "format": "written"
@@ -186,7 +186,7 @@
           "level": "intermediate",
           "support": "Les invités admiraient les dorures et les lustres ; les domestiques frottaient les sols et portaient les plateaux.",
           "prompt": "Analysez le contraste entre les univers lexicaux. Appuyez-vous précisément sur des éléments tirés du texte.",
-          "correction": "Luxe : dorures, lustres, admiraient ; travail domestique : domestiques, frottaient, portaient, plateaux. Contraste entre jouissance du décor et travail.",
+          "correction": "Luxe : dorures, lustres ; travail domestique : domestiques, frottaient, portaient, plateaux. Admiraient traduit l’attitude des invités.",
           "hint": "Distinguez les activités des deux groupes.",
           "editable": true,
           "format": "written"
@@ -231,7 +231,7 @@
           "level": "guided",
           "support": "Le parquet craquait, les marches grinçaient et un volet claquait dans la nuit.",
           "prompt": "Identifiez le champ lexical sonore et expliquez son effet possible. Appuyez-vous précisément sur des éléments tirés du texte.",
-          "correction": "Craquait, grinçaient, claquait : bruits secs ou inquiétants ; ils peuvent créer une atmosphère de tension.",
+          "correction": "Craquait, grinçaient, claquait : bruits distincts dont la succession nocturne peut créer une tension.",
           "hint": "Imaginez la scène dans l’obscurité.",
           "editable": true,
           "format": "written"
@@ -242,7 +242,7 @@
           "support": "Les bouquets embaumaient, les fruits mûrs parfumaient la salle et une odeur de miel flottait dans l’air.",
           "prompt": "Identifiez le champ lexical sensoriel et expliquez son effet. Appuyez-vous précisément sur des éléments tirés du texte.",
           "correction": "Odorat : embaumaient, parfumaient, odeur ; impression de douceur et d’abondance sensorielle.",
-          "hint": "Identifiez le sens sollicité.",
+          "hint": "Distinguez ce que l’on pourrait voir, entendre ou sentir.",
           "editable": true,
           "format": "written"
         },
@@ -261,7 +261,7 @@
           "level": "intermediate",
           "support": "Le directeur distribuait les ordres, exigeait le silence et menaçait de sanctions.",
           "prompt": "Analysez le champ lexical de l’autorité et la représentation du directeur. Appuyez-vous précisément sur des éléments tirés du texte.",
-          "correction": "Ordres, exigeait, menaçait, sanctions : autorité coercitive, directeur présenté comme autoritaire.",
+          "correction": "Ordres et exigeait montrent que le directeur impose sa volonté ; menaçait et sanctions indiquent que son pouvoir repose sur la crainte d’une punition.",
           "hint": "Observez les verbes et les moyens de pression.",
           "editable": true,
           "format": "written"
@@ -269,9 +269,9 @@
         {
           "id": "LEX-PRO-13E-champs-lexicaux-interpretation-6",
           "level": "intermediate",
-          "support": "Les lettres jaunies, les photographies fanées et les souvenirs effacés encombraient le tiroir.",
+          "support": "Les lettres jaunies, les photographies fanées et les cartes postales décolorées encombraient le tiroir.",
           "prompt": "Analysez les champs lexicaux du passé et de l’altération. Appuyez-vous précisément sur des éléments tirés du texte.",
-          "correction": "Lettres, photographies, souvenirs évoquent le passé ; jaunies, fanées, effacés marquent l’altération. Le passage du temps fragilise les traces du passé.",
+          "correction": "Lettres, photographies et cartes postales sont des traces du passé ; jaunies, fanées, décolorées marquent leur altération.",
           "hint": "Associez les objets à leurs adjectifs.",
           "editable": true,
           "format": "written"
@@ -299,9 +299,9 @@
         {
           "id": "LEX-PRO-13E-champs-lexicaux-interpretation-9",
           "level": "autonomous",
-          "support": "Dans la ville, les façades étincelaient, les vitrines scintillaient et les enseignes flamboyaient. Pourtant, personne ne regardait les passants.",
+          "support": "Dans la ville, les façades étincelaient, les vitrines scintillaient et les enseignes flamboyaient. Pourtant, les passants se croisaient sans un regard.",
           "prompt": "Analysez le champ lexical dominant et le contraste final. Appuyez-vous précisément sur des éléments tirés du texte.",
-          "correction": "Lumière : étincelaient, scintillaient, flamboyaient ; éclat visuel opposé à l’indifférence envers les personnes. Le contraste peut suggérer une critique des apparences.",
+          "correction": "Étincelaient, scintillaient, flamboyaient évoquent la lumière. Sans un regard suggère l’indifférence ; l’éclat des lieux contraste avec la froideur des relations.",
           "hint": null,
           "editable": true,
           "format": "written"
