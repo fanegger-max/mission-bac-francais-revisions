@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "id": "homophonie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13F-homophonie-1",
+          "level": "guided",
+          "support": "Le promeneur traverse un champ / un chant de blé.",
+          "prompt": "Choisissez le nom adapté et définissez les deux mots.",
+          "correction": "Champ : terrain cultivé ; chant : production vocale musicale.",
+          "hint": "Pensez au lieu.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-2",
+          "level": "guided",
+          "support": "Le jardinier plante un chêne / une chaîne.",
+          "prompt": "Choisissez le nom adapté et expliquez la différence.",
+          "correction": "Chêne : arbre ; chaîne : suite de maillons. Les deux noms se prononcent de la même façon.",
+          "hint": "Identifiez ce qui peut pousser.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-3",
+          "level": "guided",
+          "support": "Le maire / la mer inaugure la bibliothèque.",
+          "prompt": "Choisissez le mot adapté et expliquez son sens.",
+          "correction": "Le maire : personne qui dirige la municipalité ; la mer : étendue d’eau salée.",
+          "hint": "Identifiez la personne.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-4",
+          "level": "guided",
+          "support": "Le chevalier porte une cotte / une côte de mailles.",
+          "prompt": "Choisissez le nom adapté.",
+          "correction": "Cotte : vêtement ; côte : os, pente ou littoral.",
+          "hint": "Pensez à l’armure.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-5",
+          "level": "intermediate",
+          "support": "Le navigateur consulte les cartes du port / du porc.",
+          "prompt": "Choisissez le nom adapté et définissez les deux mots.",
+          "correction": "Port : lieu aménagé pour les navires ; porc : animal.",
+          "hint": "Pensez au lieu maritime.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-6",
+          "level": "intermediate",
+          "support": "Le personnage exprime ses maux par des mots.",
+          "prompt": "Expliquez la relation entre les deux noms et le sens de la phrase.",
+          "correction": "Maux et mots sont homophones ; les premiers désignent des souffrances, les seconds des unités de langue. Le personnage verbalise sa souffrance.",
+          "hint": "Comparez prononciation et sens.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-7",
+          "level": "intermediate",
+          "support": "Le pêcheur a pris une sole ; le danseur pose le pied sur le sol.",
+          "prompt": "Expliquez la différence de sens et la relation phonique.",
+          "correction": "Sole : poisson ; sol : surface sur laquelle on marche. Homophones.",
+          "hint": "Lisez les noms à voix haute.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-8",
+          "level": "intermediate",
+          "support": "Le boulanger vend du pain ; le peintre représente un pin.",
+          "prompt": "Expliquez la relation entre les deux noms.",
+          "correction": "Pain : aliment ; pin : arbre. Homophones de graphies différentes.",
+          "hint": "Comparez les sons.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-9",
+          "level": "autonomous",
+          "support": "Le narrateur évoque le poids des ans et le pois dans l’assiette.",
+          "prompt": "Expliquez le sens des deux noms et leur relation.",
+          "correction": "Poids : charge, ici figurée ; pois : graine comestible. Homophones de sens distincts.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homophonie-10",
+          "level": "autonomous",
+          "support": "Un élève écrit : « Le héros perd la foie en ses amis. »",
+          "prompt": "Corrigez le nom et expliquez la confusion.",
+          "correction": "Le héros perd la foi en ses amis. Foi : confiance ou croyance ; foie : organe. Homophones.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "homographie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13F-homographie-1",
+          "level": "guided",
+          "support": "Le mousse nettoie le pont ; la mousse recouvre les rochers.",
+          "prompt": "Distinguez le sens et le genre des deux noms.",
+          "correction": "Le mousse : jeune marin ; la mousse : végétal. Même graphie, même prononciation, sens et genres distincts.",
+          "hint": "Observez les déterminants.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-2",
+          "level": "guided",
+          "support": "Un livre de poésie / une livre de beurre",
+          "prompt": "Expliquez le sens des deux noms.",
+          "correction": "Livre masculin : ouvrage ; livre féminin : ancienne unité de masse encore employée dans certains usages.",
+          "hint": "Observez le genre.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-3",
+          "level": "guided",
+          "support": "Le voile cache le visage ; la voile propulse le bateau.",
+          "prompt": "Distinguez les deux noms.",
+          "correction": "Le voile : tissu qui couvre ; la voile : pièce de tissu destinée à la propulsion. Même graphie, genres et sens distincts.",
+          "hint": "Observez les articles.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-4",
+          "level": "guided",
+          "support": "Le page accompagne le roi ; la page est déchirée.",
+          "prompt": "Distinguez les deux noms.",
+          "correction": "Le page : jeune serviteur ; la page : face d’un feuillet. Homonymes de genres différents.",
+          "hint": "Observez les déterminants.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-5",
+          "level": "intermediate",
+          "support": "Le résident connaît le quartier ; ils résident près du parc.",
+          "prompt": "Comparez les classes et la prononciation de résident.",
+          "correction": "Nom /ʁezidɑ̃/ ; verbe résider /ʁezid/. Homographes.",
+          "hint": "Lisez à voix haute.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-6",
+          "level": "intermediate",
+          "support": "Le président préside la séance ; ils président à tour de rôle.",
+          "prompt": "Comparez président dans les deux emplois.",
+          "correction": "Nom masculin /pʁezidɑ̃/ ; verbe présider /pʁezid/. Même graphie, prononciations différentes.",
+          "hint": "Identifiez les classes.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-7",
+          "level": "intermediate",
+          "support": "Le car attend devant le lycée, car la sortie commence bientôt.",
+          "prompt": "Distinguez les classes et les sens de car.",
+          "correction": "Nom : véhicule ; conjonction de coordination : introduit une explication. Homographes et homophones.",
+          "hint": "Observez le rôle dans la phrase.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-8",
+          "level": "intermediate",
+          "support": "La ferme est isolée ; elle ferme la porte.",
+          "prompt": "Analysez les deux occurrences de ferme.",
+          "correction": "Nom désignant une exploitation agricole ; verbe fermer. Même graphie et prononciation, classes et sens distincts.",
+          "hint": "Repérez le déterminant et le sujet.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-9",
+          "level": "autonomous",
+          "support": "Le sens du mot est obscur ; je sens une odeur de fumée.",
+          "prompt": "Distinguez les deux formes et expliquez leur relation.",
+          "correction": "Sens : nom, signification, /sɑ̃s/ ; sens : verbe sentir, /sɑ̃/. Homographes de prononciations différentes.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-homographie-10",
+          "level": "autonomous",
+          "support": "Le palais du roi est immense ; le palais du patient est irrité.",
+          "prompt": "Expliquez les deux sens et la relation entre les mots.",
+          "correction": "Palais : résidence prestigieuse ; palais : partie supérieure de la bouche. Homonymes de même graphie et prononciation.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "paronymie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13F-paronymie-1",
+          "level": "guided",
+          "support": "Le personnage éprouve de l’affection / de l’infection pour son frère.",
+          "prompt": "Choisissez le mot adapté et définissez les deux noms.",
+          "correction": "Affection : attachement ; infection : invasion et multiplication d’agents infectieux.",
+          "hint": "Pensez au sentiment.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-2",
+          "level": "guided",
+          "support": "Le discours contient une digression / une digestion.",
+          "prompt": "Choisissez le mot adapté et expliquez la différence.",
+          "correction": "Digression : écart par rapport au sujet ; digestion : transformation des aliments.",
+          "hint": "Pensez à la progression du discours.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-3",
+          "level": "guided",
+          "support": "Le juge prononce une sentence / une séance.",
+          "prompt": "Choisissez le mot adapté.",
+          "correction": "Sentence : décision judiciaire ; séance : réunion ou période consacrée à une activité.",
+          "hint": "Pensez à la décision.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-4",
+          "level": "guided",
+          "support": "Le candidat fait preuve d’aptitude / d’attitude à résoudre le problème.",
+          "prompt": "Choisissez le mot adapté et définissez les deux noms.",
+          "correction": "Aptitude : capacité ; attitude : manière de se comporter.",
+          "hint": "Cherchez le nom qui désigne une capacité.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-5",
+          "level": "intermediate",
+          "support": "Le poète fait une description exhaustive / exténuante du paysage.",
+          "prompt": "Expliquez la différence et choisissez le mot qui signifie complète.",
+          "correction": "Exhaustive : qui couvre tous les éléments ; exténuante : qui épuise.",
+          "hint": "Distinguez totalité et fatigue.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-6",
+          "level": "intermediate",
+          "support": "Le personnage cherche à éluder / élucider la question pour ne pas répondre.",
+          "prompt": "Choisissez le verbe et expliquez la différence.",
+          "correction": "Éluder : éviter ; élucider : éclaircir, résoudre.",
+          "hint": "Observez le but du personnage.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-7",
+          "level": "intermediate",
+          "support": "L’orateur réfute / récuse un argument en démontrant qu’il est faux.",
+          "prompt": "Choisissez le verbe le plus précis et justifiez.",
+          "correction": "Réfute : démontre la fausseté d’un argument ; récuse : rejette ou conteste sa validité ou une autorité.",
+          "hint": "Distinguez démonstration et rejet.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-8",
+          "level": "intermediate",
+          "support": "Le texte décrit une atmosphère oppressante / oppressive.",
+          "prompt": "Expliquez la nuance entre les adjectifs.",
+          "correction": "Oppressante : qui provoque une sensation d’angoisse ou d’étouffement ; oppressive : qui exerce une oppression, notamment sociale ou politique. Des recouvrements existent.",
+          "hint": "Distinguez sensation et domination.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-9",
+          "level": "autonomous",
+          "support": "Un élève écrit : « Le narrateur évoque les péripéties avec une grande précession. »",
+          "prompt": "Corrigez le nom si l’élève veut dire que le récit est détaillé et exact.",
+          "correction": "Précision : exactitude ; précession : mouvement de rotation de l’axe d’un corps, notamment en astronomie.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13F-paronymie-10",
+          "level": "autonomous",
+          "support": "Un élève écrit : « Le personnage fait preuve de résignation en s’opposant fermement à l’injustice. »",
+          "prompt": "Remplacez résignation par un nom proche par la forme qui convient mieux et expliquez la différence.",
+          "correction": "Résistance : opposition active ; résignation : acceptation d’une situation subie.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    }
+  ]
+}
