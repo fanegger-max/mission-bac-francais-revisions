@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "status": "review-proposals",
+  "scope": [
+    "13A",
+    "13B",
+    "13C"
+  ],
+  "reviewed": 90,
+  "findings": [
+    {
+      "id": "LEX-PRO-13A-prefixes-7",
+      "issue": "Méinterpréter est peu usuel ; préférer une production naturelle.",
+      "proposal": "Remplacer par « Le technicien a mal évalué la distance. » → « Le technicien a mésestimé la distance » n’est pas idéal non plus ; choisir « Le témoin a compris les propos de travers » → « Le témoin a mal compris les propos » ne travaille pas la préfixation. Retenir plutôt « Il a calculé de nouveau le total » → « Il a recalculé le total »."
+    },
+    {
+      "id": "LEX-PRO-13A-prefixes-6",
+      "issue": "Préciser l’allomorphe.",
+      "proposal": "ir- est une variante du préfixe négatif in-."
+    },
+    {
+      "id": "LEX-PRO-13A-prefixes-10",
+      "issue": "Même précision morphologique.",
+      "proposal": "ir- variante de in- devant r."
+    },
+    {
+      "id": "LEX-PRO-13A-suffixes-6",
+      "issue": "Friable est peu transparent pour une analyse productive.",
+      "proposal": "Remplacer par « Cette tache est lavable » ; lav- + -able, qui peut être lavé."
+    },
+    {
+      "id": "LEX-PRO-13A-suffixes-8",
+      "issue": "Base de prétentieux difficile à segmenter.",
+      "proposal": "Préférer « Le critique juge le texte pompeux » uniquement si la base est expliquée ; sinon « Le critique juge le texte ennuyeux » : ennui, base ennuy-, -eux."
+    },
+    {
+      "id": "LEX-PRO-13A-suffixes-9",
+      "issue": "Désertique ne signifie pas simplement désert ou désolé.",
+      "proposal": "Préciser un paysage aride, presque sans végétation."
+    },
+    {
+      "id": "LEX-PRO-13A-derivation-3",
+      "issue": "Indice livre un intermédiaire.",
+      "proposal": "Demander de chercher le verbe désignant l’action de planter de nouveau des arbres."
+    },
+    {
+      "id": "LEX-PRO-13A-derivation-7",
+      "issue": "Parenté morphologique et dérivation historique à distinguer.",
+      "proposal": "Identifier la base commune méfi- et les classes, sans affirmer une chaîne historique."
+    },
+    {
+      "id": "LEX-PRO-13B-familles-4",
+      "issue": "Parenté latine trop abstraite au niveau guidé.",
+      "proposal": "Remplacer par « Lire, lisible, lecteur » avec variantes de base expliquées, ou fournir une notice étymologique."
+    },
+    {
+      "id": "LEX-PRO-13B-familles-7",
+      "issue": "Correction donne des classes plutôt que les sens demandés.",
+      "proposal": "Honte : sentiment de gêne ou d’humiliation ; honteux : qui éprouve ou suscite la honte ; honteusement : d’une manière honteuse."
+    },
+    {
+      "id": "LEX-PRO-13B-composition-populaire-6",
+      "issue": "Analyse de manger substantivé à nuancer.",
+      "proposal": "Préciser que le composé associe garde et manger, ce dernier désignant ici la nourriture ; éviter d’imposer une analyse historique non documentée."
+    },
+    {
+      "id": "LEX-PRO-13B-composition-savante-3",
+      "issue": "Indice répète la consigne.",
+      "proposal": "Fournir un petit répertoire d’éléments savants, sans donner directement les trois réponses."
+    },
+    {
+      "id": "LEX-PRO-13B-composition-savante-4",
+      "issue": "Distinguer étymologie et définition actuelle.",
+      "proposal": "Conserver la définition professionnelle ; expliciter que le sens actuel dépasse la correction de la voix."
+    },
+    {
+      "id": "LEX-PRO-13B-composition-savante-5",
+      "issue": "Support donne la fonction à expliquer.",
+      "proposal": "Demander uniquement de relier chaque élément à la fonction, ou retirer la définition initiale."
+    },
+    {
+      "id": "LEX-PRO-13B-composition-savante-7",
+      "issue": "Mot rare ; aide insuffisante.",
+      "proposal": "Fournir une liste d’éléments savants dont épi- et -graphie avec distracteurs."
+    },
+    {
+      "id": "LEX-PRO-13C-emprunts-1",
+      "issue": "Vérifier le trajet de goulasch, notamment l’éventuel intermédiaire allemand.",
+      "proposal": "Ne pas imposer une langue d’emprunt immédiate avant consultation d’une notice lexicographique."
+    },
+    {
+      "id": "LEX-PRO-13C-emprunts-2",
+      "issue": "Trajet persan/turc à documenter.",
+      "proposal": "Joindre une référence lexicographique vérifiée."
+    },
+    {
+      "id": "LEX-PRO-13C-emprunts-5",
+      "issue": "Rappel et bis sont proches ; contexte maladroit.",
+      "proposal": "« Le public réclame un bis. »"
+    },
+    {
+      "id": "LEX-PRO-13C-emprunts-7",
+      "issue": "Présente son pitch est maladroit.",
+      "proposal": "« Le conférencier fait un pitch de deux minutes pour présenter son projet. »"
+    },
+    {
+      "id": "LEX-PRO-13C-emprunts-10",
+      "issue": "Histoire de suspense à documenter.",
+      "proposal": "Vérifier la filiation dans une notice lexicographique avant publication."
+    },
+    {
+      "id": "LEX-PRO-13C-sigles-7",
+      "issue": "Définition institutionnelle susceptible d’évoluer.",
+      "proposal": "Développer le sigle sans interroger le régime juridique actuel ; vérifier la définition officielle avant publication."
+    },
+    {
+      "id": "LEX-PRO-13C-abreviations-8",
+      "issue": "Référence littéraire fictive imprécise.",
+      "proposal": "Utiliser une référence générique sans attribuer une subdivision non vérifiée à Hugo."
+    },
+    {
+      "id": "LEX-PRO-13C-abreviations-10",
+      "issue": "Développement et cetera correct ; précision contextuelle.",
+      "proposal": "Accepter et cætera ou et cetera ; distinguer liste ouverte et liste exhaustive."
+    }
+  ],
+  "limitations": [
+    "Relecture des supports, consignes, corrections et indices ; pas de vérification documentaire externe des étymologies.",
+    "Propositions non appliquées ; aucune modification du catalogue actif."
+  ]
+}
