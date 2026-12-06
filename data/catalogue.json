@@ -18300,6 +18300,121 @@
           "explanation": "Musset mêle des scènes comiques à un conflit amoureux qui se termine tragiquement.",
           "requiresModule": "on-ne-badine-pas-avec-l-amour",
           "topic": "la-tonalite-comique-theme-5"
+        },
+        {
+          "id": "la-tonalite-comique-quiz-quiproquo",
+          "prompt": "Deux personnages emploient le même mot et lui donnent des sens différents. Quel procédé peut naître de ce malentendu ?",
+          "answer": "Un quiproquo",
+          "distractors": [
+            "Une accumulation",
+            "Une apostrophe"
+          ],
+          "explanation": "Les personnages croient se comprendre alors qu’ils parlent de choses différentes.",
+          "topic": "situation"
+        },
+        {
+          "id": "la-tonalite-comique-quiz-caractere",
+          "prompt": "Un personnage ramène chaque conversation à l’argent. Quel type de comique son obsession peut-elle produire ?",
+          "answer": "Comique de caractère",
+          "distractors": [
+            "Comique de gestes",
+            "Comique de situation"
+          ],
+          "explanation": "Le rire vient d’un trait de personnalité poussé à l’excès.",
+          "topic": "caractere"
+        },
+        {
+          "id": "la-tonalite-comique-quiz-gestes",
+          "prompt": "Un personnage tente de garder sa dignité en poursuivant un chapeau qui lui échappe. Sur quoi le comique repose-t-il surtout ?",
+          "answer": "Sur les mouvements",
+          "distractors": [
+            "Sur le vocabulaire",
+            "Sur un malentendu"
+          ],
+          "explanation": "La poursuite et les gestes maladroits produisent un comique de gestes.",
+          "topic": "gestes"
+        },
+        {
+          "id": "la-tonalite-comique-quiz-exageration",
+          "prompt": "Un personnage accumule les titres honorifiques pour parler de lui-même. Quel effet cette exagération peut-elle produire ?",
+          "answer": "Ridiculiser sa prétention",
+          "distractors": [
+            "Créer une attente inquiétante",
+            "Inspirer de la pitié"
+          ],
+          "explanation": "L’écart entre l’importance qu’il s’attribue et la réalité fait sourire.",
+          "topic": "effet"
+        },
+        {
+          "id": "la-tonalite-comique-quiz-combinaison",
+          "prompt": "Dans une même scène, comment des gestes et des répliques peuvent-ils faire rire ?",
+          "answer": "Ils peuvent produire ensemble un comique de gestes et de mots",
+          "distractors": [
+            "Les gestes annulent l’effet comique des répliques",
+            "Les répliques comiques transforment les gestes en comique de caractère"
+          ],
+          "explanation": "Plusieurs types de comique peuvent coexister. Une mimique peut renforcer l’effet d’un jeu de mots.",
+          "topic": "combinaison"
+        },
+        {
+          "id": "la-tonalite-comique-extrait-sganarelle",
+          "prompt": "Molière, Le Médecin malgré lui, I, 5\nSganarelle refuse de se dire médecin. « Ils prennent chacun un bâton, et le frappent. »\nQuel type de comique la didascalie fait-elle apparaître ?",
+          "answer": "Comique de gestes",
+          "distractors": [
+            "Comique de caractère",
+            "Comique de mots",
+            "Comique de situation"
+          ],
+          "explanation": "Les coups de bâton relèvent du jeu physique de la farce.",
+          "topic": "gestes"
+        },
+        {
+          "id": "la-tonalite-comique-extrait-harpagon",
+          "prompt": "Molière, L’Avare, I, 5\nValère explique qu’il faut consulter Élise avant de la marier. Harpagon lui répond à plusieurs reprises : « Sans dot ! »\nQuel type de comique apparaît si l’on s’intéresse au défaut que révèle la réponse d’Harpagon ?",
+          "answer": "Comique de caractère",
+          "distractors": [
+            "Comique de gestes",
+            "Comique de mots",
+            "Comique de situation"
+          ],
+          "explanation": "Son avarice est telle que l’économie d’une dot l’emporte sur le bonheur de sa fille.",
+          "topic": "caractere"
+        },
+        {
+          "id": "la-tonalite-comique-extrait-jourdain",
+          "prompt": "Molière, Le Bourgeois gentilhomme, II, 4\nM. Jourdain s’étonne de dire « de la prose sans que j’en susse rien ».\nQuel type de comique naît du décalage entre le mot savant « prose » et la réalité banale qu’il désigne ?",
+          "answer": "Comique de mots",
+          "distractors": [
+            "Comique de gestes",
+            "Comique de caractère",
+            "Comique de situation"
+          ],
+          "explanation": "M. Jourdain croit découvrir une pratique savante alors qu’il s’agit de sa façon ordinaire de parler. Son étonnement révèle aussi sa naïveté.",
+          "topic": "mots"
+        },
+        {
+          "id": "la-tonalite-comique-extrait-scapin",
+          "prompt": "Molière, Les Fourberies de Scapin, II, 7\nScapin invente l’enlèvement du fils de Géronte pour lui soutirer de l’argent. Géronte demande : « Que diable allait-il faire dans cette galère ? »\nQuel type de comique naît du piège dans lequel tombe Géronte ?",
+          "answer": "Comique de situation",
+          "distractors": [
+            "Comique de gestes",
+            "Comique de caractère",
+            "Comique de mots"
+          ],
+          "explanation": "Géronte prend l’enlèvement au sérieux, tandis que le public comprend que Scapin a inventé cette histoire.",
+          "topic": "situation"
+        },
+        {
+          "id": "la-tonalite-comique-extrait-toinette",
+          "prompt": "Molière, Le Malade imaginaire, III, 10\nDéguisée en médecin, Toinette répond aux différents symptômes d’Argan par le même diagnostic : « le poumon ».\nQuel type de comique produit le retour de la même formule ?",
+          "answer": "Comique de mots",
+          "distractors": [
+            "Comique de gestes",
+            "Comique de caractère",
+            "Comique de situation"
+          ],
+          "explanation": "La répétition transforme le diagnostic en refrain et fait ressortir l’absurdité des réponses de Toinette.",
+          "topic": "mots"
         }
       ],
       "reportSections": [
@@ -18389,6 +18504,34 @@
           "Procédé + effet",
           "Citer les indices, nommer le type de comique et expliquer ce qui provoque le rire."
         ]
+      ],
+      "learningParts": [
+        {
+          "id": "reperes-comiques",
+          "title": "Quiz sur le registre comique",
+          "url": "https://missionbacfrancais.fr/la-tonalite-comique/#cours",
+          "taskId": "cours",
+          "questionIds": [
+            "la-tonalite-comique-quiz-quiproquo",
+            "la-tonalite-comique-quiz-caractere",
+            "la-tonalite-comique-quiz-gestes",
+            "la-tonalite-comique-quiz-exageration",
+            "la-tonalite-comique-quiz-combinaison"
+          ]
+        },
+        {
+          "id": "extraits-comiques",
+          "title": "Repérer le comique dans des extraits",
+          "url": "https://missionbacfrancais.fr/la-tonalite-comique/#exercices",
+          "taskId": "exercices",
+          "questionIds": [
+            "la-tonalite-comique-extrait-sganarelle",
+            "la-tonalite-comique-extrait-harpagon",
+            "la-tonalite-comique-extrait-jourdain",
+            "la-tonalite-comique-extrait-scapin",
+            "la-tonalite-comique-extrait-toinette"
+          ]
+        }
       ]
     },
     {

@@ -118,7 +118,7 @@ test('all 45 notions use activity steps; the seven works retain their specific p
   assert.ok(all(getModule(root, 'la-presentation-de-l-uvre'), node => node.className === 'stage-navigation').length, 'The method about presenting a work is still a notion');
 });
 
-test('multipart notions alternate targeted course and 2–3 questions, then test, then recall', () => {
+test('multipart notions alternate targeted practice, then test, then recall', () => {
   const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/catalogue.json')));
   for (const module of catalogue.modules.filter(item => item.learningParts)) {
     const { root, completed } = mount({ chosen: [module] });
@@ -126,7 +126,8 @@ test('multipart notions alternate targeted course and 2–3 questions, then test
     assert.ok(panels.at(-2).id.endsWith('-test'));
     assert.ok(panels.at(-1).id.endsWith('-synthese'));
     for (const part of module.learningParts) {
-      assert.ok(part.questionIds.length >= 2 && part.questionIds.length <= 3);
+      if (module.id === "la-tonalite-comique") assert.equal(part.questionIds.length, 5);
+      else assert.ok(part.questionIds.length >= 2 && part.questionIds.length <= 3);
       for (const id of part.questionIds) assert.ok(module.questions.find(question => question.id === id));
       const panel = getPanel(root, `stage-${module.id}-part-${part.id}`);
       const questions = all(panel, node => node.className === 'quiz-options practice-question');
