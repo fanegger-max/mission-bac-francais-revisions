@@ -34,7 +34,7 @@
           {
             "id": "LEX-R-G-champs-lexicaux-relations-3",
             "text": "Il semait des graines, arrosait les jeunes pousses et récoltait les légumes.",
-            "prompt": "Quelle relation unit ces évocations ?",
+            "prompt": "Comment les mots de ce champ lexical sont-ils organisés ?",
             "answer": "Des étapes complémentaires de la culture",
             "options": [
               "Une opposition entre nature et industrie",
@@ -156,7 +156,7 @@
             "text": "Les bouquets, les guirlandes et les rubans décoraient la salle ; pourtant, les visages étaient graves et les regards humides.",
             "prompt": "Analysez le décalage entre les deux réseaux.",
             "hint": null,
-            "correction": "Décoration festive : bouquets, guirlandes, rubans ; tristesse : graves, regards humides. Le contraste suggère que le décor festif ne correspond pas à l’état émotionnel des personnes.",
+            "correction": "Bouquets, guirlandes et rubans évoquent la fête ; visages graves et regards humides suggèrent une émotion forte, possiblement la tristesse. Le décor contraste avec cette attitude.",
             "criteria": [
               "Je relève des indices précis.",
               "J’interprète le décalage sans inventer sa cause."
@@ -164,10 +164,10 @@
           },
           {
             "id": "LEX-R-A-champs-lexicaux-relations-4",
-            "text": "Les pages du registre énuméraient les dépenses, les recettes et les bénéfices ; il ne voyait dans les ouvriers que des chiffres à additionner.",
+            "text": "Les pages du registre énuméraient les dépenses, les recettes et les bénéfices. Les ouvriers s’épuisaient dans les ateliers, enchaînant les heures de travail ; il ne voyait pourtant en eux que des chiffres à additionner.",
             "prompt": "Montrez comment les réseaux de la comptabilité et du travail humain sont mis en relation.",
             "hint": null,
-            "correction": "Comptabilité : registre, dépenses, recettes, bénéfices, chiffres, additionner ; travail humain : ouvriers. Le rapprochement réduit les personnes à des données comptables et suggère une déshumanisation.",
+            "correction": "Comptabilité : registre, dépenses, recettes, bénéfices, chiffres, additionner ; travail : ouvriers, ateliers, heures de travail. Le rapprochement réduit les personnes à des données comptables et suggère une déshumanisation.",
             "criteria": [
               "Je relève les indices.",
               "J’explique la réduction des personnes à des chiffres."
@@ -273,7 +273,7 @@
             "id": "LEX-R-I-champs-lexicaux-interpretation-2",
             "text": "Il chuchotait ses secrets, dissimulait ses lettres et verrouillait ses tiroirs.",
             "prompt": "Expliquez ce que le réseau lexical révèle du comportement du personnage.",
-            "hint": "Pensez à ce qu’il cherche à cacher.",
+            "hint": "Repérez les actions et leur objet, puis cherchez leur point commun.",
             "correction": "Chuchotait, secrets, dissimulait, verrouillait suggèrent une volonté de préserver des informations cachées.",
             "criteria": [
               "Je cite des indices.",
@@ -285,7 +285,7 @@
             "text": "La foule rugissait, grondait et déferlait dans les rues.",
             "prompt": "Analysez les effets des verbes employés.",
             "hint": "Pensez aux images animales et naturelles.",
-            "correction": "Rugissait et grondait évoquent notamment des bruits animaux ; déferlait évoque une vague. Ces verbes présentent la foule comme une force puissante, potentiellement menaçante.",
+            "correction": "Rugissait évoque notamment le cri animal ; grondait un bruit sourd et puissant ; déferlait le mouvement d’une vague. La foule apparaît comme une force puissante, potentiellement menaçante.",
             "criteria": [
               "Je relève les verbes.",
               "J’explique les images et leur effet."
@@ -331,7 +331,7 @@
             "text": "Les rouages de l’administration broyaient les demandes ; les dossiers circulaient sans que personne ne les lise.",
             "prompt": "Analysez le réseau lexical figuré et l’image de l’administration.",
             "hint": null,
-            "correction": "Rouages et broyaient évoquent une machine. Cette image présente l’administration comme un mécanisme impersonnel qui traite mal les demandes ; personne ne les lise renforce cette critique.",
+            "correction": "Rouages et broyaient évoquent une machine impersonnelle qui traite mal les demandes ; « sans que personne ne les lise » renforce cette critique.",
             "criteria": [
               "Je relève les termes figurés.",
               "J’interprète l’image à partir du texte."
@@ -364,7 +364,7 @@
             "text": "Il distribuait des sourires, récoltait des compliments et cultivait ses relations avec soin.",
             "prompt": "Analysez les images lexicales et proposez une interprétation nuancée.",
             "hint": null,
-            "correction": "Récoltait et cultivait évoquent la culture des plantes ; distribuait peut évoquer un échange. Le personnage entretient activement ses relations pour obtenir des compliments, ce qui peut suggérer une attitude intéressée sans la prouver à lui seul.",
+            "correction": "Récoltait et cultivait rapprochent les relations de la culture des plantes. Le personnage entretient ses relations ; une attitude intéressée est possible mais non certaine.",
             "criteria": [
               "Je cite les indices.",
               "Je propose une interprétation nuancée."
