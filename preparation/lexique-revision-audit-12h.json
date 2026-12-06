@@ -1,0 +1,24 @@
+{
+  "scope": "Comparaison des supports de la banque 12B avec le contenu brut de la page WordPress 1832, cours uniquement",
+  "source": "https://missionbacfrancais.fr/le-lexique/",
+  "count": 330,
+  "exactNormalizedSupportMatches": [
+    {
+      "id": "LEX-R-G-suffixes-3",
+      "text": "blancheur"
+    },
+    {
+      "id": "LEX-R-G-emprunts-1",
+      "text": "piano"
+    },
+    {
+      "id": "LEX-R-I-paronymie-1",
+      "text": "Éruption / irruption"
+    }
+  ],
+  "limitations": [
+    "Les exercices interactifs du plugin ne figurent pas dans le contenu brut récupéré ; comparaison non exhaustive.",
+    "Les correspondances avec les exemples du cours ne constituent pas automatiquement des doublons d'exercices.",
+    "Contrôle sémantique et critères non exhaustifs."
+  ]
+}
