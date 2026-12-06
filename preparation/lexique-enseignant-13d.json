@@ -249,10 +249,10 @@
         {
           "id": "LEX-PRO-13D-hyperonymie-4",
           "level": "guided",
-          "support": "Colère, joie, peur",
+          "support": "Soprano, alto, ténor, basse",
           "prompt": "Proposez un terme générique.",
-          "correction": "Émotion.",
-          "hint": "Ces mots désignent des états affectifs.",
+          "correction": "Types de voix chantées (ou catégories de voix).",
+          "hint": "Pensez au classement des voix dans un chœur.",
           "editable": true,
           "format": "written"
         },
