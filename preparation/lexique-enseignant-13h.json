@@ -11,7 +11,7 @@
           "level": "guided",
           "support": "Une silhouette élancée / une silhouette décharnée",
           "prompt": "Comparez les caractéristiques physiques et les valeurs associées.",
-          "correction": "Les deux expressions évoquent la minceur ; élancée suggère l’élégance, décharnée une maigreur excessive.",
+          "correction": "Élancée : mince et de proportions allongées, suggérant l’élégance ; décharnée : très maigre, évoquant une maigreur excessive.",
           "hint": "Distinguez caractéristique et appréciation.",
           "editable": true,
           "format": "written"
@@ -21,7 +21,7 @@
           "level": "guided",
           "support": "Un parfum / une puanteur",
           "prompt": "Comparez les deux noms et leur valeur habituelle.",
-          "correction": "Tous deux désignent des odeurs ; parfum évoque généralement une odeur agréable, puanteur une odeur répugnante.",
+          "correction": "Les deux noms désignent des odeurs. Agréable et répugnant font partie de leur sens usuel et expriment une appréciation opposée.",
           "hint": "Comparez les sensations.",
           "editable": true,
           "format": "written"
@@ -41,7 +41,7 @@
           "level": "guided",
           "support": "Une voix cristalline",
           "prompt": "Expliquez le sens de l’adjectif et les associations qu’il suggère.",
-          "correction": "Appliqué à une voix, cristalline signifie claire et pure ; le cristal évoque transparence et finesse.",
+          "correction": "Cristalline signifie ici claire ; l’image du cristal peut suggérer pureté et délicatesse.",
           "hint": "Pensez aux propriétés du cristal.",
           "editable": true,
           "format": "written"
@@ -74,14 +74,17 @@
           "correction": "Partie inférieure de l’ouverture d’une porte ; le passage peut symboliser une transition vers une nouvelle existence.",
           "hint": "Observez début et nouvelle.",
           "editable": true,
-          "format": "written"
+          "format": "written",
+          "tags": [
+            "symbolique"
+          ]
         },
         {
           "id": "LEX-PRO-13H-denotation-connotation-8",
           "level": "intermediate",
           "support": "Le personnage décrit son quartier comme une ruche où chacun s’affaire.",
-          "prompt": "Distinguez le sens propre, le sens figuré et les associations suggérées.",
-          "correction": "Habitat des abeilles ; lieu très animé au figuré ; chacun s’affaire suggère activité collective, sans prouver une harmonie parfaite.",
+          "prompt": "Expliquez le sens propre de ruche et ce que la comparaison suggère du quartier.",
+          "correction": "Habitat des abeilles ; la comparaison suggère une activité collective intense, sans prouver une harmonie parfaite.",
           "hint": "Distinguez l’objet et son emploi dans le texte.",
           "editable": true,
           "format": "written"
@@ -116,7 +119,7 @@
           "level": "guided",
           "support": "Un raisonnement rigoureux / un raisonnement confus",
           "prompt": "Identifiez le jugement porté dans chaque expression.",
-          "correction": "Rigoureux valorise la précision et la cohérence ; confus dévalorise le manque de clarté.",
+          "correction": "Rigoureux valorise la précision et la cohérence ; confus exprime un jugement défavorable en soulignant le manque de clarté.",
           "hint": "Comparez les qualités du raisonnement.",
           "editable": true,
           "format": "written"
@@ -156,7 +159,7 @@
           "level": "intermediate",
           "support": "Le chroniqueur qualifie la proposition de saugrenue.",
           "prompt": "Reformulez le jugement dans un vocabulaire plus neutre.",
-          "correction": "La proposition lui paraît étrange ou peu raisonnable ; saugrenue exprime un jugement dépréciatif.",
+          "correction": "Le chroniqueur estime que la proposition est inhabituelle et peu adaptée à la situation.",
           "hint": "Conservez le point de vue du chroniqueur.",
           "editable": true,
           "format": "written"
@@ -174,9 +177,9 @@
         {
           "id": "LEX-PRO-13H-connotations-jugement-7",
           "level": "intermediate",
-          "support": "Le personnage est présenté comme tenace par ses amis et opiniâtre par ses adversaires.",
-          "prompt": "Expliquez comment le choix des adjectifs traduit des points de vue différents.",
-          "correction": "Les deux évoquent la persistance ; tenace peut valoriser la détermination, opiniâtre peut suggérer un entêtement. Ces valeurs dépendent du contexte.",
+          "support": "Ses amis louent sa ténacité ; ses adversaires lui reprochent son entêtement.",
+          "prompt": "Expliquez comment le choix des noms traduit des points de vue différents.",
+          "correction": "Ténacité valorise la persévérance ; entêtement critique le refus de céder.",
           "hint": "Identifiez qui porte chaque jugement.",
           "editable": true,
           "format": "written"
@@ -184,9 +187,9 @@
         {
           "id": "LEX-PRO-13H-connotations-jugement-8",
           "level": "intermediate",
-          "support": "Le journaliste écrit : « Une réforme soi-disant indispensable. »",
-          "prompt": "Expliquez la valeur de soi-disant dans cette formulation.",
-          "correction": "L’expression met à distance le caractère indispensable de la réforme et suggère un doute sur cette affirmation.",
+          "support": "Le journaliste écrit : « Une réforme prétendument indispensable. »",
+          "prompt": "Expliquez la valeur de prétendument.",
+          "correction": "Prétendument met à distance l’affirmation du caractère indispensable de la réforme.",
           "hint": "Distinguez affirmation et mise à distance.",
           "editable": true,
           "format": "written"
@@ -241,7 +244,7 @@
           "level": "guided",
           "support": "Le personnage appelle sa chambre son royaume.",
           "prompt": "Expliquez les associations suggérées par cette désignation. Appuyez-vous précisément sur des éléments tirés du texte.",
-          "correction": "Royaume évoque pouvoir et autonomie ; la chambre peut représenter un espace où le personnage se sent maître de ses choix.",
+          "correction": "Royaume évoque le pouvoir d’un souverain ; la chambre peut être un espace où le personnage se sent maître.",
           "hint": "Comparez la taille du lieu et le pouvoir évoqué.",
           "editable": true,
           "format": "written"
@@ -279,7 +282,7 @@
         {
           "id": "LEX-PRO-13H-connotations-litterature-7",
           "level": "intermediate",
-          "support": "« Notre généreux voisin », disait-elle, après qu’il eut refusé de prêter le moindre outil.",
+          "support": "« Notre généreux voisin », disait-elle, après qu’il eut refusé de prêter le moindre outil, lui qui se vantait de toujours rendre service.",
           "prompt": "Analysez le décalage entre le qualificatif et le comportement. Appuyez-vous précisément sur des éléments tirés du texte.",
           "correction": "Généreux valorise normalement le partage ; le refus de prêter le moindre outil crée un décalage ironique et suggère un reproche.",
           "hint": "Comparez l’adjectif et le refus.",
@@ -301,7 +304,7 @@
           "level": "autonomous",
           "support": "Le narrateur décrit les notables comme les gardiens de la tradition, puis évoque les portes qu’ils ferment aux nouveaux venus.",
           "prompt": "Analysez l’ambivalence de la désignation gardiens. Appuyez-vous précisément sur des éléments tirés du texte.",
-          "correction": "Gardiens peut valoriser la protection d’un héritage ; les portes fermées suggèrent aussi exclusion et conservatisme. Le contexte nuance la valeur initiale.",
+          "correction": "Gardiens peut valoriser la protection d’un héritage ; les portes fermées suggèrent l’exclusion et éventuellement une résistance au changement.",
           "hint": null,
           "editable": true,
           "format": "written"
@@ -309,9 +312,9 @@
         {
           "id": "LEX-PRO-13H-connotations-litterature-10",
           "level": "autonomous",
-          "support": "Elle nommait son départ une délivrance ; sa sœur parlait d’une désertion.",
+          "support": "Il appelait son silence de la prudence ; elle y voyait de la lâcheté.",
           "prompt": "Analysez les deux désignations et les jugements qu’elles révèlent. Appuyez-vous précisément sur des éléments tirés du texte.",
-          "correction": "Délivrance suggère la fin d’une contrainte et valorise le départ ; désertion évoque l’abandon d’un devoir et le condamne. Les termes révèlent deux perspectives sur le même événement.",
+          "correction": "Prudence valorise la précaution ; lâcheté condamne le manque de courage. Deux jugements sur le même silence.",
           "hint": null,
           "editable": true,
           "format": "written"
