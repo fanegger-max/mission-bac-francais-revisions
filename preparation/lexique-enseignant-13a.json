@@ -61,7 +61,7 @@
           "level": "intermediate",
           "support": "Une décision irréversible.",
           "prompt": "Décomposez l’adjectif et expliquez son sens.",
-          "correction": "ir- + réversible : sur laquelle on ne peut revenir.",
+          "correction": "ir- + réversible : sur laquelle on ne peut revenir. ir- est une variante du préfixe négatif in-.",
           "hint": "Retirez le préfixe.",
           "editable": true,
           "format": "written"
@@ -69,10 +69,10 @@
         {
           "id": "LEX-PRO-13A-prefixes-7",
           "level": "intermediate",
-          "support": "Le témoin a mal interprété les propos.",
-          "prompt": "Reformulez avec un verbe préfixé et analysez-le.",
-          "correction": "Il a méinterprété les propos ; mé- indique une erreur.",
-          "hint": "Cherchez un préfixe exprimant une erreur.",
+          "support": "Il a calculé de nouveau le total.",
+          "prompt": "Reformulez avec un verbe préfixé et expliquez le préfixe.",
+          "correction": "Il a recalculé le total. Re- indique la répétition.",
+          "hint": "Cherchez un verbe exprimant la répétition.",
           "editable": true,
           "format": "written"
         },
@@ -101,7 +101,7 @@
           "level": "autonomous",
           "support": "Le projet est réalisable, mais le délai est irréaliste.",
           "prompt": "Analysez le préfixe d’irréaliste et expliquez la distinction.",
-          "correction": "ir- + réaliste ; le projet peut être réalisé mais le délai ne tient pas compte des contraintes.",
+          "correction": "ir- + réaliste ; ir- est une variante de in-. Le délai ne tient pas compte des contraintes.",
           "hint": null,
           "editable": true,
           "format": "written"
@@ -164,10 +164,10 @@
         {
           "id": "LEX-PRO-13A-suffixes-6",
           "level": "intermediate",
-          "support": "Le matériau est friable.",
-          "prompt": "Expliquez le sens de l’adjectif et de -able.",
-          "correction": "Qui peut facilement s’effriter ; -able exprime une possibilité.",
-          "hint": "Pensez à la fragilité.",
+          "support": "Cette tache est lavable.",
+          "prompt": "Expliquez le sens de lavable et de -able.",
+          "correction": "Lav- + -able : qui peut être lavé.",
+          "hint": "Comparez avec laver.",
           "editable": true,
           "format": "written"
         },
@@ -184,19 +184,19 @@
         {
           "id": "LEX-PRO-13A-suffixes-8",
           "level": "intermediate",
-          "support": "Le critique juge le texte prétentieux.",
+          "support": "Le critique juge le texte ennuyeux.",
           "prompt": "Analysez le suffixe et le jugement.",
-          "correction": "-eux sur une base apparentée à prétention ; jugement défavorable.",
-          "hint": "Comparez avec prétention.",
+          "correction": "Ennuy- (base apparentée à ennui) + -eux ; qui suscite l’ennui, jugement défavorable.",
+          "hint": "Comparez avec ennui.",
           "editable": true,
           "format": "written"
         },
         {
           "id": "LEX-PRO-13A-suffixes-9",
           "level": "autonomous",
-          "support": "Le village semblait désertique.",
+          "support": "Le paysage était désertique, presque sans végétation.",
           "prompt": "Expliquez l’apport du suffixe -ique.",
-          "correction": "Qui présente les caractères d’un désert ; suggère ici la désolation.",
+          "correction": "-ique forme un adjectif : qui présente les caractères d’un désert.",
           "hint": null,
           "editable": true,
           "format": "written"
@@ -242,7 +242,7 @@
           "support": "reboisement",
           "prompt": "Proposez une chaîne de formation.",
           "correction": "Bois → boiser → reboiser → reboisement.",
-          "hint": "Repérez reboiser.",
+          "hint": "Cherchez le verbe qui désigne l’action de planter de nouveau des arbres.",
           "editable": true,
           "format": "written"
         },
@@ -280,8 +280,8 @@
           "id": "LEX-PRO-13A-derivation-7",
           "level": "intermediate",
           "support": "Le personnage se montre méfiant. Sa méfiance grandit.",
-          "prompt": "Identifiez la base verbale commune et les classes des deux mots.",
-          "correction": "Se méfier ; méfiant adjectif, méfiance nom.",
+          "prompt": "Identifiez la base commune et les classes des deux mots.",
+          "correction": "Base méfi- ; méfiant est un adjectif, méfiance un nom. Ils appartiennent à la famille de se méfier.",
           "hint": "Cherchez le verbe.",
           "editable": true,
           "format": "written"
