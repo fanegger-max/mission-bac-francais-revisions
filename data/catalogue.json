@@ -1913,6 +1913,116 @@
           },
           "requiresModule": "les-cahiers-de-douai",
           "topic": "les-figures-de-style-theme-0"
+        },
+        {
+          "id": "les-figures-de-style-construction-1",
+          "prompt": "« De vent, de froidure et de pluie » (Charles d’Orléans, « Le temps a laissé son manteau »)\nQuel effet produit l’énumération dans ce passage sur le retour du printemps ?",
+          "answer": "Elle fait apparaître plusieurs marques de l’hiver dont le paysage se défait",
+          "distractors": [
+            "Elle montre un froid qui s’intensifie terme après terme",
+            "Elle oppose chaque terme au suivant"
+          ],
+          "explanation": "Les trois compléments associés au manteau rassemblent des signes du mauvais temps sans ordre d’intensité. Le printemps est présenté comme un changement de vêtement.",
+          "topic": "enumeration"
+        },
+        {
+          "id": "les-figures-de-style-construction-2",
+          "prompt": "« Je le vis, je rougis, je pâlis à sa vue » (Jean Racine, Phèdre, I, 3)\nQuel indice révèle la progression de la réaction de Phèdre ?",
+          "answer": "Le regard déclenche aussitôt deux réactions physiques successives",
+          "distractors": [
+            "Phèdre regarde deux personnages en même temps",
+            "La couleur rouge augmente continuellement d’intensité"
+          ],
+          "explanation": "Les trois verbes font passer de la perception au bouleversement du corps. Le passage de « rougis » à « pâlis » indique un changement de réaction, sans imposer une échelle d’intensité entre ces deux couleurs.",
+          "topic": "progression"
+        },
+        {
+          "id": "les-figures-de-style-construction-3",
+          "prompt": "« Je ne regarderai ni l’or du soir qui tombe, / Ni les voiles au loin descendant vers Harfleur » (Victor Hugo, Les Contemplations, IV, 14, « Demain, dès l’aube »)\nQuel effet produit la reprise de « ni » ?",
+          "answer": "Elle écarte successivement deux éléments du paysage",
+          "distractors": [
+            "Elle fait alterner un refus et une acceptation",
+            "Elle indique que le voyageur admire le coucher du soleil"
+          ],
+          "explanation": "La reprise de « ni » ouvre deux compléments coordonnés. Le voyageur se détourne des deux spectacles du paysage, concentré sur le but de sa marche.",
+          "topic": "anaphore"
+        },
+        {
+          "id": "les-figures-de-style-construction-4",
+          "prompt": "« Dites-moi, et dites-moi bien sérieusement » (Fontenelle, Entretiens sur la pluralité des mondes, « Second Soir »)\nQuel effet produit la répétition de « dites-moi » ?",
+          "answer": "Elle insiste sur la demande et précise le ton attendu",
+          "distractors": [
+            "Elle introduit une réponse contradictoire",
+            "Elle indique que l’interlocuteur a déjà répondu"
+          ],
+          "explanation": "La seconde occurrence ajoute « bien sérieusement ». La reprise renforce la demande en présentant une réponse sérieuse comme nécessaire.",
+          "topic": "repetition"
+        },
+        {
+          "id": "les-figures-de-style-construction-5",
+          "prompt": "« Qui produit la richesse en créant la misère » (Victor Hugo, Les Contemplations, III, 2, « Melancholia »)\nQuel effet produit l’antithèse dans ce vers sur le travail des enfants ?",
+          "answer": "Elle dénonce un système qui produit ensemble prospérité et misère",
+          "distractors": [
+            "Elle présente la richesse et la misère comme deux époques successives",
+            "Elle adoucit la description des conditions de travail"
+          ],
+          "explanation": "« Richesse » et « misère » sont rapprochées par « en créant ». Le vers met en évidence la coexistence paradoxale de deux résultats opposés.",
+          "topic": "antithese"
+        },
+        {
+          "id": "les-figures-de-style-construction-6",
+          "prompt": "« Oh ! combien de marins, combien de capitaines / Qui sont partis joyeux pour des courses lointaines, / Dans ce morne horizon se sont évanouis ! » (Victor Hugo, Les Rayons et les Ombres, « Oceano Nox »)\nQuel effet produit la reprise de « combien de » ?",
+          "answer": "Elle suggère l’ampleur des disparitions",
+          "distractors": [
+            "Elle permet de calculer le nombre de disparus",
+            "Elle oppose les marins aux capitaines"
+          ],
+          "explanation": "La reprise de « combien de » ouvre deux groupes et associe dans la même exclamation marins et capitaines. Les disparitions sont si nombreuses qu’aucun chiffre ne les résume.",
+          "topic": "anaphore"
+        },
+        {
+          "id": "les-figures-de-style-construction-7",
+          "prompt": "« Je t’aimais inconstant, qu’aurais-je fait fidèle ? » (Jean Racine, Andromaque, IV, 5)\nSur quels mots repose l’antithèse ?",
+          "answer": "« inconstant » et « fidèle »",
+          "distractors": [
+            "« aimais » et « fait »",
+            "« je » et « t’ »"
+          ],
+          "explanation": "Hermione oppose l’inconstance réelle de Pyrrhus à une fidélité imaginée. La seconde partie du vers laisse mesurer ce qu’elle aurait éprouvé s’il avait été fidèle.",
+          "topic": "antithese"
+        },
+        {
+          "id": "les-figures-de-style-construction-8",
+          "prompt": "« Va, cours, vole, et nous venge. » (Pierre Corneille, Le Cid, I, 5)\nComment les trois premiers verbes font-ils sentir l’urgence ?",
+          "answer": "Ils suggèrent un déplacement de plus en plus rapide",
+          "distractors": [
+            "Ils désignent trois lieux que Rodrigue doit traverser",
+            "Ils reprennent trois fois le même mot"
+          ],
+          "explanation": "« Va », « cours » et « vole » forment une gradation. Le dernier verbe pousse l’idée de vitesse jusqu’à l’image du vol. Don Diègue presse Rodrigue d’aller le venger.",
+          "topic": "gradation"
+        },
+        {
+          "id": "les-figures-de-style-construction-9",
+          "prompt": "« Mon enfant, ma sœur, / Songe à la douceur / D’aller là-bas vivre ensemble ! / Aimer à loisir, / Aimer et mourir / Au pays qui te ressemble ! » (Charles Baudelaire, Les Fleurs du mal, « L’Invitation au voyage »)\nQuelle reprise précise organise les deux vers qui précèdent « Au pays » ?",
+          "answer": "« Aimer » ouvre deux vers successifs",
+          "distractors": [
+            "« Au pays » termine chacun des deux vers",
+            "« À loisir » est répété au milieu des deux vers"
+          ],
+          "explanation": "« Aimer » est repris en tête de deux vers. L’anaphore place l’amour au centre du voyage rêvé, du loisir de vivre ensemble jusqu’à la mort.",
+          "topic": "anaphore"
+        },
+        {
+          "id": "les-figures-de-style-construction-10",
+          "prompt": "« Je fais souvent ce rêve étrange et pénétrant / D’une femme inconnue, et que j’aime, et qui m’aime » (Paul Verlaine, Poèmes saturniens, « Mon rêve familier »)\nQuel ordre croisé résume « que j’aime, et qui m’aime » ?",
+          "answer": "La femme est aimée par le locuteur, puis elle aime le locuteur",
+          "distractors": [
+            "La femme aime deux personnes différentes",
+            "Le locuteur aime deux personnes différentes"
+          ],
+          "explanation": "Le locuteur et la femme échangent leurs rôles autour du même verbe. Ce croisement des rôles souligne que l’amour rêvé est réciproque.",
+          "topic": "construction-croisee"
         }
       ],
       "example": "Fontenelle, « Cela me confond, me trouble, m’épouvante ».",
@@ -2125,7 +2235,7 @@
           "questionIds": [
             "les-figures-de-style-7",
             "les-figures-de-style-9",
-            "les-figures-de-style-10"
+            "les-figures-de-style-construction-1"
           ]
         },
         {
