@@ -42,7 +42,7 @@
           "support": "Lumière, lumineux, illuminer",
           "prompt": "Expliquez leur parenté.",
           "correction": "Origine latine apparentée et sens lié à la lumière ; variantes du radical.",
-          "hint": "Comparez forme et sens.",
+          "hint": "Repérez les variantes lumin- et lumi- et comparez les sens.",
           "editable": true,
           "format": "written"
         },
@@ -71,7 +71,7 @@
           "level": "intermediate",
           "support": "Le personnage éprouve de la honte.",
           "prompt": "Construisez une famille de trois mots et expliquez leurs sens.",
-          "correction": "Honte, honteux, honteusement : sentiment, adjectif, adverbe de manière.",
+          "correction": "Honte : sentiment de gêne ou d’humiliation ; honteux : qui éprouve ou suscite la honte ; honteusement : d’une manière honteuse.",
           "hint": "Cherchez un adjectif et un adverbe.",
           "editable": true,
           "format": "written"
@@ -166,7 +166,7 @@
           "level": "intermediate",
           "support": "Un garde-manger",
           "prompt": "Décomposez le nom et expliquez son sens.",
-          "correction": "Garde + manger (infinitif substantivé) ; lieu ou meuble de conservation des aliments.",
+          "correction": "Garde + manger, qui désigne ici la nourriture ; meuble ou lieu de conservation des aliments.",
           "hint": "Cherchez la fonction.",
           "editable": true,
           "format": "written"
@@ -242,7 +242,7 @@
           "support": "Microbiologie",
           "prompt": "Identifiez les trois éléments.",
           "correction": "Micro- : petit ; bio- : vie ; -logie : étude. Étude des micro-organismes.",
-          "hint": "Repérez trois éléments.",
+          "hint": "Éléments possibles : micro- (petit), macro- (grand), bio- (vie), géo- (terre), -logie (étude), -mètre (mesure).",
           "editable": true,
           "format": "written"
         },
@@ -251,7 +251,7 @@
           "level": "guided",
           "support": "Orthophonie",
           "prompt": "Identifiez les éléments et expliquez le domaine.",
-          "correction": "Ortho- : droit, correct ; -phonie : voix, son. Discipline concernant notamment les troubles du langage et de la communication.",
+          "correction": "Ortho- : droit, correct ; -phonie : voix, son. Le sens actuel dépasse la correction de la voix : discipline concernant notamment les troubles du langage et de la communication.",
           "hint": "Comparez orthographe et phonétique.",
           "editable": true,
           "format": "written"
@@ -259,7 +259,7 @@
         {
           "id": "LEX-PRO-13B-composition-savante-5",
           "level": "intermediate",
-          "support": "Un appareil mesure la température : un thermomètre.",
+          "support": "Un thermomètre",
           "prompt": "Expliquez les éléments savants et leur rapport à la fonction.",
           "correction": "Thermo- : chaleur ; -mètre : instrument de mesure. Mesure la température.",
           "hint": "Repérez l’élément lié à la mesure.",
@@ -282,7 +282,7 @@
           "support": "Le chercheur étudie les inscriptions anciennes : l’épigraphie.",
           "prompt": "Analysez les éléments et le domaine.",
           "correction": "Épi- : sur ; -graphie : écriture. Étude des inscriptions.",
-          "hint": "Reliez graphie à écriture.",
+          "hint": "Éléments possibles : épi- (sur), hypo- (sous), -graphie (écriture), -logie (étude).",
           "editable": true,
           "format": "written"
         },
