@@ -1,0 +1,97 @@
+{
+  "scope": "Relecture des 90 exercices des lots 05 à 07",
+  "status": "propositions à appliquer",
+  "findings": [
+    {
+      "id": "LEX-R-A-synonymie-1",
+      "issue": "Nuances insuffisantes entre murmurer et chuchoter",
+      "proposal": "Murmurer : parler à voix basse ; chuchoter : parler très bas, généralement pour ne pas être entendu des autres ; bredouiller : parler de façon hésitante ou peu distincte."
+    },
+    {
+      "id": "LEX-R-I-synonymie-4",
+      "issue": "Indice reprend la réponse",
+      "proposal": "Cherchez une expression verbale qui décrit le rôle du procédé dans le texte."
+    },
+    {
+      "id": "LEX-R-A-synonymie-3",
+      "issue": "Distinction circulaire",
+      "proposal": "Persuasif souligne la capacité à obtenir l’adhésion ; convaincant qualifie ce qui suscite l’adhésion par sa force ou sa crédibilité. Ne pas imposer une opposition raison/émotion."
+    },
+    {
+      "id": "LEX-R-G-antonymie-4",
+      "issue": "Lucide sans contexte précis",
+      "proposal": "Le personnage comprend les intentions de son rival et ne se laisse pas tromper. Quel adjectif s’oppose à lucide ?"
+    },
+    {
+      "id": "LEX-R-I-antonymie-1",
+      "issue": "Critique peut être neutre",
+      "proposal": "Accepter dépréciatif, désapprobateur, critique si le sens négatif est explicité."
+    },
+    {
+      "id": "LEX-R-G-hyperonymie-3",
+      "issue": "Distracteur ambigu réaction",
+      "proposal": "Remplacer Réaction par Joie de vivre uniquement si la réponse reste unique ; préférer un distracteur clairement non inclus, par exemple Raisonnement."
+    },
+    {
+      "id": "LEX-R-I-hyperonymie-3",
+      "issue": "Classification des figures variable",
+      "proposal": "Accepter figures de style ; figures d’analogie selon la classification étudiée."
+    },
+    {
+      "id": "LEX-R-G-champ-lexical-identification-3",
+      "issue": "Question sur famille plutôt que champ lexical",
+      "proposal": "Conserver comme exercice de discrimination, expliciter dans le retour la différence entre famille et champ lexical."
+    },
+    {
+      "id": "LEX-R-G-champ-lexical-identification-5",
+      "issue": "Manifestations physiques plutôt que synonymes",
+      "proposal": "Expliquer que trembler, pâlir et reculer devant une menace suggèrent la peur sans la prouver isolément."
+    },
+    {
+      "id": "LEX-R-A-champ-lexical-identification-2",
+      "issue": "Disparaître n’appartient pas intrinsèquement au lexique de l’obscurité",
+      "proposal": "Distinguer s’assombrit et pénombre des indices contextuels disparurent et silhouettes."
+    },
+    {
+      "id": "LEX-R-G-champs-lexicaux-relations-3",
+      "issue": "Un seul champ lexical",
+      "proposal": "Reformuler comme exercice sur la cohérence interne d’un champ lexical, ou ajouter un second réseau distinct."
+    },
+    {
+      "id": "LEX-R-A-champs-lexicaux-relations-4",
+      "issue": "Second réseau limité à ouvriers",
+      "proposal": "Les pages du registre énuméraient les dépenses, les recettes et les bénéfices. Les ouvriers s’épuisaient dans les ateliers, enchaînant les heures de travail ; il ne voyait pourtant en eux que des chiffres à additionner."
+    },
+    {
+      "id": "LEX-R-A-champs-lexicaux-relations-3",
+      "issue": "Indices émotionnels ambigus",
+      "proposal": "Présenter la tristesse comme une interprétation plausible ; regards humides et visages graves peuvent aussi traduire une émotion forte."
+    },
+    {
+      "id": "LEX-R-I-champs-lexicaux-interpretation-3",
+      "issue": "Grondait pas exclusivement animal",
+      "proposal": "Rugissait évoque notamment le cri animal ; grondait un bruit sourd et puissant ; déferlait le mouvement d’une vague."
+    },
+    {
+      "id": "LEX-R-A-champs-lexicaux-interpretation-2",
+      "issue": "Citation inexacte dans correction",
+      "proposal": "Citer « sans que personne ne les lise »."
+    },
+    {
+      "id": "LEX-R-A-champs-lexicaux-interpretation-5",
+      "issue": "Intention intéressée non certaine",
+      "proposal": "Récoltait et cultivait rapprochent les relations de la culture des plantes ; une attitude intéressée est possible mais non certaine."
+    },
+    {
+      "id": "LEX-R-I-champs-lexicaux-interpretation-2",
+      "issue": "Indice trop direct",
+      "proposal": "Repérez les actions et leur objet, puis cherchez leur point commun."
+    }
+  ],
+  "remaining": [
+    "Relecture des 120 exercices des lots 08 à 11",
+    "Comparaison WordPress",
+    "Application des corrections",
+    "Contrôle des critères et tests en interface"
+  ]
+}
