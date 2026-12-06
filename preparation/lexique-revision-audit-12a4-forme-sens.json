@@ -1,0 +1,133 @@
+{
+  "scope": "Relecture des supports, consignes, réponses ou corrections, indices et options des 120 exercices des lots 08 à 11",
+  "status": "propositions à appliquer",
+  "findings": [
+    {
+      "id": "LEX-R-A-homophonie-1",
+      "issue": "Couple conte/compte déjà au niveau guidé",
+      "proposal": "Remplacer par Le coût du voyage / un coup de vent ; expliquer les sens et l’homophonie."
+    },
+    {
+      "id": "LEX-R-G-homophonie-3",
+      "issue": "Sceau absent du support",
+      "proposal": "Présenter saut, seau et sceau dans le support ou demander de compléter une phrase."
+    },
+    {
+      "id": "LEX-R-G-paronymie-2",
+      "issue": "Indice répète la définition",
+      "proposal": "Repère la construction faire une … à."
+    },
+    {
+      "id": "LEX-R-G-paronymie-3",
+      "issue": "Indice répète la définition",
+      "proposal": "Observe le rôle des éléments apportés par le témoin."
+    },
+    {
+      "id": "LEX-R-I-paronymie-1",
+      "issue": "Phrase peu naturelle",
+      "proposal": "Il fit … dans la salle. Correction : irruption."
+    },
+    {
+      "id": "LEX-R-I-paronymie-3",
+      "issue": "Indice donne les deux définitions dans l’ordre",
+      "proposal": "Cherchez lequel désigne une situation et lequel désigne une hypothèse, puis donnez un exemple pour chacun ; ne pas fournir cette distinction avant demande d’aide."
+    },
+    {
+      "id": "LEX-R-I-paronymie-4",
+      "issue": "Indice trop direct",
+      "proposal": "Observez les compléments des verbes."
+    },
+    {
+      "id": "LEX-R-A-paronymie-1",
+      "issue": "Même couple que guidé",
+      "proposal": "Conserver si réinvestissement espacé ; sinon remplacer par L’orateur prononce une allocation."
+    },
+    {
+      "id": "LEX-R-A-paronymie-2",
+      "issue": "Même couple que guidé",
+      "proposal": "Conserver en réinvestissement espacé, pas dans la même série."
+    },
+    {
+      "id": "LEX-R-G-polysemie-4",
+      "issue": "Indice donne réponse",
+      "proposal": "Compare les deux compléments du nom."
+    },
+    {
+      "id": "LEX-R-A-polysemie-2",
+      "issue": "Défendre l’entrée ambigu : protéger ou interdire",
+      "proposal": "Remplacer par Le règlement défend aux visiteurs d’entrer dans la salle."
+    },
+    {
+      "id": "LEX-R-A-polysemie-5",
+      "issue": "Exemple banc nécessite vérification lexicographique",
+      "proposal": "Conserver la question de méthode ; vérifier le traitement dictionnairique avant de classer les emplois."
+    },
+    {
+      "id": "LEX-R-I-champ-semantique-3",
+      "issue": "Indice fournit distinction attendue",
+      "proposal": "Comparez les compléments du nom blessure."
+    },
+    {
+      "id": "LEX-R-A-champ-semantique-3",
+      "issue": "Comparaison explicite plutôt que transfert lexical central",
+      "proposal": "Remplacer par La nouvelle enflamma les conversations ; analyser enflammer au figuré."
+    },
+    {
+      "id": "LEX-R-I-sens-contexte-1",
+      "issue": "Indices établissent dégradation mais pas ancienneté",
+      "proposal": "Ajouter Depuis des décennies, aucun entretien n’avait été effectué."
+    },
+    {
+      "id": "LEX-R-A-sens-contexte-5",
+      "issue": "Contexte trop pauvre pour déduction autonome",
+      "proposal": "Ajouter Il demeura quelques instants sans voix, incapable de répondre."
+    },
+    {
+      "id": "LEX-R-I-denotation-connotation-1",
+      "issue": "Indice donne protection",
+      "proposal": "Comparez les deux mots dans la situation de fuite."
+    },
+    {
+      "id": "LEX-R-I-denotation-connotation-3",
+      "issue": "Indice donne associations",
+      "proposal": "Comparez le rôle des racines pour une plante et le lien du personnage à son passé."
+    },
+    {
+      "id": "LEX-R-I-denotation-connotation-4",
+      "issue": "Indice fournit sens et connotation",
+      "proposal": "Pensez à la forme et à la fonction du cocon."
+    },
+    {
+      "id": "LEX-R-I-connotations-jugement-3",
+      "issue": "Consigne de justification superflue pour simple réécriture",
+      "proposal": "Retirer la phrase ajoutée ou demander explicitement de nommer le mot supprimé."
+    },
+    {
+      "id": "LEX-R-I-connotations-jugement-1",
+      "issue": "Discours téméraire peu naturel",
+      "proposal": "Remplacer par Une décision audacieuse / une décision téméraire."
+    },
+    {
+      "id": "LEX-R-I-connotations-litterature-2",
+      "issue": "Conserver sa récolte ne prouve pas manque de générosité",
+      "proposal": "Ajouter qu’il avait promis de la partager avec les voisins."
+    },
+    {
+      "id": "LEX-R-I-connotations-litterature-4",
+      "issue": "Enfant indique catégorie d’âge et non âge précis",
+      "proposal": "Préciser catégorie d’âge ; intrus indique une présence perçue comme non autorisée."
+    },
+    {
+      "id": "LEX-R-A-connotations-litterature-3",
+      "issue": "Ancre : maintien en position plutôt que stabilité absolue",
+      "proposal": "Expliquer le soutien et le maintien d’un repère face aux difficultés."
+    }
+  ],
+  "remaining": [
+    "Appliquer les corrections des trois rapports",
+    "Vérification lexicographique",
+    "Comparaison avec WordPress",
+    "Relecture des critères et explications QCM",
+    "Consolidation et tests"
+  ]
+}
