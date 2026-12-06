@@ -46,16 +46,16 @@
           },
           {
             "id": "LEX-R-G-hyperonymie-4",
-            "text": "Roman, nouvelle, conte",
-            "prompt": "Quel terme les englobe le mieux ?",
-            "answer": "Récit littéraire",
+            "text": "Sonnet, ode, ballade",
+            "prompt": "Quel terme générique peut désigner ces trois formes dans un recueil de poésie ?",
+            "answer": "Poème",
             "options": [
-              "Récit littéraire",
-              "Chapitre",
-              "Narrateur"
+              "Strophe",
+              "Poème",
+              "Vers"
             ],
-            "explanation": "Ces genres relèvent du récit littéraire.",
-            "hint": "Distingue le texte de ses éléments."
+            "explanation": "Le sonnet, l’ode et la ballade sont des formes de poèmes. La strophe et le vers sont des éléments qui peuvent les constituer.",
+            "hint": "Cherchez le nom qui désigne le texte entier."
           },
           {
             "id": "LEX-R-G-hyperonymie-5",
