@@ -85,13 +85,13 @@
           },
           {
             "id": "LEX-R-I-synonymie-2",
-            "text": "Une demeure / une baraque",
-            "prompt": "Expliquez la différence de registre.",
-            "hint": "Pensez au niveau de langue.",
-            "correction": "Les deux peuvent désigner une habitation, mais demeure est plus soutenu et baraque familier, parfois péjoratif.",
+            "text": "Un travail / un boulot",
+            "prompt": "Expliquez la différence de registre entre ces deux noms.",
+            "hint": "Dans quelle situation de communication emploieriez-vous chaque mot ?",
+            "correction": "Les deux noms peuvent désigner une activité professionnelle. Travail appartient au registre courant ; boulot appartient au registre familier.",
             "criteria": [
-              "Je relève le sens commun.",
-              "Je distingue les registres."
+              "Je relève le sens commun dans le contexte professionnel.",
+              "J'identifie le registre courant de travail et le registre familier de boulot."
             ]
           },
           {
