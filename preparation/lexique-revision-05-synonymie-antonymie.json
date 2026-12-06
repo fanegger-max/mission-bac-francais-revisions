@@ -109,7 +109,7 @@
             "id": "LEX-R-I-synonymie-4",
             "text": "L’auteur souligne le contraste.",
             "prompt": "Proposez une reformulation adaptée à un commentaire.",
-            "hint": "Pensez à ce qui est mis en évidence.",
+            "hint": "Cherchez une expression verbale qui décrit le rôle du procédé dans le texte.",
             "correction": "L’auteur met en évidence le contraste ou insiste sur le contraste.",
             "criteria": [
               "Je conserve l’idée de mise en relief.",
@@ -134,7 +134,7 @@
             "text": "Le personnage murmure, chuchote, bredouille.",
             "prompt": "Expliquez les différences entre ces verbes de parole.",
             "hint": null,
-            "correction": "Murmurer et chuchoter évoquent une voix basse ; bredouiller insiste sur une articulation hésitante ou confuse.",
+            "correction": "Murmurer : parler à voix basse ; chuchoter : parler très bas, généralement pour ne pas être entendu des autres ; bredouiller : parler de façon hésitante ou peu distincte.",
             "criteria": [
               "Je relève les sens proches.",
               "Je distingue les nuances."
@@ -156,7 +156,7 @@
             "text": "Le discours est persuasif / convaincant.",
             "prompt": "Expliquez pourquoi ces adjectifs sont proches sans être toujours interchangeables.",
             "hint": null,
-            "correction": "Les deux évoquent l’adhésion du destinataire ; persuasif insiste sur la capacité à persuader, convaincant sur la force ou la crédibilité de ce qui emporte l’adhésion.",
+            "correction": "Persuasif souligne la capacité à obtenir l’adhésion ; convaincant qualifie ce qui suscite l’adhésion par sa force ou sa crédibilité. Les deux sens se recoupent.",
             "criteria": [
               "Je relève le sens commun.",
               "Je nuance sans imposer une opposition absolue."
@@ -232,7 +232,7 @@
           },
           {
             "id": "LEX-R-G-antonymie-4",
-            "text": "Un personnage lucide",
+            "text": "Un personnage lucide comprend les intentions de son rival et ne se laisse pas tromper.",
             "prompt": "Quel adjectif s’oppose à lucide dans ce contexte ?",
             "answer": "Aveuglé",
             "options": [
@@ -263,7 +263,7 @@
             "text": "Un ton élogieux",
             "prompt": "Proposez un antonyme adapté à une analyse littéraire.",
             "hint": "Pensez au jugement porté.",
-            "correction": "Un ton dépréciatif ou critique, au sens négatif, s’oppose à un ton élogieux.",
+            "correction": "Un ton dépréciatif ou désapprobateur ; critique convient également si le sens négatif est explicité.",
             "criteria": [
               "Je propose un adjectif adapté.",
               "Je distingue éloge et dépréciation."
