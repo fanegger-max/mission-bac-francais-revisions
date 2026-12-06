@@ -74,10 +74,10 @@
         "intermediate": [
           {
             "id": "LEX-R-I-sens-contexte-1",
-            "text": "La demeure était vétuste : les planchers menaçaient de céder et les murs se fissuraient.",
+            "text": "La demeure était vétuste : les planchers menaçaient de céder et les murs se fissuraient. Depuis des décennies, aucun entretien n’avait été effectué.",
             "prompt": "Déduisez le sens de vétuste et citez deux indices.",
             "hint": "Observez l’état des lieux.",
-            "correction": "Vétuste signifie dégradé par l’ancienneté. Les planchers menacent de céder et les murs se fissurent.",
+            "correction": "Vétuste signifie dégradé par l’ancienneté. Les planchers menacent de céder, les murs se fissurent et l’entretien manque depuis des décennies : deux indices pertinents suffisent.",
             "criteria": [
               "Je propose un sens adapté.",
               "Je cite deux indices."
@@ -175,10 +175,10 @@
           },
           {
             "id": "LEX-R-A-sens-contexte-5",
-            "text": "Le personnage resta interdit devant cette révélation.",
+            "text": "Le personnage resta interdit devant cette révélation. Il demeura quelques instants sans voix, incapable de répondre.",
             "prompt": "Proposez un sens plausible et indiquez ce que le contexte ne permet pas de déterminer.",
             "hint": null,
-            "correction": "Interdit signifie ici stupéfait ou déconcerté. La révélation suggère la surprise, mais ne permet pas de déterminer exactement son émotion ni sa cause précise.",
+            "correction": "Interdit signifie ici stupéfait ou déconcerté. Sans voix et incapable de répondre éclairent ce sens ; le contexte ne précise pas exactement la nature de son émotion.",
             "criteria": [
               "Je propose un sens contextualisé.",
               "Je distingue indice et certitude."
@@ -262,7 +262,7 @@
             "id": "LEX-R-I-denotation-connotation-1",
             "text": "Une maison / un refuge",
             "prompt": "Comparez le sens et les associations de ces noms dans un récit où un personnage fuit un danger.",
-            "hint": "Pensez à la protection.",
+            "hint": "Comparez les deux mots dans la situation de fuite.",
             "correction": "Maison désigne un bâtiment d’habitation ; refuge insiste sur la protection et peut évoquer la sécurité.",
             "criteria": [
               "Je distingue les sens.",
@@ -284,7 +284,7 @@
             "id": "LEX-R-I-denotation-connotation-3",
             "text": "Il retrouva enfin ses racines.",
             "prompt": "Expliquez le sens concret de racines et les associations de cet emploi figuré.",
-            "hint": "Pensez à l’origine et à l’attachement.",
+            "hint": "Comparez le rôle des racines pour une plante et le lien du personnage à son passé.",
             "correction": "Les racines fixent et nourrissent une plante ; ici elles évoquent les origines, l’appartenance et l’attachement.",
             "criteria": [
               "Je distingue les emplois.",
@@ -295,7 +295,7 @@
             "id": "LEX-R-I-denotation-connotation-4",
             "text": "La chambre était un cocon.",
             "prompt": "Expliquez le sens du nom et les associations qu’il suscite ici.",
-            "hint": "Pensez à une enveloppe protectrice.",
+            "hint": "Pensez à la forme et à la fonction du cocon.",
             "correction": "Un cocon est une enveloppe produite par certaines larves ; l’image évoque ici la protection, l’intimité et éventuellement l’isolement.",
             "criteria": [
               "Je donne le sens concret.",
