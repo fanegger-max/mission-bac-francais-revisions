@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "status": "review-proposals",
+  "scope": [
+    "13D",
+    "13E"
+  ],
+  "reviewed": 60,
+  "findings": [
+    {
+      "id": "LEX-PRO-13D-synonymie-2",
+      "issue": "Indice donne un synonyme attendu.",
+      "proposal": "Remplacer par « Dans quel cas une remarque aide-t-elle à résoudre un problème ? »"
+    },
+    {
+      "id": "LEX-PRO-13D-synonymie-3",
+      "issue": "Hésitant ne restitue pas exactement perplexe.",
+      "proposal": "Proposer « déconcerté » à la place de « hésitant » ; perplexe signifie embarrassé, ne sachant que penser."
+    },
+    {
+      "id": "LEX-PRO-13D-synonymie-5",
+      "issue": "Substitution de dénonce à dit que entraîne une construction maladroite.",
+      "proposal": "Demander de reformuler la phrase entière : « L’auteur affirme que le pouvoir est injuste » / « L’auteur dénonce l’injustice du pouvoir »."
+    },
+    {
+      "id": "LEX-PRO-13D-synonymie-6",
+      "issue": "Indice répète la consigne.",
+      "proposal": "Demander d’imaginer un regard que le personnage cherche à dissimuler."
+    },
+    {
+      "id": "LEX-PRO-13D-synonymie-10",
+      "issue": "Récuser une accusation est moins naturel que contester ou rejeter.",
+      "proposal": "Accepter « rejette l’accusation », « remet en cause l’accusation » ; distinguer refus de répondre et contestation."
+    },
+    {
+      "id": "LEX-PRO-13D-antonymie-1",
+      "issue": "Consigne exige adjectif, correction inclut locution.",
+      "proposal": "Préciser « un adjectif ou une expression adjectivale » ; accepter claire, univoque, sans ambiguïté."
+    },
+    {
+      "id": "LEX-PRO-13D-antonymie-2",
+      "issue": "Peu abondante est une négation graduée, non un antonyme lexical.",
+      "proposal": "Distinguer maigre ou faible des reformulations négatives."
+    },
+    {
+      "id": "LEX-PRO-13D-antonymie-7",
+      "issue": "Amplifier les risques peut signifier les augmenter réellement.",
+      "proposal": "Retenir « exagère » ou « surestime les risques » pour le jugement porté sur leur importance."
+    },
+    {
+      "id": "LEX-PRO-13D-hyperonymie-5",
+      "issue": "Fleurs désigne ici les plantes à fleurs par métonymie ; espèces n’est pas toujours exact.",
+      "proposal": "Accepter « plantes à fleurs » ou « fleurs » en contexte ; perte des noms précis."
+    },
+    {
+      "id": "LEX-PRO-13D-hyperonymie-9",
+      "issue": "Exercice de précision rédactionnelle plutôt que relation hyperonymique stricte.",
+      "proposal": "Étiqueter aussi expression écrite ; accepter « procédés argumentatifs » et exemples pertinents."
+    },
+    {
+      "id": "LEX-PRO-13D-hyperonymie-10",
+      "issue": "Palais peut avoir des fonctions non résidentielles.",
+      "proposal": "Préciser le contexte résidentiel : « Les personnages habitent respectivement une demeure, une masure et un palais. »"
+    },
+    {
+      "id": "LEX-PRO-13E-champ-lexical-identification-10",
+      "issue": "Aucun/aucune sont des marqueurs de négation, pas des mots du champ lexical au même titre que désert.",
+      "proposal": "Distinguer désert et immobilité, déterminants négatifs et termes dont la présence est niée."
+    },
+    {
+      "id": "LEX-PRO-13E-champs-lexicaux-relations-2",
+      "issue": "Champ du vent trop pauvre et gonflait non spécifique.",
+      "proposal": "Support : « Les rafales de vent soufflaient avec violence ; les marins réduisaient la voilure et manœuvraient le navire. » Champs du vent et de la navigation."
+    },
+    {
+      "id": "LEX-PRO-13E-champs-lexicaux-relations-8",
+      "issue": "Admiraient n’appartient pas intrinsèquement au luxe.",
+      "proposal": "Retenir dorures et lustres comme indices contextualisés ; admiration comme attitude."
+    },
+    {
+      "id": "LEX-PRO-13E-champs-lexicaux-interpretation-2",
+      "issue": "Grincement pas nécessairement bruit sec.",
+      "proposal": "Décrire des bruits distincts dont la succession nocturne peut créer une tension."
+    },
+    {
+      "id": "LEX-PRO-13E-champs-lexicaux-interpretation-3",
+      "issue": "Indice redondant.",
+      "proposal": "Demander de distinguer ce que le personnage pourrait voir, entendre ou sentir."
+    },
+    {
+      "id": "LEX-PRO-13E-champs-lexicaux-interpretation-5",
+      "issue": "Correction circulaire autorité/autoritaire.",
+      "proposal": "Expliquer que ordres, exigeait et menaçait montrent une autorité fondée sur la contrainte et la menace de punition."
+    },
+    {
+      "id": "LEX-PRO-13E-champs-lexicaux-interpretation-6",
+      "issue": "Souvenirs effacés encombrant un tiroir : image peu claire.",
+      "proposal": "« Les lettres jaunies, les photographies fanées et les cartes postales décolorées encombraient le tiroir. » Distinguer traces matérielles du passé et altération."
+    },
+    {
+      "id": "LEX-PRO-13E-champs-lexicaux-interpretation-9",
+      "issue": "Opposition éclat/indifférence gagnerait à être matérialisée.",
+      "proposal": "« Pourtant, les passants se croisaient sans un regard. » Interprétation possible : éclat des lieux contrastant avec froideur des relations."
+    }
+  ],
+  "limitations": [
+    "Relecture des supports, consignes, corrections et indices ; propositions non appliquées.",
+    "Aucune modification du catalogue actif ; pas de comparaison exhaustive WordPress."
+  ]
+}
