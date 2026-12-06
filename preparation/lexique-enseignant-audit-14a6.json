@@ -1,0 +1,20 @@
+{
+  "count": 240,
+  "modules": 24,
+  "uniqueIds": 240,
+  "comparison": {
+    "revisionCount": 330,
+    "method": "Jaccard des ensembles de mots normalisés",
+    "threshold": 0.65,
+    "matchesBefore": 1,
+    "changedId": "LEX-PRO-13D-hyperonymie-4",
+    "newSupport": "Soprano, alto, ténor, basse"
+  },
+  "status": "partial-validation",
+  "pending": [
+    "Recalcul après remplacement et comparaison des supports WordPress",
+    "Vérification documentaire des emprunts et ZFE",
+    "Relecture exhaustive post-correction et contrôle sémantique des quasi-doublons",
+    "Intégration et droits d’accès"
+  ]
+}
