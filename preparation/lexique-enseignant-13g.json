@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "id": "polysemie",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13G-polysemie-1",
+          "level": "guided",
+          "support": "Le médecin ausculte le patient. Le journaliste ausculte la société.",
+          "prompt": "Expliquez les deux emplois de « ausculter » et leur lien de sens.",
+          "correction": "Examiner médicalement ; examiner attentivement le fonctionnement de la société.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-2",
+          "level": "guided",
+          "support": "La clé ouvre le portail. Cette découverte est la clé de l’énigme.",
+          "prompt": "Expliquez les deux emplois de « clé » et leur lien de sens.",
+          "correction": "Instrument ouvrant une serrure ; élément permettant de résoudre une difficulté.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-3",
+          "level": "guided",
+          "support": "Le jardinier taille la haie. Le sculpteur taille le marbre.",
+          "prompt": "Expliquez les deux emplois de « tailler » et leur lien de sens.",
+          "correction": "Couper des branches pour donner une forme ; travailler la pierre en enlevant de la matière.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-4",
+          "level": "guided",
+          "support": "Le train suit une ligne droite. Elle écrit une ligne de son journal.",
+          "prompt": "Expliquez les deux emplois de « ligne » et leur lien de sens.",
+          "correction": "Trajectoire rectiligne ; rangée de mots écrits.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-5",
+          "level": "intermediate",
+          "support": "Le professeur relève une erreur. Le coureur relève la tête.",
+          "prompt": "Expliquez les deux emplois de « relever » et leur lien de sens.",
+          "correction": "Signaler ou repérer ; redresser.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-6",
+          "level": "intermediate",
+          "support": "Le mur présente une fissure. Le couple traverse une crise qui fissure sa confiance.",
+          "prompt": "Expliquez les deux emplois de « fissure et fissurer » et leur lien de sens.",
+          "correction": "Fente matérielle ; fragilisation figurée de la confiance. Idée commune de rupture.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-7",
+          "level": "intermediate",
+          "support": "Le tissu est fin. Son analyse est fine.",
+          "prompt": "Expliquez les deux emplois de « fin » et leur lien de sens.",
+          "correction": "Peu épais ; subtil ou nuancé.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-8",
+          "level": "intermediate",
+          "support": "Le musicien joue une pièce. Le mécanicien remplace une pièce.",
+          "prompt": "Expliquez les deux emplois de « pièce » et leur lien de sens.",
+          "correction": "Composition musicale ; élément d’un mécanisme.",
+          "hint": "Comparez les situations et les compléments.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-9",
+          "level": "autonomous",
+          "support": "Le médecin suit le cours de la maladie. Le géographe étudie le cours du fleuve.",
+          "prompt": "Expliquez les deux emplois de « cours » et leur lien de sens. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Évolution de la maladie ; trajet du fleuve. Idée commune de déroulement ou de progression.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-polysemie-10",
+          "level": "autonomous",
+          "support": "Le critique parle de la construction du roman, tandis que le maçon achève la construction du mur.",
+          "prompt": "Expliquez les deux emplois de « construction » et leur lien de sens. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Organisation des éléments narratifs ; réalisation matérielle d’un ouvrage. L’emploi abstrait désigne l’agencement du récit.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "sens-propre-figure",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-1",
+          "level": "guided",
+          "support": "La bougie éclaire la pièce. Cet exemple éclaire le raisonnement.",
+          "prompt": "Expliquez le sens figuré de « éclairer » et l’image qui le motive.",
+          "correction": "Le second emploi signifie rendre plus compréhensible ; la lumière représente la compréhension.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-2",
+          "level": "guided",
+          "support": "Le chat bondit sur la table. Le prix du billet bondit.",
+          "prompt": "Expliquez le sens figuré de « bondir » et l’image qui le motive.",
+          "correction": "Le second emploi signifie augmenter brusquement ; le mouvement physique représente une variation de prix.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-3",
+          "level": "guided",
+          "support": "Le menuisier rabote une planche. Le budget a été raboté.",
+          "prompt": "Expliquez le sens figuré de « raboter » et l’image qui le motive.",
+          "correction": "Le second emploi signifie réduire le budget ; l’enlèvement de matière représente une diminution.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-4",
+          "level": "guided",
+          "support": "Le soleil réchauffe la terrasse. Son sourire réchauffe les cœurs.",
+          "prompt": "Expliquez le sens figuré de « réchauffer » et l’image qui le motive.",
+          "correction": "Le second emploi signifie réconforter ; la chaleur physique représente le bien-être affectif.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-5",
+          "level": "intermediate",
+          "support": "Une épaisse brume enveloppait la vallée. Un mystère enveloppait cette disparition.",
+          "prompt": "Expliquez le sens figuré de « envelopper » et l’image qui le motive.",
+          "correction": "Entourer physiquement ; entourer d’incertitude. L’image suggère que la vérité est difficile à percevoir.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-6",
+          "level": "intermediate",
+          "support": "Les reproches du père écrasaient son fils.",
+          "prompt": "Expliquez le sens figuré de « écraser » et l’image qui le motive.",
+          "correction": "Accabler ; le poids physique évoque une pression morale.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-7",
+          "level": "intermediate",
+          "support": "Le débat s’enlise dans des détails secondaires.",
+          "prompt": "Expliquez le sens figuré de « s’enliser » et l’image qui le motive.",
+          "correction": "Ne plus progresser ; image d’un déplacement bloqué dans un sol meuble.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-8",
+          "level": "intermediate",
+          "support": "La nouvelle a ravivé une ancienne querelle.",
+          "prompt": "Expliquez le sens figuré de « raviver » et l’image qui le motive.",
+          "correction": "Relancer une querelle atténuée ; rendre de nouveau vif, comme un feu.",
+          "hint": "Imaginez le sens concret du mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-9",
+          "level": "autonomous",
+          "support": "Le personnage tisse patiemment un réseau d’alliances.",
+          "prompt": "Expliquez le sens figuré de « tisser » et l’image qui le motive. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Construire progressivement des relations ; les fils entrecroisés suggèrent un ensemble organisé.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-propre-figure-10",
+          "level": "autonomous",
+          "support": "Le silence du père creusait un fossé entre les deux frères.",
+          "prompt": "Expliquez le sens figuré de « creuser un fossé » et l’image qui le motive. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Accentuer leur éloignement relationnel ; l’obstacle physique représente la séparation affective.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    },
+    {
+      "id": "sens-contexte",
+      "exercises": [
+        {
+          "id": "LEX-PRO-13G-sens-contexte-1",
+          "level": "guided",
+          "support": "Le chemin était escarpé : il fallait s’aider des mains pour gravir la pente.",
+          "prompt": "Déduisez le sens de « escarpé » en contexte et justifiez votre réponse.",
+          "correction": "Très pentu ; « s’aider des mains pour gravir la pente ».",
+          "hint": "Repérez les indices qui éclairent le mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-2",
+          "level": "guided",
+          "support": "Le discours était décousu : les idées se succédaient sans lien logique.",
+          "prompt": "Déduisez le sens de « décousu » en contexte et justifiez votre réponse.",
+          "correction": "Mal organisé, incohérent ; « sans lien logique ».",
+          "hint": "Repérez les indices qui éclairent le mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-3",
+          "level": "guided",
+          "support": "Elle demeura impassible : ni les insultes ni les compliments ne modifièrent son expression.",
+          "prompt": "Déduisez le sens de « impassible » en contexte et justifiez votre réponse.",
+          "correction": "Qui ne manifeste pas d’émotion ; « ne modifièrent son expression ».",
+          "hint": "Repérez les indices qui éclairent le mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-4",
+          "level": "guided",
+          "support": "Le terrain était aride ; aucune plante ne poussait sur cette terre desséchée.",
+          "prompt": "Déduisez le sens de « aride » en contexte et justifiez votre réponse.",
+          "correction": "Très sec ; « terre desséchée ».",
+          "hint": "Repérez les indices qui éclairent le mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-5",
+          "level": "intermediate",
+          "support": "Le témoin se montra évasif : il répondit sans donner de date ni de nom.",
+          "prompt": "Déduisez le sens de « évasif » en contexte et justifiez votre réponse.",
+          "correction": "Qui évite de donner des précisions ; « sans donner de date ni de nom ».",
+          "hint": "Repérez les indices qui éclairent le mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-6",
+          "level": "intermediate",
+          "support": "Son enthousiasme fut éphémère : dès le lendemain, il abandonna le projet.",
+          "prompt": "Déduisez le sens de « éphémère » en contexte et justifiez votre réponse.",
+          "correction": "De courte durée ; « dès le lendemain ».",
+          "hint": "Repérez les indices qui éclairent le mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-7",
+          "level": "intermediate",
+          "support": "Le propriétaire se montrait inflexible : malgré les demandes répétées, il refusait toute modification du contrat.",
+          "prompt": "Déduisez le sens de « inflexible » en contexte et justifiez votre réponse.",
+          "correction": "Qui ne cède pas ; « refusait toute modification » malgré les demandes.",
+          "hint": "Repérez les indices qui éclairent le mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-8",
+          "level": "intermediate",
+          "support": "Le narrateur décrit un logement insalubre : les murs sont moisis et l’eau potable manque.",
+          "prompt": "Déduisez le sens de « insalubre » en contexte et justifiez votre réponse.",
+          "correction": "Nuisible à la santé ou contraire à l’hygiène ; murs moisis et manque d’eau potable.",
+          "hint": "Repérez les indices qui éclairent le mot.",
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-9",
+          "level": "autonomous",
+          "support": "Le personnage accueillit la proposition avec défiance. Il exigea des garanties avant de signer.",
+          "prompt": "Déduisez le sens de « défiance » en contexte et justifiez votre réponse. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Méfiance, manque de confiance ; l’exigence de garanties indique une réserve, sans prouver une hostilité personnelle.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        },
+        {
+          "id": "LEX-PRO-13G-sens-contexte-10",
+          "level": "autonomous",
+          "support": "Le discours semblait conciliant : l’orateur reconnaissait les objections de ses adversaires et proposait un compromis.",
+          "prompt": "Déduisez le sens de « conciliant » en contexte et justifiez votre réponse. Appuyez-vous précisément sur des éléments tirés du texte.",
+          "correction": "Disposé à rechercher un accord ; reconnaissance des objections et proposition de compromis. Le texte ne prouve pas sa sincérité.",
+          "hint": null,
+          "editable": true,
+          "format": "written"
+        }
+      ]
+    }
+  ]
+}
