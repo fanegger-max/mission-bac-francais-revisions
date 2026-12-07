@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "module": "derivation",
+      "groups": [
+        {
+          "id": "nom-action",
+          "label": "Verbe → nom d’action ou de processus",
+          "exerciseIds": [
+            "LEX-PRO-13A-derivation-1",
+            "LEX-PRO-13A-derivation-3",
+            "LEX-PRO-13A-derivation-6",
+            "LEX-PRO-13A-derivation-8",
+            "LEX-PRO-13A-derivation-9",
+            "LEX-R-G-derivation-1",
+            "LEX-R-G-derivation-3",
+            "LEX-R-G-derivation-4",
+            "LEX-R-I-derivation-1",
+            "LEX-R-I-derivation-2",
+            "LEX-R-I-derivation-3",
+            "LEX-R-I-derivation-5",
+            "LEX-R-A-derivation-1",
+            "LEX-R-A-derivation-2",
+            "LEX-R-A-derivation-3",
+            "LEX-R-A-derivation-5"
+          ]
+        },
+        {
+          "id": "nom-etat",
+          "label": "Adjectif → nom de qualité ou d’état",
+          "exerciseIds": [
+            "LEX-PRO-13A-derivation-10",
+            "LEX-R-G-derivation-2"
+          ]
+        },
+        {
+          "id": "adverbe",
+          "label": "Adjectif → adverbe",
+          "exerciseIds": [
+            "LEX-PRO-13A-derivation-2",
+            "LEX-PRO-13A-derivation-5"
+          ]
+        },
+        {
+          "id": "verbe",
+          "label": "Adjectif → verbe de transformation",
+          "exerciseIds": [
+            "LEX-PRO-13A-derivation-4",
+            "LEX-PRO-13A-derivation-8",
+            "LEX-PRO-13A-derivation-9",
+            "LEX-R-I-derivation-4",
+            "LEX-R-A-derivation-1",
+            "LEX-R-A-derivation-2",
+            "LEX-R-A-derivation-3",
+            "LEX-R-A-derivation-4",
+            "LEX-R-A-derivation-5"
+          ]
+        },
+        {
+          "id": "prefixation",
+          "label": "Préfixation et modification du sens",
+          "exerciseIds": [
+            "LEX-PRO-13A-derivation-2",
+            "LEX-PRO-13A-derivation-3",
+            "LEX-PRO-13A-derivation-6",
+            "LEX-PRO-13A-derivation-10",
+            "LEX-R-G-derivation-5",
+            "LEX-R-I-derivation-5",
+            "LEX-R-A-derivation-4"
+          ]
+        },
+        {
+          "id": "base",
+          "label": "Identifier la base immédiate",
+          "exerciseIds": [
+            "LEX-PRO-13A-derivation-1",
+            "LEX-PRO-13A-derivation-5",
+            "LEX-R-G-derivation-1",
+            "LEX-R-G-derivation-3",
+            "LEX-R-I-derivation-1",
+            "LEX-R-I-derivation-2",
+            "LEX-R-I-derivation-3"
+          ]
+        },
+        {
+          "id": "radical",
+          "label": "Variantes du radical et parenté",
+          "exerciseIds": [
+            "LEX-PRO-13A-derivation-7",
+            "LEX-R-I-derivation-4",
+            "LEX-R-A-derivation-1",
+            "LEX-R-A-derivation-2",
+            "LEX-R-A-derivation-3",
+            "LEX-R-A-derivation-4",
+            "LEX-R-A-derivation-5"
+          ]
+        },
+        {
+          "id": "analyse",
+          "label": "Nominalisation et interprétation en contexte",
+          "exerciseIds": [
+            "LEX-PRO-13A-derivation-6",
+            "LEX-PRO-13A-derivation-7",
+            "LEX-PRO-13A-derivation-8",
+            "LEX-PRO-13A-derivation-9",
+            "LEX-PRO-13A-derivation-10"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "familles",
+      "groups": [
+        {
+          "id": "bois",
+          "label": "Bois",
+          "exerciseIds": [
+            "LEX-R-G-familles-1"
+          ]
+        },
+        {
+          "id": "dent",
+          "label": "Dent",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-1",
+            "LEX-R-G-familles-5"
+          ]
+        },
+        {
+          "id": "plume",
+          "label": "Plume",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-2",
+            "LEX-R-G-familles-4"
+          ]
+        },
+        {
+          "id": "neige",
+          "label": "Neige",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-3"
+          ]
+        },
+        {
+          "id": "lumiere",
+          "label": "Lumière",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-4"
+          ]
+        },
+        {
+          "id": "fleur",
+          "label": "Fleur",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-5"
+          ]
+        },
+        {
+          "id": "pierre",
+          "label": "Pierre",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-6",
+            "LEX-R-G-familles-3"
+          ]
+        },
+        {
+          "id": "honte",
+          "label": "Honte",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-7"
+          ]
+        },
+        {
+          "id": "clair",
+          "label": "Clair",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-8"
+          ]
+        },
+        {
+          "id": "liberte",
+          "label": "Liberté et enfermement",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-9"
+          ]
+        },
+        {
+          "id": "memoire",
+          "label": "Mémoire",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-10"
+          ]
+        },
+        {
+          "id": "sel",
+          "label": "Sel",
+          "exerciseIds": [
+            "LEX-R-G-familles-2"
+          ]
+        },
+        {
+          "id": "sucre",
+          "label": "Sucre",
+          "exerciseIds": [
+            "LEX-R-I-familles-1"
+          ]
+        },
+        {
+          "id": "oeil",
+          "label": "Œil",
+          "exerciseIds": [
+            "LEX-R-I-familles-2"
+          ]
+        },
+        {
+          "id": "poussiere",
+          "label": "Poussière",
+          "exerciseIds": [
+            "LEX-R-I-familles-3"
+          ]
+        },
+        {
+          "id": "bruit",
+          "label": "Bruit",
+          "exerciseIds": [
+            "LEX-R-I-familles-4"
+          ]
+        },
+        {
+          "id": "cendre",
+          "label": "Cendre",
+          "exerciseIds": [
+            "LEX-R-I-familles-5"
+          ]
+        },
+        {
+          "id": "lune",
+          "label": "Lune",
+          "exerciseIds": [
+            "LEX-R-A-familles-1"
+          ]
+        },
+        {
+          "id": "mur",
+          "label": "Mur",
+          "exerciseIds": [
+            "LEX-R-A-familles-2"
+          ]
+        },
+        {
+          "id": "main",
+          "label": "Main",
+          "exerciseIds": [
+            "LEX-R-A-familles-3"
+          ]
+        },
+        {
+          "id": "pain",
+          "label": "Pain",
+          "exerciseIds": [
+            "LEX-R-A-familles-4"
+          ]
+        },
+        {
+          "id": "pluie",
+          "label": "Pluie",
+          "exerciseIds": [
+            "LEX-R-A-familles-5"
+          ]
+        },
+        {
+          "id": "intrus",
+          "label": "Distinguer parenté et ressemblance ou champ lexical",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-1",
+            "LEX-PRO-13B-familles-3",
+            "LEX-PRO-13B-familles-10",
+            "LEX-R-G-familles-1",
+            "LEX-R-G-familles-3",
+            "LEX-R-G-familles-4",
+            "LEX-R-I-familles-1",
+            "LEX-R-I-familles-4",
+            "LEX-R-A-familles-1",
+            "LEX-R-A-familles-2",
+            "LEX-R-A-familles-4"
+          ]
+        },
+        {
+          "id": "variantes",
+          "label": "Variations du radical et parenté historique",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-4",
+            "LEX-PRO-13B-familles-5",
+            "LEX-R-G-familles-2",
+            "LEX-R-I-familles-2",
+            "LEX-R-A-familles-1",
+            "LEX-R-A-familles-3",
+            "LEX-R-A-familles-4",
+            "LEX-R-A-familles-5"
+          ]
+        },
+        {
+          "id": "production",
+          "label": "Construire une famille de mots",
+          "exerciseIds": [
+            "LEX-PRO-13B-familles-6",
+            "LEX-PRO-13B-familles-7",
+            "LEX-PRO-13B-familles-8",
+            "LEX-PRO-13B-familles-9",
+            "LEX-PRO-13B-familles-10"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    }
+  ],
+  "policy": {
+    "deduplicateSelectionBy": "exerciseId",
+    "studentGroupLabels": false,
+    "keepWholeExercise": true
+  },
+  "limitations": [
+    "Les familles historiques ne sont pas toutes des dérivations synchroniques.",
+    "Classement par radical de référence pour les familles, et par opération pour la dérivation.",
+    "Aucune modification des exercices ou du glossaire."
+  ]
+}
