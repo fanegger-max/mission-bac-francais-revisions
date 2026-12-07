@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "module": "homophonie",
+      "groups": [
+        {
+          "id": "nature",
+          "label": "Nature et monde concret",
+          "exerciseIds": [
+            "LEX-PRO-13F-homophonie-1",
+            "LEX-PRO-13F-homophonie-2",
+            "LEX-PRO-13F-homophonie-4",
+            "LEX-PRO-13F-homophonie-5",
+            "LEX-PRO-13F-homophonie-7",
+            "LEX-PRO-13F-homophonie-8",
+            "LEX-PRO-13F-homophonie-9",
+            "LEX-R-G-homophonie-1",
+            "LEX-R-G-homophonie-3",
+            "LEX-R-I-homophonie-1",
+            "LEX-R-I-homophonie-2",
+            "LEX-R-I-homophonie-3",
+            "LEX-R-A-homophonie-2"
+          ]
+        },
+        {
+          "id": "champ-chant",
+          "label": "Champ / chant",
+          "exerciseIds": [
+            "LEX-PRO-13F-homophonie-1",
+            "LEX-R-I-homophonie-2"
+          ]
+        },
+        {
+          "id": "port-porc",
+          "label": "Port / porc",
+          "exerciseIds": [
+            "LEX-PRO-13F-homophonie-5",
+            "LEX-R-G-homophonie-1"
+          ]
+        },
+        {
+          "id": "pain-pin",
+          "label": "Pain / pin",
+          "exerciseIds": [
+            "LEX-PRO-13F-homophonie-8",
+            "LEX-R-A-homophonie-2"
+          ]
+        },
+        {
+          "id": "ecriture",
+          "label": "Écriture, récit et expression",
+          "exerciseIds": [
+            "LEX-PRO-13F-homophonie-6",
+            "LEX-PRO-13F-homophonie-10",
+            "LEX-R-G-homophonie-2"
+          ]
+        },
+        {
+          "id": "choix",
+          "label": "Choisir la graphie selon le contexte",
+          "exerciseIds": [
+            "LEX-PRO-13F-homophonie-1",
+            "LEX-PRO-13F-homophonie-2",
+            "LEX-PRO-13F-homophonie-3",
+            "LEX-PRO-13F-homophonie-4",
+            "LEX-PRO-13F-homophonie-5",
+            "LEX-PRO-13F-homophonie-10",
+            "LEX-R-G-homophonie-1",
+            "LEX-R-G-homophonie-3"
+          ]
+        },
+        {
+          "id": "sens",
+          "label": "Distinguer les sens et justifier",
+          "exerciseIds": [
+            "LEX-PRO-13F-homophonie-6",
+            "LEX-PRO-13F-homophonie-7",
+            "LEX-PRO-13F-homophonie-8",
+            "LEX-PRO-13F-homophonie-9",
+            "LEX-R-G-homophonie-2",
+            "LEX-R-I-homophonie-1",
+            "LEX-R-I-homophonie-2",
+            "LEX-R-I-homophonie-3",
+            "LEX-R-A-homophonie-1"
+          ]
+        },
+        {
+          "id": "production",
+          "label": "Produire des phrases distinctes",
+          "exerciseIds": [
+            "LEX-R-A-homophonie-2"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 18
+    },
+    {
+      "module": "homographie",
+      "groups": [
+        {
+          "id": "genre",
+          "label": "Genre grammatical et sens",
+          "exerciseIds": [
+            "LEX-PRO-13F-homographie-1",
+            "LEX-PRO-13F-homographie-2",
+            "LEX-PRO-13F-homographie-3",
+            "LEX-PRO-13F-homographie-4",
+            "LEX-R-G-homographie-2",
+            "LEX-R-A-homographie-1"
+          ]
+        },
+        {
+          "id": "classe",
+          "label": "Classes grammaticales différentes",
+          "exerciseIds": [
+            "LEX-PRO-13F-homographie-5",
+            "LEX-PRO-13F-homographie-6",
+            "LEX-PRO-13F-homographie-7",
+            "LEX-PRO-13F-homographie-8",
+            "LEX-PRO-13F-homographie-9",
+            "LEX-R-I-homographie-2",
+            "LEX-R-A-homographie-3"
+          ]
+        },
+        {
+          "id": "prononciation",
+          "label": "Prononciations différentes",
+          "exerciseIds": [
+            "LEX-PRO-13F-homographie-5",
+            "LEX-PRO-13F-homographie-6",
+            "LEX-PRO-13F-homographie-9",
+            "LEX-R-G-homographie-1",
+            "LEX-R-A-homographie-2",
+            "LEX-R-A-homographie-3"
+          ]
+        },
+        {
+          "id": "contexte",
+          "label": "Distinguer les sens en contexte",
+          "exerciseIds": [
+            "LEX-PRO-13F-homographie-1",
+            "LEX-PRO-13F-homographie-2",
+            "LEX-PRO-13F-homographie-3",
+            "LEX-PRO-13F-homographie-4",
+            "LEX-PRO-13F-homographie-7",
+            "LEX-PRO-13F-homographie-8",
+            "LEX-PRO-13F-homographie-10",
+            "LEX-R-I-homographie-1",
+            "LEX-R-I-homographie-2"
+          ]
+        },
+        {
+          "id": "mousse",
+          "label": "Mousse : genres et sens",
+          "exerciseIds": [
+            "LEX-PRO-13F-homographie-1",
+            "LEX-R-G-homographie-2"
+          ]
+        },
+        {
+          "id": "livre",
+          "label": "Livre : genres ou classes",
+          "exerciseIds": [
+            "LEX-PRO-13F-homographie-2",
+            "LEX-R-I-homographie-2"
+          ]
+        },
+        {
+          "id": "fils",
+          "label": "Fils : prononciations et sens",
+          "exerciseIds": [
+            "LEX-R-G-homographie-1",
+            "LEX-R-A-homographie-2"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 17
+    },
+    {
+      "module": "paronymie",
+      "groups": [
+        {
+          "id": "analyse",
+          "label": "Vocabulaire de l’analyse et de l’argumentation",
+          "exerciseIds": [
+            "LEX-PRO-13F-paronymie-2",
+            "LEX-PRO-13F-paronymie-5",
+            "LEX-PRO-13F-paronymie-6",
+            "LEX-PRO-13F-paronymie-7",
+            "LEX-PRO-13F-paronymie-10",
+            "LEX-R-G-paronymie-2",
+            "LEX-R-G-paronymie-3",
+            "LEX-R-G-paronymie-5",
+            "LEX-R-I-paronymie-3",
+            "LEX-R-I-paronymie-4",
+            "LEX-R-A-paronymie-1",
+            "LEX-R-A-paronymie-3",
+            "LEX-R-A-paronymie-5"
+          ]
+        },
+        {
+          "id": "attitudes",
+          "label": "Attitudes, sentiments et comportements",
+          "exerciseIds": [
+            "LEX-PRO-13F-paronymie-1",
+            "LEX-PRO-13F-paronymie-4",
+            "LEX-PRO-13F-paronymie-8",
+            "LEX-R-I-paronymie-5",
+            "LEX-R-A-paronymie-4"
+          ]
+        },
+        {
+          "id": "justice",
+          "label": "Justice et règles",
+          "exerciseIds": [
+            "LEX-PRO-13F-paronymie-3",
+            "LEX-PRO-13F-paronymie-9"
+          ]
+        },
+        {
+          "id": "temps",
+          "label": "Imminent / éminent",
+          "exerciseIds": [
+            "LEX-R-G-paronymie-1",
+            "LEX-R-A-paronymie-2"
+          ]
+        },
+        {
+          "id": "allusion",
+          "label": "Allusion / illusion",
+          "exerciseIds": [
+            "LEX-R-G-paronymie-2",
+            "LEX-R-A-paronymie-1"
+          ]
+        },
+        {
+          "id": "invoquer",
+          "label": "Évoquer / invoquer",
+          "exerciseIds": [
+            "LEX-PRO-13F-paronymie-10",
+            "LEX-R-I-paronymie-4"
+          ]
+        },
+        {
+          "id": "refuter",
+          "label": "Réfuter / récuser",
+          "exerciseIds": [
+            "LEX-PRO-13F-paronymie-7",
+            "LEX-R-A-paronymie-5"
+          ]
+        },
+        {
+          "id": "autres",
+          "label": "Autres distinctions lexicales",
+          "exerciseIds": [
+            "LEX-R-G-paronymie-4",
+            "LEX-R-I-paronymie-1",
+            "LEX-R-I-paronymie-2"
+          ]
+        },
+        {
+          "id": "correction",
+          "label": "Corriger une confusion en rédaction",
+          "exerciseIds": [
+            "LEX-PRO-13F-paronymie-9",
+            "LEX-R-A-paronymie-1",
+            "LEX-R-A-paronymie-2"
+          ]
+        },
+        {
+          "id": "nuances",
+          "label": "Expliquer les nuances et les emplois",
+          "exerciseIds": [
+            "LEX-PRO-13F-paronymie-6",
+            "LEX-PRO-13F-paronymie-7",
+            "LEX-PRO-13F-paronymie-8",
+            "LEX-PRO-13F-paronymie-10",
+            "LEX-R-I-paronymie-3",
+            "LEX-R-I-paronymie-5",
+            "LEX-R-A-paronymie-3",
+            "LEX-R-A-paronymie-4",
+            "LEX-R-A-paronymie-5"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    }
+  ],
+  "uniqueExerciseCount": 60,
+  "policy": {
+    "deduplicateSelectionBy": "exerciseId",
+    "studentGroupLabels": false,
+    "keepWholeExercise": true
+  },
+  "limitations": [
+    "Quasi-doublons à auditer : fils, mousse, pain/pin, champ/chant, port/porc, allusion/illusion, imminent/éminent, évoquer/invoquer, réfuter/récuser.",
+    "Certaines questions de paronymie guidées nécessitent une vérification des distracteurs.",
+    "Aucun exercice ni glossaire modifié."
+  ]
+}
