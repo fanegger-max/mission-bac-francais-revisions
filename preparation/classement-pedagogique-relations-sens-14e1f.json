@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "module": "synonymie",
+      "groups": [
+        {
+          "id": "analyse",
+          "label": "Verbes d’analyse et de rédaction",
+          "exerciseIds": [
+            "LEX-PRO-13D-synonymie-1",
+            "LEX-PRO-13D-synonymie-4",
+            "LEX-PRO-13D-synonymie-5",
+            "LEX-PRO-13D-synonymie-9",
+            "LEX-R-G-synonymie-3",
+            "LEX-R-I-synonymie-4",
+            "LEX-R-A-synonymie-2"
+          ]
+        },
+        {
+          "id": "sentiments",
+          "label": "Sentiments et attitudes",
+          "exerciseIds": [
+            "LEX-PRO-13D-synonymie-3",
+            "LEX-R-G-synonymie-1",
+            "LEX-R-G-synonymie-2",
+            "LEX-R-I-synonymie-3",
+            "LEX-R-A-synonymie-5",
+            "LEX-R-A-synonymie-2"
+          ]
+        },
+        {
+          "id": "parole",
+          "label": "Parole, discours et argumentation",
+          "exerciseIds": [
+            "LEX-PRO-13D-synonymie-8",
+            "LEX-PRO-13D-synonymie-10",
+            "LEX-R-A-synonymie-1",
+            "LEX-R-A-synonymie-3"
+          ]
+        },
+        {
+          "id": "jugement",
+          "label": "Jugement et appréciation",
+          "exerciseIds": [
+            "LEX-PRO-13D-synonymie-2",
+            "LEX-PRO-13D-synonymie-7",
+            "LEX-PRO-13D-synonymie-8",
+            "LEX-R-G-synonymie-4",
+            "LEX-R-G-synonymie-5",
+            "LEX-R-A-synonymie-3",
+            "LEX-R-A-synonymie-4"
+          ]
+        },
+        {
+          "id": "perception",
+          "label": "Perception et manière",
+          "exerciseIds": [
+            "LEX-PRO-13D-synonymie-6",
+            "LEX-R-I-synonymie-1"
+          ]
+        },
+        {
+          "id": "registre",
+          "label": "Registres de langue",
+          "exerciseIds": [
+            "LEX-R-I-synonymie-2",
+            "LEX-R-G-synonymie-5"
+          ]
+        },
+        {
+          "id": "contexte",
+          "label": "Nuances et sens en contexte",
+          "exerciseIds": [
+            "LEX-PRO-13D-synonymie-5",
+            "LEX-PRO-13D-synonymie-7",
+            "LEX-PRO-13D-synonymie-8",
+            "LEX-PRO-13D-synonymie-10",
+            "LEX-R-I-synonymie-5",
+            "LEX-R-A-synonymie-1",
+            "LEX-R-A-synonymie-3",
+            "LEX-R-A-synonymie-4",
+            "LEX-R-A-synonymie-5"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "antonymie",
+      "groups": [
+        {
+          "id": "jugement",
+          "label": "Jugement et appréciation",
+          "exerciseIds": [
+            "LEX-PRO-13D-antonymie-1",
+            "LEX-PRO-13D-antonymie-3",
+            "LEX-PRO-13D-antonymie-7",
+            "LEX-R-G-antonymie-1",
+            "LEX-R-G-antonymie-3",
+            "LEX-R-G-antonymie-4",
+            "LEX-R-I-antonymie-1",
+            "LEX-R-I-antonymie-5"
+          ]
+        },
+        {
+          "id": "attitudes",
+          "label": "Attitudes et relations humaines",
+          "exerciseIds": [
+            "LEX-PRO-13D-antonymie-4",
+            "LEX-PRO-13D-antonymie-6",
+            "LEX-PRO-13D-antonymie-9",
+            "LEX-R-G-antonymie-2",
+            "LEX-R-G-antonymie-5",
+            "LEX-R-A-antonymie-1",
+            "LEX-R-A-antonymie-3",
+            "LEX-R-A-antonymie-4"
+          ]
+        },
+        {
+          "id": "degre",
+          "label": "Quantité, intensité et degré",
+          "exerciseIds": [
+            "LEX-PRO-13D-antonymie-2",
+            "LEX-PRO-13D-antonymie-5",
+            "LEX-PRO-13D-antonymie-7",
+            "LEX-R-I-antonymie-2"
+          ]
+        },
+        {
+          "id": "contexte",
+          "label": "Opposition selon le contexte",
+          "exerciseIds": [
+            "LEX-PRO-13D-antonymie-3",
+            "LEX-PRO-13D-antonymie-5",
+            "LEX-PRO-13D-antonymie-6",
+            "LEX-R-I-antonymie-2",
+            "LEX-R-A-antonymie-2",
+            "LEX-R-A-antonymie-4"
+          ]
+        },
+        {
+          "id": "liberte",
+          "label": "Liberté et contrainte",
+          "exerciseIds": [
+            "LEX-PRO-13D-antonymie-9",
+            "LEX-PRO-13D-antonymie-10",
+            "LEX-R-A-antonymie-5"
+          ]
+        },
+        {
+          "id": "stabilite",
+          "label": "Précarité et stabilité",
+          "exerciseIds": [
+            "LEX-PRO-13D-antonymie-8"
+          ]
+        },
+        {
+          "id": "prefixe",
+          "label": "Antonymie par préfixation",
+          "exerciseIds": [
+            "LEX-R-I-antonymie-3"
+          ]
+        },
+        {
+          "id": "actions",
+          "label": "Actions contraires",
+          "exerciseIds": [
+            "LEX-R-I-antonymie-4"
+          ]
+        },
+        {
+          "id": "interpretation",
+          "label": "Contraste et interprétation",
+          "exerciseIds": [
+            "LEX-PRO-13D-antonymie-8",
+            "LEX-PRO-13D-antonymie-9",
+            "LEX-PRO-13D-antonymie-10",
+            "LEX-R-A-antonymie-1",
+            "LEX-R-A-antonymie-3",
+            "LEX-R-A-antonymie-5"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "hyperonymie",
+      "groups": [
+        {
+          "id": "nature",
+          "label": "Nature, animaux et végétaux",
+          "exerciseIds": [
+            "LEX-PRO-13D-hyperonymie-1",
+            "LEX-PRO-13D-hyperonymie-5",
+            "LEX-R-G-hyperonymie-2",
+            "LEX-R-I-hyperonymie-1",
+            "LEX-R-I-hyperonymie-2",
+            "LEX-R-A-hyperonymie-1",
+            "LEX-R-A-hyperonymie-5"
+          ]
+        },
+        {
+          "id": "arts",
+          "label": "Arts, musique et littérature",
+          "exerciseIds": [
+            "LEX-PRO-13D-hyperonymie-2",
+            "LEX-PRO-13D-hyperonymie-4",
+            "LEX-R-G-hyperonymie-1",
+            "LEX-R-G-hyperonymie-4",
+            "LEX-R-G-hyperonymie-5",
+            "LEX-R-I-hyperonymie-3",
+            "LEX-R-A-hyperonymie-4"
+          ]
+        },
+        {
+          "id": "objets",
+          "label": "Objets, vêtements et mobilier",
+          "exerciseIds": [
+            "LEX-PRO-13D-hyperonymie-3",
+            "LEX-PRO-13D-hyperonymie-6",
+            "LEX-PRO-13D-hyperonymie-8",
+            "LEX-R-I-hyperonymie-4",
+            "LEX-R-I-hyperonymie-5",
+            "LEX-R-A-hyperonymie-3"
+          ]
+        },
+        {
+          "id": "personnes",
+          "label": "Professions",
+          "exerciseIds": [
+            "LEX-PRO-13D-hyperonymie-7"
+          ]
+        },
+        {
+          "id": "sentiments",
+          "label": "Émotions",
+          "exerciseIds": [
+            "LEX-R-G-hyperonymie-3",
+            "LEX-R-A-hyperonymie-2"
+          ]
+        },
+        {
+          "id": "habitat",
+          "label": "Habitat",
+          "exerciseIds": [
+            "LEX-PRO-13D-hyperonymie-10"
+          ]
+        },
+        {
+          "id": "redaction",
+          "label": "Précision et reprise nominale",
+          "exerciseIds": [
+            "LEX-PRO-13D-hyperonymie-5",
+            "LEX-PRO-13D-hyperonymie-6",
+            "LEX-PRO-13D-hyperonymie-8",
+            "LEX-PRO-13D-hyperonymie-9",
+            "LEX-PRO-13D-hyperonymie-10",
+            "LEX-R-I-hyperonymie-1",
+            "LEX-R-I-hyperonymie-5",
+            "LEX-R-A-hyperonymie-1",
+            "LEX-R-A-hyperonymie-3",
+            "LEX-R-A-hyperonymie-5"
+          ]
+        },
+        {
+          "id": "hierarchie",
+          "label": "Hiérarchie et inclusion",
+          "exerciseIds": [
+            "LEX-R-I-hyperonymie-2",
+            "LEX-R-I-hyperonymie-4",
+            "LEX-R-A-hyperonymie-4"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "champ-lexical-identification",
+      "groups": [
+        {
+          "id": "navigation",
+          "label": "Navigation",
+          "exerciseIds": [
+            "LEX-PRO-13E-champ-lexical-identification-1",
+            "LEX-R-I-champ-lexical-identification-2"
+          ]
+        },
+        {
+          "id": "alimentation",
+          "label": "Boulangerie",
+          "exerciseIds": [
+            "LEX-PRO-13E-champ-lexical-identification-2"
+          ]
+        },
+        {
+          "id": "sentiments",
+          "label": "Doute, peur, jalousie et joie",
+          "exerciseIds": [
+            "LEX-PRO-13E-champ-lexical-identification-3",
+            "LEX-R-G-champ-lexical-identification-5",
+            "LEX-R-I-champ-lexical-identification-3",
+            "LEX-R-I-champ-lexical-identification-4"
+          ]
+        },
+        {
+          "id": "theatre",
+          "label": "Théâtre",
+          "exerciseIds": [
+            "LEX-PRO-13E-champ-lexical-identification-4"
+          ]
+        },
+        {
+          "id": "justice",
+          "label": "Justice",
+          "exerciseIds": [
+            "LEX-PRO-13E-champ-lexical-identification-5",
+            "LEX-R-G-champ-lexical-identification-2",
+            "LEX-R-A-champ-lexical-identification-5"
+          ]
+        },
+        {
+          "id": "meteo",
+          "label": "Pluie et météo",
+          "exerciseIds": [
+            "LEX-PRO-13E-champ-lexical-identification-6",
+            "LEX-R-G-champ-lexical-identification-3"
+          ]
+        },
+        {
+          "id": "revolte",
+          "label": "Manifestation et revendication",
+          "exerciseIds": [
+            "LEX-PRO-13E-champ-lexical-identification-7",
+            "LEX-R-G-champ-lexical-identification-4"
+          ]
+        },
+        {
+          "id": "argent",
+          "label": "Argent et dettes",
+          "exerciseIds": [
+            "LEX-PRO-13E-champ-lexical-identification-8",
+            "LEX-R-A-champ-lexical-identification-4"
+          ]
+        },
+        {
+          "id": "jardin",
+          "label": "Jardinage",
+          "exerciseIds": [
+            "LEX-PRO-13E-champ-lexical-identification-9"
+          ]
+        },
+        {
+          "id": "silence",
+          "label": "Silence et absence",
+          "exerciseIds": [
+            "LEX-PRO-13E-champ-lexical-identification-10"
+          ]
+        },
+        {
+          "id": "prison",
+          "label": "Enfermement",
+          "exerciseIds": [
+            "LEX-R-G-champ-lexical-identification-1"
+          ]
+        },
+        {
+          "id": "ecriture",
+          "label": "Écriture",
+          "exerciseIds": [
+            "LEX-R-I-champ-lexical-identification-1"
+          ]
+        },
+        {
+          "id": "metal",
+          "label": "Travail du métal",
+          "exerciseIds": [
+            "LEX-R-I-champ-lexical-identification-5"
+          ]
+        },
+        {
+          "id": "administration",
+          "label": "Administration",
+          "exerciseIds": [
+            "LEX-R-A-champ-lexical-identification-1"
+          ]
+        },
+        {
+          "id": "obscurite",
+          "label": "Obscurité",
+          "exerciseIds": [
+            "LEX-R-A-champ-lexical-identification-2"
+          ]
+        },
+        {
+          "id": "sante",
+          "label": "Médecine",
+          "exerciseIds": [
+            "LEX-R-A-champ-lexical-identification-3"
+          ]
+        },
+        {
+          "id": "famille",
+          "label": "Champ lexical ou famille de mots",
+          "exerciseIds": [
+            "LEX-PRO-13E-champ-lexical-identification-3",
+            "LEX-R-G-champ-lexical-identification-3",
+            "LEX-R-I-champ-lexical-identification-4",
+            "LEX-R-A-champ-lexical-identification-3"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "champs-lexicaux-relations",
+      "groups": [
+        {
+          "id": "opposition",
+          "label": "Champs lexicaux opposés ou contrastés",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-relations-1",
+            "LEX-PRO-13E-champs-lexicaux-relations-3",
+            "LEX-PRO-13E-champs-lexicaux-relations-5",
+            "LEX-PRO-13E-champs-lexicaux-relations-6",
+            "LEX-PRO-13E-champs-lexicaux-relations-8",
+            "LEX-PRO-13E-champs-lexicaux-relations-9",
+            "LEX-PRO-13E-champs-lexicaux-relations-10",
+            "LEX-R-G-champs-lexicaux-relations-1",
+            "LEX-R-G-champs-lexicaux-relations-4",
+            "LEX-R-I-champs-lexicaux-relations-1",
+            "LEX-R-I-champs-lexicaux-relations-2",
+            "LEX-R-I-champs-lexicaux-relations-5",
+            "LEX-R-A-champs-lexicaux-relations-1",
+            "LEX-R-A-champs-lexicaux-relations-3",
+            "LEX-R-A-champs-lexicaux-relations-4"
+          ]
+        },
+        {
+          "id": "complement",
+          "label": "Champs complémentaires",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-relations-2",
+            "LEX-PRO-13E-champs-lexicaux-relations-4",
+            "LEX-R-G-champs-lexicaux-relations-2",
+            "LEX-R-I-champs-lexicaux-relations-3",
+            "LEX-R-I-champs-lexicaux-relations-4",
+            "LEX-R-A-champs-lexicaux-relations-5"
+          ]
+        },
+        {
+          "id": "progression",
+          "label": "Progression et succession",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-relations-7",
+            "LEX-R-G-champs-lexicaux-relations-3",
+            "LEX-R-G-champs-lexicaux-relations-4",
+            "LEX-R-A-champs-lexicaux-relations-5"
+          ]
+        },
+        {
+          "id": "images",
+          "label": "Rapprochements figurés",
+          "exerciseIds": [
+            "LEX-R-G-champs-lexicaux-relations-5",
+            "LEX-R-A-champs-lexicaux-relations-2"
+          ]
+        },
+        {
+          "id": "social",
+          "label": "Inégalités et rapports sociaux",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-relations-8",
+            "LEX-PRO-13E-champs-lexicaux-relations-9",
+            "LEX-R-G-champs-lexicaux-relations-1",
+            "LEX-R-A-champs-lexicaux-relations-4"
+          ]
+        },
+        {
+          "id": "liberte",
+          "label": "Enfermement et liberté",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-relations-3",
+            "LEX-R-I-champs-lexicaux-relations-2"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature et activité humaine",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-relations-2",
+            "LEX-PRO-13E-champs-lexicaux-relations-5",
+            "LEX-PRO-13E-champs-lexicaux-relations-10",
+            "LEX-R-G-champs-lexicaux-relations-2",
+            "LEX-R-I-champs-lexicaux-relations-3",
+            "LEX-R-A-champs-lexicaux-relations-5"
+          ]
+        },
+        {
+          "id": "emotions",
+          "label": "Joie, souffrance, réussite et échec",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-relations-1",
+            "LEX-PRO-13E-champs-lexicaux-relations-6",
+            "LEX-R-G-champs-lexicaux-relations-4",
+            "LEX-R-I-champs-lexicaux-relations-5",
+            "LEX-R-A-champs-lexicaux-relations-3"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "champs-lexicaux-interpretation",
+      "groups": [
+        {
+          "id": "atmosphere",
+          "label": "Atmosphère et perceptions sensorielles",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-interpretation-2",
+            "LEX-PRO-13E-champs-lexicaux-interpretation-3",
+            "LEX-PRO-13E-champs-lexicaux-interpretation-9",
+            "LEX-R-G-champs-lexicaux-interpretation-1",
+            "LEX-R-G-champs-lexicaux-interpretation-3"
+          ]
+        },
+        {
+          "id": "contrainte",
+          "label": "Autorité, enfermement et soumission",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-interpretation-1",
+            "LEX-PRO-13E-champs-lexicaux-interpretation-5",
+            "LEX-R-G-champs-lexicaux-interpretation-2",
+            "LEX-R-G-champs-lexicaux-interpretation-4"
+          ]
+        },
+        {
+          "id": "temps",
+          "label": "Temps, mémoire et altération",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-interpretation-4",
+            "LEX-PRO-13E-champs-lexicaux-interpretation-6",
+            "LEX-R-G-champs-lexicaux-interpretation-5",
+            "LEX-R-I-champs-lexicaux-interpretation-1",
+            "LEX-R-I-champs-lexicaux-interpretation-4",
+            "LEX-R-A-champs-lexicaux-interpretation-4"
+          ]
+        },
+        {
+          "id": "parole",
+          "label": "Parole, argumentation et stratégie",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-interpretation-7",
+            "LEX-PRO-13E-champs-lexicaux-interpretation-8",
+            "LEX-PRO-13E-champs-lexicaux-interpretation-10",
+            "LEX-R-I-champs-lexicaux-interpretation-5",
+            "LEX-R-A-champs-lexicaux-interpretation-1",
+            "LEX-R-A-champs-lexicaux-interpretation-5"
+          ]
+        },
+        {
+          "id": "personnage",
+          "label": "Caractérisation du personnage",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-interpretation-5",
+            "LEX-PRO-13E-champs-lexicaux-interpretation-10",
+            "LEX-R-G-champs-lexicaux-interpretation-4",
+            "LEX-R-I-champs-lexicaux-interpretation-2",
+            "LEX-R-I-champs-lexicaux-interpretation-5",
+            "LEX-R-A-champs-lexicaux-interpretation-3",
+            "LEX-R-A-champs-lexicaux-interpretation-5"
+          ]
+        },
+        {
+          "id": "critique",
+          "label": "Critique sociale et institutionnelle",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-interpretation-9",
+            "LEX-R-A-champs-lexicaux-interpretation-1",
+            "LEX-R-A-champs-lexicaux-interpretation-2"
+          ]
+        },
+        {
+          "id": "images",
+          "label": "Réseaux figurés",
+          "exerciseIds": [
+            "LEX-PRO-13E-champs-lexicaux-interpretation-7",
+            "LEX-PRO-13E-champs-lexicaux-interpretation-10",
+            "LEX-R-G-champs-lexicaux-interpretation-3",
+            "LEX-R-I-champs-lexicaux-interpretation-3",
+            "LEX-R-I-champs-lexicaux-interpretation-5",
+            "LEX-R-A-champs-lexicaux-interpretation-2",
+            "LEX-R-A-champs-lexicaux-interpretation-5"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    }
+  ],
+  "uniqueExerciseCount": 150,
+  "policy": {
+    "deduplicateSelectionBy": "exerciseId",
+    "studentGroupLabels": false,
+    "keepWholeExercise": true
+  },
+  "limitations": [
+    "Classement thématique et par compétence ; audit des quasi-doublons restant à faire.",
+    "Aucun exercice ni glossaire modifié."
+  ]
+}
