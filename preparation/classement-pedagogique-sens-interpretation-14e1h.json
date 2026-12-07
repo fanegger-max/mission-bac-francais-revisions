@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "module": "polysemie",
+      "groups": [
+        {
+          "id": "concret",
+          "label": "Sens concrets et ressemblances",
+          "exerciseIds": [
+            "LEX-PRO-13G-polysemie-3",
+            "LEX-PRO-13G-polysemie-4",
+            "LEX-PRO-13G-polysemie-8",
+            "LEX-R-G-polysemie-1",
+            "LEX-R-G-polysemie-3",
+            "LEX-R-I-polysemie-1",
+            "LEX-R-I-polysemie-4"
+          ]
+        },
+        {
+          "id": "abstrait",
+          "label": "Du concret à l’abstrait",
+          "exerciseIds": [
+            "LEX-PRO-13G-polysemie-1",
+            "LEX-PRO-13G-polysemie-2",
+            "LEX-PRO-13G-polysemie-6",
+            "LEX-PRO-13G-polysemie-7",
+            "LEX-PRO-13G-polysemie-9",
+            "LEX-PRO-13G-polysemie-10",
+            "LEX-R-G-polysemie-4",
+            "LEX-R-I-polysemie-3",
+            "LEX-R-A-polysemie-1",
+            "LEX-R-A-polysemie-3",
+            "LEX-R-A-polysemie-4"
+          ]
+        },
+        {
+          "id": "verbes",
+          "label": "Verbes à plusieurs sens",
+          "exerciseIds": [
+            "LEX-PRO-13G-polysemie-1",
+            "LEX-PRO-13G-polysemie-3",
+            "LEX-PRO-13G-polysemie-5",
+            "LEX-PRO-13G-polysemie-6",
+            "LEX-R-G-polysemie-2",
+            "LEX-R-I-polysemie-2",
+            "LEX-R-A-polysemie-2",
+            "LEX-R-A-polysemie-4"
+          ]
+        },
+        {
+          "id": "contexte",
+          "label": "Reformuler selon le contexte",
+          "exerciseIds": [
+            "LEX-PRO-13G-polysemie-5",
+            "LEX-PRO-13G-polysemie-7",
+            "LEX-PRO-13G-polysemie-8",
+            "LEX-R-G-polysemie-2",
+            "LEX-R-G-polysemie-5",
+            "LEX-R-I-polysemie-2",
+            "LEX-R-I-polysemie-5",
+            "LEX-R-A-polysemie-1",
+            "LEX-R-A-polysemie-2"
+          ]
+        },
+        {
+          "id": "homonymie",
+          "label": "Polysémie ou homonymie",
+          "exerciseIds": [
+            "LEX-R-A-polysemie-5"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "sens-propre-figure",
+      "groups": [
+        {
+          "id": "lumiere",
+          "label": "Lumière et compréhension",
+          "exerciseIds": [
+            "LEX-PRO-13G-sens-propre-figure-1",
+            "LEX-R-G-champ-semantique-4"
+          ]
+        },
+        {
+          "id": "mouvement",
+          "label": "Mouvement et évolution",
+          "exerciseIds": [
+            "LEX-PRO-13G-sens-propre-figure-2",
+            "LEX-PRO-13G-sens-propre-figure-7",
+            "LEX-R-I-champ-semantique-5",
+            "LEX-R-A-champ-semantique-4"
+          ]
+        },
+        {
+          "id": "matiere",
+          "label": "Matière, construction et obstacles",
+          "exerciseIds": [
+            "LEX-PRO-13G-sens-propre-figure-3",
+            "LEX-PRO-13G-sens-propre-figure-5",
+            "LEX-PRO-13G-sens-propre-figure-6",
+            "LEX-PRO-13G-sens-propre-figure-9",
+            "LEX-PRO-13G-sens-propre-figure-10",
+            "LEX-R-G-champ-semantique-5",
+            "LEX-R-A-champ-semantique-1"
+          ]
+        },
+        {
+          "id": "chaleur",
+          "label": "Chaleur et intensité",
+          "exerciseIds": [
+            "LEX-PRO-13G-sens-propre-figure-4",
+            "LEX-PRO-13G-sens-propre-figure-8",
+            "LEX-R-A-champ-semantique-3"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Images de la nature",
+          "exerciseIds": [
+            "LEX-R-G-champ-semantique-1",
+            "LEX-R-G-champ-semantique-3",
+            "LEX-R-I-champ-semantique-2",
+            "LEX-R-I-champ-semantique-4"
+          ]
+        },
+        {
+          "id": "corps",
+          "label": "Corps, alimentation et souffrance",
+          "exerciseIds": [
+            "LEX-R-G-champ-semantique-2",
+            "LEX-R-I-champ-semantique-1",
+            "LEX-R-I-champ-semantique-3",
+            "LEX-R-A-champ-semantique-2",
+            "LEX-R-A-champ-semantique-5"
+          ]
+        },
+        {
+          "id": "relations",
+          "label": "Relations humaines et argumentation",
+          "exerciseIds": [
+            "LEX-PRO-13G-sens-propre-figure-6",
+            "LEX-PRO-13G-sens-propre-figure-7",
+            "LEX-PRO-13G-sens-propre-figure-8",
+            "LEX-PRO-13G-sens-propre-figure-9",
+            "LEX-PRO-13G-sens-propre-figure-10",
+            "LEX-R-G-champ-semantique-3",
+            "LEX-R-G-champ-semantique-5",
+            "LEX-R-I-champ-semantique-4",
+            "LEX-R-I-champ-semantique-5",
+            "LEX-R-A-champ-semantique-1",
+            "LEX-R-A-champ-semantique-4"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "sens-contexte",
+      "groups": [
+        {
+          "id": "lieux",
+          "label": "Lieux et conditions matérielles",
+          "exerciseIds": [
+            "LEX-PRO-13G-sens-contexte-1",
+            "LEX-PRO-13G-sens-contexte-4",
+            "LEX-PRO-13G-sens-contexte-8",
+            "LEX-R-G-sens-contexte-4",
+            "LEX-R-I-sens-contexte-1",
+            "LEX-R-I-sens-contexte-4"
+          ]
+        },
+        {
+          "id": "attitudes",
+          "label": "Attitudes et sentiments",
+          "exerciseIds": [
+            "LEX-PRO-13G-sens-contexte-3",
+            "LEX-PRO-13G-sens-contexte-7",
+            "LEX-PRO-13G-sens-contexte-9",
+            "LEX-PRO-13G-sens-contexte-10",
+            "LEX-R-G-sens-contexte-1",
+            "LEX-R-G-sens-contexte-3",
+            "LEX-R-I-sens-contexte-2",
+            "LEX-R-I-sens-contexte-5",
+            "LEX-R-A-sens-contexte-4",
+            "LEX-R-A-sens-contexte-5"
+          ]
+        },
+        {
+          "id": "discours",
+          "label": "Discours et argumentation",
+          "exerciseIds": [
+            "LEX-PRO-13G-sens-contexte-2",
+            "LEX-PRO-13G-sens-contexte-5",
+            "LEX-PRO-13G-sens-contexte-10",
+            "LEX-R-G-sens-contexte-5",
+            "LEX-R-A-sens-contexte-1",
+            "LEX-R-A-sens-contexte-2",
+            "LEX-R-A-sens-contexte-3"
+          ]
+        },
+        {
+          "id": "evolution",
+          "label": "Durée et évolution",
+          "exerciseIds": [
+            "LEX-PRO-13G-sens-contexte-6",
+            "LEX-R-G-sens-contexte-2",
+            "LEX-R-I-sens-contexte-3"
+          ]
+        },
+        {
+          "id": "indices",
+          "label": "Déduire le sens grâce aux indices",
+          "exerciseIds": [
+            "LEX-PRO-13G-sens-contexte-1",
+            "LEX-PRO-13G-sens-contexte-2",
+            "LEX-PRO-13G-sens-contexte-3",
+            "LEX-PRO-13G-sens-contexte-4",
+            "LEX-PRO-13G-sens-contexte-5",
+            "LEX-PRO-13G-sens-contexte-6",
+            "LEX-PRO-13G-sens-contexte-7",
+            "LEX-PRO-13G-sens-contexte-8",
+            "LEX-PRO-13G-sens-contexte-9",
+            "LEX-PRO-13G-sens-contexte-10",
+            "LEX-R-G-sens-contexte-1",
+            "LEX-R-G-sens-contexte-2",
+            "LEX-R-G-sens-contexte-3",
+            "LEX-R-G-sens-contexte-4",
+            "LEX-R-G-sens-contexte-5",
+            "LEX-R-I-sens-contexte-1",
+            "LEX-R-I-sens-contexte-2",
+            "LEX-R-I-sens-contexte-3",
+            "LEX-R-I-sens-contexte-4",
+            "LEX-R-I-sens-contexte-5",
+            "LEX-R-A-sens-contexte-1",
+            "LEX-R-A-sens-contexte-2",
+            "LEX-R-A-sens-contexte-3",
+            "LEX-R-A-sens-contexte-4",
+            "LEX-R-A-sens-contexte-5"
+          ]
+        },
+        {
+          "id": "nuance",
+          "label": "Nuancer une interprétation",
+          "exerciseIds": [
+            "LEX-PRO-13G-sens-contexte-10",
+            "LEX-R-A-sens-contexte-5"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "denotation-connotation",
+      "groups": [
+        {
+          "id": "corps",
+          "label": "Portrait et perceptions",
+          "exerciseIds": [
+            "LEX-PRO-13H-denotation-connotation-1",
+            "LEX-PRO-13H-denotation-connotation-2",
+            "LEX-PRO-13H-denotation-connotation-4",
+            "LEX-PRO-13H-denotation-connotation-6"
+          ]
+        },
+        {
+          "id": "habitat",
+          "label": "Habitat, protection et intimité",
+          "exerciseIds": [
+            "LEX-PRO-13H-denotation-connotation-3",
+            "LEX-PRO-13H-denotation-connotation-5",
+            "LEX-PRO-13H-denotation-connotation-8",
+            "LEX-R-G-denotation-connotation-1",
+            "LEX-R-G-denotation-connotation-5",
+            "LEX-R-I-denotation-connotation-1",
+            "LEX-R-I-denotation-connotation-4",
+            "LEX-R-A-denotation-connotation-1"
+          ]
+        },
+        {
+          "id": "liberte",
+          "label": "Liberté, enfermement et passage",
+          "exerciseIds": [
+            "LEX-PRO-13H-denotation-connotation-7",
+            "LEX-PRO-13H-denotation-connotation-10",
+            "LEX-R-G-denotation-connotation-4",
+            "LEX-R-I-denotation-connotation-2",
+            "LEX-R-I-denotation-connotation-5",
+            "LEX-R-A-denotation-connotation-5"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature et symboles",
+          "exerciseIds": [
+            "LEX-PRO-13H-denotation-connotation-9",
+            "LEX-R-G-denotation-connotation-2",
+            "LEX-R-G-denotation-connotation-3",
+            "LEX-R-I-denotation-connotation-3",
+            "LEX-R-A-denotation-connotation-2",
+            "LEX-R-A-denotation-connotation-4"
+          ]
+        },
+        {
+          "id": "variabilite",
+          "label": "Associations variables selon le contexte",
+          "exerciseIds": [
+            "LEX-PRO-13H-denotation-connotation-6",
+            "LEX-PRO-13H-denotation-connotation-9",
+            "LEX-R-A-denotation-connotation-3",
+            "LEX-R-A-denotation-connotation-4",
+            "LEX-R-A-denotation-connotation-5"
+          ]
+        },
+        {
+          "id": "symboles",
+          "label": "Valeur symbolique",
+          "exerciseIds": [
+            "LEX-PRO-13H-denotation-connotation-7",
+            "LEX-PRO-13H-denotation-connotation-10",
+            "LEX-R-G-denotation-connotation-2",
+            "LEX-R-G-denotation-connotation-4",
+            "LEX-R-I-denotation-connotation-2",
+            "LEX-R-I-denotation-connotation-3",
+            "LEX-R-I-denotation-connotation-5",
+            "LEX-R-A-denotation-connotation-1"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "connotations-jugement",
+      "groups": [
+        {
+          "id": "appreciation",
+          "label": "Appréciation positive ou négative",
+          "exerciseIds": [
+            "LEX-PRO-13H-connotations-jugement-1",
+            "LEX-PRO-13H-connotations-jugement-2",
+            "LEX-PRO-13H-connotations-jugement-3",
+            "LEX-PRO-13H-connotations-jugement-4",
+            "LEX-PRO-13H-connotations-jugement-5",
+            "LEX-R-G-connotations-jugement-1",
+            "LEX-R-G-connotations-jugement-2",
+            "LEX-R-G-connotations-jugement-5",
+            "LEX-R-I-connotations-jugement-1",
+            "LEX-R-I-connotations-jugement-4",
+            "LEX-R-A-connotations-jugement-4"
+          ]
+        },
+        {
+          "id": "neutralite",
+          "label": "Information et jugement",
+          "exerciseIds": [
+            "LEX-PRO-13H-connotations-jugement-5",
+            "LEX-PRO-13H-connotations-jugement-6",
+            "LEX-R-G-connotations-jugement-4",
+            "LEX-R-I-connotations-jugement-3",
+            "LEX-R-A-connotations-jugement-1",
+            "LEX-R-A-connotations-jugement-5"
+          ]
+        },
+        {
+          "id": "points-vue",
+          "label": "Points de vue opposés",
+          "exerciseIds": [
+            "LEX-PRO-13H-connotations-jugement-6",
+            "LEX-PRO-13H-connotations-jugement-7",
+            "LEX-PRO-13H-connotations-jugement-9",
+            "LEX-PRO-13H-connotations-jugement-10",
+            "LEX-R-I-connotations-jugement-2",
+            "LEX-R-A-connotations-jugement-1",
+            "LEX-R-A-connotations-jugement-3"
+          ]
+        },
+        {
+          "id": "modalisation",
+          "label": "Modalisation et distance",
+          "exerciseIds": [
+            "LEX-PRO-13H-connotations-jugement-4",
+            "LEX-PRO-13H-connotations-jugement-8",
+            "LEX-R-I-connotations-jugement-5"
+          ]
+        },
+        {
+          "id": "registre",
+          "label": "Registre et jugement",
+          "exerciseIds": [
+            "LEX-R-G-connotations-jugement-3"
+          ]
+        },
+        {
+          "id": "ironie",
+          "label": "Ironie",
+          "exerciseIds": [
+            "LEX-R-A-connotations-jugement-2"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "connotations-litterature",
+      "groups": [
+        {
+          "id": "ironie",
+          "label": "Ironie et décalage",
+          "exerciseIds": [
+            "LEX-PRO-13H-connotations-litterature-1",
+            "LEX-PRO-13H-connotations-litterature-4",
+            "LEX-PRO-13H-connotations-litterature-7",
+            "LEX-R-G-connotations-litterature-3",
+            "LEX-R-I-connotations-litterature-2",
+            "LEX-R-A-connotations-litterature-2"
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait et caractérisation",
+          "exerciseIds": [
+            "LEX-PRO-13H-connotations-litterature-2",
+            "LEX-PRO-13H-connotations-litterature-3",
+            "LEX-PRO-13H-connotations-litterature-5",
+            "LEX-PRO-13H-connotations-litterature-9",
+            "LEX-R-G-connotations-litterature-1",
+            "LEX-R-G-connotations-litterature-2",
+            "LEX-R-I-connotations-litterature-1",
+            "LEX-R-I-connotations-litterature-4",
+            "LEX-R-A-connotations-litterature-4"
+          ]
+        },
+        {
+          "id": "affectif",
+          "label": "Mémoire, attachement et protection",
+          "exerciseIds": [
+            "LEX-PRO-13H-connotations-litterature-6",
+            "LEX-R-G-connotations-litterature-4",
+            "LEX-R-I-connotations-litterature-3",
+            "LEX-R-I-connotations-litterature-5",
+            "LEX-R-A-connotations-litterature-3"
+          ]
+        },
+        {
+          "id": "liberte",
+          "label": "Liberté et enfermement",
+          "exerciseIds": [
+            "LEX-PRO-13H-connotations-litterature-8",
+            "LEX-R-G-connotations-litterature-5",
+            "LEX-R-I-connotations-litterature-5",
+            "LEX-R-A-connotations-litterature-1",
+            "LEX-R-A-connotations-litterature-5"
+          ]
+        },
+        {
+          "id": "jugement",
+          "label": "Jugements et points de vue",
+          "exerciseIds": [
+            "LEX-PRO-13H-connotations-litterature-9",
+            "LEX-PRO-13H-connotations-litterature-10",
+            "LEX-R-I-connotations-litterature-4",
+            "LEX-R-A-connotations-litterature-1",
+            "LEX-R-A-connotations-litterature-5"
+          ]
+        },
+        {
+          "id": "images",
+          "label": "Images et associations figurées",
+          "exerciseIds": [
+            "LEX-PRO-13H-connotations-litterature-3",
+            "LEX-PRO-13H-connotations-litterature-5",
+            "LEX-PRO-13H-connotations-litterature-6",
+            "LEX-PRO-13H-connotations-litterature-8",
+            "LEX-R-G-connotations-litterature-1",
+            "LEX-R-G-connotations-litterature-2",
+            "LEX-R-G-connotations-litterature-4",
+            "LEX-R-G-connotations-litterature-5",
+            "LEX-R-I-connotations-litterature-1",
+            "LEX-R-I-connotations-litterature-3",
+            "LEX-R-I-connotations-litterature-5",
+            "LEX-R-A-connotations-litterature-1",
+            "LEX-R-A-connotations-litterature-3",
+            "LEX-R-A-connotations-litterature-4"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    }
+  ],
+  "uniqueExerciseCount": 150,
+  "policy": {
+    "deduplicateSelectionBy": "exerciseId",
+    "studentGroupLabels": false,
+    "keepWholeExercise": true
+  },
+  "limitations": [
+    "Le module moteur champ-semantique est rattaché ici au sens propre et figuré selon ses supports effectifs, sans renommer la source ; prévoir un vrai groupe champ sémantique.",
+    "Quasi-doublons à examiner : clé, éclairer, s’enliser, inflexible, généreux voisin.",
+    "Aucun exercice ni glossaire modifié."
+  ]
+}
