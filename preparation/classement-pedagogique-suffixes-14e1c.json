@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "module": "suffixes",
+  "audience": "teacher",
+  "groups": [
+    {
+      "id": "eur-agent",
+      "label": "-eur, -iste, -ard : personne ou agent",
+      "exerciseIds": [
+        "LEX-PRO-13A-suffixes-3",
+        "LEX-R-G-suffixes-1",
+        "LEX-R-A-suffixes-1",
+        "LEX-R-A-suffixes-4"
+      ]
+    },
+    {
+      "id": "erie-lieu",
+      "label": "-erie, -ie : lieu ou commerce",
+      "exerciseIds": [
+        "LEX-PRO-13A-suffixes-2",
+        "LEX-R-I-suffixes-1",
+        "LEX-R-A-suffixes-1"
+      ]
+    },
+    {
+      "id": "ette-eau",
+      "label": "-ette, -eau : diminutif ou jeune animal",
+      "exerciseIds": [
+        "LEX-PRO-13A-suffixes-4",
+        "LEX-R-G-suffixes-4",
+        "LEX-R-I-suffixes-4"
+      ]
+    },
+    {
+      "id": "ment-adverbe",
+      "label": "-ment, -amment, -emment : adverbe",
+      "exerciseIds": [
+        "LEX-PRO-13A-suffixes-5",
+        "LEX-PRO-13A-suffixes-10",
+        "LEX-R-G-suffixes-5",
+        "LEX-R-I-suffixes-5",
+        "LEX-R-A-suffixes-5"
+      ]
+    },
+    {
+      "id": "able",
+      "label": "-able : possibilité",
+      "exerciseIds": [
+        "LEX-PRO-13A-suffixes-6",
+        "LEX-R-G-suffixes-2",
+        "LEX-R-A-suffixes-2"
+      ]
+    },
+    {
+      "id": "eux-ique",
+      "label": "-eux, -ique : caractérisation adjectivale",
+      "exerciseIds": [
+        "LEX-PRO-13A-suffixes-1",
+        "LEX-PRO-13A-suffixes-8",
+        "LEX-PRO-13A-suffixes-9",
+        "LEX-R-A-suffixes-4"
+      ]
+    },
+    {
+      "id": "atre",
+      "label": "-âtre : nuance de couleur",
+      "exerciseIds": [
+        "LEX-R-I-suffixes-3",
+        "LEX-R-A-suffixes-3"
+      ]
+    },
+    {
+      "id": "qualite",
+      "label": "-eur, -esse, -ude, -ité : qualité ou état",
+      "exerciseIds": [
+        "LEX-PRO-13A-suffixes-7",
+        "LEX-R-G-suffixes-3",
+        "LEX-R-I-suffixes-2",
+        "LEX-R-A-suffixes-3",
+        "LEX-R-A-suffixes-5"
+      ]
+    },
+    {
+      "id": "ation",
+      "label": "-ation : action",
+      "exerciseIds": [
+        "LEX-R-A-suffixes-2"
+      ]
+    }
+  ],
+  "uniqueExerciseCount": 25,
+  "policy": {
+    "deduplicateSelectionBy": "exerciseId",
+    "studentGroupLabels": false,
+    "keepWholeExercise": true
+  },
+  "limitations": [
+    "Classement pédagogique par familles de sens ; les suffixes distincts restent distingués dans les intitulés.",
+    "boulangerie suit la segmentation -ie du corrigé source ; à revoir dans l'audit morphologique.",
+    "Aucun exercice ni glossaire modifié."
+  ]
+}
