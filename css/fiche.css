@@ -14,3 +14,6 @@ body:not(.previewing) #editor .source-wrap{min-height:300px}
 }
 [data-circled=true]{border:1.7px solid #c52236;border-radius:50%;padding:0 .2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}button[data-circle]{color:#b51e31;border-color:#d9949c}
 [data-underlined=true]{text-decoration-line:underline;text-decoration-color:#c52236;text-decoration-thickness:1.7px;text-underline-offset:.18em;text-decoration-skip-ink:none}button[data-underline]{color:#b51e31;border-color:#d9949c}
+
+/* Identical physical page geometry in preview and print. */
+.paper .columns{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-rows:minmax(0,1fr)}.paper.paper-verso .columns{grid-template-columns:minmax(0,1fr)}.paper .columns>section{height:100%;min-height:0}.paper .sheet-heading{margin-top:0}.paper .entry:last-child{margin-bottom:0}
