@@ -109,7 +109,7 @@ test('all 45 notions use activity steps; the seven works retain their specific p
     } else {
       notions++;
       assert.equal(navigation.length, 1, module.id);
-      const activities = module.learningParts ? module.learningParts.length + module.tasks.filter(task => task.recall?.length || task.id === 'synthese').length : module.tasks.length;
+      const activities = module.practiceInExerciseStep ? module.tasks.filter(task => task.id !== "video").length : module.learningParts ? module.learningParts.length + module.tasks.filter(task => task.recall?.length || task.id === 'synthese').length : module.tasks.length;
       assert.equal(all(card, node => node.className === 'stage-panel').length, activities + Number(module.questions.length >= 5), module.id);
     }
   }
@@ -120,7 +120,7 @@ test('all 45 notions use activity steps; the seven works retain their specific p
 
 test('multipart notions alternate targeted practice, then test, then recall', () => {
   const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/catalogue.json')));
-  for (const module of catalogue.modules.filter(item => item.learningParts)) {
+  for (const module of catalogue.modules.filter(item => item.learningParts && !item.practiceInExerciseStep)) {
     const { root, completed } = mount({ chosen: [module] });
     const panels = all(root, node => node.className === 'stage-panel');
     assert.ok(panels.at(-2).id.endsWith('-test'));
@@ -178,4 +178,16 @@ test('the general mini-test covers distinct parts and short practice does not al
   const groups = context.result.map(question => module.learningParts.find(part => part.questionIds.includes(question.id))?.id);
   assert.equal(new Set(groups).size, 5);
   assert.equal(context.history.size, 0);
+});
+
+test('integrated practice keeps the four standard stages for comic and lyric modules', () => {
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/catalogue.json')));
+  for (const [id, count] of [['la-tonalite-comique', 10], ['le-lyrisme', 5]]) {
+    const module = catalogue.modules.find(item => item.id === id);
+    const { root } = mount({ chosen: [module] });
+    const panels = all(root, node => node.className === 'stage-panel');
+    assert.deepEqual(panels.map(panel => panel.id), ['cours', 'exercices', 'synthese', 'test'].map(stage => 'stage-' + id + '-' + stage));
+    assert.equal(all(panels[1], node => node.className === 'quiz-options practice-question').length, count);
+    if (id === 'le-lyrisme') assert.ok(all(panels[0], node => node.tag === 'a' && node.href === module.tasks.find(task => task.id === 'video').url).length);
+  }
 });

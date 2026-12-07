@@ -329,6 +329,27 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     return () => checks.every(check => check());
   }
 
+  function addPracticePart(module, part, parent) {
+    let ready = () => false;
+    const refreshCompletion = () => {
+      if (!checkbox) return;
+      checkbox.disabled = !ready();
+      checkbox.checked = training(module, part).done;
+      reminder.textContent = ready() ? "Prends le temps de relire les explications, puis indique que tu as terminé." : "Vérifie chaque réponse avant de terminer cette partie. Tu peux aussi poursuivre et y revenir.";
+    };
+    let checkbox = null, reminder = null;
+    ready = addPractice(module, part, parent, refreshCompletion);
+    const footer = el("div", "", parent, "stage-footer");
+    const checkArea = el("div", "", footer);
+    const label = el("label", "", checkArea, "task-completion");
+    checkbox = el("input", "", label); checkbox.type = "checkbox";
+    el("span", "J’ai revu cette partie et corrigé mes réponses", label);
+    checkbox.onchange = () => { if (ready()) completePart(module, part, checkbox.checked); };
+    reminder = el("small", "", checkArea, "part-completion-note");
+    refreshCompletion();
+    return footer;
+  }
+
   for (const [index, module] of chosen.entries()) {
     const nav = button("", list, () => activate(entry, true), "notion-link");
     const marker = el("span", String(index + 1).padStart(2, "0"), nav, "notion-marker");
@@ -391,14 +412,16 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     tabs.setAttribute("aria-label", "Étapes pour " + module.title);
     const tasks = tasksFor(module);
     const hasTest = Array.isArray(module.questions) && module.questions.length >= 5;
-    const multipart = Array.isArray(module.learningParts) && module.learningParts.length > 0;
+    const integratedPractice = module.practiceInExerciseStep && module.learningParts?.length;
+    const multipart = !integratedPractice && Array.isArray(module.learningParts) && module.learningParts.length > 0;
+    const courseVideo = integratedPractice ? tasks.find(task => task.id === "video") : null;
     tabs.dataset.multipart = String(multipart);
     const normalStep = task => ({ id: task.id, task, label: ({ cours: "Le cours", video: "La vidéo", exercices: "Je m’entraîne", synthese: "De mémoire" })[task.id] || task.title });
     const steps = multipart ? [
       ...module.learningParts.map(part => ({ id: "part-" + part.id, part, label: part.title })),
       ...(hasTest ? [{ id: "test", label: "Mon mini-test" }] : []),
       ...tasks.filter(task => task.recall?.length || task.id === "synthese").map(normalStep)
-    ] : [...tasks.map(normalStep), ...(hasTest ? [{ id: "test", label: "Mon mini-test" }] : [])];
+    ] : [...tasks.filter(task => task !== courseVideo).map(normalStep), ...(hasTest ? [{ id: "test", label: "Mon mini-test" }] : [])];
     for (const [stepIndex, step] of steps.entries()) {
       const panel = el("div", "", fold, "stage-panel");
       panel.id = `stage-${module.id}-${step.id}`;
@@ -418,24 +441,15 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
         const link = el("a", "Revoir cette partie du cours", body, "resource-button part-course-link");
         link.href = part.url; link.target = "_blank"; link.rel = "noopener noreferrer";
         el("small", "Le cours s’ouvre dans un nouvel onglet. Reviens ensuite à tes questions.", body, "part-course-note");
-        let ready = () => false;
-        const refreshCompletion = () => {
-          if (!checkbox) return;
-          checkbox.disabled = !ready();
-          checkbox.checked = training(module, part).done;
-          reminder.textContent = ready() ? "Prends le temps de relire les explications, puis indique que tu as terminé." : "Vérifie chaque réponse avant de terminer cette partie. Tu peux aussi poursuivre et y revenir.";
-        };
-        let checkbox = null, reminder = null;
-        ready = addPractice(module, part, body, refreshCompletion);
-        const footer = el("div", "", panel, "stage-footer");
-        const checkArea = el("div", "", footer);
-        const label = el("label", "", checkArea, "task-completion");
-        checkbox = el("input", "", label); checkbox.type = "checkbox";
-        el("span", "J’ai revu cette partie et corrigé mes réponses", label);
-        checkbox.onchange = () => { if (ready()) completePart(module, part, checkbox.checked); };
-        reminder = el("small", "", checkArea, "part-completion-note");
-        refreshCompletion();
+        const footer = addPracticePart(module, part, body);
         if (stepIndex + 1 < steps.length) button(steps[stepIndex + 1].id === "test" ? "Passer au mini-test général" : "Partie suivante", footer, () => showStage(entry, entry.stages[stepIndex + 1], true), "next-stage");
+      } else if (step.task?.id === "exercices" && integratedPractice) {
+        for (const part of module.learningParts) {
+          el("h5", part.title, body);
+          addPracticePart(module, part, body);
+        }
+        const footer = el("div", "", panel, "stage-footer");
+        if (stepIndex + 1 < steps.length) button("Étape suivante", footer, () => showStage(entry, entry.stages[stepIndex + 1], true), "next-stage");
       } else if (step.task?.id === "exercices" && module.differentiatedPractice) {
         renderDifferentiated(module, body, () => { completed.add(module.id + "|exercices"); update(); save(); onProgress(); });
         const footer = el("div", "", panel, "stage-footer");
@@ -469,6 +483,20 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           }
         }
         const footer = el("div", "", panel, "stage-footer");
+        if (task.id === "cours" && courseVideo) {
+          const link = el("a", "Regarder la vidéo", body, "resource-button");
+          link.href = courseVideo.url; link.target = "_blank"; link.rel = "noopener noreferrer";
+          const videoLabel = el("label", "", footer, "task-completion");
+          const videoCheck = el("input", "", videoLabel);
+          videoCheck.type = "checkbox";
+          const videoKey = module.id + "|video";
+          videoCheck.checked = completed.has(videoKey);
+          el("span", "J’ai regardé la vidéo", videoLabel);
+          videoCheck.onchange = () => {
+            if (videoCheck.checked) completed.add(videoKey); else completed.delete(videoKey);
+            update(); save(); onProgress();
+          };
+        }
         const label = el("label", "", footer, "task-completion");
         const checkbox = el("input", "", label);
         checkbox.type = "checkbox";

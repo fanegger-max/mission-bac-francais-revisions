@@ -1484,6 +1484,61 @@
           ],
           "explanation": "L’exclamation renforce l’expression d’un sentiment. Les mots et la situation permettent de déterminer s’il s’agit de joie, de colère, de tristesse ou d’une autre émotion.",
           "topic": "le-lyrisme-theme-2"
+        },
+        {
+          "id": "le-lyrisme-pratique-verlaine",
+          "prompt": "« Il pleure dans mon cœur / Comme il pleut sur la ville » (Paul Verlaine, Romances sans paroles)\nQue rend sensible le rapprochement entre « pleure » et « pleut » ?",
+          "answer": "La pluie donne une forme sensible à la tristesse intérieure.",
+          "distractors": [
+            "La pluie explique avec certitude l’origine du chagrin.",
+            "La ville est décrite indépendamment des sentiments du locuteur."
+          ],
+          "explanation": "La proximité sonore de « pleure » et « pleut » unit le sentiment au paysage. La pluie donne une image de la tristesse sans en expliquer la cause.",
+          "practiceOnly": true
+        },
+        {
+          "id": "le-lyrisme-pratique-hugo",
+          "prompt": "« Elle avait pris ce pli dans son âge enfantin / De venir dans ma chambre un peu chaque matin » (Victor Hugo, Les Contemplations, IV, 5)\nComment ces vers font-ils sentir l’attachement du locuteur ?",
+          "answer": "Ils évoquent une habitude familière qui le rapprochait de l’enfant.",
+          "distractors": [
+            "Ils décrivent une dispute répétée entre le locuteur et l’enfant.",
+            "Ils présentent la visite comme un événement exceptionnel."
+          ],
+          "explanation": "« Chaque matin » fait entendre la régularité des visites. Le souvenir d’un geste simple rend perceptible la tendresse du locuteur.",
+          "practiceOnly": true
+        },
+        {
+          "id": "le-lyrisme-pratique-apollinaire",
+          "prompt": "« Vienne la nuit sonne l’heure / Les jours s’en vont je demeure » (Guillaume Apollinaire, Alcools, « Le Pont Mirabeau »)\nQuelle opposition fait entendre le refrain ?",
+          "answer": "Le temps passe tandis que le locuteur demeure.",
+          "distractors": [
+            "Le locuteur part tandis que l’heure s’arrête.",
+            "La nuit efface le souvenir du passage du temps."
+          ],
+          "explanation": "« S’en vont » et « demeure » opposent les jours qui passent à la permanence du locuteur. Le retour du refrain souligne ce contraste.",
+          "practiceOnly": true
+        },
+        {
+          "id": "le-lyrisme-pratique-image",
+          "prompt": "« Chaque soir, ton absence agrandit la maison. » (Exemple construit)\nQue suggère cette image ?",
+          "answer": "Le manque fait paraître la maison plus vide.",
+          "distractors": [
+            "Le locuteur décrit des travaux réalisés dans la maison.",
+            "Le passage du soir indique que la maison est toujours pleine."
+          ],
+          "explanation": "« Agrandit » donne une dimension concrète au manque. L’espace paraît plus vaste parce que la personne aimée n’y est plus.",
+          "practiceOnly": true
+        },
+        {
+          "id": "le-lyrisme-pratique-joie",
+          "prompt": "« Enfin te voilà ! Même les murs semblent danser. » (Exemple construit)\nQuels indices permettent de lire le passage comme une expression de joie ?",
+          "answer": "L’exclamation marque le soulagement et l’image des murs qui dansent prolonge la joie.",
+          "distractors": [
+            "Les murs situent l’action dans un lieu fermé, ce qui traduit une menace.",
+            "Le mot « enfin » annonce que le locuteur souhaite mettre un terme à la rencontre."
+          ],
+          "explanation": "L’exclamation et « enfin » expriment le soulagement de retrouver l’autre. L’image des murs qui dansent communique cette joie à tout le lieu.",
+          "practiceOnly": true
         }
       ],
       "example": "Louise Labé, sonnet VIII : « Je vis, je meurs ; je me brûle et me noie ».",
@@ -1565,6 +1620,22 @@
           "Indices + effet",
           "Citer plusieurs indices, nommer les procédés et montrer comment ils expriment les sentiments."
         ]
+      ],
+      "practiceInExerciseStep": true,
+      "learningParts": [
+        {
+          "id": "lire-lyrisme",
+          "title": "Repérer et interpréter l’expression des sentiments",
+          "url": "https://missionbacfrancais.fr/la-tonalite-lyrique/#cours",
+          "taskId": "exercices",
+          "questionIds": [
+            "le-lyrisme-pratique-verlaine",
+            "le-lyrisme-pratique-hugo",
+            "le-lyrisme-pratique-apollinaire",
+            "le-lyrisme-pratique-image",
+            "le-lyrisme-pratique-joie"
+          ]
+        }
       ]
     },
     {
@@ -18510,7 +18581,7 @@
           "id": "reperes-comiques",
           "title": "Quiz sur le registre comique",
           "url": "https://missionbacfrancais.fr/la-tonalite-comique/#cours",
-          "taskId": "cours",
+          "taskId": "exercices",
           "questionIds": [
             "la-tonalite-comique-quiz-quiproquo",
             "la-tonalite-comique-quiz-caractere",
@@ -18532,7 +18603,8 @@
             "la-tonalite-comique-extrait-toinette"
           ]
         }
-      ]
+      ],
+      "practiceInExerciseStep": true
     },
     {
       "id": "la-tonalite-tragique",
