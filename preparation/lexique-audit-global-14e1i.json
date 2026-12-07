@@ -1,0 +1,973 @@
+{
+  "schemaVersion": 1,
+  "status": "audit-preliminaire",
+  "sourceCount": 570,
+  "uniqueSourceIds": 570,
+  "classifiedCount": 570,
+  "missing": [],
+  "unknown": [],
+  "groupCount": 233,
+  "groupSizes": {
+    "1": 69,
+    "2": 40,
+    "3": 24,
+    "4": 22,
+    "5": 13,
+    "6": 19,
+    "7": 14,
+    "8": 8,
+    "9": 8,
+    "10": 4,
+    "11": 6,
+    "13": 2,
+    "14": 1,
+    "15": 1,
+    "16": 1,
+    "25": 1
+  },
+  "smallGroups": [
+    {
+      "module": "prefixes",
+      "id": "re-repetition",
+      "label": "re-, ré- : répétition",
+      "count": 4
+    },
+    {
+      "module": "prefixes",
+      "id": "in-negation",
+      "label": "in-, il-, ir- : négation",
+      "count": 4
+    },
+    {
+      "module": "prefixes",
+      "id": "mal-me",
+      "label": "mal-, mé- : opposition ou négation",
+      "count": 2
+    },
+    {
+      "module": "prefixes",
+      "id": "de-inversion",
+      "label": "dé-, dés- : action inverse",
+      "count": 4
+    },
+    {
+      "module": "prefixes",
+      "id": "des-opposition",
+      "label": "dés- : refus ou opposition",
+      "count": 2
+    },
+    {
+      "module": "prefixes",
+      "id": "pre-post",
+      "label": "pré-, post- : temps",
+      "count": 2
+    },
+    {
+      "module": "prefixes",
+      "id": "sur-sous",
+      "label": "sur-, sous- : excès et insuffisance",
+      "count": 2
+    },
+    {
+      "module": "prefixes",
+      "id": "uni-bi",
+      "label": "uni-, bi- : quantité",
+      "count": 2
+    },
+    {
+      "module": "prefixes",
+      "id": "hyper-hypo",
+      "label": "hyper-, hypo- : degré",
+      "count": 1
+    },
+    {
+      "module": "prefixes",
+      "id": "extra-trans",
+      "label": "extra-, trans- : espace",
+      "count": 3
+    },
+    {
+      "module": "prefixes",
+      "id": "co",
+      "label": "co- : ensemble",
+      "count": 1
+    },
+    {
+      "module": "suffixes",
+      "id": "eur-agent",
+      "label": "-eur, -iste, -ard : personne ou agent",
+      "count": 4
+    },
+    {
+      "module": "suffixes",
+      "id": "erie-lieu",
+      "label": "-erie, -ie : lieu ou commerce",
+      "count": 3
+    },
+    {
+      "module": "suffixes",
+      "id": "ette-eau",
+      "label": "-ette, -eau : diminutif ou jeune animal",
+      "count": 3
+    },
+    {
+      "module": "suffixes",
+      "id": "able",
+      "label": "-able : possibilité",
+      "count": 3
+    },
+    {
+      "module": "suffixes",
+      "id": "eux-ique",
+      "label": "-eux, -ique : caractérisation adjectivale",
+      "count": 4
+    },
+    {
+      "module": "suffixes",
+      "id": "atre",
+      "label": "-âtre : nuance de couleur",
+      "count": 2
+    },
+    {
+      "module": "suffixes",
+      "id": "ation",
+      "label": "-ation : action",
+      "count": 1
+    },
+    {
+      "module": "derivation",
+      "id": "nom-etat",
+      "label": "Adjectif → nom de qualité ou d’état",
+      "count": 2
+    },
+    {
+      "module": "derivation",
+      "id": "adverbe",
+      "label": "Adjectif → adverbe",
+      "count": 2
+    },
+    {
+      "module": "familles",
+      "id": "bois",
+      "label": "Bois",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "dent",
+      "label": "Dent",
+      "count": 2
+    },
+    {
+      "module": "familles",
+      "id": "plume",
+      "label": "Plume",
+      "count": 2
+    },
+    {
+      "module": "familles",
+      "id": "neige",
+      "label": "Neige",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "lumiere",
+      "label": "Lumière",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "fleur",
+      "label": "Fleur",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "pierre",
+      "label": "Pierre",
+      "count": 2
+    },
+    {
+      "module": "familles",
+      "id": "honte",
+      "label": "Honte",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "clair",
+      "label": "Clair",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "liberte",
+      "label": "Liberté et enfermement",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "memoire",
+      "label": "Mémoire",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "sel",
+      "label": "Sel",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "sucre",
+      "label": "Sucre",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "oeil",
+      "label": "Œil",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "poussiere",
+      "label": "Poussière",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "bruit",
+      "label": "Bruit",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "cendre",
+      "label": "Cendre",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "lune",
+      "label": "Lune",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "mur",
+      "label": "Mur",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "main",
+      "label": "Main",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "pain",
+      "label": "Pain",
+      "count": 1
+    },
+    {
+      "module": "familles",
+      "id": "pluie",
+      "label": "Pluie",
+      "count": 1
+    },
+    {
+      "module": "composition-populaire",
+      "id": "nom-nom",
+      "label": "Nom + nom",
+      "count": 3
+    },
+    {
+      "module": "composition-populaire",
+      "id": "adj-adj",
+      "label": "Adjectif + adjectif",
+      "count": 2
+    },
+    {
+      "module": "composition-populaire",
+      "id": "nom-adj",
+      "label": "Nom + adjectif",
+      "count": 1
+    },
+    {
+      "module": "composition-populaire",
+      "id": "verbes",
+      "label": "Association de formes verbales",
+      "count": 3
+    },
+    {
+      "module": "composition-populaire",
+      "id": "autres",
+      "label": "Autres constructions composées",
+      "count": 4
+    },
+    {
+      "module": "composition-populaire",
+      "id": "locutions",
+      "label": "Composés lexicalisés et sens global",
+      "count": 4
+    },
+    {
+      "module": "composition-populaire",
+      "id": "derivation",
+      "label": "Composition ou dérivation",
+      "count": 3
+    },
+    {
+      "module": "composition-populaire",
+      "id": "contexte",
+      "label": "Sens figuré et interprétation",
+      "count": 4
+    },
+    {
+      "module": "composition-savante",
+      "id": "hydro",
+      "label": "hydro- : eau",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "thermo",
+      "label": "thermo-, -thermie : chaleur",
+      "count": 3
+    },
+    {
+      "module": "composition-savante",
+      "id": "geo",
+      "label": "géo- : terre",
+      "count": 3
+    },
+    {
+      "module": "composition-savante",
+      "id": "bio",
+      "label": "bio- : vie",
+      "count": 2
+    },
+    {
+      "module": "composition-savante",
+      "id": "micro",
+      "label": "micro- : petit",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "graphie",
+      "label": "-graphie : écriture ou représentation",
+      "count": 4
+    },
+    {
+      "module": "composition-savante",
+      "id": "metre",
+      "label": "-mètre : mesure",
+      "count": 2
+    },
+    {
+      "module": "composition-savante",
+      "id": "anthropo",
+      "label": "anthropo- : être humain",
+      "count": 2
+    },
+    {
+      "module": "composition-savante",
+      "id": "centre",
+      "label": "centr- : centre",
+      "count": 2
+    },
+    {
+      "module": "composition-savante",
+      "id": "phage-vore",
+      "label": "-phage, -vore : alimentation",
+      "count": 3
+    },
+    {
+      "module": "composition-savante",
+      "id": "phobie",
+      "label": "-phobie : peur",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "manie",
+      "label": "-manie : tendance compulsive",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "cardie",
+      "label": "-cardie : cœur ; tachy-, brady-",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "phonie",
+      "label": "ortho-, -phonie : correction et voix",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "cratie",
+      "label": "techno-, -cratie : technique et pouvoir",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "therapie",
+      "label": "-thérapie : traitement",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "photo",
+      "label": "photo- : lumière",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "epi",
+      "label": "épi- : sur",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "auto",
+      "label": "auto- : soi-même",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "hemato",
+      "label": "hémato- : sang",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "dactylo",
+      "label": "dactylo- : doigt",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "phyto",
+      "label": "phyto- : plante",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "nephro",
+      "label": "néphro- : rein",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "entomo",
+      "label": "entomo- : insecte",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "baro",
+      "label": "baro- : pression",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "pyro",
+      "label": "pyro- : feu",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "morpho",
+      "label": "morpho- : forme",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "myco",
+      "label": "myco- : champignon",
+      "count": 1
+    },
+    {
+      "module": "composition-savante",
+      "id": "helio",
+      "label": "hélio- : soleil",
+      "count": 1
+    },
+    {
+      "module": "emprunts",
+      "id": "italien",
+      "label": "Italien",
+      "count": 4
+    },
+    {
+      "module": "emprunts",
+      "id": "japonais",
+      "label": "Japonais",
+      "count": 4
+    },
+    {
+      "module": "emprunts",
+      "id": "espagnol",
+      "label": "Espagnol",
+      "count": 1
+    },
+    {
+      "module": "emprunts",
+      "id": "allemand",
+      "label": "Allemand",
+      "count": 1
+    },
+    {
+      "module": "emprunts",
+      "id": "hongrois",
+      "label": "Hongrois",
+      "count": 1
+    },
+    {
+      "module": "emprunts",
+      "id": "turc",
+      "label": "Turc et origine persane",
+      "count": 1
+    },
+    {
+      "module": "emprunts",
+      "id": "latin",
+      "label": "Latin",
+      "count": 1
+    },
+    {
+      "module": "emprunts",
+      "id": "integration",
+      "label": "Intégration et dérivation en français",
+      "count": 3
+    },
+    {
+      "module": "emprunts",
+      "id": "distinction",
+      "label": "Emprunt ou dérivation",
+      "count": 4
+    },
+    {
+      "module": "sigles",
+      "id": "sante",
+      "label": "Santé",
+      "count": 3
+    },
+    {
+      "module": "sigles",
+      "id": "redaction",
+      "label": "Développer un sigle et le réutiliser",
+      "count": 2
+    },
+    {
+      "module": "sigles",
+      "id": "ambiguite",
+      "label": "Interpréter selon le contexte",
+      "count": 2
+    },
+    {
+      "module": "abreviations",
+      "id": "registre",
+      "label": "Registre et situation de communication",
+      "count": 3
+    },
+    {
+      "module": "abreviations",
+      "id": "symboles",
+      "label": "Symboles et abréviations",
+      "count": 1
+    },
+    {
+      "module": "abreviations",
+      "id": "distinction",
+      "label": "Troncation, sigle et abréviation",
+      "count": 3
+    },
+    {
+      "module": "synonymie",
+      "id": "parole",
+      "label": "Parole, discours et argumentation",
+      "count": 4
+    },
+    {
+      "module": "synonymie",
+      "id": "perception",
+      "label": "Perception et manière",
+      "count": 2
+    },
+    {
+      "module": "synonymie",
+      "id": "registre",
+      "label": "Registres de langue",
+      "count": 2
+    },
+    {
+      "module": "antonymie",
+      "id": "degre",
+      "label": "Quantité, intensité et degré",
+      "count": 4
+    },
+    {
+      "module": "antonymie",
+      "id": "liberte",
+      "label": "Liberté et contrainte",
+      "count": 3
+    },
+    {
+      "module": "antonymie",
+      "id": "stabilite",
+      "label": "Précarité et stabilité",
+      "count": 1
+    },
+    {
+      "module": "antonymie",
+      "id": "prefixe",
+      "label": "Antonymie par préfixation",
+      "count": 1
+    },
+    {
+      "module": "antonymie",
+      "id": "actions",
+      "label": "Actions contraires",
+      "count": 1
+    },
+    {
+      "module": "hyperonymie",
+      "id": "personnes",
+      "label": "Professions",
+      "count": 1
+    },
+    {
+      "module": "hyperonymie",
+      "id": "sentiments",
+      "label": "Émotions",
+      "count": 2
+    },
+    {
+      "module": "hyperonymie",
+      "id": "habitat",
+      "label": "Habitat",
+      "count": 1
+    },
+    {
+      "module": "hyperonymie",
+      "id": "hierarchie",
+      "label": "Hiérarchie et inclusion",
+      "count": 3
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "navigation",
+      "label": "Navigation",
+      "count": 2
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "alimentation",
+      "label": "Boulangerie",
+      "count": 1
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "sentiments",
+      "label": "Doute, peur, jalousie et joie",
+      "count": 4
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "theatre",
+      "label": "Théâtre",
+      "count": 1
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "justice",
+      "label": "Justice",
+      "count": 3
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "meteo",
+      "label": "Pluie et météo",
+      "count": 2
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "revolte",
+      "label": "Manifestation et revendication",
+      "count": 2
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "argent",
+      "label": "Argent et dettes",
+      "count": 2
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "jardin",
+      "label": "Jardinage",
+      "count": 1
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "silence",
+      "label": "Silence et absence",
+      "count": 1
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "prison",
+      "label": "Enfermement",
+      "count": 1
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "ecriture",
+      "label": "Écriture",
+      "count": 1
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "metal",
+      "label": "Travail du métal",
+      "count": 1
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "administration",
+      "label": "Administration",
+      "count": 1
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "obscurite",
+      "label": "Obscurité",
+      "count": 1
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "sante",
+      "label": "Médecine",
+      "count": 1
+    },
+    {
+      "module": "champ-lexical-identification",
+      "id": "famille",
+      "label": "Champ lexical ou famille de mots",
+      "count": 4
+    },
+    {
+      "module": "champs-lexicaux-relations",
+      "id": "progression",
+      "label": "Progression et succession",
+      "count": 4
+    },
+    {
+      "module": "champs-lexicaux-relations",
+      "id": "images",
+      "label": "Rapprochements figurés",
+      "count": 2
+    },
+    {
+      "module": "champs-lexicaux-relations",
+      "id": "social",
+      "label": "Inégalités et rapports sociaux",
+      "count": 4
+    },
+    {
+      "module": "champs-lexicaux-relations",
+      "id": "liberte",
+      "label": "Enfermement et liberté",
+      "count": 2
+    },
+    {
+      "module": "champs-lexicaux-interpretation",
+      "id": "contrainte",
+      "label": "Autorité, enfermement et soumission",
+      "count": 4
+    },
+    {
+      "module": "champs-lexicaux-interpretation",
+      "id": "critique",
+      "label": "Critique sociale et institutionnelle",
+      "count": 3
+    },
+    {
+      "module": "homophonie",
+      "id": "champ-chant",
+      "label": "Champ / chant",
+      "count": 2
+    },
+    {
+      "module": "homophonie",
+      "id": "port-porc",
+      "label": "Port / porc",
+      "count": 2
+    },
+    {
+      "module": "homophonie",
+      "id": "pain-pin",
+      "label": "Pain / pin",
+      "count": 2
+    },
+    {
+      "module": "homophonie",
+      "id": "ecriture",
+      "label": "Écriture, récit et expression",
+      "count": 3
+    },
+    {
+      "module": "homophonie",
+      "id": "production",
+      "label": "Produire des phrases distinctes",
+      "count": 1
+    },
+    {
+      "module": "homographie",
+      "id": "mousse",
+      "label": "Mousse : genres et sens",
+      "count": 2
+    },
+    {
+      "module": "homographie",
+      "id": "livre",
+      "label": "Livre : genres ou classes",
+      "count": 2
+    },
+    {
+      "module": "homographie",
+      "id": "fils",
+      "label": "Fils : prononciations et sens",
+      "count": 2
+    },
+    {
+      "module": "paronymie",
+      "id": "justice",
+      "label": "Justice et règles",
+      "count": 2
+    },
+    {
+      "module": "paronymie",
+      "id": "temps",
+      "label": "Imminent / éminent",
+      "count": 2
+    },
+    {
+      "module": "paronymie",
+      "id": "allusion",
+      "label": "Allusion / illusion",
+      "count": 2
+    },
+    {
+      "module": "paronymie",
+      "id": "invoquer",
+      "label": "Évoquer / invoquer",
+      "count": 2
+    },
+    {
+      "module": "paronymie",
+      "id": "refuter",
+      "label": "Réfuter / récuser",
+      "count": 2
+    },
+    {
+      "module": "paronymie",
+      "id": "autres",
+      "label": "Autres distinctions lexicales",
+      "count": 3
+    },
+    {
+      "module": "paronymie",
+      "id": "correction",
+      "label": "Corriger une confusion en rédaction",
+      "count": 3
+    },
+    {
+      "module": "polysemie",
+      "id": "homonymie",
+      "label": "Polysémie ou homonymie",
+      "count": 1
+    },
+    {
+      "module": "sens-propre-figure",
+      "id": "lumiere",
+      "label": "Lumière et compréhension",
+      "count": 2
+    },
+    {
+      "module": "sens-propre-figure",
+      "id": "mouvement",
+      "label": "Mouvement et évolution",
+      "count": 4
+    },
+    {
+      "module": "sens-propre-figure",
+      "id": "chaleur",
+      "label": "Chaleur et intensité",
+      "count": 3
+    },
+    {
+      "module": "sens-propre-figure",
+      "id": "nature",
+      "label": "Images de la nature",
+      "count": 4
+    },
+    {
+      "module": "sens-contexte",
+      "id": "evolution",
+      "label": "Durée et évolution",
+      "count": 3
+    },
+    {
+      "module": "sens-contexte",
+      "id": "nuance",
+      "label": "Nuancer une interprétation",
+      "count": 2
+    },
+    {
+      "module": "denotation-connotation",
+      "id": "corps",
+      "label": "Portrait et perceptions",
+      "count": 4
+    },
+    {
+      "module": "connotations-jugement",
+      "id": "modalisation",
+      "label": "Modalisation et distance",
+      "count": 3
+    },
+    {
+      "module": "connotations-jugement",
+      "id": "registre",
+      "label": "Registre et jugement",
+      "count": 1
+    },
+    {
+      "module": "connotations-jugement",
+      "id": "ironie",
+      "label": "Ironie",
+      "count": 1
+    }
+  ],
+  "similarityCandidates": [],
+  "method": "Supports normalisés : égalité ou Jaccard des mots >= 0,65 ; candidats, non doublons confirmés.",
+  "priorities": [
+    "Créer de vrais exercices de champ sémantique (ensemble des sens d’un mot).",
+    "Examiner les supports proches et les objectifs avant remplacement.",
+    "Enrichir les groupes de racines savantes et le vocabulaire rédactionnel après contrôle du glossaire.",
+    "Vérifier les distracteurs de paronymie et les étymologies."
+  ],
+  "limitations": [
+    "Pas de comparaison WordPress ni de validation lexicographique externe.",
+    "Les petits groupes peuvent être utiles comme filtres ; ne pas imposer cinq exercices à chaque groupe enseignant.",
+    "Aucune modification des banques."
+  ]
+}
