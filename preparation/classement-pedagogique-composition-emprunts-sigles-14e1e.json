@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "audience": "teacher",
+  "modules": [
+    {
+      "module": "composition-populaire",
+      "groups": [
+        {
+          "id": "verbe-nom",
+          "label": "Verbe + nom",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-populaire-1",
+            "LEX-PRO-13B-composition-populaire-5",
+            "LEX-PRO-13B-composition-populaire-9",
+            "LEX-R-G-composition-populaire-1",
+            "LEX-R-G-composition-populaire-5",
+            "LEX-R-I-composition-populaire-1",
+            "LEX-R-I-composition-populaire-3",
+            "LEX-R-I-composition-populaire-5",
+            "LEX-R-A-composition-populaire-1",
+            "LEX-R-A-composition-populaire-4"
+          ]
+        },
+        {
+          "id": "nom-nom",
+          "label": "Nom + nom",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-populaire-2",
+            "LEX-R-A-composition-populaire-2",
+            "LEX-R-A-composition-populaire-3"
+          ]
+        },
+        {
+          "id": "adj-adj",
+          "label": "Adjectif + adjectif",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-populaire-4",
+            "LEX-R-G-composition-populaire-2"
+          ]
+        },
+        {
+          "id": "nom-adj",
+          "label": "Nom + adjectif",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-populaire-8"
+          ]
+        },
+        {
+          "id": "verbes",
+          "label": "Association de formes verbales",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-populaire-7",
+            "LEX-PRO-13B-composition-populaire-10",
+            "LEX-R-A-composition-populaire-5"
+          ]
+        },
+        {
+          "id": "autres",
+          "label": "Autres constructions composées",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-populaire-3",
+            "LEX-PRO-13B-composition-populaire-6",
+            "LEX-R-G-composition-populaire-3",
+            "LEX-R-I-composition-populaire-4"
+          ]
+        },
+        {
+          "id": "locutions",
+          "label": "Composés lexicalisés et sens global",
+          "exerciseIds": [
+            "LEX-R-G-composition-populaire-4",
+            "LEX-R-I-composition-populaire-2",
+            "LEX-R-A-composition-populaire-2",
+            "LEX-R-A-composition-populaire-3"
+          ]
+        },
+        {
+          "id": "derivation",
+          "label": "Composition ou dérivation",
+          "exerciseIds": [
+            "LEX-R-G-composition-populaire-5",
+            "LEX-R-I-composition-populaire-5",
+            "LEX-R-A-composition-populaire-4"
+          ]
+        },
+        {
+          "id": "contexte",
+          "label": "Sens figuré et interprétation",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-populaire-4",
+            "LEX-PRO-13B-composition-populaire-9",
+            "LEX-PRO-13B-composition-populaire-10",
+            "LEX-R-G-composition-populaire-4"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "composition-savante",
+      "groups": [
+        {
+          "id": "hydro",
+          "label": "hydro- : eau",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-1"
+          ]
+        },
+        {
+          "id": "thermo",
+          "label": "thermo-, -thermie : chaleur",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-2",
+            "LEX-PRO-13B-composition-savante-5",
+            "LEX-R-G-composition-savante-2"
+          ]
+        },
+        {
+          "id": "geo",
+          "label": "géo- : terre",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-2",
+            "LEX-R-G-composition-savante-2",
+            "LEX-R-A-composition-savante-4"
+          ]
+        },
+        {
+          "id": "bio",
+          "label": "bio- : vie",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-3",
+            "LEX-PRO-13B-composition-savante-8"
+          ]
+        },
+        {
+          "id": "micro",
+          "label": "micro- : petit",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-3"
+          ]
+        },
+        {
+          "id": "logie",
+          "label": "-logie, -logue : étude et spécialiste",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-3",
+            "LEX-R-G-composition-savante-1",
+            "LEX-R-G-composition-savante-5",
+            "LEX-R-I-composition-savante-1",
+            "LEX-R-I-composition-savante-5",
+            "LEX-R-A-composition-savante-2"
+          ]
+        },
+        {
+          "id": "graphie",
+          "label": "-graphie : écriture ou représentation",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-6",
+            "LEX-PRO-13B-composition-savante-7",
+            "LEX-PRO-13B-composition-savante-8",
+            "LEX-R-G-composition-savante-3"
+          ]
+        },
+        {
+          "id": "metre",
+          "label": "-mètre : mesure",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-5",
+            "LEX-R-I-composition-savante-2"
+          ]
+        },
+        {
+          "id": "anthropo",
+          "label": "anthropo- : être humain",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-9",
+            "LEX-R-I-composition-savante-3"
+          ]
+        },
+        {
+          "id": "centre",
+          "label": "centr- : centre",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-9",
+            "LEX-R-A-composition-savante-4"
+          ]
+        },
+        {
+          "id": "phage-vore",
+          "label": "-phage, -vore : alimentation",
+          "exerciseIds": [
+            "LEX-R-G-composition-savante-4",
+            "LEX-R-I-composition-savante-3",
+            "LEX-R-A-composition-savante-3"
+          ]
+        },
+        {
+          "id": "phobie",
+          "label": "-phobie : peur",
+          "exerciseIds": [
+            "LEX-R-A-composition-savante-1"
+          ]
+        },
+        {
+          "id": "manie",
+          "label": "-manie : tendance compulsive",
+          "exerciseIds": [
+            "LEX-R-I-composition-savante-4"
+          ]
+        },
+        {
+          "id": "cardie",
+          "label": "-cardie : cœur ; tachy-, brady-",
+          "exerciseIds": [
+            "LEX-R-A-composition-savante-5"
+          ]
+        },
+        {
+          "id": "phonie",
+          "label": "ortho-, -phonie : correction et voix",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-4"
+          ]
+        },
+        {
+          "id": "cratie",
+          "label": "techno-, -cratie : technique et pouvoir",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-10"
+          ]
+        },
+        {
+          "id": "therapie",
+          "label": "-thérapie : traitement",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-1"
+          ]
+        },
+        {
+          "id": "photo",
+          "label": "photo- : lumière",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-6"
+          ]
+        },
+        {
+          "id": "epi",
+          "label": "épi- : sur",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-7"
+          ]
+        },
+        {
+          "id": "auto",
+          "label": "auto- : soi-même",
+          "exerciseIds": [
+            "LEX-PRO-13B-composition-savante-8"
+          ]
+        },
+        {
+          "id": "hemato",
+          "label": "hémato- : sang",
+          "exerciseIds": [
+            "LEX-R-G-composition-savante-1"
+          ]
+        },
+        {
+          "id": "dactylo",
+          "label": "dactylo- : doigt",
+          "exerciseIds": [
+            "LEX-R-G-composition-savante-3"
+          ]
+        },
+        {
+          "id": "phyto",
+          "label": "phyto- : plante",
+          "exerciseIds": [
+            "LEX-R-G-composition-savante-4"
+          ]
+        },
+        {
+          "id": "nephro",
+          "label": "néphro- : rein",
+          "exerciseIds": [
+            "LEX-R-G-composition-savante-5"
+          ]
+        },
+        {
+          "id": "entomo",
+          "label": "entomo- : insecte",
+          "exerciseIds": [
+            "LEX-R-I-composition-savante-1"
+          ]
+        },
+        {
+          "id": "baro",
+          "label": "baro- : pression",
+          "exerciseIds": [
+            "LEX-R-I-composition-savante-2"
+          ]
+        },
+        {
+          "id": "pyro",
+          "label": "pyro- : feu",
+          "exerciseIds": [
+            "LEX-R-I-composition-savante-4"
+          ]
+        },
+        {
+          "id": "morpho",
+          "label": "morpho- : forme",
+          "exerciseIds": [
+            "LEX-R-I-composition-savante-5"
+          ]
+        },
+        {
+          "id": "myco",
+          "label": "myco- : champignon",
+          "exerciseIds": [
+            "LEX-R-A-composition-savante-2"
+          ]
+        },
+        {
+          "id": "helio",
+          "label": "hélio- : soleil",
+          "exerciseIds": [
+            "LEX-R-A-composition-savante-4"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "emprunts",
+      "groups": [
+        {
+          "id": "anglais",
+          "label": "Anglais",
+          "exerciseIds": [
+            "LEX-PRO-13C-emprunts-6",
+            "LEX-PRO-13C-emprunts-7",
+            "LEX-PRO-13C-emprunts-9",
+            "LEX-PRO-13C-emprunts-10",
+            "LEX-R-G-emprunts-2",
+            "LEX-R-G-emprunts-4",
+            "LEX-R-I-emprunts-2",
+            "LEX-R-I-emprunts-4",
+            "LEX-R-A-emprunts-1",
+            "LEX-R-A-emprunts-4",
+            "LEX-R-A-emprunts-5"
+          ]
+        },
+        {
+          "id": "italien",
+          "label": "Italien",
+          "exerciseIds": [
+            "LEX-PRO-13C-emprunts-3",
+            "LEX-R-G-emprunts-1",
+            "LEX-R-I-emprunts-3",
+            "LEX-R-A-emprunts-2"
+          ]
+        },
+        {
+          "id": "japonais",
+          "label": "Japonais",
+          "exerciseIds": [
+            "LEX-PRO-13C-emprunts-4",
+            "LEX-PRO-13C-emprunts-8",
+            "LEX-R-I-emprunts-1",
+            "LEX-R-A-emprunts-3"
+          ]
+        },
+        {
+          "id": "espagnol",
+          "label": "Espagnol",
+          "exerciseIds": [
+            "LEX-R-G-emprunts-3"
+          ]
+        },
+        {
+          "id": "allemand",
+          "label": "Allemand",
+          "exerciseIds": [
+            "LEX-R-G-emprunts-5"
+          ]
+        },
+        {
+          "id": "hongrois",
+          "label": "Hongrois",
+          "exerciseIds": [
+            "LEX-PRO-13C-emprunts-1"
+          ]
+        },
+        {
+          "id": "turc",
+          "label": "Turc et origine persane",
+          "exerciseIds": [
+            "LEX-PRO-13C-emprunts-2"
+          ]
+        },
+        {
+          "id": "latin",
+          "label": "Latin",
+          "exerciseIds": [
+            "LEX-PRO-13C-emprunts-5"
+          ]
+        },
+        {
+          "id": "sens",
+          "label": "Sens en contexte et équivalent français",
+          "exerciseIds": [
+            "LEX-PRO-13C-emprunts-4",
+            "LEX-PRO-13C-emprunts-7",
+            "LEX-PRO-13C-emprunts-9",
+            "LEX-PRO-13C-emprunts-10",
+            "LEX-R-G-emprunts-4",
+            "LEX-R-I-emprunts-2",
+            "LEX-R-I-emprunts-4",
+            "LEX-R-I-emprunts-5"
+          ]
+        },
+        {
+          "id": "integration",
+          "label": "Intégration et dérivation en français",
+          "exerciseIds": [
+            "LEX-R-A-emprunts-2",
+            "LEX-R-A-emprunts-4",
+            "LEX-R-A-emprunts-5"
+          ]
+        },
+        {
+          "id": "distinction",
+          "label": "Emprunt ou dérivation",
+          "exerciseIds": [
+            "LEX-R-G-emprunts-2",
+            "LEX-R-I-emprunts-3",
+            "LEX-R-A-emprunts-1",
+            "LEX-R-A-emprunts-4"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 25
+    },
+    {
+      "module": "sigles",
+      "groups": [
+        {
+          "id": "scolaire",
+          "label": "Éducation et vie scolaire",
+          "exerciseIds": [
+            "LEX-PRO-13C-sigles-1",
+            "LEX-PRO-13C-sigles-2",
+            "LEX-PRO-13C-sigles-5",
+            "LEX-PRO-13C-sigles-8",
+            "LEX-PRO-13C-sigles-9",
+            "LEX-PRO-13C-sigles-10",
+            "LEX-R-G-sigles-abreviations-1",
+            "LEX-R-G-sigles-abreviations-2",
+            "LEX-R-I-sigles-abreviations-3"
+          ]
+        },
+        {
+          "id": "institutions",
+          "label": "Institutions et vie publique",
+          "exerciseIds": [
+            "LEX-PRO-13C-sigles-3",
+            "LEX-PRO-13C-sigles-6",
+            "LEX-PRO-13C-sigles-7",
+            "LEX-R-G-sigles-abreviations-5",
+            "LEX-R-A-sigles-abreviations-5"
+          ]
+        },
+        {
+          "id": "sante",
+          "label": "Santé",
+          "exerciseIds": [
+            "LEX-PRO-13C-sigles-4",
+            "LEX-PRO-13C-sigles-9",
+            "LEX-R-A-sigles-abreviations-2"
+          ]
+        },
+        {
+          "id": "acronymes",
+          "label": "Acronymes et sigles épelés",
+          "exerciseIds": [
+            "LEX-PRO-13C-sigles-4",
+            "LEX-PRO-13C-sigles-6",
+            "LEX-R-G-sigles-abreviations-2",
+            "LEX-R-I-sigles-abreviations-1",
+            "LEX-R-A-sigles-abreviations-2",
+            "LEX-R-A-sigles-abreviations-5"
+          ]
+        },
+        {
+          "id": "redaction",
+          "label": "Développer un sigle et le réutiliser",
+          "exerciseIds": [
+            "LEX-PRO-13C-sigles-8",
+            "LEX-PRO-13C-sigles-10"
+          ]
+        },
+        {
+          "id": "ambiguite",
+          "label": "Interpréter selon le contexte",
+          "exerciseIds": [
+            "LEX-PRO-13C-sigles-7",
+            "LEX-PRO-13C-sigles-9"
+          ]
+        },
+        {
+          "id": "formation",
+          "label": "Formation par initiales",
+          "exerciseIds": [
+            "LEX-R-G-sigles-abreviations-1",
+            "LEX-R-G-sigles-abreviations-5",
+            "LEX-R-I-sigles-abreviations-1",
+            "LEX-R-A-sigles-abreviations-1",
+            "LEX-R-A-sigles-abreviations-2",
+            "LEX-R-A-sigles-abreviations-5"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 18
+    },
+    {
+      "module": "abreviations",
+      "groups": [
+        {
+          "id": "graphique",
+          "label": "Abréviations graphiques",
+          "exerciseIds": [
+            "LEX-PRO-13C-abreviations-1",
+            "LEX-PRO-13C-abreviations-2",
+            "LEX-PRO-13C-abreviations-3",
+            "LEX-PRO-13C-abreviations-7",
+            "LEX-PRO-13C-abreviations-8",
+            "LEX-PRO-13C-abreviations-9",
+            "LEX-PRO-13C-abreviations-10",
+            "LEX-R-G-sigles-abreviations-4",
+            "LEX-R-I-sigles-abreviations-4",
+            "LEX-R-A-sigles-abreviations-3",
+            "LEX-R-A-sigles-abreviations-4"
+          ]
+        },
+        {
+          "id": "troncation",
+          "label": "Troncations orales",
+          "exerciseIds": [
+            "LEX-PRO-13C-abreviations-4",
+            "LEX-PRO-13C-abreviations-5",
+            "LEX-PRO-13C-abreviations-6",
+            "LEX-PRO-13C-abreviations-9",
+            "LEX-R-G-sigles-abreviations-3",
+            "LEX-R-I-sigles-abreviations-2",
+            "LEX-R-I-sigles-abreviations-5",
+            "LEX-R-A-sigles-abreviations-1",
+            "LEX-R-A-sigles-abreviations-4",
+            "LEX-R-A-sigles-abreviations-5"
+          ]
+        },
+        {
+          "id": "bibliographie",
+          "label": "Références bibliographiques",
+          "exerciseIds": [
+            "LEX-PRO-13C-abreviations-2",
+            "LEX-PRO-13C-abreviations-3",
+            "LEX-PRO-13C-abreviations-8",
+            "LEX-R-I-sigles-abreviations-4",
+            "LEX-R-A-sigles-abreviations-3",
+            "LEX-R-A-sigles-abreviations-4"
+          ]
+        },
+        {
+          "id": "registre",
+          "label": "Registre et situation de communication",
+          "exerciseIds": [
+            "LEX-PRO-13C-abreviations-4",
+            "LEX-PRO-13C-abreviations-5",
+            "LEX-PRO-13C-abreviations-9"
+          ]
+        },
+        {
+          "id": "symboles",
+          "label": "Symboles et abréviations",
+          "exerciseIds": [
+            "LEX-PRO-13C-abreviations-7"
+          ]
+        },
+        {
+          "id": "distinction",
+          "label": "Troncation, sigle et abréviation",
+          "exerciseIds": [
+            "LEX-R-A-sigles-abreviations-1",
+            "LEX-R-A-sigles-abreviations-4",
+            "LEX-R-A-sigles-abreviations-5"
+          ]
+        }
+      ],
+      "uniqueExerciseCount": 19
+    }
+  ],
+  "uniqueExerciseCount": 110,
+  "policy": {
+    "deduplicateSelectionBy": "exerciseId",
+    "studentGroupLabels": false,
+    "keepWholeExercise": true
+  },
+  "limitations": [
+    "Origines des emprunts reprises des corrections, non vérifiées indépendamment ; portfolio classé par sens en contexte uniquement.",
+    "Sigles et abréviations partagent un module du moteur ; déduplication globale requise.",
+    "Géothermie et tsunami apparaissent dans les deux banques : proximité à auditer.",
+    "Aucun exercice ni glossaire modifié."
+  ]
+}
