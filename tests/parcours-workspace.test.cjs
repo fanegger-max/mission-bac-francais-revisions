@@ -126,7 +126,7 @@ test('multipart notions alternate targeted practice, then test, then recall', ()
     assert.ok(panels.at(-2).id.endsWith('-test'));
     assert.ok(panels.at(-1).id.endsWith('-synthese'));
     for (const part of module.learningParts) {
-      if (module.id === "la-tonalite-comique") assert.equal(part.questionIds.length, 5);
+      if (["la-tonalite-comique", "la-tonalite-satirique"].includes(module.id)) assert.equal(part.questionIds.length, 5);
       else assert.ok(part.questionIds.length >= 2 && part.questionIds.length <= 3);
       for (const id of part.questionIds) assert.ok(module.questions.find(question => question.id === id));
       const panel = getPanel(root, `stage-${module.id}-part-${part.id}`);

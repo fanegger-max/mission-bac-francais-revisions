@@ -19825,6 +19825,141 @@
           ],
           "explanation": "La tonalité polémique attaque vivement des idées ou des comportements. La satire utilise le ridicule pour les critiquer.",
           "topic": "la-tonalite-satirique-theme-3"
+        },
+        {
+          "id": "la-tonalite-satirique-quiz-cible",
+          "prompt": "« Quel modèle de ponctualité : il arrive juste à temps pour la fin de chaque réunion ! » Quelle critique l’éloge laisse-t-il entendre ?",
+          "answer": "Il arrive systématiquement en retard.",
+          "distractors": [
+            "Il écourte les réunions pour partir plus tôt.",
+            "Il arrive à l’heure et fait attendre ses collègues."
+          ],
+          "explanation": "« Modèle de ponctualité » est contredit par l’arrivée au moment où tout se termine. L’éloge feint dénonce les retards répétés.",
+          "practiceOnly": true
+        },
+        {
+          "id": "la-tonalite-satirique-quiz-indice",
+          "prompt": "« Ce champion de l’écoute coupe la parole à tous ses collègues. » Quel indice permet de justifier une lecture ironique ?",
+          "answer": "L’écart entre « champion de l’écoute » et « coupe la parole ».",
+          "distractors": [
+            "Le mot « collègues », qui désigne un groupe.",
+            "La présence d’un verbe au présent."
+          ],
+          "explanation": "La seconde partie contredit le compliment apparent. Ce décalage donne au lecteur un indice précis pour comprendre l’ironie.",
+          "practiceOnly": true
+        },
+        {
+          "id": "la-tonalite-satirique-quiz-reecriture",
+          "prompt": "Quelle reformulation rend satirique le constat « Il parle de lui dans chaque discours » ?",
+          "answer": "À l’entendre, le monde entier n’a qu’un sujet digne d’intérêt : lui-même.",
+          "distractors": [
+            "Chaque fois qu’il parle en public, il évoque son parcours.",
+            "Il parle de lui lorsque le sujet de la réunion l’exige."
+          ],
+          "explanation": "L’exagération « le monde entier » fait paraître absurde la place que le personnage s’accorde et souligne sa vanité.",
+          "practiceOnly": true
+        },
+        {
+          "id": "la-tonalite-satirique-quiz-implicite",
+          "prompt": "« Au conseil, toutes les idées étaient excellentes, pourvu qu’elles viennent du directeur. » Quelle règle implicite est visée ?",
+          "answer": "On juge les idées d’après le rang de celui qui les propose.",
+          "distractors": [
+            "Le conseil vérifie les idées du directeur plus sévèrement.",
+            "Les membres du conseil préfèrent débattre entre eux."
+          ],
+          "explanation": "« Pourvu que » fait de l’origine de l’idée une condition de sa valeur. Le mot « excellentes » prend ainsi un sens ironique.",
+          "practiceOnly": true
+        },
+        {
+          "id": "la-tonalite-satirique-quiz-justification",
+          "prompt": "« Il économisait même les compliments, de peur d’en manquer. » Quelle analyse s’appuie le mieux sur la phrase ?",
+          "answer": "Le vocabulaire de l’économie s’applique aux compliments et tourne en dérision une générosité mesurée jusque dans les paroles.",
+          "distractors": [
+            "La phrase donne la cause réelle d’un manque de compliments.",
+            "Le personnage épargne son argent en évitant les dépenses imprévues."
+          ],
+          "explanation": "Les mots « économisait » et « manquer » traitent les compliments comme une réserve à protéger. Ce déplacement met en évidence la mesquinerie du personnage.",
+          "practiceOnly": true
+        },
+        {
+          "id": "la-tonalite-satirique-extrait-la-fontaine",
+          "prompt": "« Peuple caméléon, peuple singe du maître »\n(Jean de La Fontaine, Fables, VIII, 14, « Les Obsèques de la Lionne »)\nQue suggère le rapprochement avec le caméléon et le singe ?",
+          "answer": "Les courtisans adaptent leur conduite au souverain et l’imitent.",
+          "distractors": [
+            "Les courtisans se cachent pour éviter les ordres du souverain.",
+            "Les courtisans changent de maître dès qu’ils le peuvent."
+          ],
+          "explanation": "Le caméléon suggère la capacité à changer selon les circonstances. Le singe évoque l’imitation. Les deux images dénoncent le conformisme de la cour.",
+          "practiceOnly": true,
+          "source": {
+            "reference": "Jean de La Fontaine, Fables, VIII, 14, « Les Obsèques de la Lionne »",
+            "url": "https://fr.wikisource.org/wiki/Les_Obs%C3%A8ques_de_la_Lionne",
+            "verified": true
+          }
+        },
+        {
+          "id": "la-tonalite-satirique-extrait-montesquieu",
+          "prompt": "À Paris, Rica passe inaperçu en habit européen. Dès que sa nationalité est connue, on demande : « Comment peut-on être Persan ? »\n(Montesquieu, Lettres persanes, lettre XXX)\nQuel préjugé la question finale révèle-t-elle ?",
+          "answer": "Les Parisiens prennent leurs propres usages pour la norme.",
+          "distractors": [
+            "Les Parisiens admirent les usages persans et souhaitent les imiter.",
+            "Les Parisiens cherchent à comprendre la formation de l’État persan."
+          ],
+          "explanation": "La tournure « Comment peut-on » présente comme inconcevable le simple fait d’être persan. La scène fait apparaître le regard ethnocentrique des curieux.",
+          "practiceOnly": true,
+          "source": {
+            "reference": "Montesquieu, Lettres persanes, lettre XXX",
+            "url": "https://fr.wikisource.org/wiki/Page:Montesquieu_-_%C5%92uvres_compl%C3%A8tes,_%C3%A9d._Laboulaye,_t1.djvu/151",
+            "verified": true
+          }
+        },
+        {
+          "id": "la-tonalite-satirique-extrait-voltaire",
+          "prompt": "Pangloss affirme : « les nez ont été faits pour porter des lunettes ».\n(Voltaire, Candide, chapitre I)\nQuel défaut de raisonnement Voltaire tourne-t-il en ridicule ?",
+          "answer": "Pangloss prend un usage inventé par les humains pour la raison d’être du nez.",
+          "distractors": [
+            "Pangloss pense que chaque être humain devrait obligatoirement porter des lunettes.",
+            "Pangloss cherche à expliquer comment les lunettes améliorent la vue."
+          ],
+          "explanation": "La formule « ont été faits pour » transforme un usage du nez en cause de son existence. L’absurdité de l’exemple ridiculise une explication qui veut trouver une finalité à tout.",
+          "practiceOnly": true,
+          "source": {
+            "reference": "Voltaire, Candide, chapitre I",
+            "url": "https://www.gutenberg.org/files/4650/4650-h/4650-h.htm",
+            "verified": true
+          }
+        },
+        {
+          "id": "la-tonalite-satirique-extrait-precieuses",
+          "prompt": "Magdelon demande à son valet : « Voiturez-nous ici les commodités de la conversation. » Elle lui demande d’apporter des sièges.\n(Molière, Les Précieuses ridicules)\nQuel contraste rend la réplique satirique ?",
+          "answer": "Un ordre banal est formulé avec un langage recherché et inutilement compliqué.",
+          "distractors": [
+            "Un ordre difficile est formulé avec un vocabulaire familier.",
+            "Une déclaration solennelle est interrompue par une plaisanterie du valet."
+          ],
+          "explanation": "La périphrase « les commodités de la conversation » remplace un mot courant par une formule pompeuse. Molière ridiculise la recherche excessive de raffinement.",
+          "practiceOnly": true,
+          "source": {
+            "reference": "Molière, Les Précieuses ridicules",
+            "url": "https://theatre-classique.fr/pages/pdf/MOLIERE_PRECIEUSESRIDICULES.pdf",
+            "verified": true
+          }
+        },
+        {
+          "id": "la-tonalite-satirique-extrait-femmes-savantes",
+          "prompt": "Martine répond à celles qui critiquent sa façon de parler : « Je vis de bonne soupe, et non de beau langage. »\n(Molière, Les Femmes savantes, acte II)\nÀ quoi sert l’opposition entre « bonne soupe » et « beau langage » ?",
+          "answer": "Elle oppose les besoins concrets à une exigence de raffinement linguistique.",
+          "distractors": [
+            "Elle établit que Martine veut apprendre à s’exprimer en société.",
+            "Elle montre que le raffinement du langage facilite le travail de Martine."
+          ],
+          "explanation": "La construction parallèle fait ressortir l’opposition entre manger et bien parler. Martine conteste le jugement qu’on porte sur elle en rappelant les priorités de la vie quotidienne.",
+          "practiceOnly": true,
+          "source": {
+            "reference": "Molière, Les Femmes savantes, acte II",
+            "url": "https://fr.wikisource.org/wiki/Page:Moli%C3%A8re_-_%C3%89dition_Louandre,_1910,_tome_3.djvu/538",
+            "verified": true
+          }
         }
       ],
       "reportSections": [
@@ -19900,6 +20035,34 @@
           "Ridiculiser / attaquer",
           "La satire ridiculise pour dénoncer ; le polémique attaque vivement une position ou un adversaire."
         ]
+      ],
+      "learningParts": [
+        {
+          "id": "reperes-satiriques",
+          "title": "Choisir et justifier une interprétation",
+          "url": "https://missionbacfrancais.fr/la-tonalite-satirique/#cours",
+          "taskId": "cours",
+          "questionIds": [
+            "la-tonalite-satirique-quiz-cible",
+            "la-tonalite-satirique-quiz-indice",
+            "la-tonalite-satirique-quiz-reecriture",
+            "la-tonalite-satirique-quiz-implicite",
+            "la-tonalite-satirique-quiz-justification"
+          ]
+        },
+        {
+          "id": "extraits-satiriques",
+          "title": "Analyser la satire dans des extraits",
+          "url": "https://missionbacfrancais.fr/la-tonalite-satirique/#exercices",
+          "taskId": "exercices",
+          "questionIds": [
+            "la-tonalite-satirique-extrait-la-fontaine",
+            "la-tonalite-satirique-extrait-montesquieu",
+            "la-tonalite-satirique-extrait-voltaire",
+            "la-tonalite-satirique-extrait-precieuses",
+            "la-tonalite-satirique-extrait-femmes-savantes"
+          ]
+        }
       ]
     },
     {
