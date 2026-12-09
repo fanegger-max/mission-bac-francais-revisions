@@ -261,6 +261,28 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     const nav = el("nav", "", recall, "recall-navigation");
     nav.setAttribute("aria-label", "Questions de reformulation");
     const cards = [];
+    const storageKey = "mission-bac-francais-recall-v1";
+    const note = el("p", "", recall, "draft-note");
+    note.setAttribute("role", "status");
+    const identity = question => JSON.stringify([module.id, task.id, question.id ?? null, question.prompt, question.answer]);
+    const identities = task.recall.map(identity);
+    const readDrafts = () => {
+      const raw = localStorage.getItem(storageKey);
+      const data = raw === null ? {} : JSON.parse(raw);
+      if (!data || typeof data !== "object" || Array.isArray(data)) throw Error("Invalid drafts");
+      return data;
+    };
+    let saved = {};
+    try { saved = readDrafts(); note.textContent = "Les réponses sont sauvegardées sur cet appareil."; }
+    catch { note.textContent = "Sauvegarde inaccessible. Conserve une copie de tes réponses."; }
+    const saveField = (key, value) => {
+      try {
+        const data = readDrafts();
+        data[key] = value;
+        localStorage.setItem(storageKey, JSON.stringify(data));
+        note.textContent = "Brouillon sauvegardé sur cet appareil.";
+      } catch { note.textContent = "Sauvegarde impossible. Copie ta réponse avant de quitter."; }
+    };
     const choose = (index, focus = false) => {
       cards.forEach((card, i) => { card.panel.hidden = i !== index; card.button.setAttribute("aria-pressed", String(i === index)); });
       counter.textContent = `Question ${index + 1} sur ${cards.length}`;
@@ -281,7 +303,14 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       el("p", question.answer, correction);
       el("small", "Cette proposition t’aide à comparer. Ta réponse rédigée n’est pas évaluée automatiquement.", correction);
       cards.push({ panel: card, button: select, field });
-      field.addEventListener("input", updateAttempts);
+      const key = identities[index];
+      const unique = identities.filter(item => item === key).length === 1;
+      if (unique && typeof saved[key] === "string") field.value = saved[key];
+      field.addEventListener("input", () => {
+        updateAttempts();
+        if (unique) saveField(key, field.value);
+        else note.textContent = "Question identique en double : copie ta réponse avant de quitter.";
+      });
     }
     const controls = el("div", "", recall, "recall-controls");
     const previous = button("Précédente", controls, () => choose(current - 1, true), "secondary-button");
@@ -294,7 +323,7 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     let current = 0;
     choose(0);
     updateAttempts();
-    el("p", "Tes réponses restent présentes lorsque tu changes d’étape pendant cette séance. Elles ne sont pas conservées si tu recharges la page.", recall, "draft-note");
+
   }
 
   function addPractice(module, part, parent, onChange) {
