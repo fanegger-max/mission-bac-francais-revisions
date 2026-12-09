@@ -180,6 +180,13 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
   const work = el("div", "", layout, "plan-work");
   const entries = [];
   let active = null;
+  const location = el("p", "", work, "workspace-location");
+  location.setAttribute("aria-live", "polite");
+  function updateLocation(entry) {
+    if (!entry || entry !== active) return;
+    const index = entry.stages.indexOf(entry.current);
+    location.textContent = `Notion ${entries.indexOf(entry)+1} sur ${entries.length} · ${entry.module.title}` + (index >= 0 ? ` · Étape ${index+1} sur ${entry.stages.length} : ${entry.current.label}` : " · Parcours spécifique");
+  }
 
   function update() {
     let total = 0, count = 0;
@@ -217,12 +224,14 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     }
     entry.fold.open = true;
     position.module = entry.module.id;
+    updateLocation(entry);
     remember();
     if (focus) { entry.title.focus({ preventScroll: true }); entry.fold.scrollIntoView({ block: "start", behavior: "auto" }); }
   }
 
   function showStage(entry, stage, focus = false) {
     entry.current = stage;
+    updateLocation(entry);
     for (const item of entry.stages) {
       item.panel.hidden = item !== stage;
       item.nav.setAttribute("aria-pressed", String(item === stage));
@@ -524,6 +533,11 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           for (const resource of module.additionalResources) { const link = el("a", resource.title, extra); link.href = resource.url; link.target = "_blank"; link.rel = "noopener noreferrer"; }
         }
       }
+    }
+    for (const [index, stage] of entry.stages.entries()) {
+      if (index === 0) continue;
+      const controls = el("div", "", stage.panel, "stage-back-navigation");
+      button("Étape précédente", controls, () => showStage(entry, entry.stages[index-1], true), "secondary-button");
     }
     const remembered = position.stages?.[module.id];
     const firstPending = entry.stages.find(stage => stage.part ? !training(module, stage.part).done : stage.id === "test" ? !testStatus(module) : !completed.has(module.id + "|" + stage.id));
