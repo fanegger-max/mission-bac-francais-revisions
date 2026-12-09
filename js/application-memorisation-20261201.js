@@ -211,6 +211,12 @@ const displayGroup=m=>m.category==='Grammaire'&&m.group==='Notions grammaticales
 const groupKey=m=>m.category+' — '+displayGroup(m);
 const workCardMeta={"les-cahiers-de-douai":["Arthur Rimbaud","Poésie"],"louise-labe":["Louise Labé","Poésie"],"on-ne-badine-pas-avec-l-amour":["Alfred de Musset","Théâtre"],"pour-un-oui-pour-un-non":["Nathalie Sarraute","Théâtre"],"pot-bouille":["Émile Zola","Roman"],"therese-raquin":["Émile Zola","Roman"],"entretiens-sur-la-pluralite-des-mondes":["Fontenelle","Littérature d’idées"]};
 function renderResults(){
+ const searching=!!query.trim();
+ nav.hidden=searching; filterNote.hidden=searching;
+ nav.style.display=searching?"none":"";
+ filterNote.style.display=searching?"none":"";
+ views.catalogue.classList.toggle("catalogue-searching",searching);
+ if(searching){if(results.nextElementSibling!==summary)views.catalogue.insertBefore(results,summary);}else if(summary.nextElementSibling!==results)views.catalogue.insertBefore(summary,results);
  results.replaceChildren();
  const eligible=modules.filter(m=>(level==="Tous les niveaux"||m.levels?.includes(level))&&(query.trim()||category==="Toutes"||displayDomain(m)===category));
  const domainFor=m=>lexiqueDomains.find(d=>d[1].some(id=>m.id==="lexique-"+id));
