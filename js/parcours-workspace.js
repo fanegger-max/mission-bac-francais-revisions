@@ -50,8 +50,13 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
   ];
   const navKey = "mission-bac-francais-navigation-v1";
   let position = {};
-  try { const saved = JSON.parse(localStorage.getItem(navKey) || "{}"); if (saved && typeof saved === "object" && !Array.isArray(saved)) position = saved; } catch {}
-  const remember = () => { try { localStorage.setItem(navKey, JSON.stringify(position)); } catch {} };
+  let navigationProtected = false;
+  const navigationStatus = el("p", "", parent, "draft-note");
+  navigationStatus.setAttribute("role","status");
+  navigationStatus.hidden = true;
+  const warnNavigation = message => { navigationStatus.hidden=false; navigationStatus.textContent=message; };
+  try { const saved = JSON.parse(localStorage.getItem(navKey) || "{}"); if (!saved || typeof saved !== "object" || Array.isArray(saved)) throw Error("Invalid navigation"); position = saved; } catch { navigationProtected=true; warnNavigation("Position enregistrée inaccessible : elle est conservée. La reprise automatique peut être indisponible."); }
+  const remember = () => { if(navigationProtected)return; try { localStorage.setItem(navKey, JSON.stringify(position)); navigationStatus.hidden=true; } catch { warnNavigation("Impossible de sauvegarder ta position dans le parcours."); } };
   if (!position.training || typeof position.training !== "object" || Array.isArray(position.training)) position.training = {};
   function training(module, part) {
     const key = module.id + "|" + part.id;
