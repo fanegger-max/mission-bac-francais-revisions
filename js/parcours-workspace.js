@@ -543,10 +543,12 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       }
       if (step.part) {
         const part = step.part;
-        el("p", "Relis uniquement cette partie du cours, puis entraîne-toi avec les questions ci-dessous.", body, "stage-instruction");
-        const aid=el("details","",body,"workspace-resource-aid");
-        el("summary","Revoir cette partie du cours",aid);
-        integratedResource(part.url,"Afficher le cours",aid);
+        el("p", "Consulte le cours de cette partie, puis entraîne-toi. Tu peux garder le cours ouvert à côté des questions.", body, "stage-instruction");
+        const aid=el("section","",body,"workspace-resource-aid part-revision-course");
+        el("h5","Je révise — Le cours",aid);
+        if(part.url) integratedResource(part.url,"Ouvrir le cours de cette partie",aid);
+        else el("p","Le lien vers le cours de cette partie reste à renseigner.",aid);
+        el("h5","Je m’entraîne",body);
         const footer = addPracticePart(module, part, body);
         if (stepIndex + 1 < steps.length) button(steps[stepIndex + 1].id === "test" ? "Passer au mini-test général" : "Partie suivante", footer, () => showStage(entry, entry.stages[stepIndex + 1], true), "next-stage");
       } else if (step.task?.id === "exercices" && integratedPractice) {
@@ -639,8 +641,8 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           const aside=el("aside","",layout,"inline-split-aside");
           for(const node of Array.from(body.children))if(node!==layout&&node!==stageHeading&&!aids.includes(node))exercise.append(node);
           for(const aid of aids)aside.append(aid);
-          const sync=()=>{layout.classList.toggle("aid-open",aids.some(aid=>aid.open));for(const aid of aids)if(!aid.open)aid.querySelectorAll(".inline-resource").forEach(box=>box.closeResource?.());};
-          for(const aid of aids)aid.addEventListener("toggle",sync);
+          const sync=()=>{layout.classList.toggle("aid-open",aids.some(aid=>aid.tagName==="DETAILS"?aid.open:!!aid.querySelector(".inline-resource-host:not([hidden])")));for(const aid of aids)if(aid.tagName==="DETAILS"&&!aid.open)aid.querySelectorAll(".inline-resource").forEach(box=>box.closeResource?.());};
+          for(const aid of aids){aid.addEventListener("toggle",sync);aid.addEventListener("click",sync);}
           sync();
         }
       }
