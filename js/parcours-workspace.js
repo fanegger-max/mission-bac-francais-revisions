@@ -653,16 +653,25 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
         }
       }
       if(step.id==="exercices" && module.id==="la-phrase-complexe" && ["localhost","127.0.0.1","[::1]"].includes(location.hostname) && new URLSearchParams(location.search).get("recette")==="gram04"){
-        const preview=el("details","",body,"socle-training-preview");
-        el("summary","Recette expérimentale — Nature des subordonnées (3 séries)",preview);
-        el("p","Prototype ARCH V3 non validé pour publication. Les résultats ne sont pas enregistrés dans le parcours.",preview);
-        preview.addEventListener("toggle",()=>{
-          if(!preview.open||preview.querySelector("iframe"))return;
-          const frame=el("iframe","",preview);
-          frame.title="Prototype GRAM-04 — trois séries";
-          frame.setAttribute("sandbox","allow-scripts");
-          frame.style.cssText="width:100%;height:75vh;border:1px solid #d5deea;border-radius:12px";
-          frame.src="./js/experimental/socle/gram04-preview-v3.html";
+        const preview=el("section","",body,"socle-training-preview");
+        el("h3","Choisis ta compétence",preview);
+        el("p","Mode recette : seul GRAM-04 est disponible. Les résultats ne sont pas enregistrés dans le parcours.",preview);
+        const menu=el("div","",preview);
+        const open=el("button","Identifier la nature des subordonnées — 3 séries",menu);
+        open.type="button";open.style.cssText="background:#dfebdd;color:#345a40;border:1px solid #83a889;border-radius:12px;padding:12px;width:100%;text-align:left;font-weight:700";
+        const panel=el("div","",preview);panel.hidden=true;
+        const back=el("button","Retour aux compétences",panel);back.type="button";
+        back.addEventListener("click",()=>{panel.hidden=true;menu.hidden=false;open.focus();});
+        open.addEventListener("click",()=>{
+          menu.hidden=true;panel.hidden=false;
+          if(!panel.querySelector("iframe")){
+            const frame=el("iframe","",panel);
+            frame.title="Prototype GRAM-04 — trois séries";
+            frame.setAttribute("sandbox","allow-scripts");
+            frame.style.cssText="width:100%;height:75vh;border:1px solid #d5deea;border-radius:12px";
+            frame.src="./js/experimental/socle/gram04-preview-v3.html";
+          }
+          back.focus();
         });
       }
       if(step.id==="exercices"){
