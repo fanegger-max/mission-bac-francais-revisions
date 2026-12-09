@@ -426,6 +426,9 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       const panel = el("div", "", fold, "stage-panel");
       panel.id = `stage-${module.id}-${step.id}`;
       const stageNav = button("", tabs, () => showStage(entry, stage, true), "stage-tab");
+      const stageKind = step.part ? "mixed" : step.id === "synthese" || step.task?.recall?.length ? "memory" : ["cours","video"].includes(step.id) ? "course" : ["exercices","test"].includes(step.id) ? "practice" : "neutral";
+      stageNav.dataset.ergoKind = stageKind;
+      panel.dataset.ergoKind = stageKind;
       const stageMarker = el("span", String(stepIndex + 1), stageNav, "stage-marker");
       el("span", step.label, stageNav);
       const body = el("div", "", panel, "stage-body");
