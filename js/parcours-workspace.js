@@ -386,33 +386,35 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     fold.activateRevision = () => activate(entry, true);
 
     if (module.id === "les-cahiers-de-douai") {
-      const card = el("div", "", fold, "stage-body");
+      const card = el("div", "", fold, "stage-body work-entry-card");
       el("h4", "Explore l’œuvre, thème par thème", card);
       el("p", "Retrouve les lectures guidées, les mini-tests et les fiches de mémorisation dans ton espace consacré à Rimbaud.", card);
-      addRimbaudLink(card);
-      const custom = addRimbaudLink(card);
+      const actions = el("div", "", card, "work-entry-actions");
+      addRimbaudLink(actions);
+      const custom = addRimbaudLink(actions);
       custom.textContent = "Choisir mes thèmes";
       custom.href = "./parcours-rimbaud.html?mode=personnalise";
-      const vocab = el("a", "Travailler le vocabulaire", card, "resource-button");
+      const vocab = el("a", "Travailler le vocabulaire", actions, "resource-button work-vocabulary-link");
       vocab.href = "./vocabulaire-rimbaud.html";
       continue;
     }
 
     if (/^oeuvres\b/i.test(module.category.replace(/œ/gi, "oe"))) {
       fold.classList.add("work-specific-layout");
-      const card = el("div", "", fold, "stage-body");
+      const card = el("div", "", fold, "stage-body work-entry-card");
       el("h4", "Mon parcours de lecture, de révision et de mémorisation", card);
       el("p", "Choisis tes thèmes. Pour chacun : revois le cours, fais le mini-test et travaille la fiche de mémorisation. Termine par un défi transversal.", card);
+      const actions = el("div", "", card, "work-entry-actions");
       for (const [label, custom] of [["Accéder au parcours de l’œuvre", false], ["Choisir mes thèmes", true]]) {
-        const link = el("a", label, card, "resource-button");
+        const link = el("a", label, actions, "resource-button");
         link.href = "./parcours-oeuvres.html?oeuvre=" + encodeURIComponent(module.id) + (custom ? "&mode=personnalise" : "");
       }
       if (module.id === "on-ne-badine-pas-avec-l-amour") {
-        const vocab = el("a", "Travailler le vocabulaire", card, "resource-button");
+        const vocab = el("a", "Travailler le vocabulaire", actions, "resource-button work-vocabulary-link");
         vocab.href = "./vocabulaire-musset.html";
       }
       if (module.id === "entretiens-sur-la-pluralite-des-mondes") {
-        const vocab = el("a", "Travailler le vocabulaire", card, "resource-button");
+        const vocab = el("a", "Travailler le vocabulaire", actions, "resource-button work-vocabulary-link");
         vocab.href = "./vocabulaire-fontenelle.html";
       }
       const resources = el("details", "", card, "extra-practice");
