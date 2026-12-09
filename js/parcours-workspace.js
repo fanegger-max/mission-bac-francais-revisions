@@ -631,6 +631,19 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           for (const resource of module.additionalResources) { const link = el("a", resource.title, extra); link.href = resource.url; link.target = "_blank"; link.rel = "noopener noreferrer"; }
         }
       }
+      if(step.part || step.id==="exercices"){
+        const aids=Array.from(body.children).filter(node=>node.classList.contains("workspace-resource-aid")&&node.querySelector(".inline-resource"));
+        if(aids.length){
+          const layout=el("div","",body,"inline-split-layout");
+          const exercise=el("div","",layout,"inline-split-exercise");
+          const aside=el("aside","",layout,"inline-split-aside");
+          for(const node of Array.from(body.children))if(node!==layout&&node!==stageHeading&&!aids.includes(node))exercise.append(node);
+          for(const aid of aids)aside.append(aid);
+          const sync=()=>{layout.classList.toggle("aid-open",aids.some(aid=>aid.open));for(const aid of aids)if(!aid.open)aid.querySelectorAll(".inline-resource").forEach(box=>box.closeResource?.());};
+          for(const aid of aids)aid.addEventListener("toggle",sync);
+          sync();
+        }
+      }
     }
     for (const [index, stage] of entry.stages.entries()) {
       if (index === 0) continue;
