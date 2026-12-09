@@ -1,14 +1,15 @@
+import { durationSettings, estimateDuration } from "./duration-policy.mjs";
 // Experimental adapter for the actual catalogue, not a second resource index.
-export function inventory(modules){
+export function inventory(modules,overrides={}){
  const resources=[],diagnostics=[],seen=new Set();
- const defaults={cours:5,video:6,exercices:5,synthese:3,test:4};
+ const settings=durationSettings(overrides);
  function add(m,t,type,id){
  const key=m.id+"|"+id;
  if(seen.has(key))throw Error("Duplicate resource: "+key);
  seen.add(key);
- const explicit=Number.isFinite(t.estimatedMinutes)&&t.estimatedMinutes>0;
- if(!explicit)diagnostics.push({key,code:"estimated_duration_missing"});
- resources.push({key,moduleId:m.id,id,type,title:t.title||id,minutes:explicit?Math.ceil(t.estimatedMinutes):defaults[type]||5,durationSource:explicit?"metadata":"fallback"});
+ const estimate=estimateDuration(t,type,settings);
+ if(estimate.durationSource==="fallback")diagnostics.push({key,code:"estimated_duration_missing"});
+ resources.push({key,moduleId:m.id,id,type,title:t.title||id,...estimate});
  }
  for(const m of modules){
  if(!m.id)throw Error("Missing module id");
