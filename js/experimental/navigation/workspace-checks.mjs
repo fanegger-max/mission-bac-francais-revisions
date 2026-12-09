@@ -12,7 +12,7 @@ export function checkWorkspace(source, html) {
     differentiated: source.includes('renderDifferentiated(module, body'),
     recall: source.includes('function addRecall'),
     resume: source.includes('position.stages?.[module.id]'),
-    scriptVersion: /parcours-workspace\.js\?v=nav05[a-z]/.test(html),
+    scriptVersion: /parcours-workspace\.js\?v=nav(?:05|06)[a-z]/.test(html),
     styles: ['b','c','d','e','f'].every(x=>html.includes('id="nav-05'+x+'"'))
   };
   const failed=Object.keys(checks).filter(k=>!checks[k]);
