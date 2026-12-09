@@ -1,8 +1,8 @@
 import { inventory } from "./resource-inventory.mjs";
 // Experimental allocation; no writes to progress or catalogue.
-export function allocateSession(modules,{minutes=10,weakModules=new Set(),completed=new Set(),assessed=new Set()}={}){
+export function allocateSession(modules,{minutes=10,weakModules=new Set(),completed=new Set(),assessed=new Set(),durationOverrides={}}={}){
  if(!Number.isInteger(minutes)||minutes<1||minutes>180)throw Error("Invalid minutes");
- const {resources,diagnostics}=inventory(modules);
+ const {resources,diagnostics}=inventory(modules,durationOverrides);
  const ranked=modules.map((m,i)=>({m,i})).sort((a,b)=>Number(weakModules.has(b.m.id))-Number(weakModules.has(a.m.id))||a.i-b.i);
  let remaining=minutes;const planned=[],deferred=[];
  for(const {m} of ranked){
