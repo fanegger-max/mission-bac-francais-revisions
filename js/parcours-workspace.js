@@ -208,11 +208,30 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
   let active = null;
   const toolbar = el("div", "", work, "workspace-toolbar");
   const locationLabel = el("p", "", toolbar, "workspace-location");
-  const concentration = button("Mode concentration", toolbar, () => {
-    const enabled = root.classList.toggle("workspace-concentration");
+  const setConcentration = enabled => {
+    root.classList.toggle("workspace-concentration", enabled);
     concentration.setAttribute("aria-pressed", String(enabled));
-    concentration.textContent = enabled ? "Quitter la concentration" : "Mode concentration";
+    concentration.textContent = enabled ? "Quitter le mode concentration" : "Mode concentration";
+    if(enabled) root.scrollIntoView({block:"start"});
+  };
+  const concentration = button("Mode concentration", toolbar, () => {
+    const enabled = !root.classList.contains("workspace-concentration");
+    setConcentration(enabled);
+    if(enabled && root.requestFullscreen && !document.fullscreenElement){
+      root.requestFullscreen().then(()=>{
+        document.addEventListener("fullscreenchange", function exitFocus(){
+          if(document.fullscreenElement===root)return;
+          document.removeEventListener("fullscreenchange",exitFocus);
+          setConcentration(false);
+        });
+      }).catch(()=>{});
+    }else if(!enabled && document.fullscreenElement===root){
+      document.exitFullscreen().catch(()=>{});
+    }
   }, "secondary-button concentration-toggle");
+  root.addEventListener("keydown",event=>{
+    if(event.key==="Escape" && root.classList.contains("workspace-concentration") && !document.fullscreenElement)setConcentration(false);
+  });
   concentration.setAttribute("aria-pressed", "false");
   locationLabel.setAttribute("aria-live", "polite");
   function updateLocation(entry) {
