@@ -329,12 +329,23 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
         note.textContent = "Brouillon sauvegardé sur cet appareil.";
       } catch { note.textContent = "Sauvegarde impossible. Copie ta réponse avant de quitter."; }
     };
+    const resumeKey = JSON.stringify([module.id, task.id]);
+    const resumeIndex = () => {
+      const key = position.recallCursor?.[resumeKey];
+      const index = identities.indexOf(key);
+      return index >= 0 && identities.lastIndexOf(key) === index ? index : 0;
+    };
     const choose = (index, focus = false) => {
       cards.forEach((card, i) => { card.panel.hidden = i !== index; card.button.setAttribute("aria-pressed", String(i === index)); });
       counter.textContent = `Question ${index + 1} sur ${cards.length}`;
       previous.disabled = index === 0;
       next.disabled = index === cards.length - 1;
       current = index;
+      if (focus && identities.filter(key => key === identities[index]).length === 1) {
+        if (!position.recallCursor || typeof position.recallCursor !== "object" || Array.isArray(position.recallCursor)) position.recallCursor = {};
+        position.recallCursor[resumeKey] = identities[index];
+        remember();
+      }
       if (focus) cards[index].field.focus({ preventScroll: true });
     };
     for (const [index, question] of task.recall.entries()) {
@@ -367,7 +378,7 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       progress.textContent = count + " / " + cards.length + " réponses rédigées (non évaluées)";
     }
     let current = 0;
-    choose(0);
+    if (cards.length) choose(resumeIndex());
     updateAttempts();
 
   }
