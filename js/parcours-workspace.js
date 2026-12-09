@@ -255,7 +255,9 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
 
   function addRecall(task, module, panel) {
     const recall = el("div", "", panel, "recall-workspace");
-    el("p", "Sans regarder le cours, réponds avec tes mots. Ouvre ensuite la correction pour comparer.", recall, "stage-instruction");
+    el("p", "Tu as travaillé la notion : essaie maintenant de retrouver les idées essentielles sans regarder le cours. Compare ensuite tes réponses aux corrections et repère ce qui reste à consolider.", recall, "stage-instruction");
+    const progress = el("p", "", recall, "recall-attempt-progress");
+    progress.setAttribute("aria-live", "polite");
     const nav = el("nav", "", recall, "recall-navigation");
     nav.setAttribute("aria-label", "Questions de reformulation");
     const cards = [];
@@ -279,13 +281,19 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       el("p", question.answer, correction);
       el("small", "Cette proposition t’aide à comparer. Ta réponse rédigée n’est pas évaluée automatiquement.", correction);
       cards.push({ panel: card, button: select, field });
+      field.addEventListener("input", updateAttempts);
     }
     const controls = el("div", "", recall, "recall-controls");
     const previous = button("Précédente", controls, () => choose(current - 1, true), "secondary-button");
     const counter = el("span", "", controls);
     const next = button("Suivante", controls, () => choose(current + 1, true), "secondary-button");
+    function updateAttempts(){
+      const count = cards.filter(card => card.field.value.trim()).length;
+      progress.textContent = count + " / " + cards.length + " réponses rédigées (non évaluées)";
+    }
     let current = 0;
     choose(0);
+    updateAttempts();
     el("p", "Tes réponses restent présentes lorsque tu changes d’étape pendant cette séance. Elles ne sont pas conservées si tu recharges la page.", recall, "draft-note");
   }
 
