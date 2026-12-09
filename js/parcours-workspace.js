@@ -652,6 +652,16 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           for (const resource of module.additionalResources) { const link = el("a", resource.title, extra); link.href = resource.url; link.target = "_blank"; link.rel = "noopener noreferrer"; }
         }
       }
+      if(step.id==="exercices"){
+        const source=options.trainingSource;
+        if(source?.integrated && source.registry instanceof Map){
+          const host=el("div","",body,"socle-training-host");
+          import("./experimental/socle/training-view.mjs").then(({mountTrainingGroups})=>{
+            if(!host.isConnected)return;
+            if(!mountTrainingGroups(host,module.id,source.integrated,source.registry))host.remove();
+          }).catch(()=>host.remove());
+        }
+      }
       if(step.part || step.id==="exercices"){
         const aids=Array.from(body.children).filter(node=>node.classList.contains("workspace-resource-aid")&&node.querySelector(".inline-resource"));
         if(aids.length){
