@@ -75,7 +75,7 @@ views.settings.append(saveStatus,controls,transferStatus,teacher);el("p","Tes r�
 const planEmpty=el("div","",views.plan);el("p","Choisis des notions pour créer ton parcours.",planEmpty);el("button","Choisir mes notions",planEmpty).onclick=()=>openView("catalogue");
 const sheetsIntro=el("div","",views.sheets);el("h2","Mes fiches de mémorisation",sheetsIntro);el("p","Retrouve les fiches des notions sélectionnées et imprime-les avec ou sans réponses.",sheetsIntro);const sheetsButton=el("button","Choisir mes notions",sheetsIntro);sheetsButton.onclick=()=>{if(selected.size)renderReport();else openView("catalogue")};
 function openView(id){currentView=id;for(const key of Object.keys(views)){views[key].hidden=key!==id;viewButtons[key].setAttribute("aria-current",key===id?"page":"false");}if(id!=="sheets")document.getElementById("revision-report")?.remove();if(id==="dashboard")renderDashboard(modules.filter(m=>selected.has(m.id)||m.questions.some(q=>history.has(q.id))),dashboardHost);if(id==="plan"){if(selected.size&&!document.getElementById("preview"))renderPlan();planEmpty.hidden=!!selected.size;}if(id==="sheets"){sheetsIntro.hidden=!!selected.size;if(selected.size)renderReport();}mainNav.scrollIntoView({block:"start"});}
-const normalize=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const normalize=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/œ/g,"oe").replace(/[’‘ʼ]/g,"\x27").trim();
 let selectionExpanded=false;
 function renderSummary(preservePlan=false){output.hidden=true;copy.hidden=true;teacherStatus.textContent="";if(!preservePlan)planOpen=false;resume.disabled=!selected.size;save();summary.replaceChildren();const bar=el("div","",summary);bar.className="selection-bar";const count=el("h2","Ma sélection ("+selected.size+")",bar);count.setAttribute("aria-live","polite");const next=el("button","Créer mon parcours",bar);next.disabled=!selected.size;next.onclick=renderPlan;const details=el("details","",summary);details.className="selection-details";details.open=selectionExpanded;details.addEventListener("toggle",()=>{if(details.isConnected)selectionExpanded=details.open});el("summary",selected.size?"Voir ou modifier mes choix":"Comment choisir mes notions ?",details);if(!selected.size)el("p","Choisis au moins une notion dans le catalogue.",details);const chips=el("div","",details);chips.className="tabs";for(const m of modules.filter(m=>selected.has(m.id))){const b=el("button",m.title+" ×",chips);b.setAttribute("aria-label","Retirer "+m.title);b.onclick=()=>{selected.delete(m.id);planTitle="";renderResults();renderSummary()}}const clear=el("button","Vider ma sélection",details);clear.disabled=!selected.size;clear.onclick=()=>{if(!confirm("Retirer toutes les notions de ta sélection ? Tes résultats enregistrés seront conservés."))return;selected.clear();planTitle="";renderResults();renderSummary()};const old=document.getElementById("preview");if(old)old.remove();planEmpty.hidden=!!selected.size;renderDashboard(modules.filter(m=>selected.has(m.id)||m.questions.some(q=>history.has(q.id))),dashboardHost)}
 
@@ -215,7 +215,7 @@ function renderResults(){
  const eligible=modules.filter(m=>(level==="Tous les niveaux"||m.levels?.includes(level))&&(query.trim()||category==="Toutes"||displayDomain(m)===category));
  const domainFor=m=>lexiqueDomains.find(d=>d[1].some(id=>m.id==="lexique-"+id));
  const visible=eligible.filter(m=>normalize(m.title+" "+m.group+" "+displayGroup(m)+" "+(workCardMeta[m.id]||[]).join(" ")+" "+(domainFor(m)?.[0]||"")).includes(normalize(query)));
- if(!visible.length)el("p","Aucune notion trouvée.",results);
+ if(query.trim())el("p",visible.length+" résultat(s) dans tous les domaines, selon le niveau choisi.",results);if(!visible.length)el("p","Aucune notion trouvée. Essaie un autre mot ou modifie le niveau scolaire.",results);
  function choice(m,parent,refresh=false){const label=el("label","",parent);label.className="choice";const c=el("input","",label);c.type="checkbox";c.checked=selected.has(m.id);el("span",m.title,label);if(m.levels)el("small"," — "+m.levels.join(" / "),label);c.onchange=()=>{if(c.checked)selected.add(m.id);else selected.delete(m.id);planTitle="";if(refresh)renderResults();renderSummary()};}
  for(const group of new Set(visible.map(groupKey))){
  const field=el("fieldset","",results);el("legend",group,field);
@@ -227,19 +227,19 @@ function renderResults(){
  const panel=el("div","",field);panel.className="lexique-domain";panel.style.cssText="grid-column:1/-1;border:1px solid #b9c9d8;border-radius:16px;padding:12px;background:#f7fafb";
  const head=el("div","",panel);head.style.cssText="display:flex;align-items:center;gap:12px;flex-wrap:wrap";
  const label=el("label","",head);label.style.cssText="display:flex;align-items:center;gap:10px;flex:1;cursor:pointer";
- const check=el("input","",label);check.type="checkbox";const count=all.filter(m=>selected.has(m.id)).length;check.checked=count===all.length;check.indeterminate=count>0&&count<all.length;el("strong",title,label);
- check.setAttribute("aria-label","Sélectionner toutes les notions : "+title);
- el("small",count+" / "+all.length+" sélectionnées",head);
+ const check=el("input","",label);check.type="checkbox";const targets=query.trim()?shown:all;const count=targets.filter(m=>selected.has(m.id)).length;check.checked=count===targets.length;check.indeterminate=count>0&&count<targets.length;el("strong",title,label);
+ check.setAttribute("aria-label",(query.trim()?"Sélectionner les résultats visibles : ":"Sélectionner toutes les notions : ")+title);
+ el("small",count+" / "+targets.length+" sélectionnées",head);
  const toggle=el("button","",head);toggle.type="button";const open=lexiqueOpen.has(title)||!!query.trim();toggle.textContent=open?"Replier":"Déplier";toggle.setAttribute("aria-expanded",String(open));
  const body=el("div","",panel);body.hidden=!open;body.style.cssText="margin-top:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px";if(!open)body.style.display="none";
  for(const m of shown)choice(m,body,true);
  toggle.onclick=()=>{const next=body.hidden;body.hidden=!next;body.style.display=next?"grid":"none";toggle.textContent=next?"Replier":"Déplier";toggle.setAttribute("aria-expanded",String(next));if(next)lexiqueOpen.add(title);else lexiqueOpen.delete(title)};
- check.onchange=()=>{for(const m of all){if(check.checked)selected.add(m.id);else selected.delete(m.id)}planTitle="";renderResults();renderSummary()};
+ check.onchange=()=>{for(const m of targets){if(check.checked)selected.add(m.id);else selected.delete(m.id)}planTitle="";renderResults();renderSummary()};
  }
  for(const m of members.filter(m=>!domainFor(m)))choice(m,field);
  }
 }
-function renderNav(){nav.replaceChildren();for(const name of categories){const b=el("button",name,nav);const symbols={"Toutes":"✦","Grammaire":"Aa","Lexique":"Ab","Œuvres au programme":"▤","Notions littéraires":"✎","Histoire littéraire":"⌛","Méthodes":"✓","Œuvres":"▤"};const symbol=el("span",symbols[name]||"◇",b);symbol.className="domain-symbol";symbol.setAttribute("aria-hidden","true");b.prepend(symbol);b.setAttribute("aria-pressed",String(name===category));b.onclick=()=>{category=name;renderNav();renderResults()}}}
+function renderNav(){nav.replaceChildren();for(const name of categories){const b=el("button",name,nav);const symbols={"Toutes":"✦","Grammaire":"Aa","Lexique":"Ab","Œuvres au programme":"▤","Notions littéraires":"✎","Histoire littéraire":"⌛","Méthodes":"✓","Œuvres":"▤"};const symbol=el("span",symbols[name]||"◇",b);symbol.className="domain-symbol";symbol.setAttribute("aria-hidden","true");b.prepend(symbol);b.setAttribute("aria-pressed",String(name===category));b.onclick=()=>{category=name;query="";search.value="";renderNav();renderResults()}}}
 search.oninput=()=>{query=search.value;renderResults()};renderNav();renderResults();renderSummary(true);const incoming=receiveTeacherLink();if(incoming){renderResults();renderSummary();}if((incoming||restoredPlan)&&selected.size)renderPlan();openView(incoming?"plan":"dashboard");
 }catch(e){app.textContent="Impossible de charger le catalogue. Recharge la page.";console.error(e)}
 })();
