@@ -181,18 +181,18 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
   const entries = [];
   let active = null;
   const toolbar = el("div", "", work, "workspace-toolbar");
-  const location = el("p", "", toolbar, "workspace-location");
+  const locationLabel = el("p", "", toolbar, "workspace-location");
   const concentration = button("Mode concentration", toolbar, () => {
     const enabled = root.classList.toggle("workspace-concentration");
     concentration.setAttribute("aria-pressed", String(enabled));
     concentration.textContent = enabled ? "Quitter la concentration" : "Mode concentration";
   }, "secondary-button concentration-toggle");
   concentration.setAttribute("aria-pressed", "false");
-  location.setAttribute("aria-live", "polite");
+  locationLabel.setAttribute("aria-live", "polite");
   function updateLocation(entry) {
     if (!entry || entry !== active) return;
     const index = entry.stages.indexOf(entry.current);
-    location.textContent = `Notion ${entries.indexOf(entry)+1} sur ${entries.length} · ${entry.module.title}` + (index >= 0 ? ` · Étape ${index+1} sur ${entry.stages.length} : ${entry.current.label}` : " · Parcours spécifique");
+    locationLabel.textContent = `Notion ${entries.indexOf(entry)+1} sur ${entries.length} · ${entry.module.title}` + (index >= 0 ? ` · Étape ${index+1} sur ${entry.stages.length} : ${entry.current.label}` : " · Parcours spécifique");
   }
 
   function update() {
@@ -454,6 +454,28 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       stageTitle.tabIndex = -1;
       const stage = { ...step, panel, nav: stageNav, marker: stageMarker, title: stageTitle };
       entry.stages.push(stage);
+      if (step.id === "exercices" || step.id === "synthese" || step.task?.recall?.length) {
+        const links = (integratedPractice && step.id === "exercices" ? module.learningParts : []).map(part => ({title:part.title,url:part.url}));
+        links.push(...tasks.filter(task => ["cours","video"].includes(task.id)));
+        const valid = [], seen = new Set();
+        for (const resource of links) {
+          if (!resource.url) continue;
+          try {
+            const url = new URL(resource.url, window.location.href);
+            if (!["http:","https:"].includes(url.protocol) || seen.has(url.href)) continue;
+            seen.add(url.href); valid.push({title:resource.title || "Revoir le cours",url:url.href});
+          } catch {}
+        }
+        if (valid.length) {
+          const aid = el("details", "", body, "workspace-resource-aid");
+          el("summary", "Besoin de revoir le cours ?", aid);
+          el("p", "Consulte uniquement la ressource utile. Ton activité reste ouverte ici.", aid);
+          for (const resource of valid) {
+            const link = el("a", resource.title + " (nouvel onglet)", aid);
+            link.href=resource.url; link.target="_blank"; link.rel="noopener noreferrer";
+          }
+        }
+      }
       if (step.part) {
         const part = step.part;
         el("p", "Relis uniquement cette partie du cours, puis entraîne-toi avec les questions ci-dessous.", body, "stage-instruction");
