@@ -17,6 +17,32 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     node.onclick = action;
     return node;
   };
+  function integratedResource(raw, label, parent, kind="cours") {
+    let url; try { url=new URL(raw, location.href); } catch { return; }
+    if (!["https:","http:"].includes(url.protocol)) return;
+    const wp=url.protocol==="https:"&&["missionbacfrancais.fr","www.missionbacfrancais.fr"].includes(url.hostname);
+    const yt=url.protocol==="https:"&&["youtu.be","youtube.com","www.youtube.com"].includes(url.hostname);
+    const id=yt?(url.hostname==="youtu.be"?url.pathname.slice(1):url.searchParams.get("v")||url.pathname.match(/^\/embed\/([\w-]{11})$/)?.[1]):null;
+    const youtube=typeof id==="string"&&/^[\w-]{11}$/.test(id);
+    const box=el("div","",parent,"inline-resource");
+    const external=el("a",wp||youtube?"Ouvrir dans un nouvel onglet si nécessaire":label,box);
+    external.href=url.href;external.target="_blank";external.rel="noopener noreferrer";
+    if(!wp&&!youtube)return;
+    const host=el("div","",box,"inline-resource-host");host.hidden=true;
+    const toggle=button(label,box,()=>{
+      if(!host.hidden){host.replaceChildren();host.hidden=true;toggle.textContent=label;toggle.setAttribute("aria-expanded","false");return;}
+      if(kind==="video"&&wp&&/\.(mp4|webm|ogv)$/i.test(url.pathname)){
+        const video=el("video","",host);video.controls=true;video.preload="none";video.src=url.href;
+      }else{
+        const frame=el("iframe","",host);frame.title=label;frame.referrerPolicy="strict-origin-when-cross-origin";frame.allowFullscreen=true;
+        frame.setAttribute("sandbox",youtube?"allow-scripts allow-same-origin allow-presentation":"allow-scripts");
+        frame.src=youtube?"https://www.youtube-nocookie.com/embed/"+id:url.href;
+      }
+      host.hidden=false;toggle.textContent="Fermer la ressource";toggle.setAttribute("aria-expanded","true");
+    },"resource-button");
+    toggle.setAttribute("aria-expanded","false");box.prepend(toggle);box.append(host);
+    box.closeResource=()=>{if(!host.hidden)toggle.click()};
+  }
   const tasksFor = module => module.tasks || [
     { id: "cours", title: "Relire le cours" },
     { id: "exercices", title: "Faire les exercices" },
@@ -240,6 +266,7 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     entry.current = stage;
     updateLocation(entry);
     for (const item of entry.stages) {
+      if(item !== stage) item.panel.querySelectorAll(".inline-resource").forEach(box=>box.closeResource?.());
       item.panel.hidden = item !== stage;
       item.nav.setAttribute("aria-pressed", String(item === stage));
       item.nav.setAttribute("aria-controls", item.panel.id);
@@ -510,17 +537,16 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           el("summary", "Besoin de revoir le cours ?", aid);
           el("p", "Consulte uniquement la ressource utile. Ton activité reste ouverte ici.", aid);
           for (const resource of valid) {
-            const link = el("a", resource.title + " (nouvel onglet)", aid);
-            link.href=resource.url; link.target="_blank"; link.rel="noopener noreferrer";
+            integratedResource(resource.url,resource.title,aid);
           }
         }
       }
       if (step.part) {
         const part = step.part;
         el("p", "Relis uniquement cette partie du cours, puis entraîne-toi avec les questions ci-dessous.", body, "stage-instruction");
-        const link = el("a", "Revoir cette partie du cours", body, "resource-button part-course-link");
-        link.href = part.url; link.target = "_blank"; link.rel = "noopener noreferrer";
-        el("small", "Le cours s’ouvre dans un nouvel onglet. Reviens ensuite à tes questions.", body, "part-course-note");
+        const aid=el("details","",body,"workspace-resource-aid");
+        el("summary","Revoir cette partie du cours",aid);
+        integratedResource(part.url,"Afficher le cours",aid);
         const footer = addPracticePart(module, part, body);
         if (stepIndex + 1 < steps.length) button(steps[stepIndex + 1].id === "test" ? "Passer au mini-test général" : "Partie suivante", footer, () => showStage(entry, entry.stages[stepIndex + 1], true), "next-stage");
       } else if (step.task?.id === "exercices" && integratedPractice) {
@@ -555,9 +581,9 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
                 icon.setAttribute("aria-hidden", "true");
                 const copy = el("div", "", resource);
                 el("strong", ({ cours: "Comprendre l’essentiel", video: "Voir la notion autrement", exercices: "Passer à la pratique" })[task.id] || "Ma ressource", copy);
-                el("small", "La ressource s’ouvre dans un nouvel onglet. Ton parcours reste ici.", copy);
-                const link = el("a", ({ cours: "Ouvrir le cours", video: "Regarder la vidéo", exercices: "Faire l’exercice" })[task.id] || "Ouvrir la ressource", resource, "resource-button");
-                link.href = url.href; link.target = "_blank"; link.rel = "noopener noreferrer";
+                el("small", ["cours","video"].includes(task.id)?"Consulte la ressource ici lorsque son intégration est possible.":"Ton parcours reste ici.", copy);
+                if(["cours","video"].includes(task.id)) integratedResource(url.href,task.id==="video"?"Regarder la vidéo":"Ouvrir le cours",body,task.id);
+                else {const link=el("a","Ouvrir la ressource",resource,"resource-button");link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";}
                 const help = el("details", "", body, "workspace-resource-aid");
                 el("summary", "La ressource ne s’ouvre pas ?", help);
                 el("p", "Essaie de rouvrir le lien. Si le problème persiste, poursuis ton parcours sans cocher cette activité comme terminée. Tu pourras y revenir plus tard.", help);
@@ -569,8 +595,7 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
         }
         const footer = el("div", "", panel, "stage-footer");
         if (task.id === "cours" && courseVideo) {
-          const link = el("a", "Regarder la vidéo", body, "resource-button");
-          link.href = courseVideo.url; link.target = "_blank"; link.rel = "noopener noreferrer";
+          integratedResource(courseVideo.url,"Regarder la vidéo",body,"video");
           const videoLabel = el("label", "", footer, "task-completion");
           const videoCheck = el("input", "", videoLabel);
           videoCheck.type = "checkbox";
