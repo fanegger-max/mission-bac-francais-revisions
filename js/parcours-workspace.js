@@ -652,6 +652,19 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           for (const resource of module.additionalResources) { const link = el("a", resource.title, extra); link.href = resource.url; link.target = "_blank"; link.rel = "noopener noreferrer"; }
         }
       }
+      if(step.id==="exercices" && module.id==="la-phrase-complexe" && ["localhost","127.0.0.1","[::1]"].includes(location.hostname) && new URLSearchParams(location.search).get("recette")==="gram04"){
+        const preview=el("details","",body,"socle-training-preview");
+        el("summary","Recette expérimentale — Nature des subordonnées (3 séries)",preview);
+        el("p","Prototype ARCH V3 non validé pour publication. Les résultats ne sont pas enregistrés dans le parcours.",preview);
+        preview.addEventListener("toggle",()=>{
+          if(!preview.open||preview.querySelector("iframe"))return;
+          const frame=el("iframe","",preview);
+          frame.title="Prototype GRAM-04 — trois séries";
+          frame.setAttribute("sandbox","allow-scripts");
+          frame.style.cssText="width:100%;height:75vh;border:1px solid #d5deea;border-radius:12px";
+          frame.src="./js/experimental/socle/gram04-preview-v3.html";
+        });
+      }
       if(step.id==="exercices"){
         const source=options.trainingSource;
         if(source?.integrated && source.registry instanceof Map){
