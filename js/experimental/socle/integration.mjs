@@ -1,9 +1,9 @@
 import {verifiedApprovals} from './provenance.mjs';
 import {planSlots} from './socle-slots.mjs';
 import {availability} from './availability.mjs';
-export function integrate(catalogue,{models=[],variants=[],approvals=[],trustedManifest=[],renderers=new Map(),preview=false}={}){
+export function integrate(catalogue,{models=[],variants=[],approvals=[],trustedManifest=[],renderers=new Map(),preview=false,slots:providedSlots=null}={}){
  approvals=verifiedApprovals(approvals,trustedManifest);
- const slots=planSlots(catalogue), diagnostics=[], groups=new Map();
+ const slots=providedSlots??planSlots(catalogue), diagnostics=[], groups=new Map();
  for(const slot of slots){
   const candidates=models.filter(m=>m.id===slot.modelId);
   const model=candidates.length===1?candidates[0]:null;
