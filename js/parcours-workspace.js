@@ -180,7 +180,14 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
   const work = el("div", "", layout, "plan-work");
   const entries = [];
   let active = null;
-  const location = el("p", "", work, "workspace-location");
+  const toolbar = el("div", "", work, "workspace-toolbar");
+  const location = el("p", "", toolbar, "workspace-location");
+  const concentration = button("Mode concentration", toolbar, () => {
+    const enabled = root.classList.toggle("workspace-concentration");
+    concentration.setAttribute("aria-pressed", String(enabled));
+    concentration.textContent = enabled ? "Quitter la concentration" : "Mode concentration";
+  }, "secondary-button concentration-toggle");
+  concentration.setAttribute("aria-pressed", "false");
   location.setAttribute("aria-live", "polite");
   function updateLocation(entry) {
     if (!entry || entry !== active) return;
