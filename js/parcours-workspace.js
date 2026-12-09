@@ -529,8 +529,13 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
                 el("small", "La ressource s’ouvre dans un nouvel onglet. Ton parcours reste ici.", copy);
                 const link = el("a", ({ cours: "Ouvrir le cours", video: "Regarder la vidéo", exercices: "Faire l’exercice" })[task.id] || "Ouvrir la ressource", resource, "resource-button");
                 link.href = url.href; link.target = "_blank"; link.rel = "noopener noreferrer";
-              }
-            } catch { el("p", "Cette ressource est momentanément indisponible.", body, "stage-instruction"); }
+                const help = el("details", "", body, "workspace-resource-aid");
+                el("summary", "La ressource ne s’ouvre pas ?", help);
+                el("p", "Essaie de rouvrir le lien. Si le problème persiste, poursuis ton parcours sans cocher cette activité comme terminée. Tu pourras y revenir plus tard.", help);
+                const retry = el("a", "Réessayer d’ouvrir la ressource", help);
+                retry.href = url.href; retry.target = "_blank"; retry.rel = "noopener noreferrer";
+              } else { el("p", "Adresse non prise en charge. Tu peux poursuivre sans valider cette activité.", body, "stage-instruction"); }
+            } catch { el("p", "Adresse de ressource invalide. Tu peux poursuivre sans valider cette activité.", body, "stage-instruction"); }
           }
         }
         const footer = el("div", "", panel, "stage-footer");
