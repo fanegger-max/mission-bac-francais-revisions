@@ -205,17 +205,20 @@ const lexiqueDomains=[
 ["Les relations de forme",["homophonie","homographie","paronymie"]],
 ["L’analyse lexicale d’un texte",["synthese-reperage","synthese-interpretation","synthese-redaction"]]];
 const lexiqueOpen=new Set();const catalogueOpen=new Set();
+const grammarGroups=[["Les classes grammaticales",["les-classes-grammaticales"]],["Les fonctions grammaticales",["les-fonctions-liees-au-nom","les-fonctions-liees-au-verbe","les-fonctions-liees-a-la-phrase"]],["Le verbe et les accords",["le-verbe","les-accords-grammaticaux"]],["La phrase et ses propositions",["les-types-et-formes-de-phrase","la-phrase-complexe","la-subordonnee-relative","la-subordonnee-circonstancielle"]],["L’interrogation et la négation",["l-interrogation","la-negation"]],["Les manipulations grammaticales",["les-manipulations-grammaticales"]]];
+const displayGroup=m=>m.category==='Grammaire'&&m.group==='Notions grammaticales'?(grammarGroups.find(g=>g[1].includes(m.id))?.[0]||m.group):m.group;
+const groupKey=m=>m.category+' — '+displayGroup(m);
 function renderResults(){
  results.replaceChildren();
  const eligible=modules.filter(m=>(level==="Tous les niveaux"||m.levels?.includes(level))&&(query.trim()||category==="Toutes"||displayDomain(m)===category));
  const domainFor=m=>lexiqueDomains.find(d=>d[1].some(id=>m.id==="lexique-"+id));
- const visible=eligible.filter(m=>normalize(m.title+" "+m.group+" "+(domainFor(m)?.[0]||"")).includes(normalize(query)));
+ const visible=eligible.filter(m=>normalize(m.title+" "+m.group+" "+displayGroup(m)+" "+(domainFor(m)?.[0]||"")).includes(normalize(query)));
  if(!visible.length)el("p","Aucune notion trouvée.",results);
  function choice(m,parent,refresh=false){const label=el("label","",parent);label.className="choice";const c=el("input","",label);c.type="checkbox";c.checked=selected.has(m.id);el("span",m.title,label);if(m.levels)el("small"," — "+m.levels.join(" / "),label);c.onchange=()=>{if(c.checked)selected.add(m.id);else selected.delete(m.id);planTitle="";if(refresh)renderResults();renderSummary()};}
- for(const group of new Set(visible.map(m=>m.category+" — "+m.group))){
+ for(const group of new Set(visible.map(groupKey))){
  const field=el("fieldset","",results);el("legend",group,field);
- const members=visible.filter(m=>m.category+" — "+m.group===group);
- if(group!=="Grammaire — Lexique"){const details=el("details","",field);details.open=!!query.trim()||catalogueOpen.has(group);const heading=el("summary",members.length+" notions · "+members.filter(m=>selected.has(m.id)).length+" sélectionnées",details);details.addEventListener("toggle",()=>{if(query.trim())return;if(details.open)catalogueOpen.add(group);else catalogueOpen.delete(group)});const body=el("div","",details);body.className="catalogue-group-items";for(const m of members)choice(m,body,true);continue;}
+ const members=visible.filter(m=>groupKey(m)===group);
+ if(group!=="Grammaire — Lexique"){const details=el("details","",field);details.open=!!query.trim()||catalogueOpen.has(group);const heading=el("summary",members.length+" notions · "+members.filter(m=>selected.has(m.id)).length+" sélectionnées",details);details.addEventListener("toggle",()=>{if(!details.isConnected||query.trim())return;if(details.open)catalogueOpen.add(group);else catalogueOpen.delete(group)});const body=el("div","",details);body.className="catalogue-group-items";for(const m of members)choice(m,body,true);continue;}
  for(const [title,ids] of lexiqueDomains){
  const all=eligible.filter(m=>ids.includes(m.id.replace(/^lexique-/,""))&&m.group==="Lexique");
  const shown=members.filter(m=>all.includes(m));if(!shown.length)continue;
