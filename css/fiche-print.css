@@ -1,0 +1,62 @@
+/* One physical geometry for screen measurement, preview and print. */
+.paper{box-sizing:border-box!important;width:297mm!important;max-width:none!important;height:210mm!important;min-height:0!important;padding:var(--page-margin,9mm)!important;margin:0!important;border:0!important;border-radius:0!important;display:flex;flex-direction:column;overflow:visible!important;font:var(--print-size,11pt)/1.25 system-ui,sans-serif;overflow-wrap:anywhere}
+.paper .sheet-heading{flex:none;padding:0 0 2mm;margin:0 0 3mm;border-bottom:1px solid #26394f}
+.paper .columns{flex:1;display:grid;grid-template-columns:minmax(0,var(--print-text-share,1fr)) minmax(0,var(--print-analysis-share,1.15fr))!important;grid-template-rows:minmax(0,1fr);gap:7mm!important;height:auto!important;min-height:0!important;align-items:start}
+.paper .columns>section{height:100%!important;min-height:0;min-width:0;padding:0;overflow:visible!important}
+.paper .analysis{column-count:1!important;column-gap:7mm}
+.paper .field,.paper [data-key=source]{min-height:0;padding:0;border:0;border-radius:0;line-height:1.25;white-space:pre-wrap;overflow-wrap:anywhere;background:transparent}
+.paper h2{margin:0 0 2mm;font-size:1.05em}.paper h3{margin:0 0 1mm;font-size:.9em}
+.paper .entry{padding-left:2mm;margin:0 0 2mm;break-inside:avoid}
+.paper .source-wrap{padding-left:36px;min-height:0}
+.paper .brace{left:10px}.paper .braces{pointer-events:none}
+.paper [data-idea]{padding:1mm;margin:1mm 0;break-inside:avoid}
+.paper [data-idea-field]{margin:1mm 0;min-height:0}
+.paper .screen-only,.paper .lexical-writing{display:none!important}
+.paper.print-no-source .text-column,.paper.print-no-analysis .analysis{display:none!important}
+.paper.print-no-source .columns,.paper.print-no-analysis .columns{grid-template-columns:minmax(0,1fr)!important}
+.paper.print-no-source .analysis{column-count:2!important;column-fill:auto}
+.paper.print-no-source .analysis>h2{column-span:all}
+.paper[data-print-profile=compact]{line-height:1.22}
+.paper[data-print-profile=compact] .entry{margin-bottom:1.1mm}.paper[data-print-profile=compact] h2{margin-bottom:1.2mm}.paper[data-print-profile=compact] [data-idea-field]{margin:.6mm 0}
+.paper[data-print-profile=moderate] .entry{margin-bottom:1mm}.paper[data-print-profile=moderate] .field,.paper[data-print-profile=moderate] [data-key=source]{line-height:1.2}.paper[data-print-profile=moderate] [data-idea-field]{margin:.5mm 0}
+.paper.print-flow{display:block;height:auto!important;min-height:210mm!important}.paper.print-flow .columns{display:block;height:auto!important}.paper.print-flow .columns>section{height:auto!important;column-count:1!important}.paper.print-flow .entry,.paper.print-flow [data-idea]{break-inside:auto}
+#status[data-print-status]{display:none}
+#status:empty{display:none}
+.previewing #status[data-print-status]{display:block;background:#e6f2ec;color:#26394f}
+.print-options{margin:12px 0 0}.print-options summary{cursor:pointer;color:#285c98}.print-options>div{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}.print-options label{display:flex;gap:8px;align-items:center}
+.previewing #paper-host{display:flex;flex-direction:column;gap:20px;align-items:safe center;overflow:auto}
+.previewing #paper-host .paper+.paper{margin-top:0!important}
+@page{size:A4 landscape;margin:0}
+@media print{html,body{width:auto;margin:0;padding:0}#paper-host{position:static!important;display:block!important;visibility:visible!important;margin:0!important;padding:0!important;overflow:visible!important}#paper-host .paper{display:flex!important;box-shadow:none!important;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}#paper-host .paper:last-child{break-after:auto}#paper-host .paper+.paper{margin:0!important;break-before:page}#paper-host::before{display:none!important;content:none!important}#paper-host .paper.print-flow{display:block!important}.paper .entry,.paper [data-idea]{break-inside:avoid}}
+
+/* FICHE-02B — print hierarchy; editor untouched. */
+.paper .sheet-heading{padding-bottom:1.5mm;margin-bottom:2mm}
+.paper .print-brand{font-size:.72em;font-weight:650;color:#526174;line-height:1.15}
+.paper .sheet-heading [data-key=title]{font-size:1.35em;line-height:1.15}
+.paper .sheet-heading [data-key=reference]{font-size:.85em;line-height:1.2}
+.paper .entry{border-left-width:2px;padding-left:1.6mm;margin-bottom:1.5mm}
+.paper h3{font-size:.96em;line-height:1.2;margin-bottom:.7mm}
+.paper [data-idea]{border:0;border-bottom:1px solid #dce3ec;border-radius:0;padding:.6mm 0;margin:.6mm 0}
+.paper [data-idea]:last-child{border-bottom:0}
+.paper [data-idea-field=title]{min-width:0;font-weight:700}
+.paper [data-idea-field=procedure]{padding:0 1mm;border-radius:2px}
+.paper[data-print-profile=compact] [data-idea]{padding:.35mm 0;margin:.35mm 0}
+
+/* FICHE-02D — distinguish analytical roles without adding labels or changing annotations. */
+.paper [data-idea]>strong{font-size:.82em;color:#526174;font-weight:650}
+.paper [data-idea-field=title]{font-weight:750;color:#24374a;line-height:1.2}
+.paper [data-idea-field=procedure]{font-weight:650;line-height:1.2;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.paper [data-idea-field=interpretation]{font-weight:400;line-height:1.25;padding-left:1.5mm;border-left:1px solid #aeb9c5}
+.paper [data-idea-field=interpretation]:empty{display:none}
+.paper [data-idea-field=procedure]:empty{display:none}
+.paper [data-idea-field=title]:empty{display:none}
+.paper[data-print-profile=moderate] [data-idea-field=interpretation]{line-height:1.2}
+
+/* FICHE-02E — accessible preview controls, no changes to paper geometry. */
+@media screen {
+.atelier-export #print{background:#285c98;color:white;border-color:#285c98;font-weight:650}
+.atelier-export #print:disabled{opacity:.7;cursor:wait}
+.atelier-export #preview:focus-visible,.atelier-export #print:focus-visible,.print-options summary:focus-visible{outline:3px solid #285c98;outline-offset:3px}
+.previewing .atelier-export{position:sticky;bottom:0;z-index:25;background:white;box-shadow:0 -3px 14px #26394f22}
+.print-options #fit{margin-top:8px}
+}
