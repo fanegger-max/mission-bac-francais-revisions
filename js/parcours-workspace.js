@@ -17,6 +17,32 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     node.onclick = action;
     return node;
   };
+  function integratedResource(raw, label, parent, kind="cours") {
+    let url; try { url=new URL(raw, location.href); } catch { return; }
+    if (!["https:","http:"].includes(url.protocol)) return;
+    const wp=url.protocol==="https:"&&["missionbacfrancais.fr","www.missionbacfrancais.fr"].includes(url.hostname);
+    const yt=url.protocol==="https:"&&["youtu.be","youtube.com","www.youtube.com"].includes(url.hostname);
+    const id=yt?(url.hostname==="youtu.be"?url.pathname.slice(1):url.searchParams.get("v")||url.pathname.match(/^\/embed\/([\w-]{11})$/)?.[1]):null;
+    const youtube=typeof id==="string"&&/^[\w-]{11}$/.test(id);
+    const box=el("div","",parent,"inline-resource");
+    const external=el("a",wp||youtube?"Ouvrir dans un nouvel onglet si nécessaire":label,box);
+    external.href=url.href;external.target="_blank";external.rel="noopener noreferrer";
+    if(!wp&&!youtube)return;
+    const host=el("div","",box,"inline-resource-host");host.hidden=true;
+    const toggle=button(label,box,()=>{
+      if(!host.hidden){host.replaceChildren();host.hidden=true;toggle.textContent=label;toggle.setAttribute("aria-expanded","false");return;}
+      if(kind==="video"&&wp&&/\.(mp4|webm|ogv)$/i.test(url.pathname)){
+        const video=el("video","",host);video.controls=true;video.preload="none";video.src=url.href;
+      }else{
+        const frame=el("iframe","",host);frame.title=label;frame.referrerPolicy="strict-origin-when-cross-origin";frame.allowFullscreen=true;
+        frame.setAttribute("sandbox",youtube?"allow-scripts allow-same-origin allow-presentation":"allow-scripts");
+        frame.src=youtube?"https://www.youtube-nocookie.com/embed/"+id:url.href;
+      }
+      host.hidden=false;toggle.textContent="Fermer la ressource";toggle.setAttribute("aria-expanded","true");
+    },"resource-button");
+    toggle.setAttribute("aria-expanded","false");box.prepend(toggle);box.append(host);
+    box.closeResource=()=>{if(!host.hidden)toggle.click()};
+  }
   const tasksFor = module => module.tasks || [
     { id: "cours", title: "Relire le cours" },
     { id: "exercices", title: "Faire les exercices" },
@@ -24,8 +50,13 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
   ];
   const navKey = "mission-bac-francais-navigation-v1";
   let position = {};
-  try { const saved = JSON.parse(localStorage.getItem(navKey) || "{}"); if (saved && typeof saved === "object" && !Array.isArray(saved)) position = saved; } catch {}
-  const remember = () => { try { localStorage.setItem(navKey, JSON.stringify(position)); } catch {} };
+  let navigationProtected = false;
+  const navigationStatus = el("p", "", parent, "draft-note");
+  navigationStatus.setAttribute("role","status");
+  navigationStatus.hidden = true;
+  const warnNavigation = message => { navigationStatus.hidden=false; navigationStatus.textContent=message; };
+  try { const saved = JSON.parse(localStorage.getItem(navKey) || "{}"); if (!saved || typeof saved !== "object" || Array.isArray(saved)) throw Error("Invalid navigation"); position = saved; } catch { navigationProtected=true; warnNavigation("Position enregistrée inaccessible : elle est conservée. La reprise automatique peut être indisponible."); }
+  const remember = () => { if(navigationProtected)return; try { localStorage.setItem(navKey, JSON.stringify(position)); navigationStatus.hidden=true; } catch { warnNavigation("Impossible de sauvegarder ta position dans le parcours."); } };
   if (!position.training || typeof position.training !== "object" || Array.isArray(position.training)) position.training = {};
   function training(module, part) {
     const key = module.id + "|" + part.id;
@@ -180,6 +211,39 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
   const work = el("div", "", layout, "plan-work");
   const entries = [];
   let active = null;
+  const toolbar = el("div", "", work, "workspace-toolbar");
+  const locationLabel = el("p", "", toolbar, "workspace-location");
+  const setConcentration = enabled => {
+    root.classList.toggle("workspace-concentration", enabled);
+    concentration.setAttribute("aria-pressed", String(enabled));
+    concentration.textContent = enabled ? "Quitter le mode concentration" : "Mode concentration";
+    if(enabled) root.scrollIntoView({block:"start"});
+  };
+  const concentration = button("Mode concentration", toolbar, () => {
+    const enabled = !root.classList.contains("workspace-concentration");
+    setConcentration(enabled);
+    if(enabled && root.requestFullscreen && !document.fullscreenElement){
+      root.requestFullscreen().then(()=>{
+        document.addEventListener("fullscreenchange", function exitFocus(){
+          if(document.fullscreenElement===root)return;
+          document.removeEventListener("fullscreenchange",exitFocus);
+          setConcentration(false);
+        });
+      }).catch(()=>{});
+    }else if(!enabled && document.fullscreenElement===root){
+      document.exitFullscreen().catch(()=>{});
+    }
+  }, "secondary-button concentration-toggle");
+  root.addEventListener("keydown",event=>{
+    if(event.key==="Escape" && root.classList.contains("workspace-concentration") && !document.fullscreenElement)setConcentration(false);
+  });
+  concentration.setAttribute("aria-pressed", "false");
+  locationLabel.setAttribute("aria-live", "polite");
+  function updateLocation(entry) {
+    if (!entry || entry !== active) return;
+    const index = entry.stages.indexOf(entry.current);
+    locationLabel.textContent = `Notion ${entries.indexOf(entry)+1} sur ${entries.length} · ${entry.module.title}` + (index >= 0 ? ` · Étape ${index+1} sur ${entry.stages.length} : ${entry.current.label}` : " · Parcours spécifique");
+  }
 
   function update() {
     let total = 0, count = 0;
@@ -217,13 +281,16 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     }
     entry.fold.open = true;
     position.module = entry.module.id;
+    updateLocation(entry);
     remember();
     if (focus) { entry.title.focus({ preventScroll: true }); entry.fold.scrollIntoView({ block: "start", behavior: "auto" }); }
   }
 
   function showStage(entry, stage, focus = false) {
     entry.current = stage;
+    updateLocation(entry);
     for (const item of entry.stages) {
+      if(item !== stage) item.panel.querySelectorAll(".inline-resource").forEach(box=>box.closeResource?.());
       item.panel.hidden = item !== stage;
       item.nav.setAttribute("aria-pressed", String(item === stage));
       item.nav.setAttribute("aria-controls", item.panel.id);
@@ -239,16 +306,51 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
 
   function addRecall(task, module, panel) {
     const recall = el("div", "", panel, "recall-workspace");
-    el("p", "Sans regarder le cours, réponds avec tes mots. Ouvre ensuite la correction pour comparer.", recall, "stage-instruction");
+    el("p", "Tu as travaillé la notion : essaie maintenant de retrouver les idées essentielles sans regarder le cours. Compare ensuite tes réponses aux corrections et repère ce qui reste à consolider.", recall, "stage-instruction");
+    const progress = el("p", "", recall, "recall-attempt-progress");
+    progress.setAttribute("aria-live", "polite");
     const nav = el("nav", "", recall, "recall-navigation");
     nav.setAttribute("aria-label", "Questions de reformulation");
     const cards = [];
+    const storageKey = "mission-bac-francais-recall-v1";
+    const note = el("p", "", recall, "draft-note");
+    note.setAttribute("role", "status");
+    const identity = question => JSON.stringify([module.id, task.id, question.id ?? null, question.prompt, question.answer]);
+    const identities = task.recall.map(identity);
+    const readDrafts = () => {
+      const raw = localStorage.getItem(storageKey);
+      const data = raw === null ? {} : JSON.parse(raw);
+      if (!data || typeof data !== "object" || Array.isArray(data)) throw Error("Invalid drafts");
+      return data;
+    };
+    let saved = {};
+    try { saved = readDrafts(); note.textContent = "Les réponses sont sauvegardées sur cet appareil."; }
+    catch { note.textContent = "Sauvegarde inaccessible. Conserve une copie de tes réponses."; }
+    const saveField = (key, value) => {
+      try {
+        const data = readDrafts();
+        data[key] = value;
+        localStorage.setItem(storageKey, JSON.stringify(data));
+        note.textContent = "Brouillon sauvegardé sur cet appareil.";
+      } catch { note.textContent = "Sauvegarde impossible. Copie ta réponse avant de quitter."; }
+    };
+    const resumeKey = JSON.stringify([module.id, task.id]);
+    const resumeIndex = () => {
+      const key = position.recallCursor?.[resumeKey];
+      const index = identities.indexOf(key);
+      return index >= 0 && identities.lastIndexOf(key) === index ? index : 0;
+    };
     const choose = (index, focus = false) => {
       cards.forEach((card, i) => { card.panel.hidden = i !== index; card.button.setAttribute("aria-pressed", String(i === index)); });
       counter.textContent = `Question ${index + 1} sur ${cards.length}`;
       previous.disabled = index === 0;
       next.disabled = index === cards.length - 1;
       current = index;
+      if (focus && identities.filter(key => key === identities[index]).length === 1) {
+        if (!position.recallCursor || typeof position.recallCursor !== "object" || Array.isArray(position.recallCursor)) position.recallCursor = {};
+        position.recallCursor[resumeKey] = identities[index];
+        remember();
+      }
       if (focus) cards[index].field.focus({ preventScroll: true });
     };
     for (const [index, question] of task.recall.entries()) {
@@ -263,14 +365,27 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       el("p", question.answer, correction);
       el("small", "Cette proposition t’aide à comparer. Ta réponse rédigée n’est pas évaluée automatiquement.", correction);
       cards.push({ panel: card, button: select, field });
+      const key = identities[index];
+      const unique = identities.filter(item => item === key).length === 1;
+      if (unique && typeof saved[key] === "string") field.value = saved[key];
+      field.addEventListener("input", () => {
+        updateAttempts();
+        if (unique) saveField(key, field.value);
+        else note.textContent = "Question identique en double : copie ta réponse avant de quitter.";
+      });
     }
     const controls = el("div", "", recall, "recall-controls");
     const previous = button("Précédente", controls, () => choose(current - 1, true), "secondary-button");
     const counter = el("span", "", controls);
     const next = button("Suivante", controls, () => choose(current + 1, true), "secondary-button");
+    function updateAttempts(){
+      const count = cards.filter(card => card.field.value.trim()).length;
+      progress.textContent = count + " / " + cards.length + " réponses rédigées (non évaluées)";
+    }
     let current = 0;
-    choose(0);
-    el("p", "Tes réponses restent présentes lorsque tu changes d’étape pendant cette séance. Elles ne sont pas conservées si tu recharges la page.", recall, "draft-note");
+    if (cards.length) choose(resumeIndex());
+    updateAttempts();
+
   }
 
   function addPractice(module, part, parent, onChange) {
@@ -370,33 +485,35 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     fold.activateRevision = () => activate(entry, true);
 
     if (module.id === "les-cahiers-de-douai") {
-      const card = el("div", "", fold, "stage-body");
+      const card = el("div", "", fold, "stage-body work-entry-card");
       el("h4", "Explore l’œuvre, thème par thème", card);
       el("p", "Retrouve les lectures guidées, les mini-tests et les fiches de mémorisation dans ton espace consacré à Rimbaud.", card);
-      addRimbaudLink(card);
-      const custom = addRimbaudLink(card);
+      const actions = el("div", "", card, "work-entry-actions");
+      addRimbaudLink(actions);
+      const custom = addRimbaudLink(actions);
       custom.textContent = "Choisir mes thèmes";
       custom.href = "./parcours-rimbaud.html?mode=personnalise";
-      const vocab = el("a", "Travailler le vocabulaire", card, "resource-button");
+      const vocab = el("a", "Travailler le vocabulaire", actions, "resource-button work-vocabulary-link");
       vocab.href = "./vocabulaire-rimbaud.html";
       continue;
     }
 
     if (/^oeuvres\b/i.test(module.category.replace(/œ/gi, "oe"))) {
       fold.classList.add("work-specific-layout");
-      const card = el("div", "", fold, "stage-body");
+      const card = el("div", "", fold, "stage-body work-entry-card");
       el("h4", "Mon parcours de lecture, de révision et de mémorisation", card);
       el("p", "Choisis tes thèmes. Pour chacun : revois le cours, fais le mini-test et travaille la fiche de mémorisation. Termine par un défi transversal.", card);
+      const actions = el("div", "", card, "work-entry-actions");
       for (const [label, custom] of [["Accéder au parcours de l’œuvre", false], ["Choisir mes thèmes", true]]) {
-        const link = el("a", label, card, "resource-button");
+        const link = el("a", label, actions, "resource-button");
         link.href = "./parcours-oeuvres.html?oeuvre=" + encodeURIComponent(module.id) + (custom ? "&mode=personnalise" : "");
       }
       if (module.id === "on-ne-badine-pas-avec-l-amour") {
-        const vocab = el("a", "Travailler le vocabulaire", card, "resource-button");
+        const vocab = el("a", "Travailler le vocabulaire", actions, "resource-button work-vocabulary-link");
         vocab.href = "./vocabulaire-musset.html";
       }
       if (module.id === "entretiens-sur-la-pluralite-des-mondes") {
-        const vocab = el("a", "Travailler le vocabulaire", card, "resource-button");
+        const vocab = el("a", "Travailler le vocabulaire", actions, "resource-button work-vocabulary-link");
         vocab.href = "./vocabulaire-fontenelle.html";
       }
       const resources = el("details", "", card, "extra-practice");
@@ -426,6 +543,9 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       const panel = el("div", "", fold, "stage-panel");
       panel.id = `stage-${module.id}-${step.id}`;
       const stageNav = button("", tabs, () => showStage(entry, stage, true), "stage-tab");
+      const stageKind = step.part ? "mixed" : step.id === "synthese" || step.task?.recall?.length ? "memory" : ["cours","video"].includes(step.id) ? "course" : ["exercices","test"].includes(step.id) ? "practice" : "neutral";
+      stageNav.dataset.ergoKind = stageKind;
+      panel.dataset.ergoKind = stageKind;
       const stageMarker = el("span", String(stepIndex + 1), stageNav, "stage-marker");
       el("span", step.label, stageNav);
       const body = el("div", "", panel, "stage-body");
@@ -435,12 +555,35 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       stageTitle.tabIndex = -1;
       const stage = { ...step, panel, nav: stageNav, marker: stageMarker, title: stageTitle };
       entry.stages.push(stage);
+      if (step.id === "exercices" || step.id === "synthese" || step.task?.recall?.length) {
+        const links = (integratedPractice && step.id === "exercices" ? module.learningParts : []).map(part => ({title:part.title,url:part.url}));
+        links.push(...tasks.filter(task => ["cours","video"].includes(task.id)));
+        const valid = [], seen = new Set();
+        for (const resource of links) {
+          if (!resource.url) continue;
+          try {
+            const url = new URL(resource.url, window.location.href);
+            if (!["http:","https:"].includes(url.protocol) || seen.has(url.href)) continue;
+            seen.add(url.href); valid.push({title:resource.title || "Revoir le cours",url:url.href});
+          } catch {}
+        }
+        if (valid.length) {
+          const aid = el("details", "", body, "workspace-resource-aid");
+          el("summary", "Besoin de revoir le cours ?", aid);
+          el("p", "Consulte uniquement la ressource utile. Ton activité reste ouverte ici.", aid);
+          for (const resource of valid) {
+            integratedResource(resource.url,resource.title,aid);
+          }
+        }
+      }
       if (step.part) {
         const part = step.part;
-        el("p", "Relis uniquement cette partie du cours, puis entraîne-toi avec les questions ci-dessous.", body, "stage-instruction");
-        const link = el("a", "Revoir cette partie du cours", body, "resource-button part-course-link");
-        link.href = part.url; link.target = "_blank"; link.rel = "noopener noreferrer";
-        el("small", "Le cours s’ouvre dans un nouvel onglet. Reviens ensuite à tes questions.", body, "part-course-note");
+        el("p", "Consulte le cours de cette partie, puis entraîne-toi. Tu peux garder le cours ouvert à côté des questions.", body, "stage-instruction");
+        const aid=el("section","",body,"workspace-resource-aid part-revision-course");
+        el("h5","Je révise — Le cours",aid);
+        if(part.url) integratedResource(part.url,"Ouvrir le cours de cette partie",aid);
+        else el("p","Le lien vers le cours de cette partie reste à renseigner.",aid);
+        el("h5","Je m’entraîne",body);
         const footer = addPracticePart(module, part, body);
         if (stepIndex + 1 < steps.length) button(steps[stepIndex + 1].id === "test" ? "Passer au mini-test général" : "Partie suivante", footer, () => showStage(entry, entry.stages[stepIndex + 1], true), "next-stage");
       } else if (step.task?.id === "exercices" && integratedPractice) {
@@ -475,17 +618,21 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
                 icon.setAttribute("aria-hidden", "true");
                 const copy = el("div", "", resource);
                 el("strong", ({ cours: "Comprendre l’essentiel", video: "Voir la notion autrement", exercices: "Passer à la pratique" })[task.id] || "Ma ressource", copy);
-                el("small", "La ressource s’ouvre dans un nouvel onglet. Ton parcours reste ici.", copy);
-                const link = el("a", ({ cours: "Ouvrir le cours", video: "Regarder la vidéo", exercices: "Faire l’exercice" })[task.id] || "Ouvrir la ressource", resource, "resource-button");
-                link.href = url.href; link.target = "_blank"; link.rel = "noopener noreferrer";
-              }
-            } catch { el("p", "Cette ressource est momentanément indisponible.", body, "stage-instruction"); }
+                el("small", ["cours","video"].includes(task.id)?"Consulte la ressource ici lorsque son intégration est possible.":"Ton parcours reste ici.", copy);
+                if(["cours","video"].includes(task.id)) integratedResource(url.href,task.id==="video"?"Regarder la vidéo":"Ouvrir le cours",body,task.id);
+                else {const link=el("a","Ouvrir la ressource",resource,"resource-button");link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";}
+                const help = el("details", "", body, "workspace-resource-aid");
+                el("summary", "La ressource ne s’ouvre pas ?", help);
+                el("p", "Essaie de rouvrir le lien. Si le problème persiste, poursuis ton parcours sans cocher cette activité comme terminée. Tu pourras y revenir plus tard.", help);
+                const retry = el("a", "Réessayer d’ouvrir la ressource", help);
+                retry.href = url.href; retry.target = "_blank"; retry.rel = "noopener noreferrer";
+              } else { el("p", "Adresse non prise en charge. Tu peux poursuivre sans valider cette activité.", body, "stage-instruction"); }
+            } catch { el("p", "Adresse de ressource invalide. Tu peux poursuivre sans valider cette activité.", body, "stage-instruction"); }
           }
         }
         const footer = el("div", "", panel, "stage-footer");
         if (task.id === "cours" && courseVideo) {
-          const link = el("a", "Regarder la vidéo", body, "resource-button");
-          link.href = courseVideo.url; link.target = "_blank"; link.rel = "noopener noreferrer";
+          integratedResource(courseVideo.url,"Regarder la vidéo",body,"video");
           const videoLabel = el("label", "", footer, "task-completion");
           const videoCheck = el("input", "", videoLabel);
           videoCheck.type = "checkbox";
@@ -521,6 +668,56 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           for (const resource of module.additionalResources) { const link = el("a", resource.title, extra); link.href = resource.url; link.target = "_blank"; link.rel = "noopener noreferrer"; }
         }
       }
+      if(step.id==="exercices" && module.id==="la-phrase-complexe" && ["localhost","127.0.0.1","[::1]"].includes(location.hostname) && new URLSearchParams(location.search).get("recette")==="gram04"){
+        const preview=el("section","",body,"socle-training-preview");
+        el("h3","Choisis ta compétence",preview);
+        el("p","Mode recette : seul GRAM-04 est disponible. Les résultats ne sont pas enregistrés dans le parcours.",preview);
+        const menu=el("div","",preview);
+        const open=el("button","Identifier la nature des subordonnées — 3 séries",menu);
+        open.type="button";open.style.cssText="background:#dfebdd;color:#345a40;border:1px solid #83a889;border-radius:12px;padding:12px;width:100%;text-align:left;font-weight:700";
+        const panel=el("div","",preview);panel.hidden=true;
+        const back=el("button","Retour aux compétences",panel);back.type="button";
+        back.addEventListener("click",()=>{panel.hidden=true;menu.hidden=false;open.focus();});
+        open.addEventListener("click",()=>{
+          menu.hidden=true;panel.hidden=false;
+          if(!panel.querySelector("iframe")){
+            const frame=el("iframe","",panel);
+            frame.title="Prototype GRAM-04 — trois séries";
+            frame.setAttribute("sandbox","allow-scripts");
+            frame.style.cssText="width:100%;height:75vh;border:1px solid #d5deea;border-radius:12px";
+            frame.src="./js/experimental/socle/gram04-preview-v3.html";
+          }
+          back.focus();
+        });
+      }
+      if(step.id==="exercices"){
+        const source=options.trainingSource;
+        if(source?.integrated && source.registry instanceof Map){
+          const host=el("div","",body,"socle-training-host");
+          import("./experimental/socle/training-view.mjs").then(({mountTrainingGroups})=>{
+            if(!host.isConnected)return;
+            if(!mountTrainingGroups(host,module.id,source.integrated,source.registry))host.remove();
+          }).catch(()=>host.remove());
+        }
+      }
+      if(step.part || step.id==="exercices"){
+        const aids=Array.from(body.children).filter(node=>node.classList.contains("workspace-resource-aid")&&node.querySelector(".inline-resource"));
+        if(aids.length){
+          const layout=el("div","",body,"inline-split-layout");
+          const exercise=el("div","",layout,"inline-split-exercise");
+          const aside=el("aside","",layout,"inline-split-aside");
+          for(const node of Array.from(body.children))if(node!==layout&&node!==stageHeading&&!aids.includes(node))exercise.append(node);
+          for(const aid of aids)aside.append(aid);
+          const sync=()=>{layout.classList.toggle("aid-open",aids.some(aid=>aid.tagName==="DETAILS"?aid.open:!!aid.querySelector(".inline-resource-host:not([hidden])")));for(const aid of aids)if(aid.tagName==="DETAILS"&&!aid.open)aid.querySelectorAll(".inline-resource").forEach(box=>box.closeResource?.());};
+          for(const aid of aids){aid.addEventListener("toggle",sync);aid.addEventListener("click",sync);}
+          sync();
+        }
+      }
+    }
+    for (const [index, stage] of entry.stages.entries()) {
+      if (index === 0) continue;
+      const controls = el("div", "", stage.panel, "stage-back-navigation");
+      button("Étape précédente", controls, () => showStage(entry, entry.stages[index-1], true), "secondary-button");
     }
     const remembered = position.stages?.[module.id];
     const firstPending = entry.stages.find(stage => stage.part ? !training(module, stage.part).done : stage.id === "test" ? !testStatus(module) : !completed.has(module.id + "|" + stage.id));

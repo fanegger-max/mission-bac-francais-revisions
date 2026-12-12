@@ -1,0 +1,6 @@
+.nav-split-layout{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.nav-split-toggle{justify-self:start;grid-column:1/-1}
+.nav-split-exercise,.nav-split-aid{min-width:0}
+.nav-split-aid[hidden]{display:none}
+.nav-split-aid{border:1px solid #d5e0eb;border-radius:8px;padding:12px;background:#edf3f8;overflow-wrap:anywhere}
+@media(min-width:1000px){.nav-split-layout.nav-split-open{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}}
