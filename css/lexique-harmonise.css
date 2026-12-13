@@ -22,12 +22,12 @@ progress.lex-progress::-webkit-progress-value, #lex progress::-webkit-progress-v
 progress.lex-progress::-moz-progress-bar, #lex progress::-moz-progress-bar { background: var(--lex-sage); border-radius: 999px; }
 
 /* Navigation commands: discreet outlined pills with an arrow. */
-#back, #exit, #lex section.lex-panel > div > button:first-child, #lex .lex-nav > div > button {
+#back, #exit, #lex section.lex-panel:not(.lex-nav) > div > button:first-child, #lex .lex-nav > div > button {
   background: #fff !important; color: var(--lex-nav) !important; border: 1px solid var(--lex-nav-line) !important; border-radius: 999px !important;
   min-height: 38px; padding: 6px 14px !important; font-size: .9rem !important; font-weight: 600 !important; box-shadow: none !important; width: auto !important;
 }
-#back::before, #exit::before, #lex section.lex-panel > div > button:first-child::before { content: "← "; }
-#back:hover, #exit:hover, #lex section.lex-panel > div > button:first-child:hover, #lex .lex-nav > div > button:hover { background: #f1f5f9 !important; }
+#back::before, #exit::before, #lex section.lex-panel:not(.lex-nav) > div > button:first-child::before { content: "← "; }
+#back:hover, #exit:hover, #lex section.lex-panel:not(.lex-nav) > div > button:first-child:hover, #lex .lex-nav > div > button:hover { background: #f1f5f9 !important; }
 
 /* ---------- Lexicon training page ---------- */
 body.revision-app main > p:first-of-type a { color: var(--lex-nav); }
@@ -43,7 +43,9 @@ body.revision-app main > p:first-of-type a { color: var(--lex-nav); }
 #session { display: flex; flex-direction: column; align-items: stretch; }
 #session > div.lex-actions:not(#options) { display: contents; }
 #session #back { order: -1; align-self: flex-start; margin: 0 0 8px; }
-#session #next { align-self: flex-start; }
+#session #next { align-self: flex-start; order: 2; }
+/* The correction is read before the self-assessment that relies on it. */
+#session #assessment { order: 1; }
 #session h2 { margin: 0; }
 #step { margin: 6px 0 0 !important; color: var(--lex-muted); font-size: .9rem; font-weight: 600; }
 #support:not(:empty) { margin: 4px 0 8px !important; padding: 12px 16px; border: 2px solid var(--lex-sage-line); border-left: 6px solid var(--lex-sage); border-radius: 12px; background: var(--lex-sage-pale); color: var(--lex-sage-dark); font-size: 1.25rem; font-weight: 700; white-space: pre-line; }
@@ -81,7 +83,7 @@ body.revision-app main > p:first-of-type a { color: var(--lex-nav); }
 #lex .lex-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; }
 #lex .lex-nav > div { display: flex; gap: 8px; }
 #lex .lex-nav > p { margin: 0; color: var(--lex-muted); font-size: .88rem; }
-#lex section.lex-panel > div > button:first-child { margin: 0 0 8px !important; }
+#lex section.lex-panel:not(.lex-nav) > div > button:first-child { margin: 0 0 8px !important; }
 #lex .lex-choices button { border-radius: 999px !important; border: 1.5px solid var(--lex-sage-line) !important; color: var(--lex-sage-dark) !important; background: #fff !important; min-height: 42px; font-weight: 600; }
 #lex .lex-choices button[aria-pressed=true] { background: var(--lex-sage-dark) !important; border-color: var(--lex-sage-dark) !important; color: #fff !important; }
 #lex .lex-question { border: 1px solid var(--lex-sage-line) !important; border-radius: 14px !important; padding: 16px 18px !important; margin: 14px 0 !important; }
