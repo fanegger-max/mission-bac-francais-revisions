@@ -539,11 +539,16 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       ...(hasTest ? [{ id: "test", label: "Mon mini-test" }] : []),
       ...tasks.filter(task => task.recall?.length || task.id === "synthese").map(normalStep)
     ] : [...tasks.filter(task => task !== courseVideo).map(normalStep), ...(hasTest ? [{ id: "test", label: "Mon mini-test" }] : [])];
+    // ERGO-02B: a notion without a practice step receives one as soon as an interactive exercise is attached to it.
+    if (!steps.some(step => step.id === "exercices") && window.MBFExercices?.attachedTo(module.id).length) {
+      const at = steps.findIndex(step => step.id === "synthese" || step.task?.recall?.length);
+      steps.splice(at < 0 ? steps.length : at, 0, { id: "entrainement", label: "Je m’entraîne", title: "Je m’entraîne sur la notion" });
+    }
     for (const [stepIndex, step] of steps.entries()) {
       const panel = el("div", "", fold, "stage-panel");
       panel.id = `stage-${module.id}-${step.id}`;
       const stageNav = button("", tabs, () => showStage(entry, stage, true), "stage-tab");
-      const stageKind = step.part ? "mixed" : step.id === "synthese" || step.task?.recall?.length ? "memory" : ["cours","video"].includes(step.id) ? "course" : ["exercices","test"].includes(step.id) ? "practice" : "neutral";
+      const stageKind = step.part ? "mixed" : step.id === "synthese" || step.task?.recall?.length ? "memory" : ["cours","video"].includes(step.id) ? "course" : ["exercices","entrainement","test"].includes(step.id) ? "practice" : "neutral";
       stageNav.dataset.ergoKind = stageKind;
       panel.dataset.ergoKind = stageKind;
       const stageMarker = el("span", String(stepIndex + 1), stageNav, "stage-marker");
@@ -551,7 +556,7 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       const body = el("div", "", panel, "stage-body");
       const stageHeading = el("div", "", body, "stage-heading");
       el("p", `ÉTAPE ${stepIndex + 1} SUR ${steps.length}`, stageHeading, "eyebrow");
-      const stageTitle = el("h4", step.part ? step.part.title : step.task ? step.task.title : "À toi de jouer !", stageHeading);
+      const stageTitle = el("h4", step.part ? step.part.title : step.task ? step.task.title : step.title || "À toi de jouer !", stageHeading);
       stageTitle.tabIndex = -1;
       const stage = { ...step, panel, nav: stageNav, marker: stageMarker, title: stageTitle };
       entry.stages.push(stage);
@@ -655,6 +660,11 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           update(); save(); onProgress();
         };
         if (stepIndex + 1 < steps.length) button("Étape suivante", footer, () => showStage(entry, entry.stages[stepIndex + 1], true), "next-stage");
+      } else if (step.id === "entrainement") {
+        // ERGO-02B: practice step made only of interactive exercises (mounted below).
+        el("p", "Mets la notion en pratique avec les exercices proposés, puis prends le temps de comprendre la correction.", body, "stage-instruction");
+        const footer = el("div", "", panel, "stage-footer");
+        if (stepIndex + 1 < steps.length) button("Étape suivante", footer, () => showStage(entry, entry.stages[stepIndex + 1], true), "next-stage");
       } else {
         el("p", "Cinq questions pour faire le point. Tes erreurs t’aideront à savoir quoi revoir.", body, "stage-instruction");
         renderAssessment(module, body);
@@ -689,6 +699,10 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           }
           back.focus();
         });
+      }
+      if((step.id==="exercices"||step.id==="entrainement") && window.MBFExercices){
+        // ERGO-02B: the interactive exercises attached to this notion, after the existing exercises (never instead).
+        window.MBFExercices.mount(el("div","",body,"exo-host"),module.id);
       }
       if(step.id==="exercices"){
         const source=options.trainingSource;

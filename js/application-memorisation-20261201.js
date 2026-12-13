@@ -5,6 +5,8 @@ const el=(tag,text,parent)=>{const n=document.createElement(tag);if(text)n.textC
 try{
 const r=await fetch("./data/catalogue.json?v=20261205-lexique",{cache:"no-cache"});if(!r.ok)throw Error("Catalogue indisponible");
 const data=await r.json();if(data.schemaVersion!==1||!Array.isArray(data.modules))throw Error("Catalogue incompatible");
+// ERGO-02B: the interactive exercises are known before the notions are drawn (practice steps).
+if(window.MBFExercices)await window.MBFExercices.ready;
 const modules=data.modules, selected=new Set();let category="Toutes", query="", level="Tous les niveaux"; const completed=new Set(); const assessments=new Map(); const history=new Map();
 const storageKey="mission-bac-francais-revisions-v1";
 let storageOK=true, restoredPlan=false, planOpen=false, planTitle="", protectBackup=false;let outdatedTests=[];
