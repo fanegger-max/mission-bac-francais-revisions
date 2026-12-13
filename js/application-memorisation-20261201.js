@@ -191,6 +191,8 @@ const start=el("section","",panel);start.className="nav-start-actions";if(select
 const cards=el("div","",panel);cards.className="dashboard-metrics";
 for(const [kind,icon,label,value] of [["work","✓","Activités réalisées",sum("done")+"/"+sum("taskTotal")],["good","★","Notions maîtrisées",count("good")],["medium","↗","À consolider",count("medium")],["low","↻","À retravailler",count("low")],["new","◇","À découvrir",count("new")]]){const card=el("div","",cards);card.className="dashboard-metric "+kind;el("span",icon,card).className="metric-icon";el("strong",String(value),card);el("small",label,card);}
 el("p","Une notion est considérée comme maîtrisée ici lorsque toutes ses questions disponibles ont été réussies au dernier essai. Un bon mini-test est un premier indicateur.",panel).className="dashboard-note";
+// ERGO-02A: under the student account, the saved mini-test results are shown here, in the dashboard.
+if(window.MBFAccount?.renderResults){const saved=el("section","",panel);saved.className="account-results";saved.setAttribute("aria-label","Résultats enregistrés dans mon compte");window.MBFAccount.renderResults(saved);}
 const order={low:0,medium:1,new:2,good:3};const ranked=[...stats].sort((a,b)=>order[a.kind]-order[b.kind]||b.errors-a.errors);
 const goTo=x=>{if(!selected.has(x.m.id)){selected.add(x.m.id);renderResults();renderSummary();}openView("plan");const target=document.getElementById("revision-"+x.m.id);if(target){target.open=true;target.activateRevision?.()}target?.scrollIntoView({block:"start"});const button=target?.querySelector(".assessment button");button?.focus({preventScroll:true})};
 const priority=el("div","",panel);priority.className="dashboard-priorities";el("h4","🎯 Mes prochaines missions",priority);
