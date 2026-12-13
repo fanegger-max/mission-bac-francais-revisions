@@ -122,8 +122,9 @@
     .revision-app main { padding: 10px 12px 30px; }
     .revision-app header.welcome { padding: 18px; }
     .revision-app .welcome-mascot { width: 70px; height: 70px; }
-    .revision-app .workspace-nav { position: static; display: flex; flex-wrap: nowrap; overflow-x: auto; margin-bottom: 20px; gap: 3px; }
-    .revision-app .workspace-nav button { flex: 0 0 auto; font-size: .8rem; padding: 9px 12px; }
+    /* ERGO-02A: the five views stay visible on a phone, on two lines, instead of a hidden horizontal scroll. */
+    .revision-app .workspace-nav { position: static; display: flex; flex-wrap: wrap; overflow: visible; margin-bottom: 20px; gap: 4px; }
+    .revision-app .workspace-nav button { flex: 1 1 auto; font-size: .85rem; padding: 9px 10px; }
     .plan-overview { flex-direction: column; align-items: stretch; gap: 16px; margin-bottom: 18px; }
     .plan-description { font-size: .92rem; }
     .plan-progress { flex-basis: auto; padding: 12px 16px; }
@@ -131,8 +132,9 @@
     .plan-layout { display: flex; flex-direction: column; gap: 16px; }
     .plan-sidebar { width: 100%; position: static; padding: 14px; }
     .sidebar-caption { display: none; }
-    .notion-navigation { flex-direction: row; overflow-x: auto; overflow-y: hidden; max-height: none; margin: 12px 0 0; padding-bottom: 3px; }
-    .revision-workspace .notion-link { flex: 0 0 210px; padding: 10px; }
+    /* ERGO-02A: the notions are listed one under the other on a narrow screen, none cut off. */
+    .notion-navigation { flex-direction: column; overflow: visible; max-height: none; margin: 12px 0 0; padding-bottom: 3px; }
+    .revision-workspace .notion-link { flex: 0 0 auto; padding: 10px; }
     .notion-navigation:has(.notion-link:only-child) .notion-link { flex-basis: 100%; }
     .sidebar-actions { flex-direction: row; flex-wrap: wrap; gap: 3px 14px; margin-top: 10px; padding-top: 8px; }
     .revision-workspace .text-button { font-size: .78rem; }
@@ -156,6 +158,8 @@
     .vocabulary-shortcut { padding: 10px 14px; }
     .vocabulary-shortcut a { font-size: .85rem; }
     .vocabulary-shortcut p { display: none; }
+    /* ERGO-02A: links of the dashboard cards are easy to touch. */
+    .revision-app .dashboard-domain > a { display: inline-block; padding: 12px 0; }
   }
   @media (prefers-reduced-motion: reduce) { .revision-workspace * { scroll-behavior: auto !important; transition: none !important; } }
 }
