@@ -1,0 +1,115 @@
+/* ERGO-02 — Lexicon exercises harmonised (lexique-entrainement and the three work vocabulary pages).
+   Presentation only: contents, interactions, hints, corrections, scoring and saving are unchanged.
+   Charter: sage green for practice. Answers, aids and navigation commands look different from each other. */
+:root {
+  --lex-sage: #5f8a6e; --lex-sage-dark: #35563e; --lex-sage-pale: #eef4ee; --lex-sage-line: #b4cbb5;
+  --lex-ink: #263f55; --lex-muted: #526174; --lex-nav: #405c76; --lex-nav-line: #b6c8d8;
+  --lex-aid: #fbf6e9; --lex-aid-line: #e3d3a6; --lex-ok: #2f6b4c; --lex-ok-pale: #e8f3ec; --lex-err: #a34a37; --lex-err-pale: #fbeee9;
+}
+
+/* ---------- Shared blocks ---------- */
+.lex-panel { border: 1px solid var(--lex-sage-line) !important; border-radius: 16px !important; background: #fff; padding: 18px 20px !important; margin: 12px 0 !important; }
+.lex-panel h2 { margin: 0 0 10px; color: var(--lex-sage-dark); font-size: 1.3rem; }
+.lex-panel h3 { margin: 14px 0 8px; color: var(--lex-ink); }
+.lex-panel p { margin: 8px 0; }
+.lex-panel button { font-family: inherit; }
+.lex-panel button:focus-visible, .lex-panel summary:focus-visible, .lex-panel textarea:focus-visible { outline: 3px solid var(--lex-sage); outline-offset: 2px; }
+
+/* Progress: a rounded sage bar. */
+progress.lex-progress, #lex progress { -webkit-appearance: none; appearance: none; width: 100%; height: 10px; border: 0; border-radius: 999px; background: #e4ebe4; overflow: hidden; margin: 6px 0 12px; accent-color: var(--lex-sage); }
+progress.lex-progress::-webkit-progress-bar, #lex progress::-webkit-progress-bar { background: #e4ebe4; border-radius: 999px; }
+progress.lex-progress::-webkit-progress-value, #lex progress::-webkit-progress-value { background: linear-gradient(90deg, #7fa98c, var(--lex-sage)); border-radius: 999px; transition: width .3s ease; }
+progress.lex-progress::-moz-progress-bar, #lex progress::-moz-progress-bar { background: var(--lex-sage); border-radius: 999px; }
+
+/* Navigation commands: discreet outlined pills with an arrow. */
+#back, #exit, #lex section.lex-panel > div > button:first-child, #lex .lex-nav > div > button {
+  background: #fff !important; color: var(--lex-nav) !important; border: 1px solid var(--lex-nav-line) !important; border-radius: 999px !important;
+  min-height: 38px; padding: 6px 14px !important; font-size: .9rem !important; font-weight: 600 !important; box-shadow: none !important; width: auto !important;
+}
+#back::before, #exit::before, #lex section.lex-panel > div > button:first-child::before { content: "← "; }
+#back:hover, #exit:hover, #lex section.lex-panel > div > button:first-child:hover, #lex .lex-nav > div > button:hover { background: #f1f5f9 !important; }
+
+/* ---------- Lexicon training page ---------- */
+body.revision-app main > p:first-of-type a { color: var(--lex-nav); }
+.lex-note { margin: 4px 0 8px; color: var(--lex-muted); }
+#home h2 { color: var(--lex-sage-dark); margin: 14px 0 10px; }
+#home label[for=level] { font-weight: 600; color: var(--lex-ink); margin-right: 6px; }
+#home select { min-height: 40px; border: 1px solid var(--lex-sage-line); border-radius: 10px; padding: 4px 10px; margin: 0 0 14px; font: inherit; }
+.lex-tile { border: 1px solid var(--lex-sage-line) !important; border-left: 5px solid var(--lex-sage) !important; border-radius: 14px !important; padding: 16px 18px !important; color: var(--lex-sage-dark) !important; transition: box-shadow .15s ease; }
+.lex-tile:hover { box-shadow: 0 3px 12px #35563e22; }
+.lex-tile strong { font-size: 1.1rem !important; margin: 0 0 6px !important; }
+
+/* The session reads top to bottom: discreet return, title, step, progress, word, instruction, answers, aid, correction, next. */
+#session { display: flex; flex-direction: column; align-items: stretch; }
+#session > div.lex-actions:not(#options) { display: contents; }
+#session #back { order: -1; align-self: flex-start; margin: 0 0 8px; }
+#session #next { align-self: flex-start; }
+#session h2 { margin: 0; }
+#step { margin: 6px 0 0 !important; color: var(--lex-muted); font-size: .9rem; font-weight: 600; }
+#support:not(:empty) { margin: 4px 0 8px !important; padding: 12px 16px; border: 2px solid var(--lex-sage-line); border-left: 6px solid var(--lex-sage); border-radius: 12px; background: var(--lex-sage-pale); color: var(--lex-sage-dark); font-size: 1.25rem; font-weight: 700; white-space: pre-line; }
+#prompt { margin: 4px 0 10px !important; color: var(--lex-ink); font-weight: 600; font-size: 1.05rem; }
+
+/* Answers: clear, spaced, harmonised. */
+#options { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 10px !important; margin: 4px 0 10px; }
+#options button { min-height: 48px; padding: 10px 14px; text-align: left; background: #fff; color: var(--lex-ink); border: 1.5px solid var(--lex-sage-line); border-radius: 12px; font-weight: 600; box-shadow: none; }
+#options button:hover:not(:disabled) { border-color: var(--lex-sage); background: var(--lex-sage-pale); }
+#options button:disabled { opacity: 1; color: var(--lex-muted); background: #f6f8f6; cursor: default; }
+
+/* Validation actions (sage), distinct from answers and navigation. */
+#reveal, #next, #again, #assessment button { background: var(--lex-sage-dark) !important; color: #fff !important; border: 0 !important; border-radius: 10px !important; min-height: 44px; padding: 8px 16px !important; font-weight: 700; }
+#written label { display: block; font-weight: 600; margin: 6px 0 4px; color: var(--lex-ink); }
+#response { border: 1px solid var(--lex-sage-line); border-radius: 10px; padding: 10px; font: inherit; margin-bottom: 8px; }
+
+/* Hint: light bulb, unfolding box. */
+#hint { align-self: flex-start; background: var(--lex-aid) !important; color: #6b5420 !important; border: 1px solid var(--lex-aid-line) !important; border-radius: 999px !important; min-height: 38px; padding: 6px 14px !important; font-weight: 600; box-shadow: none !important; }
+#hint::before { content: "💡 "; }
+#hintText:not([hidden]) { margin: 4px 0 10px !important; padding: 10px 14px; border: 1px solid var(--lex-aid-line); border-radius: 12px; background: var(--lex-aid); color: #4d3f1c; animation: lex-unfold .2s ease; }
+#hintText:not([hidden])::before { content: "💡 "; }
+@keyframes lex-unfold { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+/* Correction. */
+#feedback:empty { display: none; }
+#feedback:not(:empty) { margin: 6px 0 10px !important; padding: 12px 16px; border-left: 5px solid var(--lex-sage); border-radius: 10px; background: var(--lex-ok-pale); color: #1f3d2c; }
+#assessment:not([hidden]) { padding: 10px 14px; border: 1px solid var(--lex-sage-line); border-radius: 12px; background: #fafcfa; margin: 0 0 10px; }
+#assessment label { padding: 4px 0; }
+#result #score { font-size: 1.5rem; font-weight: 800; color: var(--lex-sage-dark); margin: 4px 0 !important; }
+#result .lex-actions { margin-top: 8px; }
+#storage:empty, #error:empty { display: none; }
+
+/* ---------- Work vocabulary pages ---------- */
+.welcome a { color: #e9f1ea !important; text-decoration-color: #e9f1ea88; }
+#lex .lex-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; }
+#lex .lex-nav > div { display: flex; gap: 8px; }
+#lex .lex-nav > p { margin: 0; color: var(--lex-muted); font-size: .88rem; }
+#lex section.lex-panel > div > button:first-child { margin: 0 0 8px !important; }
+#lex .lex-choices button { border-radius: 999px !important; border: 1.5px solid var(--lex-sage-line) !important; color: var(--lex-sage-dark) !important; background: #fff !important; min-height: 42px; font-weight: 600; }
+#lex .lex-choices button[aria-pressed=true] { background: var(--lex-sage-dark) !important; border-color: var(--lex-sage-dark) !important; color: #fff !important; }
+#lex .lex-question { border: 1px solid var(--lex-sage-line) !important; border-radius: 14px !important; padding: 16px 18px !important; margin: 14px 0 !important; }
+#lex .lex-question legend { color: var(--lex-sage-dark) !important; }
+#lex .lex-word { padding: 10px 14px; border: 2px solid var(--lex-sage-line); border-left: 6px solid var(--lex-sage); border-radius: 12px; background: var(--lex-sage-pale); color: var(--lex-sage-dark); font-size: 1.25em !important; }
+#lex .lex-context { border-left-color: var(--lex-sage) !important; background: #f4f7f4 !important; border-radius: 10px !important; }
+#lex .lex-option { border: 1.5px solid var(--lex-sage-line) !important; border-radius: 12px !important; min-height: 44px; box-sizing: border-box; }
+#lex .lex-option:hover { background: var(--lex-sage-pale); }
+#lex .lex-option:has(input:checked) { background: var(--lex-sage-pale) !important; border-color: var(--lex-sage) !important; }
+#lex .lex-question button { background: var(--lex-sage-dark) !important; color: #fff !important; border: 0 !important; border-radius: 10px !important; min-height: 44px; padding: 8px 16px !important; }
+#lex .lex-help details { background: var(--lex-aid) !important; border: 1px solid var(--lex-aid-line); border-radius: 12px !important; }
+#lex .lex-help summary { list-style: none; font-weight: 600; color: #6b5420; }
+#lex .lex-help summary::-webkit-details-marker { display: none; }
+#lex .lex-help summary::before { content: "💡 "; }
+#lex .lex-help summary::after { content: " ▾"; font-size: .8em; }
+#lex .lex-help details[open] > summary::after { content: " ▴"; }
+#lex .lex-help details[open] > :not(summary) { animation: lex-unfold .2s ease; }
+#lex .lex-feedback { border-radius: 10px !important; border-left-color: var(--lex-sage) !important; }
+#lex .lex-feedback.lex-error { background: var(--lex-err-pale) !important; border-left-color: var(--lex-err) !important; }
+#lex .lex-followup { border-top-color: var(--lex-sage-line) !important; }
+
+/* ---------- Small screens: less white space, full-width answers and corrections ---------- */
+@media (max-width: 600px) {
+  .lex-panel { padding: 14px 12px !important; border-radius: 14px !important; }
+  #options { grid-template-columns: 1fr; }
+  #support:not(:empty), #lex .lex-word { font-size: 1.12rem !important; }
+  #feedback:not(:empty), #lex .lex-feedback, #hintText:not([hidden]) { padding: 10px 12px; font-size: .96rem; }
+  #lex .lex-question { padding: 12px !important; }
+  #lex .lex-nav { justify-content: flex-start; }
+  #reveal, #next, #again { width: 100%; }
+}
