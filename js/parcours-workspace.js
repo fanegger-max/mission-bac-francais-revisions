@@ -80,7 +80,10 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
     remember(); update(); save(); onProgress();
   }
 
-  function renderDifferentiated(module, body, finish) {
+  function renderDifferentiated(module, stageBody, finish) {
+    // ERGO-02F: the differentiated practice redraws only its own container, never the step heading,
+    // the course aid or the split screen around it.
+    const body = el("div", "", stageBody, "differentiated-practice");
     const key = module.id;
     position.differentiated ||= {};
     const state = position.differentiated[key] ||= {level:"guided",history:{},session:null};
@@ -548,19 +551,27 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
       const panel = el("div", "", fold, "stage-panel");
       panel.id = `stage-${module.id}-${step.id}`;
       const stageNav = button("", tabs, () => showStage(entry, stage, true), "stage-tab");
-      const stageKind = step.part ? "mixed" : step.id === "synthese" || step.task?.recall?.length ? "memory" : ["cours","video"].includes(step.id) ? "course" : ["exercices","entrainement","test"].includes(step.id) ? "practice" : "neutral";
+      // ERGO-02C: one colour per kind of work. Course parts (rimes, rythme) are course; the figures-of-style steps mix
+      // course and exercises; citations are memorised; oral, atelier and any other activity are analysis work (terracotta).
+      const stageKind = step.part || ["construction","mots","images","attenuation"].includes(step.id) ? "mixed" : step.id === "synthese" || step.id === "citations" || step.task?.recall?.length ? "memory" : ["cours","video","rimes","rythme"].includes(step.id) ? "course" : ["exercices","entrainement","test"].includes(step.id) ? "practice" : "analysis";
       stageNav.dataset.ergoKind = stageKind;
       panel.dataset.ergoKind = stageKind;
       const stageMarker = el("span", String(stepIndex + 1), stageNav, "stage-marker");
       el("span", step.label, stageNav);
       const body = el("div", "", panel, "stage-body");
       const stageHeading = el("div", "", body, "stage-heading");
-      el("p", `ÉTAPE ${stepIndex + 1} SUR ${steps.length}`, stageHeading, "eyebrow");
+      const stageEyebrow = el("p", `ÉTAPE ${stepIndex + 1} SUR ${steps.length}`, stageHeading, "eyebrow");
+      // ERGO-02D: estimated duration of the step (adjustable policy js/experimental/navigation/duration-policy.mjs).
+      void import("./experimental/navigation/duration-policy.mjs").then(({ durationSettings, estimateDuration }) => {
+        const settings = durationSettings(), type = step.part ? null : step.task?.recall?.length || step.id === "synthese" ? "synthese" : step.id === "entrainement" ? "exercices" : step.id;
+        const minutes = step.part ? estimateDuration({}, "cours", settings).minutes + estimateDuration({}, "exercices", settings).minutes : estimateDuration(step.task || {}, type, settings).minutes;
+        if (stageEyebrow.isConnected && minutes) { stageEyebrow.textContent += ` · ENVIRON ${minutes} MIN`; stageEyebrow.dataset.minutes = String(minutes); }
+      }).catch(() => {});
       const stageTitle = el("h4", step.part ? step.part.title : step.task ? step.task.title : step.title || "À toi de jouer !", stageHeading);
       stageTitle.tabIndex = -1;
       const stage = { ...step, panel, nav: stageNav, marker: stageMarker, title: stageTitle };
       entry.stages.push(stage);
-      if (step.id === "exercices" || step.id === "synthese" || step.task?.recall?.length) {
+      if (step.id === "exercices" || step.id === "entrainement" || step.id === "synthese" || step.task?.recall?.length) {
         const links = (integratedPractice && step.id === "exercices" ? module.learningParts : []).map(part => ({title:part.title,url:part.url}));
         links.push(...tasks.filter(task => ["cours","video"].includes(task.id)));
         const valid = [], seen = new Set();
@@ -714,7 +725,7 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
           }).catch(()=>host.remove());
         }
       }
-      if(step.part || step.id==="exercices"){
+      if(step.part || step.id==="exercices" || step.id==="entrainement"){ // ERGO-02C: split screen also beside the interactive series
         const aids=Array.from(body.children).filter(node=>node.classList.contains("workspace-resource-aid")&&node.querySelector(".inline-resource"));
         if(aids.length){
           const layout=el("div","",body,"inline-split-layout");

@@ -138,6 +138,9 @@
         button("← Quitter la série", bar, "exo-quit", () => { box.hidden = true; live.textContent = "Série mise de côté : tu peux la reprendre où tu l’avais laissée."; showExercise(x); });
         button("Recommencer la série", bar, "exo-restart", () => { panel.handle.unmount(); panel.handle = frameFor(target, x, s, r => result(x, s, r)); });
         el("span", x.titre + " · " + (LEVELS[s.niveau] ? LEVELS[s.niveau][0] : (s.titre || s.id)), bar, "exo-current");
+        // ERGO-02C: lexical aid on demand during the series, outside the frame (the shared glossary).
+        const lexique = el("div", "", box, "exo-lexique");
+        import("./glossaire/panneau.mjs").then(m => m.installerGlossaire(lexique)).catch(() => lexique.remove());
         const target = el("div", "", box, "exo-target");
         panel = { box, handle: frameFor(target, x, s, r => result(x, s, r)) };
         panels.set(key, panel);

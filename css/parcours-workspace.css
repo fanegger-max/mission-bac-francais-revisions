@@ -195,3 +195,8 @@
 .exo-live:empty { display: none; }
 .exo-live { margin: 10px 0 0; font-size: .9rem; color: #35563e; font-weight: 600; }
 @media (max-width: 600px) { .exo-hub { padding: 12px; } .exo-current { margin-left: 0; flex-basis: 100%; } .exo-frame { height: 82vh; min-height: 460px; } }
+
+/* ERGO-02C: analysis work (oral, workshop, quotations, images…) in terracotta, beside mist blue (course), sage (practice) and lavender (memorisation). */
+@media screen{[data-ergo-kind=analysis]{--ergo-bg:#f0dcd2;--ergo-fg:#754b3b}.exo-lexique{margin:10px 0 0}.exo-lexique>details{border:1px solid #b4cbb5;border-radius:10px;background:#f7faf6;padding:8px 12px}.exo-lexique summary{cursor:pointer;color:#35563e;font-weight:600}.exo-lexique summary::before{content:'📖 '}.stage-heading .eyebrow[data-minutes]{letter-spacing:.02em}}
+
+@media screen{.nav-session-card{border:1px solid #b6c8d8;border-radius:14px;padding:16px;background:#f6f9fc;color:#263f55}.nav-session-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.nav-session-controls select{margin-left:6px;padding:8px;border-radius:8px;border:1px solid #b6c8d8}.nav-session-plan{margin:12px 0 0;padding-left:1.2rem;display:grid;gap:8px}.nav-session-plan li{overflow-wrap:anywhere}.nav-session-plan li button{margin-left:8px;padding:6px 10px}.nav-session-total{list-style:none;margin-left:-1.2rem;color:#405c76;font-weight:600}.dashboard-due{background:#f5f0fa;border:1px solid #d4c7e4;border-radius:12px;padding:12px}.dashboard-due h4{color:#65517e}.dashboard-due button{background:#65517e;color:#fff}.dashboard-persistent,.dashboard-last{display:block;margin-top:4px;color:#754b3b}.dashboard-last{color:#526174}}
