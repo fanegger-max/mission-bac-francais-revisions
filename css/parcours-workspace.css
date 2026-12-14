@@ -292,3 +292,5 @@ label.choice .choice-revise{margin-left:auto;border-radius:8px;padding:3px 10px;
 label.choice .choice-revise:hover,label.choice .choice-revise:focus-visible{background:#dce8f2}
 .free-note{margin:0 0 10px;padding:8px 12px;border-radius:10px;background:#eef3f8;color:#405c76;font-size:.9rem}
 }
+.parcours-actions .parcours-delete,.parcours-archived .parcours-delete{color:#8a1c1c;border:1px solid #c98a8a;background:#fff}.parcours-actions .parcours-delete{margin-left:auto}
+.parcours-help{margin:8px 0 0;padding-left:18px;font-size:.88rem;color:#4a5866;display:grid;gap:2px}
