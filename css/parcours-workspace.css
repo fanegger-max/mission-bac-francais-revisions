@@ -286,3 +286,9 @@
 .parcours-new-name{display:flex;flex-wrap:wrap;align-items:end;gap:8px;margin:0 0 12px;padding:10px 12px;border:1px solid #dce8f2;border-radius:12px;background:#f3f7fb}.parcours-new-name label{display:grid;gap:4px;font-weight:600;color:#405c76;flex:1 1 220px}.parcours-new-name input{font:inherit;padding:7px 9px;border:1px solid #b6c8d8;border-radius:8px}
 }
 @media screen and (max-width:520px){.dashboard-domains{grid-template-columns:1fr 1fr}.dashboard-domains button.dashboard-domain{min-height:104px}.dashboard-notions .knowledge-go{padding:7px 10px}}
+/* Parcours optional: « Réviser » in the catalogue, free-revision notice in the workspace. */
+@media screen{
+label.choice .choice-revise{margin-left:auto;border-radius:8px;padding:3px 10px;font-size:.82rem;background:#fff;color:#405c76;border:1px solid #b6c8d8;cursor:pointer}
+label.choice .choice-revise:hover,label.choice .choice-revise:focus-visible{background:#dce8f2}
+.free-note{margin:0 0 10px;padding:8px 12px;border-radius:10px;background:#eef3f8;color:#405c76;font-size:.9rem}
+}
