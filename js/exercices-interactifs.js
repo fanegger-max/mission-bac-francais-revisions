@@ -97,7 +97,6 @@
     const hub = el("section", "", host, "exo-hub");
     hub.setAttribute("aria-label", "Exercices interactifs");
     el("h4", "Mes exercices interactifs", hub);
-    if (list.some(x => x.statut === "apercu")) el("p", "Aperçu du laboratoire : exercices non homologués. Tes résultats ne sont pas enregistrés.", hub, "exo-preview-note");
     const menu = el("div", "", hub, "exo-menu"), choices = el("div", "", hub, "exo-choices"), work = el("div", "", hub, "exo-work");
     const live = el("p", "", hub, "exo-live"); live.setAttribute("role", "status");
     const panels = new Map();
@@ -108,7 +107,7 @@
       menu.replaceChildren();
       for (const x of list) {
         const b = button("", menu, "exo-card", () => showExercise(x));
-        el("strong", x.titre, b); el("small", x.series.length + (x.series.length > 1 ? " séries" : " série"), b);
+        el("strong", x.titre, b); el("small", x.series.length + (x.series.length > 1 ? " séries" : " série") + (x.statut === "apercu" ? " · aperçu, non enregistré" : ""), b);
       }
       show(menu);
     }
@@ -116,6 +115,7 @@
       current = x; choices.replaceChildren();
       if (list.length > 1) button("← Tous les exercices", choices, "exo-back", showMenu);
       el("h5", x.titre, choices);
+      if (x.statut === "apercu") el("p", "Aperçu du laboratoire : exercice non homologué. Tes résultats ne sont pas enregistrés.", choices, "exo-preview-note");
       const grid = el("div", "", choices, "exo-series");
       for (const s of x.series) {
         const level = LEVELS[s.niveau];
@@ -164,5 +164,13 @@
     watch.observe(document.body, { childList: true, subtree: true });
     showMenu();
   }
-  window.MBFExercices = { ready, attachedTo, mount, allowsPreview: () => LAB };
+  function summarize(xs) {
+    let series = 0, done = 0, best = 0, attempts = 0, lastDate = null;
+    for (const x of xs) { const p = progressOf(x); for (const s of x.series) { series++; const r = p.series[s.id]; if (!r) continue; attempts += r.tentatives || 0; if (r.dernier) { done++; best += Math.max(0, ratio(r.meilleur)); if (!lastDate || r.dernier.date > lastDate) lastDate = r.dernier.date; } } }
+    return series ? { exercises: xs.length, series, done, attempts, best: done ? best / done : null, lastDate } : null;
+  }
+  const published = () => (data ? data.exercices.filter(x => x.statut === "publie" && Array.isArray(x.series)) : []);
+  const summary = moduleId => summarize(published().filter(x => Array.isArray(x.rattachements) && x.rattachements.includes(moduleId)));
+  const summaryAll = () => summarize(published());
+  window.MBFExercices = { ready, attachedTo, mount, allowsPreview: () => LAB, summary, summaryAll };
 })();
