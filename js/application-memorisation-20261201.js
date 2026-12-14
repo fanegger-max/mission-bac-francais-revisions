@@ -335,10 +335,13 @@ const lexiqueDomains=[
 ["Le sens des mots",["polysemie","champ-semantique","sens-contexte","denotation-connotation","connotations-jugement","connotations-litterature"]],
 ["Les relations de forme",["homophonie","homographie","paronymie"]],
 ["L’analyse lexicale d’un texte",["synthese-reperage","synthese-interpretation","synthese-redaction"]]];
-const lexiqueOpen=new Set();const catalogueOpen=new Set();
+const catalogueOpen=new Set();
 const grammarGroups=[["Les classes grammaticales",["les-classes-grammaticales"]],["Les fonctions grammaticales",["les-fonctions-liees-au-nom","les-fonctions-liees-au-verbe","les-fonctions-liees-a-la-phrase"]],["Le verbe et les accords",["le-verbe","les-accords-grammaticaux"]],["La phrase et ses propositions",["les-types-et-formes-de-phrase","la-phrase-complexe","la-subordonnee-relative","la-subordonnee-circonstancielle"]],["L’interrogation et la négation",["l-interrogation","la-negation"]],["Les manipulations grammaticales",["les-manipulations-grammaticales"]]];
-const displayGroup=m=>m.category==='Grammaire'&&m.group==='Notions grammaticales'?(grammarGroups.find(g=>g[1].includes(m.id))?.[0]||m.group):m.group;
-const groupKey=m=>m.category+' — '+displayGroup(m);
+// ERGO-R51: every domain uses the same catalogue groups. Sub-families (grammar, lexique, future domains) are only a
+// mapping notion -> group title here; the display (details, counters, Réviser, selection) is the common one below.
+const subFamilies=[[m=>m.category==='Grammaire'&&m.group==='Notions grammaticales',m=>grammarGroups.find(g=>g[1].includes(m.id))?.[0]],[m=>m.group==='Lexique',m=>lexiqueDomains.find(d=>d[1].some(id=>m.id==='lexique-'+id))?.[0]]];
+const displayGroup=m=>{for(const [match,family] of subFamilies)if(match(m))return family(m)||m.group;return m.group};
+const groupKey=m=>displayDomain(m)+' — '+displayGroup(m);
 const workCardMeta={"les-cahiers-de-douai":["Arthur Rimbaud","Poésie"],"louise-labe":["Louise Labé","Poésie"],"on-ne-badine-pas-avec-l-amour":["Alfred de Musset","Théâtre"],"pour-un-oui-pour-un-non":["Nathalie Sarraute","Théâtre"],"pot-bouille":["Émile Zola","Roman"],"therese-raquin":["Émile Zola","Roman"],"entretiens-sur-la-pluralite-des-mondes":["Fontenelle","Littérature d’idées"]};
 function renderResults(){
  const searching=!!query.trim();
@@ -356,23 +359,7 @@ function renderResults(){
  for(const group of new Set(visible.map(groupKey))){
  const field=el("fieldset","",results);el("legend",group,field);
  const members=visible.filter(m=>groupKey(m)===group);if(members.every(m=>m.category==="Œuvres au programme")){const grid=el("div","",field);grid.className="work-catalogue-grid";for(const m of members){const card=el("article","",grid);card.className="work-catalogue-card";const info=workCardMeta[m.id]||["","Œuvre"];const tag=el("small",info[1],card);tag.className="work-genre";el("h3",m.title,card);if(info[0]&&info[0]!==m.title)el("p",info[0],card);const label=el("label","",card);label.className="work-select";const input=el("input","",label);input.type="checkbox";input.checked=selected.has(m.id);el("span","Ajouter à mon parcours",label);input.setAttribute("aria-label","Ajouter à mon parcours : "+m.title);card.classList.toggle("is-selected",input.checked);input.onchange=()=>{if(input.checked)selected.add(m.id);else selected.delete(m.id);card.classList.toggle("is-selected",input.checked);planTitle="";renderSummary()};if(m.levels)el("small",m.levels.join(" · "),card);}continue;}
- if(group!=="Grammaire — Lexique"){const details=el("details","",field);details.open=!!query.trim()||catalogueOpen.has(group);const heading=el("summary",members.length+" notions · "+members.filter(m=>selected.has(m.id)).length+" sélectionnées",details);details.addEventListener("toggle",()=>{if(!details.isConnected||query.trim())return;if(details.open)catalogueOpen.add(group);else catalogueOpen.delete(group)});const body=el("div","",details);body.className="catalogue-group-items";for(const m of members)choice(m,body,true);continue;}
- for(const [title,ids] of lexiqueDomains){
- const all=eligible.filter(m=>ids.includes(m.id.replace(/^lexique-/,""))&&m.group==="Lexique");
- const shown=members.filter(m=>all.includes(m));if(!shown.length)continue;
- const panel=el("div","",field);panel.className="lexique-domain";panel.style.cssText="grid-column:1/-1;border:1px solid #b9c9d8;border-radius:16px;padding:12px;background:#f7fafb";
- const head=el("div","",panel);head.style.cssText="display:flex;align-items:center;gap:12px;flex-wrap:wrap";
- const label=el("label","",head);label.style.cssText="display:flex;align-items:center;gap:10px;flex:1;cursor:pointer";
- const check=el("input","",label);check.type="checkbox";const targets=query.trim()?shown:all;const count=targets.filter(m=>selected.has(m.id)).length;check.checked=count===targets.length;check.indeterminate=count>0&&count<targets.length;el("strong",title,label);
- check.setAttribute("aria-label",(query.trim()?"Sélectionner les résultats visibles : ":"Sélectionner toutes les notions : ")+title);
- el("small",count+" / "+targets.length+" sélectionnées",head);
- const toggle=el("button","",head);toggle.type="button";const open=lexiqueOpen.has(title)||!!query.trim();toggle.textContent=open?"Replier":"Déplier";toggle.setAttribute("aria-expanded",String(open));
- const body=el("div","",panel);body.hidden=!open;body.style.cssText="margin-top:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px";if(!open)body.style.display="none";
- for(const m of shown)choice(m,body,true);
- toggle.onclick=()=>{const next=body.hidden;body.hidden=!next;body.style.display=next?"grid":"none";toggle.textContent=next?"Replier":"Déplier";toggle.setAttribute("aria-expanded",String(next));if(next)lexiqueOpen.add(title);else lexiqueOpen.delete(title)};
- check.onchange=()=>{if(freeMode)leaveFree();for(const m of targets){if(check.checked)selected.add(m.id);else selected.delete(m.id)}planTitle="";renderResults();renderSummary()};
- }
- for(const m of members.filter(m=>!domainFor(m)))choice(m,field);
+ {const details=el("details","",field);details.open=!!query.trim()||catalogueOpen.has(group);const heading=el("summary",members.length+" notions · "+members.filter(m=>selected.has(m.id)).length+" sélectionnées",details);details.addEventListener("toggle",()=>{if(!details.isConnected||query.trim())return;if(details.open)catalogueOpen.add(group);else catalogueOpen.delete(group)});const body=el("div","",details);body.className="catalogue-group-items";for(const m of members)choice(m,body,true);}
  }
 }
 function renderNav(){nav.replaceChildren();for(const name of categories){const b=el("button",name,nav);const symbols={"Toutes":"✦","Grammaire":"Aa","Lexique":"Ab","Œuvres au programme":"▤","Notions littéraires":"✎","Histoire littéraire":"⌛","Méthodes":"✓","Œuvres":"▤"};const symbol=el("span",symbols[name]||"◇",b);symbol.className="domain-symbol";symbol.setAttribute("aria-hidden","true");b.prepend(symbol);b.setAttribute("aria-pressed",String(name===category));b.onclick=()=>{category=name;query="";search.value="";renderNav();renderResults()}}}
