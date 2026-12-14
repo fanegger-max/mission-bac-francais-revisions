@@ -68,4 +68,8 @@
   /* En-têtes communs : gris-bleu neutre. */
   .revision-app header.welcome{background:var(--mbf-neutre);border-bottom-color:var(--mbf-neutre-trait)}
   .workspace-location{background:var(--mbf-neutre)}
+
+  /* Pages annexes (stylesheet added at assembly, after the page's own style): the fiche workshop is a fiche. */
+  .top.atelier-welcome{background:var(--mbf-fiches);border-color:var(--mbf-fiches-trait)}
+  .atelier-welcome h1{color:var(--mbf-encre)}
 }
