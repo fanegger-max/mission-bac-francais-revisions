@@ -46,12 +46,11 @@
   .revision-app #revision-report{border-color:var(--mbf-fiches-trait);border-top:8px solid var(--mbf-fiches)}
   .revision-app #revision-report>h1{background:var(--mbf-fiches);border-radius:var(--mbf-rayon-carte);padding:12px var(--mbf-espace)}
 
-  /* Cartes intérieures blanches pour la lecture. */
+  /* Cartes intérieures blanches pour la lecture. Les indicateurs du tableau de bord (.dashboard-metric) et les
+     notions (.knowledge-item) gardent leurs couleurs fonctionnelles : ne pas les ajouter ici. */
   .revision-app [data-espace] .home-mission-link,
   .revision-app [data-espace] .home-parcours-card,
   .revision-app [data-espace] .nav-session-card,
-  .revision-app [data-espace] .dashboard-metric,
-  .revision-app [data-espace] .knowledge-item,
   .revision-app [data-espace] .trophy-card,
   .revision-app [data-espace] .mbf-avatar-card{background:var(--mbf-carte);border-color:var(--esp-trait);border-radius:var(--mbf-rayon-carte)}
 
