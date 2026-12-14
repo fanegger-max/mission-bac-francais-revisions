@@ -233,3 +233,25 @@
 .parcours-archived ul{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px}.parcours-archived li{display:flex;justify-content:space-between;gap:8px;align-items:center}
 .parcours-new-note{background:#dce8f2;color:#263f55;border-radius:10px;padding:8px 12px}
 }
+/* ERGO-03.2: unified dashboard. Indicators right under the banner (clickable filters), filters, compact notion
+   cards with one recommendation and detailed results on demand; lexical training inside the domains. */
+@media screen{
+.knowledge-dashboard .dashboard-heading{padding:12px 16px;margin-bottom:8px}.knowledge-dashboard .dashboard-heading h3{margin:0}.knowledge-dashboard .dashboard-heading p{margin:2px 0 0}
+.dashboard-metrics button.dashboard-metric{font:inherit;cursor:pointer;text-align:inherit;border:1px solid #dfe5eb;background:#fff}
+.dashboard-metrics button.dashboard-metric[aria-pressed=true]{border-color:#405c76;box-shadow:inset 0 -3px 0 #405c76;background:#f3f7fb}
+.dashboard-filters{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}.dashboard-filters label{display:flex;align-items:center;gap:6px;font-size:.88rem;font-weight:600;color:#405c76}.dashboard-filters select{font:inherit;padding:6px 8px;border:1px solid #b6c8d8;border-radius:8px;max-width:60vw}
+.dashboard-domains{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.dashboard-domains button.dashboard-domain{display:grid;gap:4px;text-align:left;font:inherit;cursor:pointer;border:1px solid #dfe5eb;border-radius:10px;padding:10px 12px;background:#fff;color:#263f55}
+.dashboard-domains button.dashboard-domain[aria-pressed=true]{border-color:#405c76;background:#f3f7fb}.dashboard-domain span,.dashboard-domain small{font-size:.84rem;color:#526579}.dashboard-domain progress{width:100%}
+.dashboard-lexique{color:#65517e!important}.dashboard-lexique-link{display:inline-flex;align-items:center;min-height:40px;margin:6px 0;font-weight:600;color:#405c76}
+.dashboard-notions{margin-top:14px}.dashboard-notions>h4{margin:0 0 8px}.dashboard-reset{margin:0 0 8px;border-radius:8px;padding:4px 10px}
+.dashboard-details{display:grid;gap:8px}
+.knowledge-dashboard .knowledge-item{padding:10px 14px;border-radius:12px}
+.knowledge-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.knowledge-head h4{margin:0;font-size:1rem}
+.dashboard-status{font-size:.74rem;font-weight:700;border-radius:999px;padding:2px 9px;background:#f1f4f7;color:#526579}.dashboard-status.good{background:#e3eee3;color:#35563e}.dashboard-status.track{background:#e3eee3;color:#35563e}.dashboard-status.low{background:#f0dcd2;color:#754b3b}.dashboard-status.medium{background:#dce8f2;color:#405c76}
+.knowledge-reco{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 4px}.knowledge-reco p{margin:0;flex:1 1 200px;font-size:.92rem}.knowledge-reco button{border-radius:8px;padding:6px 12px}
+.knowledge-more summary{cursor:pointer;font-size:.86rem;font-weight:600;color:#405c76}
+.knowledge-dims{display:grid;grid-template-columns:minmax(120px,auto) 1fr;gap:4px 12px;margin:8px 0;font-size:.88rem}.knowledge-dims dt{font-weight:600;color:#405c76}.knowledge-dims dd{margin:0}.knowledge-dims progress{display:block;width:100%;max-width:280px}
+.home-lexique{display:inline-flex;align-items:center;min-height:40px;margin-top:6px;font-weight:600;color:#405c76}.home-mission-link{font-weight:600;color:#405c76}
+}
+@media screen and (max-width:520px){.knowledge-dims{grid-template-columns:1fr}.dashboard-filters label{flex:1 1 100%}.dashboard-filters select{flex:1;max-width:none}}
