@@ -98,6 +98,6 @@
 .mbf-avatar-access .mbf-avatar-status{margin:0;flex-basis:100%}
 /* AVATAR-08 : grand avatar du tableau de bord (buste : tenue et accessoires visibles), accès de l'accueil réduit à « Créer mon avatar ». */
 .mbf-avatar-card .mbf-avatar-pic{width:104px;height:104px;border-width:3px}
-.mbf-avatar-card.has-avatar .mbf-avatar-pic{width:136px;height:170px;border-radius:22px;background:#eef3f8;border-color:#c9d7e4}
-@media (max-width:600px){.mbf-avatar-card .mbf-avatar-pic{width:84px;height:84px}.mbf-avatar-card.has-avatar .mbf-avatar-pic{width:104px;height:130px}}
+.mbf-avatar-card.has-avatar .mbf-avatar-pic{width:112px;height:120px;border-radius:22px;background:#eef3f8;border-color:#c9d7e4}
+@media (max-width:600px){.mbf-avatar-card .mbf-avatar-pic{width:84px;height:84px}.mbf-avatar-card.has-avatar .mbf-avatar-pic{width:100px;height:108px}}
 .mbf-avatar-access[hidden]{display:none}

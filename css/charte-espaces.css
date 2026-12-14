@@ -1,0 +1,57 @@
+/* Charte graphique des cinq espaces (recette ergonomique, lot 1).
+   Les couleurs du guide de bienvenue deviennent des repères permanents : chaque espace porte son fond
+   pastel (encadrés principaux, en-têtes de section, onglet actif), les cartes intérieures restent blanches,
+   le bleu foncé reste celui des textes et des boutons d'action.
+   Ne touche pas aux couleurs pédagogiques (étapes cours / entraînement / mémorisation, séries des
+   mini-tests), aux étoiles de difficulté ni aux couleurs fonctionnelles de progression.
+   Nouvelle fonctionnalité : poser data-espace="seances|missions|tableau|fiches|trophees" sur son encadré
+   principal, ou réutiliser les variables ci-dessous ; aucune autre mise en forme n'est nécessaire. */
+:root{
+  --mbf-encre:#263f55;--mbf-action:#405c76;--mbf-carte:#fff;
+  --mbf-rayon:16px;--mbf-rayon-carte:12px;--mbf-espace:16px;
+  --mbf-seances:#DFE9DB;--mbf-seances-trait:#adc6a6;--mbf-seances-texte:#35563e;
+  --mbf-missions:#F1DED1;--mbf-missions-trait:#dcb69e;--mbf-missions-texte:#7a4c35;
+  --mbf-tableau:#E5DEEE;--mbf-tableau-trait:#bfb1d6;--mbf-tableau-texte:#59477a;
+  --mbf-fiches:#D8E7F3;--mbf-fiches-trait:#a2c0dc;--mbf-fiches-texte:#2f5878;
+  --mbf-trophees:#F5E9BF;--mbf-trophees-trait:#dcc57e;--mbf-trophees-texte:#6b571a;
+}
+@media screen{
+  /* Un espace = trois variables locales, lues par tous les composants ci-dessous. */
+  [data-espace=seances]{--esp:var(--mbf-seances);--esp-trait:var(--mbf-seances-trait);--esp-texte:var(--mbf-seances-texte)}
+  [data-espace=missions]{--esp:var(--mbf-missions);--esp-trait:var(--mbf-missions-trait);--esp-texte:var(--mbf-missions-texte)}
+  [data-espace=tableau]{--esp:var(--mbf-tableau);--esp-trait:var(--mbf-tableau-trait);--esp-texte:var(--mbf-tableau-texte)}
+  [data-espace=fiches]{--esp:var(--mbf-fiches);--esp-trait:var(--mbf-fiches-trait);--esp-texte:var(--mbf-fiches-texte)}
+  [data-espace=trophees]{--esp:var(--mbf-trophees);--esp-trait:var(--mbf-trophees-trait);--esp-texte:var(--mbf-trophees-texte)}
+
+  /* Navigation principale : l'onglet actif prend la couleur de son espace. */
+  .revision-app nav.workspace-nav button[data-espace]{border-bottom:3px solid transparent}
+  .revision-app nav.workspace-nav button[data-espace][aria-current=page]{background:var(--esp);border-color:var(--esp-trait);border-bottom-color:var(--esp-texte);color:var(--mbf-encre)}
+  .revision-app nav.workspace-nav button[data-espace]:not([aria-current=page]):hover{box-shadow:inset 0 -3px 0 var(--esp-trait)}
+
+  /* Encadrés principaux : fond de l'espace, trait assorti, arrondi et marges communs. */
+  .revision-app .home-block[data-espace],
+  .revision-app .knowledge-dashboard[data-espace],
+  .revision-app .trophy-gallery[data-espace],
+  .revision-app .sheets-intro[data-espace]{background:var(--esp);border:1px solid var(--esp-trait);border-radius:var(--mbf-rayon);padding:var(--mbf-espace)}
+  .revision-app .home-block[data-espace]>h2,.revision-app .home-block[data-espace]>h3,
+  .revision-app .knowledge-dashboard[data-espace] .knowledge-head h3,
+  .revision-app .trophy-gallery[data-espace] h3,.revision-app .sheets-intro[data-espace] h2{color:var(--mbf-encre)}
+
+  /* En-têtes de section de chaque espace. */
+  .revision-app [data-espace=tableau] .dashboard-heading,
+  .revision-app .dashboard-heading[data-espace]{background:var(--mbf-tableau);border:1px solid var(--mbf-tableau-trait);border-radius:var(--mbf-rayon-carte)}
+  .revision-app [data-espace=fiches] .report-part>h3:first-child,
+  .revision-app #revision-report>header{background:var(--mbf-fiches);border-radius:var(--mbf-rayon-carte);padding:12px var(--mbf-espace)}
+
+  /* Cartes intérieures blanches pour la lecture. */
+  .revision-app [data-espace] .home-mission-link,
+  .revision-app [data-espace] .home-parcours-card,
+  .revision-app [data-espace] .nav-session-card,
+  .revision-app [data-espace] .dashboard-metric,
+  .revision-app [data-espace] .knowledge-item,
+  .revision-app [data-espace] .trophy-card,
+  .revision-app [data-espace] .mbf-avatar-card{background:var(--mbf-carte);border-color:var(--esp-trait);border-radius:var(--mbf-rayon-carte)}
+
+  /* Les boutons d'action restent bleu foncé dans tous les espaces. */
+  .revision-app [data-espace] button.knowledge-go:not(.secondary){background:var(--mbf-action);color:#fff}
+}
