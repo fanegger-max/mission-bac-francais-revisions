@@ -100,7 +100,7 @@
       document.body.append(overlay); document.body.style.overflow = 'hidden';
       const host = overlay.querySelector('.mbf-avatar-host');
       editor = A.createEditor(host, {
-        value: avatar, unlocked: unlocked(), alias: ctx.alias(), note: '', explain,
+        value: avatar, unlocked: unlocked(), alias: knownAlias, note: '', explain,
         onSave: (v) => { rawAvatar = v; settle(); ctx.save(); closeEditor(); rerender('Avatar enregistré.'); },
         onCancel: () => closeEditor(),
         onRemove: () => { rawAvatar = null; settle(); ctx.save(); closeEditor(); rerender('Avatar retiré. Ta garde-robe et tes badges sont conservés.'); },
@@ -117,7 +117,7 @@
       parent.append(box);
       const paint = (msg) => {
         const all = allEarned(), got = R.BADGES.filter((b) => all.has(b.id)).length, items = unlocked().length;
-        const pic = avatar ? A.render(avatar, { view: 'tete', small: true, label: 'Mon avatar : ' + A.describe(avatar) }) : A.placeholder(ctx.alias(), 'Pas encore d\'avatar');
+        const pic = avatar ? A.render(avatar, { view: 'tete', small: true, label: 'Mon avatar : ' + A.describe(avatar) }) : A.placeholder(knownAlias, 'Pas encore d\'avatar');
         const fam = R.FAMILLES.map((f) => {
           const list = R.BADGES.filter((b) => b.famille === f.id);
           return `<li><strong>${esc(f.label)}</strong> : ${list.map((b) => { const ok = all.has(b.id); const st = ok ? 'obtenu' : !b.existant && !available(b) ? 'bientôt disponible' : b.existant ? 'à obtenir' : `${Math.min(last[b.ind] || 0, b.seuil)} sur ${b.seuil}`; return `<span class="mbf-badge${ok ? ' is-earned' : ''}" title="${esc(b.condition)}">${esc(b.label)} <small>(${LV[b.niveau]}, ${st})</small></span>`; }).join(' ')}</li>`;
@@ -128,7 +128,22 @@
       paint('');
       return box;
     }
-    return { snapshot, load, refresh, reset, card, indicators: () => ({ ...last }), get avatar() { return avatar; }, get badges() { return [...badges]; } };
+    // Accès rapide de l'accueil (correction AVATAR-07) : pastille et bouton à côté de « Bonjour … ! »,
+    // pour chaque élève, y compris un compte créé avant AVATAR-07.
+    let knownAlias = '';
+    function access(parent, alias) {
+      if (alias) knownAlias = alias;
+      const box = document.createElement('div'); box.className = 'mbf-avatar-access';
+      parent.append(box);
+      const paint = (msg) => {
+        const pic = avatar ? A.render(avatar, { view: 'tete', small: true, label: 'Mon avatar : ' + A.describe(avatar) }) : A.placeholder(knownAlias, 'Pas encore d\'avatar');
+        box.innerHTML = `<span class="mbf-avatar-pic">${pic}</span><button type="button" class="mbf-avatar-edit mbf-avatar-access-edit">${avatar ? 'Modifier mon avatar' : 'Créer mon avatar'}</button><span class="mbf-avatar-access-note">${avatar ? '' : 'facultatif'}</span><span class="mbf-avatar-status" role="status">${msg ? esc(msg) : ''}</span>`;
+        box.querySelector('.mbf-avatar-edit').addEventListener('click', (e) => openEditor(e, (m) => { paint(m); const b = box.querySelector('.mbf-avatar-edit'); if (b) b.focus(); }));
+      };
+      paint('');
+      return box;
+    }
+    return { snapshot, load, refresh, reset, card, access, indicators: () => ({ ...last }), get avatar() { return avatar; }, get badges() { return [...badges]; } };
   }
   root.MBFAvatarMoteur = { init };
 })(window);

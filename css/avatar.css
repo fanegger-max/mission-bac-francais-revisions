@@ -89,3 +89,10 @@
 .mbf-avatar-overlay{position:fixed;inset:0;background:#1f2a3666;display:grid;place-items:center;padding:12px;z-index:10050}
 .mbf-avatar-dialog{background:#f6f8fb;border-radius:20px;width:min(1100px,100%);max-height:calc(100dvh - 24px);overflow:auto;padding:14px 16px 16px}
 @media (max-width:600px){.mbf-avatar-overlay{padding:0}.mbf-avatar-dialog{max-height:100dvh;height:100dvh;border-radius:0;padding:10px}}
+
+/* Correction AVATAR-07 : accès rapide de l'accueil, à côté de « Bonjour … ! ». */
+.mbf-avatar-access{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 4px}
+.mbf-avatar-access .mbf-avatar-pic{width:48px;height:48px}
+.mbf-avatar-access .mbf-avatar-edit{min-height:44px}
+.mbf-avatar-access-note{font-size:.9rem;color:#556373}.mbf-avatar-access-note:empty{display:none}
+.mbf-avatar-access .mbf-avatar-status{margin:0;flex-basis:100%}
