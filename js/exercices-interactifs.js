@@ -165,12 +165,14 @@
     showMenu();
   }
   function summarize(xs) {
-    let series = 0, done = 0, best = 0, attempts = 0, lastDate = null;
-    for (const x of xs) { const p = progressOf(x); for (const s of x.series) { series++; const r = p.series[s.id]; if (!r) continue; attempts += r.tentatives || 0; if (r.dernier) { done++; best += Math.max(0, ratio(r.meilleur)); if (!lastDate || r.dernier.date > lastDate) lastDate = r.dernier.date; } } }
-    return series ? { exercises: xs.length, series, done, attempts, best: done ? best / done : null, lastDate } : null;
+    let series = 0, done = 0, best = 0, attempts = 0, lastDate = null, exercisesDone = 0;
+    for (const x of xs) { const p = progressOf(x); let any = false; for (const s of x.series) { series++; const r = p.series[s.id]; if (!r) continue; attempts += r.tentatives || 0; if (r.dernier) { done++; any = true; best += Math.max(0, ratio(r.meilleur)); if (!lastDate || r.dernier.date > lastDate) lastDate = r.dernier.date; } } if (any) exercisesDone++; }
+    return series ? { exercises: xs.length, exercisesDone, series, done, attempts, best: done ? best / done : null, lastDate } : null;
   }
   const published = () => (data ? data.exercices.filter(x => x.statut === "publie" && Array.isArray(x.series)) : []);
   const summary = moduleId => summarize(published().filter(x => Array.isArray(x.rattachements) && x.rattachements.includes(moduleId)));
   const summaryAll = () => summarize(published());
-  window.MBFExercices = { ready, attachedTo, mount, allowsPreview: () => LAB, summary, summaryAll };
+  // AVATAR-07 : résumé des exercices distincts rattachés à un ensemble de notions (badges de poésie).
+  const summaryFor = ids => summarize(published().filter(x => Array.isArray(x.rattachements) && x.rattachements.some(id => ids.includes(id))));
+  window.MBFExercices = { ready, attachedTo, mount, allowsPreview: () => LAB, summary, summaryAll, summaryFor };
 })();
