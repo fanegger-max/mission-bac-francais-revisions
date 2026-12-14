@@ -155,7 +155,7 @@ welcomeGuide.className = "home-guide";
 const guideRoot = welcomeGuide.attachShadow({mode:"open"});
 guideRoot.innerHTML = `<style id="nav-02b">@media screen{.nav-start-actions{display:grid;gap:14px;margin:16px 0}.nav-resume-card,.nav-start-choices>div{border:1px solid #b6c8d8;border-radius:14px;padding:16px;background:#fff}.nav-resume-card{background:#dfebdd;border-color:#b4cbb5;color:#35563e}.nav-start-actions h4{margin:0 0 8px}.nav-start-actions p{margin:0 0 12px}.nav-start-actions button{background:#405c76;color:white;border:0;border-radius:9px;padding:10px 14px;cursor:pointer}.nav-resume-card button{background:#466b53}.nav-start-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(max-width:600px){.nav-start-choices{grid-template-columns:1fr}}}</style>
 <style>
-:host{display:block;background:#f6f8fb;color:#263f55;font:16px/1.45 system-ui;margin:0}
+:host{container-type:inline-size;display:block;background:#f6f8fb;color:#263f55;font:16px/1.45 system-ui;margin:0}
 .wrap{width:min(920px,92%);margin:4vh auto}
 header,article,footer{display:flex;align-items:center;gap:16px;padding:18px;border-radius:18px}
 header{background:#dce8f2;flex-wrap:wrap}
@@ -171,6 +171,13 @@ section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%
 article{background:#dfebdd;gap:12px;font-size:15px}
 article:nth-child(2n){background:#f0dcd2}
 article:nth-child(3n){background:#e8e0f2}
+@container(min-width:874px){article:nth-child(n+4){min-height:68.140625px}}
+article[role="button"]{position:relative;cursor:pointer;touch-action:manipulation;transition:box-shadow .15s ease}
+article[role="button"]::after{content:"→";position:absolute;right:6px;top:50%;transform:translateY(-50%);font:16px/1 system-ui;pointer-events:none}
+@media(hover:hover){article[role="button"]:hover{box-shadow:0 2px 8px #263f5526}}
+article[role="button"]:focus-visible{outline:2px solid #263f55;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){article[role="button"]{transition:none}}
+
 b{display:block;font-size:17px}
 span{font-size:29px}
 footer[hidden]{display:none}footer{justify-content:center;text-align:center;font-size:15px}
@@ -194,9 +201,8 @@ output:not(:empty){display:block;text-align:center;padding:12px;background:white
 <article><span aria-hidden="true">⏱️</span><div><b>Séances</b>Révise une étape à la fois.</div></article>
 <article><span aria-hidden="true">🎯</span><div><b>Missions</b>Relève un défi précis.</div></article>
 <article><span aria-hidden="true">📊</span><div><b>Tableau de bord</b>Suis tes progrès.</div></article>
-<article><span aria-hidden="true">📝</span><div><b>Fiches</b>Retrouve les points clés.</div></article>
-<article><span aria-hidden="true">🧠</span><div><b>Mémorisation</b>Essaie de répondre de mémoire.</div></article>
-<article><span aria-hidden="true">🏆</span><div><b>Trophées</b>Découvre tes réussites.</div></article>
+<article><span aria-hidden="true">📝</span><div><b>Fiches de mémorisation</b>Retrouve les points clés.</div></article>
+<article style="background:#e8e0f2"><span aria-hidden="true">🏆</span><div><b>Trophées</b>Découvre tes réussites.</div></article>
 </section>
 <footer>☁️ Tes progrès sont automatiquement sauvegardés dans ton compte.</footer>
 </div></div>
@@ -215,6 +221,24 @@ guideFree.onclick = () => {
   openView("catalogue");
   search.focus();
 };
+// ERGO-R51 — reuse existing destinations, including revision without a parcours.
+function focusGuideDestination(target){
+  const heading=target.querySelector("h2,h3,h4")||target;
+  heading.tabIndex=-1;heading.focus({preventScroll:true});target.scrollIntoView({block:"start"});
+}
+const guideDestinations=[
+  ()=>{openView("home");if(homeSession.querySelector("select"))focusGuideDestination(homeSession);else{openView("catalogue");search.focus();}},
+  ()=>{openView("home");focusGuideDestination(homeMissions);},
+  ()=>{openView("dashboard");focusGuideDestination(dashboardHost);},
+  ()=>{openView("sheets");focusGuideDestination(views.sheets);},
+  ()=>{openView("dashboard");galleryExpanded=true;refreshTrophies();focusGuideDestination(trophyPanel);}
+];
+for(const [index,card] of [...guideRoot.querySelectorAll("article")].entries()){
+  const navigate=guideDestinations[index];if(!navigate)continue;
+  card.setAttribute("role","button");card.tabIndex=0;
+  card.onclick=navigate;
+  card.onkeydown=event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();if(!event.repeat)card.click();}};
+}
 function renderHome(){homeHost.replaceChildren();const alias=window.MBFAccount?.alias||"";const fresh=!parcoursList.some(p=>p.items.length)&&!history.size&&!completed.size;const a=currentParcours();
 const hello=el("div","",homeHost);hello.className="home-hello";el("h2",alias?"Bonjour "+alias+" !":"Bonjour !",hello);const due=allWork().filter(m=>!workProgress(m)).reduce((n,m)=>n+eligibleQuestions(m).filter(q=>isDue(history.get(q.id))).length,0);
 if(!fresh) el("p",due?"Tu as "+due+(due>1?" questions à revoir aujourd’hui.":" question à revoir aujourd’hui."):"Content de te revoir. Voici ce que je te propose aujourd’hui.",hello);
