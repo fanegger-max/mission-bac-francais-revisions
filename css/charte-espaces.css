@@ -41,7 +41,8 @@
   .revision-app [data-espace=tableau] .dashboard-heading,
   .revision-app .dashboard-heading[data-espace]{background:var(--mbf-tableau);border:1px solid var(--mbf-tableau-trait);border-radius:var(--mbf-rayon-carte)}
   .revision-app [data-espace=fiches] .report-part>h3:first-child,
-  .revision-app #revision-report>header{background:var(--mbf-fiches);border-radius:var(--mbf-rayon-carte);padding:12px var(--mbf-espace)}
+  .revision-app #revision-report{border-color:var(--mbf-fiches-trait);border-top:8px solid var(--mbf-fiches)}
+  .revision-app #revision-report>h1{background:var(--mbf-fiches);border-radius:var(--mbf-rayon-carte);padding:12px var(--mbf-espace)}
 
   /* Cartes intérieures blanches pour la lecture. */
   .revision-app [data-espace] .home-mission-link,
