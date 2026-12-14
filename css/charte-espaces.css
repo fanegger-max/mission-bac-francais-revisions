@@ -54,4 +54,11 @@
 
   /* Les boutons d'action restent bleu foncé dans tous les espaces. */
   .revision-app [data-espace] button.knowledge-go:not(.secondary){background:var(--mbf-action);color:#fff}
+
+  /* Raccourcis de l'accueil : la fiche pour l'oral est une fiche (bleu ciel) ; le pêche reste réservé aux missions,
+     le vert sauge aux séances. */
+  .revision-app .oral-shortcut{background:var(--mbf-fiches);border-color:var(--mbf-fiches-trait);color:var(--mbf-encre)}
+  .revision-app .oral-shortcut h2{color:var(--mbf-encre)}
+  .revision-app .oral-shortcut a{background:var(--mbf-action);color:#fff}.revision-app .oral-shortcut a:hover{background:var(--mbf-encre)}
+  .revision-app .vocabulary-shortcut{background:var(--mbf-carte);border-color:#c9d7e4}
 }
