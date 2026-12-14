@@ -160,7 +160,7 @@ guideRoot.innerHTML = `<style id="nav-02b">@media screen{.nav-start-actions{disp
 :host{container-type:inline-size;display:block;background:#f6f8fb;color:#263f55;font:16px/1.45 system-ui;margin:0}
 .wrap{width:min(920px,92%);margin:4vh auto}
 header,article,footer{display:flex;align-items:center;gap:16px;padding:18px;border-radius:18px}
-header{background:#dce8f2;flex-wrap:wrap}
+header{background:var(--mbf-neutre,#E9EEF3);flex-wrap:wrap}
 header div{flex:1 1 190px}
 small{font-weight:750;letter-spacing:.1em}
 h2{font: bold clamp(25px,4vw,36px) Georgia;margin:5px 0}

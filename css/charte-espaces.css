@@ -1,13 +1,15 @@
 /* Charte graphique des cinq espaces (recette ergonomique, lot 1).
    Les couleurs du guide de bienvenue deviennent des repères permanents : chaque espace porte son fond
    pastel (encadrés principaux, en-têtes de section, onglet actif), les cartes intérieures restent blanches,
-   le bleu foncé reste celui des textes et des boutons d'action.
+   le bleu foncé reste celui des textes et des boutons d'action. Les en-têtes communs sont gris-bleu neutre.
    Ne touche pas aux couleurs pédagogiques (étapes cours / entraînement / mémorisation, séries des
    mini-tests), aux étoiles de difficulté ni aux couleurs fonctionnelles de progression.
    Nouvelle fonctionnalité : poser data-espace="seances|missions|tableau|fiches|trophees" sur son encadré
    principal, ou réutiliser les variables ci-dessous ; aucune autre mise en forme n'est nécessaire. */
 :root{
   --mbf-encre:#263f55;--mbf-action:#405c76;--mbf-carte:#fff;
+  /* Gris-bleu neutre des en-têtes communs (accueil, guide, repère de position) : le bleu ciel reste aux fiches. */
+  --mbf-neutre:#E9EEF3;--mbf-neutre-trait:#c9d3de;
   --mbf-rayon:16px;--mbf-rayon-carte:12px;--mbf-espace:16px;
   --mbf-seances:#DFE9DB;--mbf-seances-trait:#adc6a6;--mbf-seances-texte:#35563e;
   --mbf-missions:#F1DED1;--mbf-missions-trait:#dcb69e;--mbf-missions-texte:#7a4c35;
@@ -62,4 +64,8 @@
   .revision-app .oral-shortcut h2{color:var(--mbf-encre)}
   .revision-app .oral-shortcut a{background:var(--mbf-action);color:#fff}.revision-app .oral-shortcut a:hover{background:var(--mbf-encre)}
   .revision-app .vocabulary-shortcut{background:var(--mbf-carte);border-color:#c9d7e4}
+
+  /* En-têtes communs : gris-bleu neutre. */
+  .revision-app header.welcome{background:var(--mbf-neutre);border-bottom-color:var(--mbf-neutre-trait)}
+  .workspace-location{background:var(--mbf-neutre)}
 }
