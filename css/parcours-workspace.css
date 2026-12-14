@@ -237,8 +237,8 @@
    cards with one recommendation and detailed results on demand; lexical training inside the domains. */
 @media screen{
 .knowledge-dashboard .dashboard-heading{padding:12px 16px;margin-bottom:8px}.knowledge-dashboard .dashboard-heading h3{margin:0}.knowledge-dashboard .dashboard-heading p{margin:2px 0 0}
-.dashboard-metrics button.dashboard-metric{font:inherit;cursor:pointer;text-align:inherit;border:1px solid #dfe5eb;background:#fff}
-.dashboard-metrics button.dashboard-metric[aria-pressed=true]{border-color:#405c76;box-shadow:inset 0 -3px 0 #405c76;background:#f3f7fb}
+.dashboard-metrics button.dashboard-metric{font:inherit;cursor:pointer;text-align:inherit}
+
 .dashboard-filters{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}.dashboard-filters label{display:flex;align-items:center;gap:6px;font-size:.88rem;font-weight:600;color:#405c76}.dashboard-filters select{font:inherit;padding:6px 8px;border:1px solid #b6c8d8;border-radius:8px;max-width:60vw}
 .dashboard-domains{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
 .dashboard-domains button.dashboard-domain{display:grid;gap:4px;text-align:left;font:inherit;cursor:pointer;border:1px solid #dfe5eb;border-radius:10px;padding:10px 12px;background:#fff;color:#263f55}
@@ -255,3 +255,34 @@
 .home-lexique{display:inline-flex;align-items:center;min-height:40px;margin-top:6px;font-weight:600;color:#405c76}.home-mission-link{font-weight:600;color:#405c76}
 }
 @media screen and (max-width:520px){.knowledge-dims{grid-template-columns:1fr}.dashboard-filters label{flex:1 1 100%}.dashboard-filters select{flex:1;max-width:none}}
+/* ERGO-03.2 corrections (R36-R48): pastel indicators again (the active filter keeps its colour, with a stronger border),
+   identical domain cards, compact notion cards with the button always on the right, grouped notions to discover. */
+@media screen{
+.dashboard-metrics .dashboard-metric.work{background:#f5f7f9;color:#43556a}
+.dashboard-metrics .dashboard-metric.good{background:#e8f4ee;color:#176c59}
+.dashboard-metrics .dashboard-metric.medium{background:#fff8df;color:#705510}
+.dashboard-metrics .dashboard-metric.low{background:#fbe8dc;color:#783c13}
+.dashboard-metrics .dashboard-metric.new{background:#eef3f8;color:#405c76}
+.dashboard-metrics .dashboard-metric[aria-pressed=true]{border:2px solid currentColor;padding:13px;box-shadow:0 2px 6px rgba(38,57,79,.14)}
+.dashboard-metrics .dashboard-metric:focus-visible{outline:3px solid #405c76;outline-offset:2px}
+.dashboard-scope{font-weight:600;color:#405c76}
+.dashboard-domains{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));align-items:stretch}
+.dashboard-domains button.dashboard-domain{display:grid;grid-template-rows:auto auto auto 1fr;gap:6px;min-height:112px;align-content:start}
+.dashboard-domains button.dashboard-domain[aria-pressed=true]{border:2px solid #405c76;padding:9px 11px}
+.domain-top{display:flex;align-items:center;gap:8px}.domain-top strong{font-size:.98rem}
+.domain-symbol{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:8px;background:#dce8f2;color:#405c76;font-size:.8rem;font-weight:700}
+.dashboard-domain .domain-value{font-size:.9rem;color:#263f55;font-weight:600}.dashboard-domain .domain-meta{font-size:.8rem;color:#526579}
+.dashboard-list-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:14px 0 8px}.dashboard-list-head h4{margin:0}
+.dashboard-notions .knowledge-item,.dashboard-fresh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 14px;border:1px solid #dfe5eb;border-radius:12px;background:#fff}
+.dashboard-notions .knowledge-head{grid-column:1;justify-content:flex-start}
+.dashboard-notions .knowledge-reco{grid-column:1;margin:0;gap:6px}.dashboard-notions .knowledge-reco p{font-size:.88rem;color:#526579;flex:1 1 180px}
+.dashboard-notions .knowledge-go{grid-column:2;grid-row:1/span 2;align-self:center;border-radius:8px;padding:7px 14px;white-space:nowrap}
+.dashboard-notions .knowledge-more{grid-column:1/-1}
+.dashboard-fresh>div{display:grid;gap:2px}.dashboard-fresh small{color:#526579}.dashboard-fresh .knowledge-go{grid-row:1}
+.dashboard-fresh-list{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px}.dashboard-fresh-list li{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.88rem}
+.dashboard-lexique-box{display:grid;gap:4px;padding:10px 14px;margin-bottom:8px;border:1px solid #dfe5eb;border-radius:12px;background:#f5f7f9}.dashboard-lexique-box p{margin:0}.dashboard-lexique-box a{font-weight:600;color:#405c76;min-height:32px;display:inline-flex;align-items:center}
+.dashboard-works{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}.dashboard-work{display:grid;gap:4px;padding:10px 14px;border:1px solid #dfe5eb;border-radius:12px;background:#fff}.dashboard-work span{font-size:.86rem;color:#526579}.dashboard-work progress{width:100%}
+.parcours-rename{border-radius:8px;padding:4px 10px;font-size:1rem;line-height:1}
+.parcours-new-name{display:flex;flex-wrap:wrap;align-items:end;gap:8px;margin:0 0 12px;padding:10px 12px;border:1px solid #dce8f2;border-radius:12px;background:#f3f7fb}.parcours-new-name label{display:grid;gap:4px;font-weight:600;color:#405c76;flex:1 1 220px}.parcours-new-name input{font:inherit;padding:7px 9px;border:1px solid #b6c8d8;border-radius:8px}
+}
+@media screen and (max-width:520px){.dashboard-domains{grid-template-columns:1fr 1fr}.dashboard-domains button.dashboard-domain{min-height:104px}.dashboard-notions .knowledge-go{padding:7px 10px}}
