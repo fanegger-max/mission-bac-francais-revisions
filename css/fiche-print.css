@@ -1,5 +1,7 @@
-/* One physical geometry for screen measurement, preview and print. */
-.paper{box-sizing:border-box!important;width:297mm!important;max-width:none!important;height:210mm!important;min-height:0!important;padding:var(--page-margin,9mm)!important;margin:0!important;border:0!important;border-radius:0!important;display:flex;flex-direction:column;overflow:visible!important;font:var(--print-size,11pt)/1.25 system-ui,sans-serif;overflow-wrap:anywhere}
+/* One physical geometry for screen measurement, preview and print.
+   0.4 mm under A4 absorbs rounding. Only break-before separates pages: adding
+   break-after made Firefox insert a blank page between two sheets. */
+.paper{box-sizing:border-box!important;width:297mm!important;max-width:none!important;height:209.6mm!important;min-height:0!important;padding:var(--page-margin,9mm)!important;margin:0!important;border:0!important;border-radius:0!important;display:flex;flex-direction:column;overflow:visible!important;font:var(--print-size,11pt)/1.25 system-ui,sans-serif;overflow-wrap:anywhere}
 .paper .sheet-heading{flex:none;padding:0 0 2mm;margin:0 0 3mm;border-bottom:1px solid #26394f}
 .paper .columns{flex:1;display:grid;grid-template-columns:minmax(0,var(--print-text-share,1fr)) minmax(0,var(--print-analysis-share,1.15fr))!important;grid-template-rows:minmax(0,1fr);gap:7mm!important;height:auto!important;min-height:0!important;align-items:start}
 .paper .columns>section{height:100%!important;min-height:0;min-width:0;padding:0;overflow:visible!important}
@@ -14,7 +16,7 @@
 .paper .screen-only,.paper .lexical-writing{display:none!important}
 .paper.print-no-source .text-column,.paper.print-no-analysis .analysis{display:none!important}
 .paper.print-no-source .columns,.paper.print-no-analysis .columns{grid-template-columns:minmax(0,1fr)!important}
-.paper.print-no-source .analysis{column-count:2!important;column-fill:auto}
+.paper.print-no-source .analysis{column-count:2!important;column-fill:balance}
 .paper.print-no-source .analysis>h2{column-span:all}
 .paper[data-print-profile=compact]{line-height:1.22}
 .paper[data-print-profile=compact] .entry{margin-bottom:1.1mm}.paper[data-print-profile=compact] h2{margin-bottom:1.2mm}.paper[data-print-profile=compact] [data-idea-field]{margin:.6mm 0}
@@ -27,7 +29,7 @@
 .previewing #paper-host{display:flex;flex-direction:column;gap:20px;align-items:safe center;overflow:auto}
 .previewing #paper-host .paper+.paper{margin-top:0!important}
 @page{size:A4 landscape;margin:0}
-@media print{html,body{width:auto;margin:0;padding:0}#paper-host{position:static!important;display:block!important;visibility:visible!important;margin:0!important;padding:0!important;overflow:visible!important}#paper-host .paper{display:flex!important;box-shadow:none!important;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}#paper-host .paper:last-child{break-after:auto}#paper-host .paper+.paper{margin:0!important;break-before:page}#paper-host::before{display:none!important;content:none!important}#paper-host .paper.print-flow{display:block!important}.paper .entry,.paper [data-idea]{break-inside:avoid}}
+@media print{html,body{width:auto;margin:0;padding:0}#paper-host{position:static!important;display:block!important;visibility:visible!important;margin:0!important;padding:0!important;overflow:visible!important}#paper-host .paper{display:flex!important;box-shadow:none!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}#paper-host .paper:last-child{break-after:auto}#paper-host .paper+.paper{margin:0!important;break-before:page}#paper-host::before{display:none!important;content:none!important}#paper-host .paper.print-flow{display:block!important}.paper .entry,.paper [data-idea]{break-inside:avoid}}
 
 /* FICHE-02B — print hierarchy; editor untouched. */
 .paper .sheet-heading{padding-bottom:1.5mm;margin-bottom:2mm}

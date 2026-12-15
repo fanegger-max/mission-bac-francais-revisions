@@ -34,6 +34,19 @@ window.MBFFichePrint = (() => {
    if(!node.getClientRects().length)return true;
    const r=node.getBoundingClientRect();return r.bottom<=bounds.bottom+TOLERANCE&&r.right<=bounds.right+TOLERANCE&&r.left>=bounds.left-TOLERANCE&&r.top>=bounds.top-TOLERANCE;
   }
+  // A wrapped line keeps its trailing space outside the column ("hanging" space). It is
+  // invisible: only real characters may count as a horizontal overflow.
+  function inkOverflows(node,b){
+   const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT),range=document.createRange();
+   while(walker.nextNode()){
+    const n=walker.currentNode;
+    for(const word of n.data.matchAll(/\S+/g)){
+     range.setStart(n,word.index);range.setEnd(n,word.index+word[0].length);
+     for(const r of range.getClientRects())if(r.width&&r.height&&(r.right>b.right+TOLERANCE||r.left<b.left-TOLERANCE))return true;
+    }
+   }
+   return false;
+  }
   function fits(page){
    const cols=page.querySelector('.columns'),limit=cols.getBoundingClientRect();
    if(limit.height<1||limit.width<1)return false;
@@ -44,7 +57,12 @@ window.MBFFichePrint = (() => {
     for(const node of section.querySelectorAll('h2,h3,.entry,.field,[data-key=source]')){
      if(!within(node,b))return false;
      const range=document.createRange();range.selectNodeContents(node);
-     for(const r of range.getClientRects())if(r.width&&r.height&&(r.bottom>b.bottom+TOLERANCE||r.right>b.right+TOLERANCE||r.left<b.left-TOLERANCE))return false;
+     let sideways=false;
+     for(const r of range.getClientRects())if(r.width&&r.height){
+      if(r.bottom>b.bottom+TOLERANCE)return false;
+      if(r.right>b.right+TOLERANCE||r.left<b.left-TOLERANCE)sideways=true;
+     }
+     if(sideways&&inkOverflows(node,b))return false;
     }
    }
    return true;
@@ -65,9 +83,10 @@ window.MBFFichePrint = (() => {
    for(const share of [0,42,52,38,58,34,62]){const candidate=attempt(profile,duplex,shift,share);if(candidate)return candidate}
    return null;
   }
-  if(mode==='auto'||mode==='one')result=tryWidths(profiles[0],false)||tryWidths(profiles[1],false);
+  if(mode==='auto'||mode==='one')result=tryWidths(profiles[0],false)||tryWidths(profiles[1],false)||tryWidths(profiles[2],false);
   if(!result&&mode!=='flow'){
-   for(const profile of profiles)for(let shifted=0;!result&&shifted<=moves.length;shifted++)result=tryWidths(profile,true,shifted);
+   // Movements stay on the front whenever a slightly tighter layout allows it.
+   for(let shifted=0;!result&&shifted<=moves.length;shifted++)for(const profile of profiles)if(!result)result=tryWidths(profile,true,shifted);
   }
   if(!result)result=paginate();
   let line=0;
@@ -101,6 +120,9 @@ window.MBFFichePrint = (() => {
    const total=units(root).total;let lo=0,hi=total;
    while(lo<hi){const mid=Math.ceil((lo+hi)/2),[part]=split(root,mid);apply(part);if(fits(page))lo=mid;else hi=mid-1}
    if(!lo)return null;
+   // Break between two ideas rather than inside one, unless that would waste most of the page.
+   let offset=0,ideaStart=0,ideaIndex=0;[...root.childNodes].forEach((child,i)=>{if(offset&&offset<=lo&&child.dataset?.idea){ideaStart=offset;ideaIndex=i}offset+=child.nodeType===Node.TEXT_NODE?child.length:units(child).total});
+   if(lo<total&&ideaStart>lo*.4){const parts=[root.cloneNode(false),root.cloneNode(false)];[...root.childNodes].forEach((n,i)=>parts[i<ideaIndex?0:1].append(n.cloneNode(true)));apply(parts[0]);return parts}
    // Avoid cutting a word at a continuation page when a nearby space is available.
    const item=units(root).list.find(n=>n.start+n.length>=lo);
    if(item?.node.nodeType===Node.TEXT_NODE){const offset=lo-item.start,text=item.node.textContent;if(offset<text.length&&!/\s/.test(text[offset])&&!/\s/.test(text[offset-1])){const prefix=text.slice(Math.max(0,offset-100),offset),match=prefix.match(/\s(?=\S*$)/);if(match){const boundary=item.start+Math.max(0,offset-100)+match.index+1;if(boundary>0)lo=boundary}}}
@@ -121,7 +143,9 @@ window.MBFFichePrint = (() => {
      else{const parts=take(remaining,set,page);if(!parts)return natural();remaining=parts[1];progress=true}
     }
     while(queue.length){
-     const entry=queue[0];container.append(entry.cloneNode(true));
+     const entry=queue[0];
+     if(!pages.length&&moves.length&&intro.has(key(entry)))break; // Introduction and conclusion never start on the front.
+     container.append(entry.cloneNode(true));
      if(fits(page)){queue.shift();progress=true;continue}
      container.lastElementChild.remove();
      if(container.children.length)break; // Prefer moving a complete movement to the next page.

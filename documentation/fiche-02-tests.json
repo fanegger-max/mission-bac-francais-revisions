@@ -1,0 +1,1748 @@
+[
+  {
+    "browser": "msedge",
+    "scenario": "court",
+    "pages": 1,
+    "profile": "standard",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "msedge",
+    "scenario": "espacements",
+    "pages": 1,
+    "profile": "compact",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "msedge",
+    "scenario": "texte-long",
+    "pages": 2,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "browser": "msedge",
+    "scenario": "analyse-longue",
+    "pages": 3,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "browser": "msedge",
+    "scenario": "inegaux",
+    "pages": 2,
+    "profile": "standard",
+    "shift": "1",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "msedge",
+    "scenario": "deux-mouvements-verso",
+    "pages": 2,
+    "profile": "standard",
+    "shift": "2",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "msedge",
+    "scenario": "limite",
+    "pages": 2,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "browser": "msedge",
+    "scenario": "multipages",
+    "pages": 9,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "browser": "msedge",
+    "scenario": "poesie",
+    "pages": 2,
+    "profile": "standard",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "msedge",
+    "scenario": "theatre",
+    "pages": 2,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "chrome",
+    "scenario": "court",
+    "pages": 1,
+    "profile": "standard",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "chrome",
+    "scenario": "espacements",
+    "pages": 1,
+    "profile": "compact",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "chrome",
+    "scenario": "texte-long",
+    "pages": 2,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "browser": "chrome",
+    "scenario": "analyse-longue",
+    "pages": 3,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "browser": "chrome",
+    "scenario": "inegaux",
+    "pages": 2,
+    "profile": "standard",
+    "shift": "1",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "chrome",
+    "scenario": "deux-mouvements-verso",
+    "pages": 2,
+    "profile": "standard",
+    "shift": "2",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "chrome",
+    "scenario": "limite",
+    "pages": 2,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "browser": "chrome",
+    "scenario": "multipages",
+    "pages": 9,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "browser": "chrome",
+    "scenario": "poesie",
+    "pages": 2,
+    "profile": "standard",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "chrome",
+    "scenario": "theatre",
+    "pages": 2,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "scenario": "court",
+    "pages": 1,
+    "profile": "standard",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "scenario": "espacements",
+    "pages": 1,
+    "profile": "compact",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "scenario": "texte-long",
+    "pages": 2,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "scenario": "analyse-longue",
+    "pages": 3,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "scenario": "inegaux",
+    "pages": 2,
+    "profile": "standard",
+    "shift": "1",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "scenario": "deux-mouvements-verso",
+    "pages": 2,
+    "profile": "standard",
+    "shift": "2",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "scenario": "limite",
+    "pages": 2,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "scenario": "multipages",
+    "pages": 9,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "scenario": "poesie",
+    "pages": 2,
+    "profile": "standard",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "scenario": "theatre",
+    "pages": 2,
+    "profile": "moderate",
+    "shift": "0",
+    "attempts": [
+      {
+        "profile": "standard",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 1,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "standard",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 0,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 1,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 2,
+        "fits": false
+      },
+      {
+        "profile": "compact",
+        "pages": 2,
+        "shift": 3,
+        "fits": false
+      },
+      {
+        "profile": "moderate",
+        "pages": 2,
+        "shift": 0,
+        "fits": true
+      }
+    ]
+  }
+]
