@@ -1,0 +1,16 @@
+/* ERGO-04 — habillage commun des exercices interactifs (PROPOSITION). Ajouté dans la fenêtre de l'exercice, après son
+   propre style. Questions, consignes, aides, corrections, barèmes et interactions : inchangés.
+   --serie, --serie-trait et --serie-encre portent la couleur de la série (bleue, verte, violette). */
+body{background:#fff;color:#2f4858;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+main{margin:0 auto;padding:12px;max-width:1000px}
+header{background:var(--serie,#dce8f2);border-radius:20px;padding:18px 22px;color:var(--serie-encre,#294a65)}
+h1{font-size:1.4rem;letter-spacing:-.012em}h2{font-size:1.1rem;margin-top:24px}
+article{border-radius:16px;padding:12px 10px;margin-top:8px}
+button:not(.letter):not(.gap),select{border-radius:11px;border-color:#53665f45;color:#2f4858;font-size:.94rem;min-height:44px}
+button.primary{background:#405c76!important;color:#fff!important;border-color:transparent;font-weight:650}
+button.active{background:var(--serie,#dce8f2);color:var(--serie-encre,#294a65);border-color:var(--serie-trait,#9fb9d0)}
+.verse{background:#f5f6f2;border-radius:16px}
+#feedback,#hint{border-radius:14px}
+input{accent-color:#405c76}
+button:focus-visible,select:focus-visible{outline:3px solid #526e80;outline-offset:3px}
+@media(max-width:600px){main{padding:4px}header{padding:14px 16px}article{padding:8px 4px}h1{font-size:1.2rem}.verse{font-size:1.2rem;padding:14px}}

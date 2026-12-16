@@ -1,0 +1,234 @@
+/* ERGO-04 — Charte commune Mission Bac Français (PROPOSITION, lot 1, non validée, non installée).
+   Référence graphique : espace enseignant V55 (f1073f2). Base fonctionnelle : moteur e8df356.
+
+   Règle de lecture : 1. les variables ; 2. les composants, qui ne lisent que les variables ; 3. les écrans,
+   qui ne règlent que la disposition. Aucune couleur n'est écrite en dehors de la partie 1.
+   Les cinq espaces gardent exactement leurs couleurs de fond (css/charte-espaces.css), de même que les
+   indicateurs de progression, les séries bleue, verte et violette et les étoiles.
+   Feuille d'aperçu : elle se superpose aux styles actuels pour permettre la comparaison. À la généralisation,
+   elle REMPLACE les blocs ergo-01c à nav-05f d'index.html et les règles équivalentes, sans s'y ajouter. */
+
+/* ------------------------------------------------------------------ 1. Variables */
+:root{
+  /* Fonds et textes (V55 : fond ivoire, encre ardoise) */
+  --mbf-fond:#f5f6f2; --mbf-papier:#fff; --mbf-voile:#ffffffb8;
+  --mbf-encre:#2f4858; --mbf-encre-douce:#4c626e; --mbf-filet:#dce5df;
+  /* Une seule couleur d'action, une version survolée */
+  --mbf-action:#405c76; --mbf-action-vif:#334c63; --mbf-focus:#526e80;
+  --mbf-neutre:#e3ebf0; --mbf-neutre-trait:transparent;
+  --mbf-fond-survol:#f0f4ef; --mbf-fond-onglet:#f4f6f3; --mbf-fond-menu:#e9efe6; --mbf-fond-travail:#f3f7f1;
+  --mbf-avis:#f4efe4; --mbf-avis-encre:#5b5344; --mbf-bravo:#fbf4dc; --mbf-bravo-encre:#5d4b17;
+  --mbf-fond-carte:#f7f8f5; --mbf-fond-choisi:#e9f1e5; --mbf-fond-icone:#eef2ee; --mbf-fond-icone-tableau:#f1eef6; --mbf-voile-leger:#ffffff78;
+  --mbf-trait-choisi:#b9d0b3; --mbf-trait-pointille:#9cb7a5; --mbf-trait-actif:#9db4c4; --mbf-sillon:#34505414; --mbf-ombre-avis:0 10px 34px #344b4926;
+  --mbf-avancee:#7aa07f; --mbf-avancee-trophee:#b48a31; --mbf-trait-bouton:#53665f30; --mbf-trait-bouton-vif:#53665f80; --mbf-trait-champ:#9fb1b8;
+  /* Les cinq espaces : fonds inchangés, traits adoucis */
+  --mbf-seances-trait:#c6d8c0; --mbf-missions-trait:#e6cbb9; --mbf-tableau-trait:#d3c8e2;
+  --mbf-fiches-trait:#bdd3e6; --mbf-trophees-trait:#e6d596;
+  /* Arrondis : quatre valeurs (V55 : 20 à 22 pour les cadres, 16 pour les cartes, 10 à 12 pour les boutons) */
+  --mbf-r-cadre:20px; --mbf-r-carte:16px; --mbf-r-bouton:11px; --mbf-r-pastille:999px;
+  /* Espacements : une échelle unique */
+  --e1:6px; --e2:10px; --e3:16px; --e4:22px;
+  /* Texte : six tailles, une seule famille */
+  --t-mini:.8rem; --t-petit:.88rem; --t-corps:1rem; --t-carte:1.06rem; --t-section:1.2rem; --t-titre:clamp(1.4rem,2.4vw,1.75rem);
+  --mbf-police:system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mbf-ombre:0 3px 12px #344b4908; --mbf-largeur:1180px;
+}
+
+@media screen{
+/* ------------------------------------------------------------------ 2. Composants */
+.revision-app{background:var(--mbf-fond);color:var(--mbf-encre);font-family:var(--mbf-police)}
+.revision-app main{max-width:calc(var(--mbf-largeur) + 48px);padding:8px 24px 48px}
+.revision-app :is(h1,h2,h3,h4,h5){color:var(--mbf-encre);letter-spacing:-.012em}
+
+/* Boutons : principal (un par cadre), secondaire (blanc), discret. */
+.revision-app :is(#app,.oral-shortcut) button:not(:disabled):hover{box-shadow:none}
+.revision-app #app :is(.home-resume button,.nav-session-card button,.home-search button,.next-stage,.resource-button:not([aria-pressed]),.selection-bar button,.finish-actions button:first-child,#report-button,.mbf-avatar-card button,.work-catalogue-card button,.assessment button.primary,.sheets-intro button,#trophy-toast div button),
+.revision-app .oral-shortcut a{
+  background:var(--mbf-action);color:var(--mbf-papier);border:1px solid transparent;border-radius:var(--mbf-r-bouton)!important;padding:10px 18px;min-height:44px;font-size:var(--t-petit);font-weight:650}
+.revision-app #app :is(.home-resume button,.nav-session-card button,.home-search button,.next-stage,.resource-button:not([aria-pressed]),.selection-bar button,#report-button,.mbf-avatar-card button,.sheets-intro button,#trophy-toast div button):hover,
+.revision-app .oral-shortcut a:hover{background:var(--mbf-action-vif)}
+.revision-app #app :is(.home-missions button,.home-mission-link,.knowledge-go,.secondary-button,.concentration-toggle,.exo-quit,.exo-restart,.exo-back,.parcours-switch button:not(.parcours-tab):not(.parcours-new),.parcours-actions button,.parcours-steps button,.finish-actions button:not(:first-child),.trophy-head button,.dashboard-reset,.recall-navigation button,#trophy-toast>button,.catalogue-results .choice button,.catalogue-group-items button),
+.revision-app #app [data-espace] button.knowledge-go:not(.secondary){
+  background:var(--mbf-papier);color:var(--mbf-encre);border:1px solid var(--mbf-trait-bouton);border-radius:var(--mbf-r-bouton);min-height:40px;padding:8px 16px;font-size:var(--t-petit);font-weight:650;text-decoration:none}
+.revision-app #app :is(.home-missions button,.home-mission-link,.knowledge-go,.secondary-button,.concentration-toggle,.exo-quit,.exo-restart,.exo-back,.parcours-actions button,.parcours-steps button,.trophy-head button,.recall-navigation button,#trophy-toast>button,.catalogue-results .choice button,.catalogue-group-items button):not(:disabled):hover{border-color:var(--mbf-trait-bouton-vif);background:var(--mbf-papier)}
+.revision-app .recall-navigation button[aria-pressed=true]{background:var(--mbf-action)!important;color:var(--mbf-papier)!important}
+.revision-app :is(button,a,input,select,textarea,summary):focus-visible{outline:3px solid var(--mbf-focus);outline-offset:3px}
+
+/* Textes secondaires : un seul gris ardoise, contrasté à plus de 4,5 partout. */
+.revision-app .eyebrow,.revision-app .step-state.todo,.revision-workspace .plan-storage-note,.revision-workspace .notion-footer span,.revision-workspace .plan-sidebar small,.revision-workspace .plan-balance small,.revision-workspace .resource-card small,.revision-workspace :is(.notion-link:not([aria-current=step]) .notion-marker,.stage-tab:not([aria-pressed=true]) .stage-marker){color:var(--mbf-encre-douce)}
+
+/* Champs */
+.revision-app #app :is(input[type=search],input[type=text],input[type=date],select,textarea){border:1px solid var(--mbf-trait-champ);border-radius:var(--mbf-r-bouton);background:var(--mbf-papier);color:var(--mbf-encre);min-height:44px}
+.revision-app #app :is(input[type=checkbox],input[type=radio]){accent-color:var(--mbf-action)}
+
+/* Cadres d'espace : un aplat, sans trait dans un trait. */
+.revision-app .home-block[data-espace],.revision-app .knowledge-dashboard[data-espace],.revision-app .trophy-gallery[data-espace],.revision-app .sheets-intro[data-espace],.revision-app .home-resume,.revision-app #app .selection,.revision-app .oral-shortcut{
+  border:1px solid transparent!important;border-radius:var(--mbf-r-cadre)!important;padding:var(--e4)!important;box-shadow:none!important}
+/* Cartes blanches */
+.revision-app .home-block:not([data-espace]),.revision-app .parcours-manager,.revision-app .plan-sidebar,.revision-app .plan-balance,.revision-app #preview .notion-workspace,.revision-app #app .catalogue-results fieldset{
+  background:var(--mbf-papier);border:1px solid var(--mbf-filet);border-radius:var(--mbf-r-cadre);box-shadow:var(--mbf-ombre)}
+.revision-app #app :is(.home-parcours-card,.dashboard-domains button.dashboard-domain,.mbf-avatar-card,.trophy-card,.resource-card,.exo-card,.nav-session-card){border-color:transparent;border-radius:var(--mbf-r-carte);box-shadow:none}
+
+/* Étiquettes d'état */
+.revision-app :is(.home-chip,.dashboard-status){font-size:var(--t-mini);font-weight:650;border-radius:var(--mbf-r-pastille);padding:4px 11px}
+
+/* Barres de progression : une seule épaisseur, un seul vert */
+.revision-app #app progress{appearance:none;-webkit-appearance:none;border:0;height:8px;border-radius:var(--mbf-r-pastille);background:var(--mbf-sillon);overflow:hidden}
+.revision-app #app progress::-webkit-progress-bar{background:var(--mbf-sillon);border-radius:var(--mbf-r-pastille)}
+.revision-app #app progress::-webkit-progress-value{background:var(--mbf-avancee);border-radius:var(--mbf-r-pastille)}
+.revision-app #app progress::-moz-progress-bar{background:var(--mbf-avancee);border-radius:var(--mbf-r-pastille)}
+.revision-app .home-progress{height:8px}
+.revision-app #app .trophy-card progress::-webkit-progress-value{background:var(--mbf-avancee-trophee)}.revision-app #app .trophy-card progress::-moz-progress-bar{background:var(--mbf-avancee-trophee)}
+.revision-app #app .trophy-notice:not(:empty){border:0;border-radius:var(--mbf-r-carte);background:var(--mbf-bravo)}
+
+/* Pictogrammes dessinés (js/harmonie-icones.js), dans une pastille claire */
+.mbf-icone{flex:none;width:26px;height:26px;display:block}
+.revision-app #app :is(.domain-symbol,.metric-icon,.resource-icon).a-icone{display:grid;place-items:center;width:40px;height:40px;background:var(--mbf-voile);border-radius:12px;padding:0}
+.revision-app #app .resource-icon.a-icone{width:48px;height:48px;background:var(--mbf-neutre)}
+
+/* Barre du compte : même largeur et même douceur que le reste ; avatar, textes et liens inchangés. */
+.revision-app .mbf-account-bar{width:min(var(--mbf-largeur),calc(100% - 48px));border-color:var(--mbf-filet);border-radius:var(--mbf-r-cadre);padding:6px 16px;background:var(--mbf-papier)}
+.revision-app .mbf-account-bar .mbf-account-actions button{border-radius:var(--mbf-r-bouton);border-color:var(--mbf-trait-bouton);color:var(--mbf-encre)}
+
+/* En-tête commun */
+.revision-app header.welcome{background:var(--mbf-neutre);border:0;border-radius:var(--mbf-r-cadre);box-shadow:none;padding:14px var(--e4);margin-bottom:12px}
+.revision-app .welcome h1{font-size:var(--t-section);font-weight:700}
+.revision-app .welcome .brand{font-size:.74rem;letter-spacing:.1em}
+
+/* Menu principal : pictogramme et libellé, onglet actif dans la couleur de son espace. */
+.revision-app .workspace-nav{background:var(--mbf-papier);border:1px solid var(--mbf-filet);border-radius:var(--mbf-r-cadre);padding:6px;gap:4px;box-shadow:var(--mbf-ombre);margin-bottom:var(--e4)}
+.revision-app nav.workspace-nav button,.revision-app nav.workspace-nav button[data-espace]{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--mbf-encre);border:0;border-radius:14px;font-size:.92rem;font-weight:600;padding:9px 10px;min-height:46px}
+.revision-app nav.workspace-nav button:hover{background:var(--mbf-fond-survol);box-shadow:none!important}
+.revision-app nav.workspace-nav button[aria-current=page]{background:var(--mbf-neutre);color:var(--mbf-encre);font-weight:700}
+.revision-app nav.workspace-nav button[data-espace][aria-current=page]{background:var(--esp);border:0}
+
+/* Notes et messages */
+.revision-app .notice{background:var(--mbf-avis);border:0;border-radius:var(--mbf-r-carte);color:var(--mbf-avis-encre);font-size:var(--t-petit);padding:12px 18px}
+.revision-app #trophy-toast{background:var(--mbf-bravo);border:1px solid var(--mbf-trophees-trait);border-radius:var(--mbf-r-cadre);box-shadow:var(--mbf-ombre-avis);color:var(--mbf-bravo-encre);padding:14px 18px}
+
+/* ------------------------------------------------------------------ 3. Écrans : disposition seulement */
+/* Accueil : même largeur que le reste de la page, deux colonnes sur ordinateur, ordre de lecture inchangé. */
+.revision-app .home-view{max-width:none;gap:var(--e3)}
+.revision-app .home-hello{padding:0 4px}.revision-app .home-hello h2{font-size:var(--t-titre)}.revision-app .home-hello p{color:var(--mbf-encre-douce)}
+.revision-app .home-guide{background:var(--mbf-papier);border-radius:var(--mbf-r-cadre);box-shadow:var(--mbf-ombre);overflow:hidden}
+.revision-app .home-resume{background:var(--mbf-seances);color:var(--mbf-encre)}
+.revision-app .home-resume small{text-transform:none;letter-spacing:0;font-size:var(--t-mini);color:var(--mbf-seances-texte)}
+.revision-app .home-resume strong{font-size:var(--t-section)}
+.revision-app .home-block{margin:0}.revision-app .home-block h3{font-size:var(--t-section);margin-bottom:12px}
+.revision-app .home-missions-block{display:flex;flex-direction:column}.revision-app .home-missions{gap:8px;flex:1}
+.revision-app .home-missions li{background:var(--mbf-papier);border:0;border-radius:var(--mbf-r-carte);padding:12px 14px;gap:12px}
+.revision-app .home-missions li div{flex-basis:150px}.revision-app .home-missions small{color:var(--mbf-encre-douce);font-size:.85rem}
+.revision-app [data-espace] .nav-session-card{background:var(--mbf-voile);border:0;padding:16px;border-radius:var(--mbf-r-carte)}
+.revision-app .home-parcours-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:var(--e2)}
+.revision-app [data-espace] .home-parcours-card{padding:14px;background:var(--mbf-papier);gap:8px;align-content:space-between;min-height:96px}
+.revision-app [data-espace] .home-parcours-card.active{box-shadow:0 0 0 2px var(--mbf-seances-texte)}
+.revision-app [data-espace] .home-parcours-new{background:var(--mbf-voile-leger);border:2px dashed var(--mbf-trait-pointille);align-content:center}
+.revision-app .oral-shortcut{background:var(--mbf-fiches);margin:var(--e3) 0 0!important}
+@media(min-width:1000px){
+  .revision-app .home-view{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:stretch}
+  .revision-app .home-view>:not(.home-missions-block):not(.home-session):not(.home-parcours){grid-column:1/-1}
+  .revision-app .home-view>.home-missions-block{grid-row:span 2}
+}
+
+/* Tableau de bord : le titre n'est plus encadré dans l'encadré ; couleurs des indicateurs conservées. */
+.revision-app [data-espace=tableau] .dashboard-heading{background:transparent;border:0;padding:0 2px 4px}
+.revision-app .dashboard-heading h3{font-size:var(--t-titre)}.revision-app .dashboard-scope{color:var(--mbf-encre-douce);font-weight:500}
+.revision-app .dashboard-metrics{gap:12px}
+.revision-app .dashboard-metrics .dashboard-metric{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;gap:2px 12px;align-items:center;text-align:left;border:2px solid transparent;border-radius:var(--mbf-r-carte);padding:14px;box-shadow:none}
+.revision-app .dashboard-metrics .dashboard-metric[aria-pressed=true]{border-color:currentColor;padding:14px;box-shadow:none}
+.revision-app .dashboard-metric .metric-icon{grid-row:1/3}.revision-app .dashboard-metric strong{font-size:1.65rem;line-height:1.1}
+.revision-app .dashboard-metric small{font-size:.84rem;line-height:1.3}
+.revision-app .dashboard-domains{gap:12px}.revision-app .dashboard-domains button.dashboard-domain{padding:16px}
+.revision-app .dashboard-domains button.dashboard-domain[aria-pressed=true]{border:2px solid var(--mbf-tableau-texte);padding:15px;background:var(--mbf-papier)}
+.revision-app #app .dashboard-domain .domain-symbol.a-icone{background:var(--mbf-fond-icone-tableau)}
+.revision-app .knowledge-dashboard .knowledge-item{padding:14px 18px;border-radius:var(--mbf-r-carte)}
+.revision-app .dashboard-details{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}
+.revision-app .dashboard-filters label{color:var(--mbf-encre)}
+.revision-app [data-espace] .mbf-avatar-card{border:0;padding:18px}
+
+/* Sélection des notions : recherche d'abord, domaines en cartes à pictogramme, groupes en cartes nettes. */
+.revision-app #app .domain-nav{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:var(--e3) 0}
+.revision-app #app .domain-nav button{min-height:104px;padding:14px;border:2px solid transparent;border-radius:var(--mbf-r-carte);background:var(--mbf-papier);color:var(--mbf-encre);box-shadow:var(--mbf-ombre);justify-content:space-between;font-size:.94rem}
+.revision-app #app .domain-nav button:hover{border-color:var(--mbf-filet)}
+.revision-app #app .domain-nav button[aria-pressed=true]{background:var(--mbf-neutre);border-color:var(--mbf-trait-actif);color:var(--mbf-encre)}
+.revision-app #app .domain-nav button .domain-symbol.a-icone{background:var(--mbf-fond-icone)}
+.revision-app #app .domain-nav button[aria-pressed=true] .domain-symbol.a-icone{background:var(--mbf-papier)}
+.revision-app #app .selection{background:var(--mbf-seances);padding:14px 20px!important}
+.revision-app #app .selection-bar h2{font-size:var(--t-carte)}
+.revision-app #app .catalogue-results fieldset{display:block;padding:8px 18px 14px;margin:0 0 12px}
+.revision-app #app .catalogue-results fieldset>legend{float:left;width:100%;padding:12px 0 2px;font-size:var(--t-carte);font-weight:700;color:var(--mbf-encre)}
+.revision-app #app .catalogue-results fieldset>legend+*{clear:both}
+.revision-app #app .catalogue-results fieldset>details>summary{padding:6px 0;color:var(--mbf-encre-douce);font-weight:500;min-height:36px}
+.revision-app #app fieldset:not(.quiz-options) .choice{background:var(--mbf-fond-carte);border:1px solid transparent;border-radius:var(--mbf-r-carte);padding:14px}
+.revision-app #app .catalogue-results .choice:has(input:checked){background:var(--mbf-fond-choisi)!important;border-color:var(--mbf-trait-choisi)!important}
+
+/* Séance : cours, entraînement, mémorisation et analyse gardent leur couleur ; cadre unique et étapes aérées. */
+.revision-app .parcours-manager{padding:14px 18px}
+.revision-app .parcours-tab{border-radius:var(--mbf-r-bouton);border-color:var(--mbf-filet);padding:8px 14px}
+.revision-app .parcours-tab[aria-pressed=true]{background:var(--mbf-seances);border-color:transparent;color:var(--mbf-encre)}
+.revision-app .parcours-new{border-radius:var(--mbf-r-bouton);padding:8px 14px;border:1px dashed var(--mbf-trait-pointille)}
+.revision-app .parcours-organize,.revision-app .parcours-archived{border:0;background:transparent;padding:4px 2px}
+.revision-app .plan-overview h2{font-size:var(--t-titre)!important}
+.revision-app .plan-progress{border:0;border-radius:var(--mbf-r-carte);background:var(--mbf-seances)}
+.revision-app .plan-sidebar{background:var(--mbf-fond-menu);border-color:transparent;box-shadow:none;padding:18px 12px!important}
+.revision-workspace .notion-link{border:0;border-radius:12px;color:var(--mbf-encre)}
+.revision-workspace .notion-link:hover{background:var(--mbf-voile-leger)}
+.revision-workspace .notion-link[aria-current=step]{background:var(--mbf-papier);color:var(--mbf-encre)}
+.revision-workspace .notion-link[aria-current=step] .notion-marker{background:var(--mbf-action);border-color:var(--mbf-action)}
+.revision-app .notion-label small,.revision-app .sidebar-caption{color:var(--mbf-encre-douce);font-size:var(--t-mini)}
+.revision-app .sidebar-actions{border-top-color:var(--mbf-seances-trait)}.revision-workspace .text-button{color:var(--mbf-encre)}
+.revision-app .workspace-location{background:transparent;color:var(--mbf-encre-douce);padding:8px 4px;font-weight:500}
+.revision-app .notion-heading{padding:24px 26px 18px}.revision-app #preview .notion-heading h3{font-size:var(--t-titre)}
+.revision-app .stage-navigation{background:transparent;border:0;gap:8px;padding:0 22px 14px}
+.revision-workspace .stage-tab,.revision-workspace .stage-tab[aria-pressed=true]{border:0;border-radius:12px;min-height:52px;padding:9px 12px;font-size:.85rem;background:var(--mbf-fond-onglet);white-space:normal;text-align:left;flex:1 1 124px;min-width:0;line-height:1.25}
+.revision-app .stage-navigation{flex-wrap:wrap;overflow:visible}.revision-app .stage-marker{flex:none}
+.revision-workspace .stage-tab[data-ergo-kind][aria-pressed=true]{border:0;background:var(--ergo-bg);color:var(--ergo-fg)}
+.revision-app .stage-body{padding:8px 22px 24px}
+.revision-app .stage-panel[data-ergo-kind] .stage-heading{border-radius:var(--mbf-r-carte);padding:16px 20px}
+.revision-app .stage-heading h4{font-size:var(--t-section)}
+.revision-app .stage-heading .eyebrow{font-size:var(--t-mini);letter-spacing:.02em;text-transform:none}
+.revision-app .resource-card{background:var(--mbf-fond-carte);border:0;padding:18px 20px}
+.revision-workspace .workspace-resource-aid{background:transparent;border:0;padding:4px 2px}
+.revision-app .stage-footer{background:transparent;border-top:1px solid var(--mbf-filet);padding:16px 22px}
+
+/* Exercice interactif : barre d'outils allégée ; séries et étoiles inchangées. */
+.revision-app .exo-hub{background:var(--mbf-fond-travail);border:0;border-radius:var(--mbf-r-cadre);padding:18px}
+.revision-app .exo-serie{border-width:1px;border-radius:var(--mbf-r-carte);padding:16px 18px}
+.revision-app .exo-card{border:1px solid var(--mbf-filet);padding:16px}
+.revision-app .exo-frame{border:0;border-radius:var(--mbf-r-carte);background:var(--mbf-papier)}
+.revision-app .exo-lexique>details{border:0;background:var(--mbf-voile);border-radius:var(--mbf-r-bouton);margin-bottom:var(--e2)}
+.revision-app .quiz-options .choice{border-radius:12px;border-color:var(--mbf-filet);background:var(--mbf-fond-carte)}
+
+/* Mode concentration : même fond ivoire */
+.revision-app #app #preview.workspace-concentration,.revision-app .revision-workspace.workspace-concentration .workspace-toolbar{background:var(--mbf-fond)}
+/* Plein écran : le fond et la marge manquaient, d'où des bandes noires autour du travail. */
+.revision-app #app #preview.workspace-concentration{padding:0 clamp(10px,2vw,24px) 24px}
+
+/* Niveaux d'entraînement : trois choix, dont un seul retenu ; l'action reste « Commencer une séance ». */
+.revision-app #app .differentiated-practice .stage-footer{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:var(--e2);border:0;background:transparent;padding:0 0 var(--e3)}
+.revision-app #app .differentiated-practice .stage-footer .resource-button{background:var(--mbf-papier);color:var(--mbf-encre);border:1px solid var(--mbf-trait-bouton)}
+.revision-app #app .differentiated-practice .stage-footer .resource-button[aria-pressed=true]{background:var(--mbf-neutre);border-color:var(--mbf-trait-actif)}
+
+@media(max-width:760px){
+  .revision-app{--e4:16px}
+  .revision-app main{padding:4px 12px 32px}
+  .revision-app .mbf-account-bar{width:calc(100% - 16px);padding:5px 10px}
+  /* Menu : six entrées sur deux lignes régulières, pictogramme au-dessus du libellé. */
+  .revision-app .workspace-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:16px}
+  .revision-app nav.workspace-nav button,.revision-app nav.workspace-nav button[data-espace]{grid-column:auto;flex-direction:column;gap:3px;font-size:.8rem;line-height:1.2;padding:8px 4px;min-height:60px}
+  .revision-app .home-missions li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px}
+  .revision-app .home-missions .home-chip{justify-self:start;grid-column:1/-1}
+  .revision-app .home-resume button,.revision-app .oral-shortcut a{width:100%;text-align:center;justify-content:center}
+  .revision-app #app .domain-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .revision-app #app .domain-nav button{min-height:0;flex-direction:row;align-items:center;justify-content:flex-start;gap:10px;padding:10px 12px;font-size:.9rem}
+  .revision-app .dashboard-metrics{gap:10px}.revision-app .dashboard-metrics .dashboard-metric{padding:12px;gap:2px 10px}
+  .revision-app #app .dashboard-metric .metric-icon.a-icone{width:34px;height:34px}.revision-app .dashboard-metric .mbf-icone{width:22px;height:22px}
+  .revision-app .stage-navigation{padding:0 14px 12px;overflow-x:auto;flex-wrap:nowrap}
+  .revision-app .dashboard-domain .domain-top{flex-direction:column;align-items:flex-start;overflow-wrap:normal}.revision-app .dashboard-domains button.dashboard-domain{padding:14px}
+  .revision-workspace .stage-tab,.revision-workspace .stage-tab[aria-pressed=true]{flex:0 0 auto;max-width:170px;flex-direction:row}
+  .revision-app .notion-heading{padding:18px 16px 14px}.revision-app .stage-body{padding:4px 14px 18px}
+  .revision-app #trophy-toast{left:8px;right:8px;max-width:none;padding:10px 12px}
+  .revision-app .exo-hub{padding:12px}.revision-app #app .exo-toolbar :is(.exo-quit,.exo-restart){padding:8px 9px;font-size:var(--t-mini);letter-spacing:-.01em}
+  .revision-app .dashboard-filters label{justify-content:space-between}.revision-app .dashboard-filters select{flex:0 1 70%}
+}
+}
