@@ -60,6 +60,26 @@
     window.MBFExercice = { terminer: terminer, surveiller: surveiller };
   }.toString() + ")(" + JSON.stringify(PROTOCOL) + ");";
 
+  // ERGO-04: common look of the series, added after the validated HTML and the scripts above. Presentation only:
+  // questions, hints, corrections and scoring stay in the source. Each level keeps its own colour.
+  const SERIES = { bleue: ["#dce8f2", "#9fb9d0", "#294a65"], verte: ["#dfebdd", "#a9c6aa", "#345a40"], violette: ["#e8e0f2", "#bfaed6", "#594475"] };
+  const LOOK = `
+body{background:#fff;color:#2f4858;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+main{margin:0 auto;padding:12px;max-width:1000px}
+header{background:var(--serie,#dce8f2);border-radius:20px;padding:18px 22px;color:var(--serie-encre,#294a65)}
+h1{font-size:1.4rem;letter-spacing:-.012em}h2{font-size:1.1rem;margin-top:24px}
+article{border-radius:16px;padding:12px 10px;margin-top:8px}
+button:not(.letter):not(.gap),select{border-radius:11px;border-color:#53665f45;color:#2f4858;font-size:.94rem;min-height:44px}
+button.primary{background:#405c76!important;color:#fff!important;border-color:transparent;font-weight:650}
+button.active{background:var(--serie,#dce8f2);color:var(--serie-encre,#294a65);border-color:var(--serie-trait,#9fb9d0)}
+.verse{background:#f5f6f2;border-radius:16px}
+#feedback,#hint{border-radius:14px}
+input{accent-color:#405c76}
+button:focus-visible,select:focus-visible{outline:3px solid #526e80;outline-offset:3px}
+@media(max-width:600px){main{padding:4px}header{padding:14px 16px}article{padding:8px 4px}h1{font-size:1.2rem}.verse{font-size:1.2rem;padding:14px}}
+`;
+  const look = s => { const c = SERIES[s.niveau]; return c ? "<style>:root{--serie:" + c[0] + ";--serie-trait:" + c[1] + ";--serie-encre:" + c[2] + "}" + LOOK + "</style>" : ""; };
+
   function frameFor(target, x, s, onResult) {
     const html = data.sources[s.source];
     if (typeof html !== "string") { const p = document.createElement("p"); p.textContent = "Cette série est momentanément indisponible."; target.append(p); return { unmount() { p.remove(); } }; }
@@ -69,7 +89,7 @@
     frame.className = "exo-frame"; frame.title = x.titre + " — " + (LEVELS[s.niveau] ? LEVELS[s.niveau][0] : (s.titre || s.id));
     frame.setAttribute("sandbox", "allow-scripts"); frame.setAttribute("referrerpolicy", "no-referrer");
     const close = "<\/script>";
-    frame.srcdoc = html + "<script>" + SHIM + close + (x.adaptateur ? "<script>" + x.adaptateur + close : "");
+    frame.srcdoc = html + "<script>" + SHIM + close + (x.adaptateur ? "<script>" + x.adaptateur + close : "") + look(s);
     channel.port1.onmessage = e => {
       const m = e.data;
       if (!m || m.protocol !== PROTOCOL || m.type !== "resultat" || m.nonce !== nonce || m.exercice !== x.id || m.version !== x.version || m.serie !== s.id) return;

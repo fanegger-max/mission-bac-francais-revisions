@@ -631,7 +631,7 @@ window.mountRevisionWorkspace = function mountRevisionWorkspace(options) {
               if (["https:", "http:"].includes(url.protocol)) {
                 const resource = el("div", "", body, "resource-card");
                 const icon = el("span", ({ cours: "Aa", video: "▷", exercices: "✎" })[task.id] || "↗", resource, "resource-icon");
-                icon.setAttribute("aria-hidden", "true");
+                icon.setAttribute("aria-hidden", "true"); window.MBFIcones?.poser(icon, "ressource");
                 const copy = el("div", "", resource);
                 el("strong", ({ cours: "Comprendre l’essentiel", video: "Voir la notion autrement", exercices: "Passer à la pratique" })[task.id] || "Ma ressource", copy);
                 el("small", ["cours","video"].includes(task.id)?"Consulte la ressource ici lorsque son intégration est possible.":"Ton parcours reste ici.", copy);

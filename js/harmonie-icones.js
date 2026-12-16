@@ -1,6 +1,6 @@
-// ERGO-04 — pictogrammes communs (PROPOSITION). Même dessin que l'espace enseignant V55 : trait fin ardoise, aplat pastel.
-// Remplace seulement les symboles typographiques décoratifs (⌂ ＋ ✓ ▦ ▤ ⚙ Aa ⌛ …) ; libellés, rôles et actions inchangés.
-// À la généralisation, ces dessins seront posés directement à la création des boutons, sans observation de la page.
+// ERGO-04 — pictogrammes communs. Même dessin que l'espace enseignant V55 : trait fin ardoise, aplat pastel.
+// Le moteur crée ses éléments avec un symbole (⌂, Aa, ✓ …), puis demande ici le dessin correspondant.
+// Sans ce fichier, les symboles d'origine restent affichés. Libellés, rôles et actions inchangés.
 (function () {
   "use strict";
   const D = {
@@ -27,21 +27,15 @@
   const MENU = { "⌂": "accueil", "＋": "notions", "✓": "parcours", "▦": "tableau", "▤": "fiches", "⚙": "options" };
   const DOMAINE = { "✦": "toutes", "Aa": "grammaire", "Ab": "lexique", "▤": "notions", "✎": "plume", "⌛": "histoire", "✓": "methodes", "◇": "toutes" };
   const INDICATEUR = { "✓": "reussi", "★": "etoile", "↗": "progres", "↻": "reprendre", "◇": "decouvrir" };
-  function remplacer(sel, table, defaut) {
-    for (const n of document.querySelectorAll(sel + ":not(.a-icone)")) {
-      const k = table[n.textContent.trim()] || defaut; if (!k) continue;
-      n.innerHTML = svg(k); n.classList.add("a-icone"); n.setAttribute("aria-hidden", "true");
+  const FAMILLES = { menu: MENU, domaine: DOMAINE, indicateur: INDICATEUR };
+  // Remplace le symbole d'un élément qui vient d'être créé. Symbole inconnu : l'élément reste tel quel.
+  function poser(n, famille) {
+    if (famille === "menu") {
+      const m = /^(\S+)\s+(.+)$/u.exec(n.textContent.trim()), k = m && MENU[m[1]]; if (!k) return;
+      n.textContent = m[2]; n.insertAdjacentHTML("afterbegin", svg(k)); return;
     }
+    const k = famille === "ressource" ? "ressource" : FAMILLES[famille]?.[n.textContent.trim()]; if (!k) return;
+    n.innerHTML = svg(k); n.classList.add("a-icone"); n.setAttribute("aria-hidden", "true");
   }
-  function peindre() {
-    for (const b of document.querySelectorAll("nav.workspace-nav button")) {
-      if (b.querySelector(".mbf-icone")) continue;
-      const m = /^(\S)\s+(.+)$/u.exec(b.textContent.trim()), k = m && MENU[m[1]]; if (!k) continue;
-      b.textContent = m[2]; b.insertAdjacentHTML("afterbegin", svg(k));
-    }
-    remplacer("#app .domain-symbol", DOMAINE); remplacer("#app .metric-icon", INDICATEUR); remplacer("#app .resource-icon", {}, "ressource");
-  }
-  let prevu = false;
-  const demarrer = () => { new MutationObserver(() => { if (!prevu) { prevu = true; requestAnimationFrame(() => { prevu = false; peindre(); }); } }).observe(document.getElementById("app"), { childList: true, subtree: true }); peindre(); };
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", demarrer, { once: true }); else demarrer();
+  window.MBFIcones = { poser };
 })();

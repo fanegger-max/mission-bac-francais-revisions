@@ -1,12 +1,11 @@
-/* ERGO-04 — Charte commune Mission Bac Français (lot 1, direction validée le 16/12/2026, non installée).
+/* ERGO-04 — Charte commune Mission Bac Français (direction validée le 16/12/2026, lot 2 : intégrée au moteur, non installée).
    Référence graphique : espace enseignant V55 (f1073f2). Base fonctionnelle : moteur e8df356.
 
-   Règle de lecture : 1. les variables ; 2. les composants, qui ne lisent que les variables ; 3. les écrans,
-   qui ne règlent que la disposition. Aucune couleur n'est écrite en dehors de la partie 1.
-   Les cinq espaces gardent exactement leurs couleurs de fond (css/charte-espaces.css), de même que les
-   indicateurs de progression, les séries bleue, verte et violette et les étoiles.
-   Feuille d'aperçu : elle se superpose aux styles actuels pour permettre la comparaison. À la généralisation,
-   elle REMPLACE les blocs ergo-01c à nav-05f d'index.html et les règles équivalentes, sans s'y ajouter. */
+   Règle de lecture : 1. les variables ; 2. les composants ; 3. les écrans ; 4. la structure commune à l'écran et à
+   l'impression. Aucune couleur n'est écrite en dehors de la partie 1.
+   Les cinq espaces gardent leurs couleurs (css/charte-espaces.css, chargée juste avant), de même que les indicateurs
+   de progression, les séries bleue, verte et violette et les étoiles.
+   Cette feuille remplace les blocs ergo-01c à nav-05f et preview-11 à preview-14 d'index.html. */
 
 /* ------------------------------------------------------------------ 1. Variables */
 :root{
@@ -15,7 +14,10 @@
   --mbf-encre:#2f4858; --mbf-encre-douce:#4c626e; --mbf-filet:#dce5df;
   /* Une seule couleur d'action, une version survolée */
   --mbf-action:#405c76; --mbf-action-vif:#334c63; --mbf-focus:#526e80;
-  --mbf-neutre:#e3ebf0; --mbf-neutre-trait:transparent;
+  --mbf-neutre-trait:transparent; /* --mbf-neutre reste celui de charte-espaces.css */
+  /* Types de travail : cours, entraînement, mémorisation (couleurs pédagogiques, ne pas modifier) */
+  --mbf-cours:#dce8f2; --mbf-cours-texte:#405c76; --mbf-pratique:#dfebdd; --mbf-pratique-texte:#35563e; --mbf-pratique-trait:#86a88a;
+  --mbf-memoire:#e8e0f2; --mbf-memoire-voile:#f5f0fa; --mbf-memoire-trait:#b7a7cd; --mbf-memoire-texte:#65517e; --mbf-memoire-encre:#40334f;
   --mbf-fond-survol:#f0f4ef; --mbf-fond-onglet:#f4f6f3; --mbf-fond-menu:#e9efe6; --mbf-fond-travail:#f3f7f1;
   --mbf-avis:#f4efe4; --mbf-avis-encre:#5b5344; --mbf-bravo:#fbf4dc; --mbf-bravo-encre:#5d4b17;
   --mbf-fond-carte:#f7f8f5; --mbf-fond-choisi:#e9f1e5; --mbf-fond-icone:#eef2ee; --mbf-fond-icone-tableau:#f1eef6; --mbf-voile-leger:#ffffff78;
@@ -82,7 +84,6 @@
 .revision-app #app .trophy-notice:not(:empty){border:0;border-radius:var(--mbf-r-carte);background:var(--mbf-bravo)}
 
 /* Pictogrammes dessinés (js/harmonie-icones.js), dans une pastille claire */
-.mbf-icone{flex:none;width:26px;height:26px;display:block}
 .revision-app #app :is(.domain-symbol,.metric-icon,.resource-icon).a-icone{display:grid;place-items:center;width:40px;height:40px;background:var(--mbf-voile);border-radius:12px;padding:0}
 .revision-app #app .resource-icon.a-icone{width:48px;height:48px;background:var(--mbf-neutre)}
 
@@ -93,7 +94,7 @@
 /* En-tête commun */
 .revision-app header.welcome{background:var(--mbf-neutre);border:0;border-radius:var(--mbf-r-cadre);box-shadow:none;padding:14px var(--e4);margin-bottom:12px}
 .revision-app .welcome h1{font-size:var(--t-section);font-weight:700}
-.revision-app .welcome .brand{font-size:.74rem;letter-spacing:.1em}
+.revision-app .welcome .brand{font-size:var(--t-mini);letter-spacing:.1em}
 
 /* Menu principal : pictogramme et libellé, onglet actif dans la couleur de son espace. */
 .revision-app .workspace-nav{background:var(--mbf-papier);border:1px solid var(--mbf-filet);border-radius:var(--mbf-r-cadre);padding:6px;gap:4px;box-shadow:var(--mbf-ombre);margin-bottom:var(--e4)}
@@ -130,6 +131,14 @@
   .revision-app .home-view>.home-missions-block{grid-row:span 2}
 }
 
+.revision-app .welcome{color:var(--mbf-encre)}.revision-app .welcome :is(.brand,p){color:var(--mbf-action)}
+.revision-app .journey span{background:var(--mbf-voile);border-color:var(--mbf-filet);color:var(--mbf-action)}
+.nav-start-actions{display:grid;gap:14px;margin:var(--e3) 0}.nav-start-actions h4{margin:0 0 8px}.nav-start-actions p{margin:0 0 12px}
+.nav-start-actions button{background:var(--mbf-action);color:var(--mbf-papier);border:0;border-radius:var(--mbf-r-bouton);padding:10px 14px;cursor:pointer}
+.nav-resume-card,.nav-start-choices>div{border:1px solid var(--mbf-filet);border-radius:var(--mbf-r-carte);padding:16px;background:var(--mbf-papier)}
+.nav-resume-card{background:var(--mbf-seances);border-color:transparent;color:var(--mbf-seances-texte)}
+.nav-start-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+
 /* Tableau de bord : le titre n'est plus encadré dans l'encadré ; couleurs des indicateurs conservées. */
 .revision-app [data-espace=tableau] .dashboard-heading{background:transparent;border:0;padding:0 2px 4px}
 .revision-app .dashboard-heading h3{font-size:var(--t-titre)}.revision-app .dashboard-scope{color:var(--mbf-encre-douce);font-weight:500}
@@ -162,6 +171,22 @@
 .revision-app #app fieldset:not(.quiz-options) .choice{background:var(--mbf-fond-carte);border:1px solid transparent;border-radius:var(--mbf-r-carte);padding:14px}
 .revision-app #app .catalogue-results .choice:has(input:checked){background:var(--mbf-fond-choisi)!important;border-color:var(--mbf-trait-choisi)!important}
 
+.revision-app #app .tabs button[aria-pressed=true]{background:var(--mbf-neutre);color:var(--mbf-encre);border-color:var(--mbf-trait-actif)}
+.revision-app #app .catalogue-results input[type=checkbox]{accent-color:var(--mbf-seances-texte)}
+.catalogue-results fieldset>details{grid-column:1/-1;width:100%;min-width:0}.catalogue-results fieldset>details>summary{cursor:pointer}
+.catalogue-group-items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px;padding:8px 0}
+/* Ma sélection reste visible pendant le choix. */
+.revision-app #app .selection{position:sticky;top:0;z-index:5;color:var(--mbf-seances-texte)}
+#app .selection-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}#app .selection-bar h2,#app .selection-bar button{margin:0}
+#app .selection-details{margin-top:8px;max-height:30vh;overflow:auto}#app .selection-details>summary{cursor:pointer;color:var(--mbf-seances-texte)}
+#app .selection-details .tabs{margin:8px 0;flex-wrap:wrap}
+/* Œuvres au programme */
+.work-catalogue-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.work-catalogue-card{display:flex;flex-direction:column;gap:8px;padding:16px;border:1px solid var(--mbf-filet);border-radius:var(--mbf-r-carte);background:var(--mbf-fond-carte);color:var(--mbf-encre)}
+.work-catalogue-card.is-selected{background:var(--mbf-fond-choisi);border-color:var(--mbf-trait-choisi)}.work-catalogue-card :is(h3,p){margin:0}
+.work-genre{font-weight:700;color:var(--mbf-action)}
+.work-select{display:flex;align-items:center;gap:8px;margin-top:auto;cursor:pointer}.work-select input{width:auto;flex:none}
+
 /* Séance : cours, entraînement, mémorisation et analyse gardent leur couleur ; cadre unique et étapes aérées. */
 .revision-app .parcours-manager{padding:14px 18px}
 .revision-app .parcours-tab{border-radius:var(--mbf-r-bouton);border-color:var(--mbf-filet);padding:8px 14px}
@@ -191,6 +216,36 @@
 .revision-workspace .workspace-resource-aid{background:transparent;border:0;padding:4px 2px}
 .revision-app .stage-footer{background:transparent;border-top:1px solid var(--mbf-filet);padding:16px 22px}
 
+/* Une couleur par type de travail. */
+[data-ergo-kind=course],[data-ergo-kind=mixed]{--ergo-bg:var(--mbf-cours);--ergo-fg:var(--mbf-cours-texte)}
+[data-ergo-kind=practice]{--ergo-bg:var(--mbf-pratique);--ergo-fg:var(--mbf-pratique-texte)}
+[data-ergo-kind=memory]{--ergo-bg:var(--mbf-memoire);--ergo-fg:var(--mbf-memoire-texte)}
+.revision-workspace .stage-tab[data-ergo-kind]{color:var(--ergo-fg)}
+.stage-tab[data-ergo-kind][aria-pressed=true] .stage-marker{background:var(--mbf-papier);color:var(--ergo-fg)}
+.stage-panel[data-ergo-kind] .stage-heading{background:var(--ergo-bg);margin-bottom:12px}
+.stage-panel[data-ergo-kind] .stage-heading :is(h4,.eyebrow){color:var(--ergo-fg)}.revision-workspace .stage-heading h4{margin-bottom:4px}
+.stage-panel[data-ergo-kind=mixed] .part-practice{border-top-color:var(--mbf-pratique-trait)}.stage-panel[data-ergo-kind=mixed] .part-practice h5{color:var(--mbf-pratique-texte)}
+/* Disposition de la séance */
+.revision-workspace .plan-overview{gap:16px;margin-bottom:16px}.revision-workspace .plan-overview h2{margin-bottom:6px}
+.revision-workspace .stage-body{min-height:0}.revision-workspace .stage-back-navigation{padding:4px 14px 12px}
+.revision-workspace .workspace-toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.revision-workspace .workspace-toolbar .workspace-location{flex:1 1 240px;margin:0}.revision-workspace .concentration-toggle{flex:0 0 auto}
+.revision-workspace .workspace-resource-aid{margin:0 0 12px}.revision-workspace .workspace-resource-aid summary{cursor:pointer;font-weight:600;color:var(--mbf-action)}
+.revision-workspace .workspace-resource-aid a{display:block;margin:8px 0;overflow-wrap:anywhere}.revision-workspace .workspace-resource-aid p{font-size:.9rem;margin:8px 0}
+.revision-workspace .work-entry-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:16px 0}
+.revision-workspace .work-entry-actions .resource-button{display:flex;align-items:center;justify-content:center;text-align:center;white-space:normal;margin:0;min-height:44px}
+.revision-app #app .work-entry-actions .work-vocabulary-link{background:var(--mbf-pratique);color:var(--mbf-pratique-texte);border:1px solid var(--mbf-pratique-trait)}
+.revision-workspace .work-entry-card h4{margin-top:0}
+@media(min-width:1000px){.revision-workspace .plan-layout{grid-template-columns:220px minmax(0,1fr);gap:16px}}
+
+/* Fiches de mémorisation et bilan : violet de la mémorisation. */
+.revision-app .memory-sheet th{background:var(--mbf-memoire);color:var(--mbf-memoire-texte)}
+.revision-app .memory-sheet .memory-hint button{background:var(--mbf-memoire-voile);color:var(--mbf-memoire-texte);border:1px solid var(--mbf-memoire-trait)}
+.revision-app .memory-sheet .memory-answer button{background:var(--mbf-memoire-texte);color:var(--mbf-papier)}
+.revision-app .memory-sheet .memory-value{background:var(--mbf-memoire-voile);color:var(--mbf-memoire-encre);border-radius:8px;padding:8px}
+.revision-app .recall-correction{background:var(--mbf-memoire-voile);border-color:var(--mbf-memoire-trait)}.revision-app .recall-correction summary{color:var(--mbf-memoire-texte)}
+.revision-app .finish-heading{background:var(--mbf-cours);border-radius:var(--mbf-r-carte);padding:16px}
+
 /* Exercice interactif : barre d'outils allégée ; séries et étoiles inchangées. */
 .revision-app .exo-hub{background:var(--mbf-fond-travail);border:0;border-radius:var(--mbf-r-cadre);padding:18px}
 .revision-app .exo-serie{border-width:1px;border-radius:var(--mbf-r-carte);padding:16px 18px}
@@ -199,7 +254,13 @@
 .revision-app .exo-lexique>details{border:0;background:var(--mbf-voile);border-radius:var(--mbf-r-bouton);margin-bottom:var(--e2)}
 .revision-app .quiz-options .choice{border-radius:12px;border-color:var(--mbf-filet);background:var(--mbf-fond-carte)}
 
-/* Mode concentration : même fond ivoire */
+/* Mode concentration : le travail occupe l'écran, le reste s'efface. */
+body:has(.workspace-concentration) :is(.welcome,main>section:not(#app)){display:none!important}
+.revision-workspace.workspace-concentration :is(.plan-sidebar,.plan-overview,.plan-balance,.plan-storage-note){display:none}
+.revision-workspace.workspace-concentration .plan-layout{display:block}.revision-workspace.workspace-concentration .plan-work{width:100%;min-width:0}
+.revision-workspace.workspace-concentration{position:fixed;inset:0;z-index:10000;overflow:auto;width:100%;height:100%;max-width:none;box-sizing:border-box}
+.revision-workspace.workspace-concentration .workspace-toolbar{position:sticky;top:0;z-index:5;padding:8px 0}
+.revision-workspace.workspace-concentration .notion-footer{display:flex}
 .revision-app #app #preview.workspace-concentration,.revision-app .revision-workspace.workspace-concentration .workspace-toolbar{background:var(--mbf-fond)}
 /* Plein écran : le fond et la marge manquaient, d'où des bandes noires autour du travail. */
 .revision-app #app #preview.workspace-concentration{padding:0 clamp(10px,2vw,24px) 24px}
@@ -232,3 +293,15 @@
   .revision-app .dashboard-filters label{justify-content:space-between}.revision-app .dashboard-filters select{flex:0 1 70%}
 }
 }
+
+/* ------------------------------------------------------------------ 4. Structure commune à l'écran et à l'impression */
+.mbf-icone{flex:none;width:26px;height:26px;display:block}
+.workspace-location{margin:0 0 .75rem;padding:.65rem .85rem;border-radius:8px;font-size:.9rem;font-weight:600;overflow-wrap:anywhere}
+.stage-back-navigation{padding:.5rem 1rem 1rem;display:flex;justify-content:flex-start}
+.catalogue-searching .catalogue-results{margin-top:8px}.catalogue-searching .selection{position:static!important}.catalogue-searching .selection-details:not([open]){margin-top:4px}
+/* Ressource ouverte sur place ; cours à côté des questions dès que la largeur le permet. */
+.inline-resource{margin:12px 0;min-width:0}.inline-resource>a{display:block;font-size:.85em;margin:8px 0}
+.inline-resource-host :is(iframe,video){display:block;width:100%;border:0;min-height:320px}.inline-resource-host iframe{height:65vh}
+.inline-resource-host[hidden]{display:none!important}
+.inline-split-layout{display:flex;flex-direction:column;gap:12px}.inline-split-exercise,.inline-split-aside{min-width:0}.inline-split-aside{order:-1}
+@media(min-width:1050px){.inline-split-layout.aid-open{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.inline-split-layout.aid-open .inline-split-aside{order:0}}

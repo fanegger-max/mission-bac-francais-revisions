@@ -1,6 +1,6 @@
 # ERGO-04 : charte graphique commune
 
-**État au 16 décembre 2026 : direction graphique validée par l'enseignante sur les aperçus du lot 1. Ni généralisée, ni installée. Toute installation au laboratoire demande une validation distincte.**
+**État au 16 décembre 2026 : direction graphique validée par l'enseignante (lot 1) ; charte intégrée au moteur sur la branche `ergo/04-harmonisation-graphique` (lot 2). Rien n'est installé. Toute installation au laboratoire demande une validation distincte.**
 
 Référence graphique : espace enseignant V55 (`codex/prof-consolidation-02`, `f1073f2`), consulté en lecture seule.
 Base fonctionnelle : moteur `ergo/recette-lot1` (`e8df356`), avec les pages d'impression de FICHE-02F pour l'aperçu. Ne pas partir de `main` : cette branche ne contient pas la refonte consolidée.
@@ -36,7 +36,7 @@ Les valeurs sont dans la partie 1 de `css/harmonie-commune.css`. Les composants 
 - Les fonds des cinq espaces : séances, missions, tableau de bord, fiches, trophées.
 - Les couleurs des indicateurs, des notions à retravailler ou maîtrisées, et des types de travail.
 - Les séries bleue, verte et violette, les étoiles, les questions, les aides, les corrections et les barèmes.
-- Le guide de bienvenue, avec ses pictogrammes et ses cinq cadres.
+- Le gris-bleu neutre des en-têtes (`#E9EEF3`) et le guide de bienvenue, avec ses pictogrammes et ses cinq cadres.
 - L'avatar permanent et ses dimensions.
 - Le menu en haut. Le menu latéral de V55 répond à un autre usage.
 
@@ -57,8 +57,8 @@ Non vérifié : recette automatique de l'infrastructure avec la nouvelle feuille
 ## 5. Défauts déjà présents dans le moteur
 
 - Plein écran : bandes noires autour du travail. Corrigé dans la proposition.
-- Médaille « Main à la pâte » noire : ni couleur ni dessin prévus pour ce trophée (`medal`, clé `series`). Non corrigé.
-- « 1 notions » au singulier. Non corrigé.
+- Médaille « Main à la pâte » noire : ni couleur ni dessin prévus pour ce trophée (`medal`, clé `series`). Corrigé au lot 2 : crayon sur fond bleu-vert.
+- « 1 notions » dans le catalogue. Corrigé au lot 2.
 - Le message de trophée peut recouvrir des boutons. Non corrigé.
 
 ## 6. Décisions
@@ -73,10 +73,39 @@ Non vérifié : recette automatique de l'infrastructure avec la nouvelle feuille
 | Pictogrammes V55 dans le menu et les domaines | Direction validée le 16/12/2026 |
 | Série d'exercice : en-tête à la couleur de la série, moins de cadres | Direction validée le 16/12/2026 |
 
-## 7. Généralisation, après validation
+## 7. Lot 2 : intégration au moteur
 
-1. Remplacer les blocs `ergo-01c` à `nav-05f` d'`index.html` par la charte, au lieu de la superposer. L'aperçu la superpose seulement pour permettre la comparaison.
-2. Poser les pictogrammes à la création des boutons, puis retirer l'observateur de `js/harmonie-icones.js`.
-3. Ajouter `css/harmonie-exercices.css` à l'ouverture de la fenêtre d'exercice, sans modifier les sources des exercices.
-4. Harmoniser les écrans restants par petits lots, chacun avec un aperçu avant/après.
-5. Avant toute installation : vérifier la compatibilité avec la dernière référence consolidée et FICHE-02, puis passer la recette de l'infrastructure. `recette-lot1-charte-avatar-test.cjs` attend d'anciennes teintes neutres et devra être adapté.
+| Fichier | Changement |
+|---|---|
+| `index.html` | Les 16 blocs de style sont supprimés ; une seule feuille, `css/harmonie-commune.css`, les remplace |
+| `css/harmonie-commune.css` | Reprend une seule fois les dispositions encore utiles ; aucune couleur hors des variables |
+| `js/harmonie-icones.js` | Les pictogrammes sont posés à la création des éléments ; la page n'est plus observée |
+| `js/exercices-interactifs.js` | L'habillage des séries est ajouté après la source validée, qui reste intacte |
+| `js/application-memorisation-20261201.js`, `js/parcours-workspace.js` | Appels aux pictogrammes, médaille et singulier |
+
+Les feuilles plus anciennes (`style.css`, `ambiance-20261201.css`, `parcours-workspace.css`, `avatar.css`) restent en place : elles portent encore la structure du moteur. Leur nettoyage accompagnera les lots suivants.
+
+### Vérifications du lot 2
+
+Version assemblée avec l'outil officiel de l'infrastructure, dans une copie jetable où seule l'épingle du moteur a été recalculée.
+
+- Comparaison avec l'aperçu validé : 18 écrans ou états, à 1280 et 390 px, plus l'impression. Écarts limités à des nuances voisines, à quelques arrondis et à la ligne « Mission Bac Français » de l'en-tête, passée de 11,8 à 12,8 px parce que la recette la jugeait trop petite.
+- Douze suites de tests de l'infrastructure, avant et après : mêmes résultats. Huit passent. Les quatre autres échouaient déjà avant ce chantier, sur les mêmes contrôles :
+  - `recette-lot1-bandeau-menus` : `folded_avatar_out_of_keyboard_reach` ;
+  - `ergo-02a-affichage` : `engine_account_in_header_phone`, `engine_account_in_header_desktop`, `annex_bar_at_top_on_all_pages_both_sizes`, `annex_bar_identical_look` ;
+  - `persist-01-engine` : `second_device_alerted` ;
+  - `persist-01-p5b-annex` : `engine_links_go_through_account_route`.
+- Tests du dépôt moteur : mêmes résultats avant et après ; `parcours-workspace.test.cjs` échouait déjà.
+
+`js/experimental/navigation/workspace-checks.mjs`, qui n'est appelé nulle part, cherche encore les anciens blocs `nav-05`. Il était déjà périmé.
+
+### Pour une future installation
+
+L'infrastructure épingle le moteur fichier par fichier (`documentation/ERGO-02-engine-source.json`). Il faudra y mettre à jour l'épingle et y ajouter `css/harmonie-commune.css` et `js/harmonie-icones.js`. Ce dépôt n'a pas été modifié.
+
+## 8. Suite
+
+1. Lot 3 : recherche dans le catalogue, parcours, missions, cours, mini-tests, lexique, fiches de mémorisation, trophées.
+2. Lot 4 : créateur d'avatar, connexion et compte (présentation seulement), pages annexes.
+3. Chaque lot est présenté en aperçus avant/après, puis validé.
+4. Avant installation : compatibilité avec la dernière référence consolidée et FICHE-02, recette de l'infrastructure, validation personnelle de l'enseignante.
