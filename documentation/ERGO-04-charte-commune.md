@@ -103,9 +103,28 @@ Version assemblée avec l'outil officiel de l'infrastructure, dans une copie jet
 
 L'infrastructure épingle le moteur fichier par fichier (`documentation/ERGO-02-engine-source.json`). Il faudra y mettre à jour l'épingle et y ajouter `css/harmonie-commune.css` et `js/harmonie-icones.js`. Ce dépôt n'a pas été modifié.
 
-## 8. Suite
+## 8. Lot 3 : proposition à valider
 
-1. Lot 3 : recherche dans le catalogue, parcours, missions, cours, mini-tests, lexique, fiches de mémorisation, trophées.
+État : aperçus avant/après présentés, **non validés et non intégrés au moteur**. Les règles proposées sont archivées dans `documentation/ergo-04-lot3/` ; aucune page ne les charge.
+
+| Écran | Proposition |
+|---|---|
+| Recherche | Champ et niveau scolaire côte à côte, l'un sous l'autre sur téléphone |
+| Parcours | Notions à ordonner en lignes douces ; noms entiers sur téléphone |
+| Cours | « Je révise » en bleu, la couleur du cours ; une carte par question |
+| Mini-test | Un seul bouton foncé ; réponse choisie en gris-bleu, et non plus en vert |
+| Bilan de parcours | « Continuer » en blanc ; indicateurs inchangés |
+| Lexique | En-tête commun ; domaines en cartes vertes, couleur de l'entraînement |
+| Fiches | Une commande foncée ; tableau allégé ; indice et réponse sous la question sur téléphone |
+| Trophées | Deux rangées de cinq sur ordinateur |
+
+Les missions figurent sur l'accueil : elles ont été harmonisées avec lui au lot 1.
+
+Vérifications : mêmes commandes sur les huit écrans, à 1280 et 390 px ; contraste d'au moins 4,5 pour le texte courant ; aucun débordement horizontal de 320 à 1920 px ; styles d'impression des fiches identiques à ceux du lot 2. Les suites de l'infrastructure seront relancées à l'intégration.
+
+## 9. Suite
+
+1. Lot 3 : validation, puis intégration dans `css/harmonie-commune.css` et `css/lexique-harmonise.css`.
 2. Lot 4 : créateur d'avatar, connexion et compte (présentation seulement), pages annexes.
 3. Chaque lot est présenté en aperçus avant/après, puis validé.
 4. Avant installation : compatibilité avec la dernière référence consolidée et FICHE-02, recette de l'infrastructure, validation personnelle de l'enseignante.

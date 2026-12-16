@@ -1,0 +1,32 @@
+/* ERGO-04, lot 3 (PROPOSITION, non intégrée) : page « Je travaille mon lexique ». Rejoindra css/lexique-harmonise.css.
+   Présentation seulement : contenus, indices, corrections, score et enregistrement inchangés. Le vert de l'entraînement reste. */
+@media screen{
+body.revision-app{--lex-sage-line:#c6d8c0;--lex-sage-pale:#f0f4ef;--lex-ink:#2f4858;--lex-muted:#4c626e;--lex-nav-line:#53665f30;--lex-aid:#f4efe4;--lex-aid-line:#e6dcc4;--filet:#dce5df;--action:#405c76;
+  background:#f5f6f2;color:var(--lex-ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+body.revision-app .mbf-account-bar{width:min(1180px,calc(100% - 48px));border-color:var(--filet);border-radius:20px;background:#fff}
+body.revision-app .mbf-account-bar .mbf-account-actions button{border-radius:11px;border-color:#53665f30;color:var(--lex-ink)}
+body.revision-app main{max-width:1000px;padding:8px 24px 48px}
+body.revision-app header.welcome{background:#E9EEF3;color:var(--lex-ink);border:0;border-radius:20px;box-shadow:none;padding:16px 22px;min-height:0;margin:12px 0}
+body.revision-app .welcome :is(.brand,p){color:#405c76;margin:0}body.revision-app .welcome .brand{font-size:.8rem;letter-spacing:.1em}
+body.revision-app .welcome h1{color:var(--lex-ink);font-size:clamp(1.4rem,2.4vw,1.75rem);font-weight:700;letter-spacing:-.012em;margin:4px 0}
+body.revision-app .welcome-mascot{width:84px;height:84px;object-fit:contain;filter:none}
+body.revision-app main>p:first-of-type{margin:14px 2px 4px}body.revision-app .lex-note{margin:0 2px 12px;font-size:.88rem}
+body.revision-app main>section:not([hidden]){background:#fff;border:1px solid var(--filet)!important;border-radius:20px!important;padding:22px!important;box-shadow:0 3px 12px #344b4908}
+body.revision-app #home h2,body.revision-app .lex-panel h2{color:var(--lex-ink);font-size:1.2rem;margin-top:0}
+body.revision-app #home select{border:1px solid #9fb1b8;border-radius:11px;min-height:44px}
+body.revision-app #domains{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}body.revision-app .lex-tile{border:1px solid transparent!important;border-radius:16px!important;background:#dfebdd;color:#35563e!important;box-shadow:none}
+body.revision-app .lex-tile:hover{border-color:#86a88a!important;box-shadow:none}body.revision-app .lex-tile strong{font-size:1.06rem!important}
+body.revision-app #options button{border:1px solid transparent;border-radius:12px;background:#f7f8f5;min-height:50px}
+body.revision-app #options button:hover:not(:disabled){border-color:#86a88a;background:#f0f4ef}
+body.revision-app #support:not(:empty){border:0;border-radius:16px;background:#dfebdd;padding:14px 18px}
+body.revision-app :is(#reveal,#next,#again,#assessment button){background:var(--action)!important;border-radius:11px!important;font-weight:650}
+body.revision-app :is(#back,#exit,#hint){border-radius:11px!important;min-height:40px}
+body.revision-app #feedback:not(:empty){border-left:0;border-radius:16px;padding:14px 18px}
+body.revision-app :is(#hintText:not([hidden]),#assessment:not([hidden])){border-color:transparent;border-radius:16px}
+body.revision-app :is(button,a,select,textarea):focus-visible{outline:3px solid #526e80;outline-offset:3px}
+@media(max-width:760px){
+  body.revision-app .mbf-account-bar{width:calc(100% - 16px)}body.revision-app main{padding:4px 12px 32px}
+  body.revision-app header.welcome{padding:14px 16px}body.revision-app .welcome-mascot{width:60px;height:60px}
+  body.revision-app main>section:not([hidden]){padding:16px!important}body.revision-app #domains{grid-template-columns:1fr}
+}
+}
