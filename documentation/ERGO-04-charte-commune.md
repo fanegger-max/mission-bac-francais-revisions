@@ -1,6 +1,6 @@
 # ERGO-04 : charte graphique commune
 
-**État au 16 décembre 2026 : proposition, lot 1. Rien n'est validé, installé ni poussé.**
+**État au 16 décembre 2026 : direction graphique validée par l'enseignante sur les aperçus du lot 1. Ni généralisée, ni installée. Toute installation au laboratoire demande une validation distincte.**
 
 Référence graphique : espace enseignant V55 (`codex/prof-consolidation-02`, `f1073f2`), consulté en lecture seule.
 Base fonctionnelle : moteur `ergo/recette-lot1` (`e8df356`), avec les pages d'impression de FICHE-02F pour l'aperçu. Ne pas partir de `main` : cette branche ne contient pas la refonte consolidée.
@@ -68,10 +68,10 @@ Non vérifié : recette automatique de l'infrastructure avec la nouvelle feuille
 | V55 comme référence graphique commune | Demandée par l'enseignante |
 | Cinq univers, séries, étoiles, avatar, guide, indicateurs conservés | Demandée par l'enseignante |
 | FICHE-02 prioritaire | Demandée par l'enseignante |
-| Fond ivoire et charte du § 2 | À valider |
-| Accueil en deux colonnes sur ordinateur | À valider |
-| Pictogrammes V55 dans le menu et les domaines | À valider |
-| Série d'exercice : en-tête à la couleur de la série, moins de cadres | À valider |
+| Fond ivoire et charte du § 2 | Direction validée le 16/12/2026 |
+| Accueil en deux colonnes sur ordinateur | Direction validée le 16/12/2026 |
+| Pictogrammes V55 dans le menu et les domaines | Direction validée le 16/12/2026 |
+| Série d'exercice : en-tête à la couleur de la série, moins de cadres | Direction validée le 16/12/2026 |
 
 ## 7. Généralisation, après validation
 
