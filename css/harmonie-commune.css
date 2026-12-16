@@ -228,7 +228,7 @@
   .revision-workspace .stage-tab,.revision-workspace .stage-tab[aria-pressed=true]{flex:0 0 auto;max-width:170px;flex-direction:row}
   .revision-app .notion-heading{padding:18px 16px 14px}.revision-app .stage-body{padding:4px 14px 18px}
   .revision-app #trophy-toast{left:8px;right:8px;max-width:none;padding:10px 12px}
-  .revision-app .exo-hub{padding:12px}.revision-app #app .exo-toolbar :is(.exo-quit,.exo-restart){padding:8px 9px;font-size:var(--t-mini);letter-spacing:-.01em}
+  .revision-app .exo-hub{padding:12px}.revision-app #app .exo-toolbar :is(.exo-quit,.exo-restart){padding:8px 9px!important;font-size:var(--t-mini)!important;letter-spacing:-.01em}
   .revision-app .dashboard-filters label{justify-content:space-between}.revision-app .dashboard-filters select{flex:0 1 70%}
 }
 }
