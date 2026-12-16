@@ -103,11 +103,16 @@ Version assemblée avec l'outil officiel de l'infrastructure, dans une copie jet
 
 L'infrastructure épingle le moteur fichier par fichier (`documentation/ERGO-02-engine-source.json`). Il faudra y mettre à jour l'épingle et y ajouter `css/harmonie-commune.css` et `js/harmonie-icones.js`. Ce dépôt n'a pas été modifié.
 
-## 8. Lot 3 : proposition à valider
+## 8. Lot 3 : intégration au moteur
 
-État : aperçus avant/après présentés, **non validés et non intégrés au moteur**. Les règles proposées sont archivées dans `documentation/ergo-04-lot3/` ; aucune page ne les charge.
+État : aperçus validés le 16/12/2026, puis intégrés. Aucun fichier JavaScript ni aucune page n'a changé.
 
-| Écran | Proposition |
+| Fichier | Changement |
+|---|---|
+| `css/harmonie-commune.css` | Les règles sont fondues dans les composants et les écrans existants ; aucune couleur hors des variables |
+| `css/lexique-harmonise.css` | Page « Je travaille mon lexique » seulement ; les trois pages de vocabulaire des œuvres attendent le lot 4 |
+
+| Écran | Changement |
 |---|---|
 | Recherche | Champ et niveau scolaire côte à côte, l'un sous l'autre sur téléphone |
 | Parcours | Notions à ordonner en lignes douces ; noms entiers sur téléphone |
@@ -120,11 +125,21 @@ L'infrastructure épingle le moteur fichier par fichier (`documentation/ERGO-02-
 
 Les missions figurent sur l'accueil : elles ont été harmonisées avec lui au lot 1.
 
-Vérifications : mêmes commandes sur les huit écrans, à 1280 et 390 px ; contraste d'au moins 4,5 pour le texte courant ; aucun débordement horizontal de 320 à 1920 px ; styles d'impression des fiches identiques à ceux du lot 2. Les suites de l'infrastructure seront relancées à l'intégration.
+### Vérifications du lot 3
+
+Version assemblée avec l'outil officiel de l'infrastructure, dans une copie jetable.
+
+- Comparaison avec les aperçus validés : 28 écrans ou états, à 1280 et 390 px, plus l'impression. Seul écart : l'arrondi des réponses du mini-test passe de 10 à 12 px, comme celui des questions du cours.
+- Mêmes commandes qu'avant sur les huit écrans ; contraste d'au moins 4,5 pour le texte courant ; aucun débordement horizontal de 320 à 1920 px ; impression des fiches inchangée.
+- Douze suites de l'infrastructure : huit passent ; les quatre autres échouent sur les mêmes contrôles qu'au § 7. `ergo-03-2-tableau-de-bord` a dépassé un délai lors d'un passage où d'autres contrôles tournaient en même temps ; relancée seule deux fois, elle passe (38 sur 38).
+- Non testé : téléphone réel, navigateurs autres qu'Edge.
+
+### Pour une future installation
+
+En plus du § 7 : `css/lexique-harmonise.css` a changé, mais son lien porte toujours `?v=1` dans l'outil d'assemblage de l'infrastructure. Il faudra augmenter ce numéro pour que les navigateurs ne gardent pas l'ancienne version.
 
 ## 9. Suite
 
-1. Lot 3 : validation, puis intégration dans `css/harmonie-commune.css` et `css/lexique-harmonise.css`.
-2. Lot 4 : créateur d'avatar, connexion et compte (présentation seulement), pages annexes.
-3. Chaque lot est présenté en aperçus avant/après, puis validé.
-4. Avant installation : compatibilité avec la dernière référence consolidée et FICHE-02, recette de l'infrastructure, validation personnelle de l'enseignante.
+1. Lot 4 : créateur d'avatar, connexion et compte (présentation seulement), pages annexes.
+2. Chaque lot est présenté en aperçus avant/après, puis validé.
+3. Avant installation : compatibilité avec la dernière référence consolidée et FICHE-02, recette de l'infrastructure, validation personnelle de l'enseignante.
