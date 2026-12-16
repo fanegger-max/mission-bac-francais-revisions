@@ -138,8 +138,26 @@ Version assemblée avec l'outil officiel de l'infrastructure, dans une copie jet
 
 En plus du § 7 : `css/lexique-harmonise.css` a changé, mais son lien porte toujours `?v=1` dans l'outil d'assemblage de l'infrastructure. Il faudra augmenter ce numéro pour que les navigateurs ne gardent pas l'ancienne version.
 
-## 9. Suite
+## 9. Lot 4 : proposition à valider
 
-1. Lot 4 : créateur d'avatar, connexion et compte (présentation seulement), pages annexes.
+Non intégrée. Les trois feuilles proposées sont dans `documentation/ergo-04-lot4/` ; aucune page ne les charge.
+
+| Écran | Proposition |
+|---|---|
+| Avatar | Choix sur toute la largeur ; choix retenu en gris-bleu ; boutons alignés sur téléphone |
+| Options | Commandes réunies dans une carte, un seul bouton foncé |
+| Parcours d'œuvre | En-tête commun ; un seul bouton foncé ; réponses du mini-test l'une sous l'autre ; fiches comme dans le moteur |
+| Vocabulaire des œuvres | Même présentation que le lexique |
+| Lectures guidées | Cours en bleu, questionnaire en vert ; titres colorés du cours conservés |
+| Connexion, inscription, compte, récupération | En-tête, champs, messages et boutons communs ; suppression d'une couleur distincte |
+
+- `construire-ma-fiche.html` (FICHE-02) n'est pas modifiée.
+- Les pages de connexion et de compte appartiennent au dépôt de l'infrastructure. Leur intégration demande une modification séparée, limitée au texte du bloc `<style>`, et un accord explicite.
+- Contrôles des aperçus : mêmes commandes qu'avant sur quatorze écrans, à 1280 et 390 px ; contraste d'au moins 4,5 pour le texte courant ; aucun débordement de 320 à 1920 px ; impression identique au lot 3 sur six écrans.
+- Non testé : téléphone réel, navigateurs autres qu'Edge, suites de l'infrastructure (à passer à l'intégration).
+
+## 10. Suite
+
+1. Lot 4 : validation des aperçus, puis intégration.
 2. Chaque lot est présenté en aperçus avant/après, puis validé.
 3. Avant installation : compatibilité avec la dernière référence consolidée et FICHE-02, recette de l'infrastructure, validation personnelle de l'enseignante.
