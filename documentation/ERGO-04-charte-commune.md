@@ -172,7 +172,7 @@ Version assemblée avec l'outil officiel de l'infrastructure, dans une copie jet
 
 ### Pour une future installation
 
-En plus des § 7 et 8 : l'outil d'assemblage prend les pages annexes dans `main`, à un commit épinglé (`documentation/PERSIST-01-P5-annex-source.json` de l'infrastructure), et non dans cette branche. Pour que leur harmonisation apparaisse, il faudra faire pointer cette épingle vers un commit qui contient ces 26 pages. Sans cela, elles garderont leur ancienne apparence, sans autre effet.
+En plus des § 7 et 8 : l'outil d'assemblage prend les pages annexes dans `main`, à un commit épinglé (`documentation/PERSIST-01-P5-annex-source.json` de l'infrastructure), et non dans cette branche. Pour que leur harmonisation apparaisse, il faudra reporter ces 26 pages sur `main`, puis avancer l'épingle jusqu'à ce commit. **Ne pas faire pointer cette épingle vers la présente branche** : ses fichiers FICHE-02 (`construire-ma-fiche.html`, `css/fiche-print.css`, `js/fiche.js`) sont plus anciens que ceux de `main` (FICHE-02E et 02F), et les corrections de pagination seraient perdues. Sans ce report, elles garderont leur ancienne apparence, sans autre effet.
 
 ## 10. Suite
 
