@@ -1,12 +1,11 @@
-/* ERGO-04, lot 4 (PROPOSITION, non intégrée) : parcours d'œuvre, vocabulaire des œuvres et lectures guidées.
-   Une seule feuille pour les 25 pages. Contenus, questions, corrigés, scores et sauvegarde inchangés. Les titres colorés
-   à l'intérieur des cours appartiennent au contenu : ils ne sont pas modifiés. Écran seulement. */
+/* ERGO-04, lot 4 (validé le 17/12/2026) : parcours d'œuvre, vocabulaire des œuvres et lectures guidées. Une seule feuille pour les 26 pages.
+   Les valeurs sont celles de css/harmonie-commune.css, que ces pages ne chargent pas : toute évolution de la charte se reporte ici.
+   Contenus, questions, corrigés, scores et sauvegarde inchangés ; les titres colorés des cours ne sont pas modifiés. Écran seulement. */
 @media screen{
 :root{--fond:#f5f6f2;--papier:#fff;--encre:#2f4858;--douce:#4c626e;--filet:#dce5df;--action:#405c76;--action-vif:#334c63;--focus:#526e80;--neutre:#E9EEF3;
   --cours:#dce8f2;--cours-texte:#405c76;--pratique:#dfebdd;--pratique-texte:#35563e;--memoire:#e8e0f2;--memoire-voile:#f5f0fa;--memoire-trait:#b7a7cd;--memoire-texte:#65517e;
-  --carte:#f7f8f5;--survol:#f0f4ef;--avis:#f4efe4;--avis-encre:#5b5344;--trait-bouton:#53665f30;--trait-bouton-vif:#53665f80;--trait-champ:#9fb1b8;--trait-actif:#9db4c4;--avancee:#7aa07f;--ombre:0 3px 12px #344b4908;
-  --lex-sage-line:#c6d8c0;--lex-sage-pale:#f0f4ef;--lex-ink:#2f4858;--lex-muted:#4c626e}
-body{background:var(--fond)!important;color:var(--encre);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+  --carte:#f7f8f5;--survol:#f0f4ef;--avis:#f4efe4;--avis-encre:#5b5344;--trait-bouton:#53665f30;--trait-bouton-vif:#53665f80;--trait-champ:#9fb1b8;--trait-actif:#9db4c4;--avancee:#7aa07f;--ombre:0 3px 12px #344b4908}
+body{--lex-sage-line:#c6d8c0;--lex-sage-pale:#f0f4ef;--lex-ink:#2f4858;--lex-muted:#4c626e;background:var(--fond)!important;color:var(--encre);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 main{max-width:1000px;padding:8px 24px 48px}
 main:has(>#split){max-width:1400px}
 .mbf-account-bar{width:min(1180px,calc(100% - 48px))!important;border-color:var(--filet)!important;border-radius:20px!important;background:var(--papier)}
@@ -17,7 +16,7 @@ main>header,main>header.welcome{display:block;background:var(--neutre);color:var
 main>header h1,main>header.welcome h1{font-size:clamp(1.4rem,2.4vw,1.75rem);font-weight:700;color:var(--encre);margin:4px 0;line-height:1.25}
 main>header :is(p,div,.welcome-copy){color:var(--action);margin:0;max-width:none}
 main>header>img{border-radius:9px;display:block;margin-bottom:6px}
-main>header a,.welcome a{color:var(--action)!important;text-decoration-color:currentColor!important;font-weight:600}
+main>header a,main>.welcome a{color:var(--action)!important;text-decoration-color:currentColor!important;font-weight:600}
 main a{color:var(--action)}
 /* Boutons : blancs par défaut, un seul foncé par écran. */
 main button{background:var(--papier);color:var(--encre);border:1px solid var(--trait-bouton);border-radius:11px;min-height:44px;padding:9px 16px;font:650 .88rem/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:none}
@@ -25,9 +24,9 @@ main button:not(:disabled):hover{background:var(--papier);border-color:var(--tra
 :is(button,a,input,select,textarea,summary):focus-visible{outline:3px solid var(--focus)!important;outline-offset:3px}
 main :is(select,textarea,input[type=search],input[type=text]){border:1px solid var(--trait-champ);border-radius:11px;background:var(--papier);color:var(--encre);font-family:inherit}
 main :is(input[type=checkbox],input[type=radio]){accent-color:var(--action)}
-main progress,#lex progress{appearance:none;-webkit-appearance:none;border:0;height:8px;border-radius:999px;background:#34505414;overflow:hidden}
-main progress::-webkit-progress-bar,#lex progress::-webkit-progress-bar{background:#34505414;border-radius:999px}
-main progress::-webkit-progress-value,#lex progress::-webkit-progress-value{background:var(--avancee);border-radius:999px}main progress::-moz-progress-bar,#lex progress::-moz-progress-bar{background:var(--avancee)}
+main progress,:root #lex progress{appearance:none;-webkit-appearance:none;border:0;height:8px;border-radius:999px;background:#34505414;overflow:hidden}
+main progress::-webkit-progress-bar,:root #lex progress::-webkit-progress-bar{background:#34505414;border-radius:999px}
+main progress::-webkit-progress-value,:root #lex progress::-webkit-progress-value{background:var(--avancee);border-radius:999px}main progress::-moz-progress-bar,:root #lex progress::-moz-progress-bar{background:var(--avancee)}
 
 /* Parcours d'œuvre */
 main>section:not(#app):not(#lex):not(#print):not(#glossaire-lecture){background:var(--pratique);border:0!important;border-radius:16px!important;padding:14px 20px!important}
@@ -58,22 +57,23 @@ main>#app,main>#lex{background:var(--papier);border:1px solid var(--filet);borde
 .memory-sheet .memory-answer button,.memory-sheet .memory-answer button:hover{background:var(--memoire-texte);color:var(--papier);border-color:transparent}
 .memory-sheet .memory-value{background:var(--memoire-voile);color:#40334f;border-radius:8px;padding:8px;margin-top:8px}
 
-/* Vocabulaire des œuvres : mêmes composants que « Je travaille mon lexique ». */
-#lex .lex-panel{border:0!important;padding:4px 0!important;margin:0 0 14px!important}#lex .lex-nav{border-bottom:1px solid var(--filet)!important;border-radius:0!important;padding-bottom:14px!important}
-#lex .lex-panel h2{color:var(--encre);font-size:1.2rem}
-#lex .lex-nav>div>button,#lex section.lex-panel:not(.lex-nav)>div>button:first-child{border-radius:11px!important;border-color:var(--trait-bouton)!important;color:var(--encre)!important;min-height:40px}
-#lex .lex-choices button{border-radius:11px!important;border:1px solid var(--trait-bouton)!important;color:var(--encre)!important;min-height:44px}
-#lex .lex-choices button[aria-pressed=true]{background:var(--pratique)!important;color:var(--pratique-texte)!important;border-color:#86a88a!important}
-#lex .lex-choices~button:last-of-type,#lex .lex-question button{background:var(--action)!important;color:var(--papier)!important;border:1px solid transparent!important;border-radius:11px!important}
-#lex .lex-choices~button:last-of-type:hover,#lex .lex-question button:not(:disabled):hover{background:var(--action-vif)!important}
-#lex .lex-question{border:1px solid var(--filet)!important;border-radius:20px!important;padding:8px 20px 16px!important}
-#lex .lex-question legend{float:left;width:100%;padding:10px 0 8px!important;font-size:.8rem;color:var(--pratique-texte)!important}#lex .lex-question legend+*{clear:both}
-#lex .lex-word{border:0;border-radius:16px;background:var(--pratique);padding:14px 18px}
-#lex .lex-context{border:0!important;background:var(--carte)!important;border-radius:12px!important}
-#lex .lex-option{border:1px solid transparent!important;border-radius:12px!important;background:var(--carte);min-height:50px;padding:12px 16px}
-#lex .lex-option:hover{border-color:var(--trait-actif)!important;background:var(--carte)}#lex .lex-option:has(input:checked){background:var(--neutre)!important;border-color:var(--trait-actif)!important}
-#lex .lex-help details{background:var(--avis)!important;border:0}#lex details:not(.lex-help details){background:var(--carte);border-radius:12px;padding:10px 16px}
-#lex .lex-feedback{border-left-width:4px;border-radius:16px!important;padding:14px 18px}
+/* Vocabulaire des œuvres : mêmes composants que « Je travaille mon lexique ». L'outil d'assemblage charge css/lexique-harmonise.css
+   après cette feuille : le préfixe :root garde la priorité à ces règles, quel que soit l'ordre. */
+:root #lex .lex-panel{border:0!important;padding:4px 0!important;margin:0 0 14px!important}:root #lex .lex-nav{border-bottom:1px solid var(--filet)!important;border-radius:0!important;padding-bottom:14px!important}
+:root #lex .lex-panel h2{color:var(--encre);font-size:1.2rem}
+:root #lex .lex-nav>div>button,:root #lex section.lex-panel:not(.lex-nav)>div>button:first-child{border-radius:11px!important;border-color:var(--trait-bouton)!important;color:var(--encre)!important;min-height:40px}
+:root #lex .lex-choices button{border-radius:11px!important;border:1px solid var(--trait-bouton)!important;color:var(--encre)!important;min-height:44px}
+:root #lex .lex-choices button[aria-pressed=true]{background:var(--pratique)!important;color:var(--pratique-texte)!important;border-color:#86a88a!important}
+:root #lex .lex-choices~button:last-of-type,:root #lex .lex-question button{background:var(--action)!important;color:var(--papier)!important;border:1px solid transparent!important;border-radius:11px!important}
+:root #lex .lex-choices~button:last-of-type:hover,:root #lex .lex-question button:not(:disabled):hover{background:var(--action-vif)!important}
+:root #lex .lex-question{border:1px solid var(--filet)!important;border-radius:20px!important;padding:8px 20px 16px!important}
+:root #lex .lex-question legend{float:left;width:100%;padding:10px 0 8px!important;font-size:.8rem;color:var(--pratique-texte)!important}:root #lex .lex-question legend+*{clear:both}
+:root #lex .lex-word{border:0;border-radius:16px;background:var(--pratique);padding:14px 18px}
+:root #lex .lex-context{border:0!important;background:var(--carte)!important;border-radius:12px!important}
+:root #lex .lex-option{border:1px solid transparent!important;border-radius:12px!important;background:var(--carte);min-height:50px;padding:12px 16px}
+:root #lex .lex-option:hover{border-color:var(--trait-actif)!important;background:var(--carte)}:root #lex .lex-option:has(input:checked){background:var(--neutre)!important;border-color:var(--trait-actif)!important}
+:root #lex .lex-help details{background:var(--avis)!important;border:0}:root #lex details:not(.lex-help details){background:var(--carte);border-radius:12px;padding:10px 16px}
+:root #lex .lex-feedback{border-left-width:4px;border-radius:16px!important;padding:14px 18px}
 
 /* Lecture guidée : bleu du cours à gauche, vert de l'entraînement à droite. */
 #modes button[aria-pressed=true],#modes button[aria-pressed=true]:hover{background:var(--neutre);color:var(--encre);border-color:var(--trait-actif);font-weight:700}
@@ -88,7 +88,7 @@ main>#glossaire-lecture{background:none;border:0;box-shadow:none;padding:0}
 @media(max-width:760px){
   .mbf-account-bar{width:calc(100% - 16px)!important}main{padding:4px 12px 32px}main>header,main>header.welcome{padding:14px 16px}
   main>#app,main>#lex{padding:16px 14px}#app>article{padding:14px}#app>article button{width:100%;margin:4px 0}
-  #lex .lex-question{padding:6px 14px 14px!important}.pane>h2{padding:12px 16px}.scroll{padding:14px 16px}
+  :root #lex .lex-question{padding:6px 14px 14px!important}.pane>h2{padding:12px 16px}.scroll{padding:14px 16px}
   .memory-sheet,.memory-sheet tbody{display:block;width:100%}
   .memory-sheet thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .memory-sheet tbody tr{display:grid;border:0;border-radius:0;margin:0;grid-template-columns:repeat(2,minmax(0,1fr));box-shadow:inset 0 1px var(--filet)}

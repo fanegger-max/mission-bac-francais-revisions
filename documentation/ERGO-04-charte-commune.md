@@ -138,26 +138,44 @@ Version assemblée avec l'outil officiel de l'infrastructure, dans une copie jet
 
 En plus du § 7 : `css/lexique-harmonise.css` a changé, mais son lien porte toujours `?v=1` dans l'outil d'assemblage de l'infrastructure. Il faudra augmenter ce numéro pour que les navigateurs ne gardent pas l'ancienne version.
 
-## 9. Lot 4 : proposition à valider
+## 9. Lot 4 : intégration au moteur
 
-Non intégrée. Les trois feuilles proposées sont dans `documentation/ergo-04-lot4/` ; aucune page ne les charge.
+Validé le 17/12/2026, hors pages de connexion et de compte.
 
-| Écran | Proposition |
+- `css/harmonie-commune.css` : créateur d'avatar et page Options, dans les sections existantes.
+- `css/harmonie-annexes.css` : nouvelle feuille, unique pour les 26 pages annexes (parcours d'œuvre, vocabulaire, lectures guidées). Elle reprend les valeurs de la charte, que ces pages ne chargent pas.
+- Dans chacune de ces pages, une seule ligne change : le lien vers la feuille. Contenus et scripts inchangés. `lecture-guidee-rimbaud-nature.html` garde dans Git ses fins de ligne LF.
+
+| Écran | Décision |
 |---|---|
 | Avatar | Choix sur toute la largeur ; choix retenu en gris-bleu ; boutons alignés sur téléphone |
 | Options | Commandes réunies dans une carte, un seul bouton foncé |
 | Parcours d'œuvre | En-tête commun ; un seul bouton foncé ; réponses du mini-test l'une sous l'autre ; fiches comme dans le moteur |
 | Vocabulaire des œuvres | Même présentation que le lexique |
 | Lectures guidées | Cours en bleu, questionnaire en vert ; titres colorés du cours conservés |
-| Connexion, inscription, compte, récupération | En-tête, champs, messages et boutons communs ; suppression d'une couleur distincte |
 
-- `construire-ma-fiche.html` (FICHE-02) n'est pas modifiée.
-- Les pages de connexion et de compte appartiennent au dépôt de l'infrastructure. Leur intégration demande une modification séparée, limitée au texte du bloc `<style>`, et un accord explicite.
-- Contrôles des aperçus : mêmes commandes qu'avant sur quatorze écrans, à 1280 et 390 px ; contraste d'au moins 4,5 pour le texte courant ; aucun débordement de 320 à 1920 px ; impression identique au lot 3 sur six écrans.
-- Non testé : téléphone réel, navigateurs autres qu'Edge, suites de l'infrastructure (à passer à l'intégration).
+`construire-ma-fiche.html` (FICHE-02) n'est pas modifiée.
+
+### Pages de connexion et de compte : non intégrées
+
+Elles appartiennent au dépôt de l'infrastructure. La présentation proposée est conservée dans `documentation/ergo-04-lot4/compte-lot4.css`. Son intégration demande une modification séparée, limitée au texte du bloc `<style>`, et un accord explicite.
+
+### Vérifications du lot 4
+
+Version assemblée avec l'outil officiel de l'infrastructure, dans une copie jetable où les deux épingles (moteur et pages annexes) sont recalculées.
+
+- Comparaison avec les aperçus validés, sur tous les écrans du moteur et les 28 pages annexes, à 1280 et 390 px et à l'impression : aucun écart de style. Les écrans des lots 1 à 3 et FICHE-02 n'ont pas bougé.
+- Mêmes commandes qu'avant ; contraste d'au moins 4,5 pour le texte courant ; aucun débordement horizontal de 320 à 1920 px ; impression des pages annexes identique à celle du moteur d'origine.
+- Gestes essayés : avatar enregistré, mini-test répondu, trois modes de lecture, correction de vocabulaire.
+- Douze suites de l'infrastructure : huit passent ; les quatre autres échouent sur les mêmes contrôles qu'au § 7. Tests du moteur : trois passent ; `parcours-workspace.test.cjs` échouait déjà avant le projet.
+- Non testé : téléphone réel, navigateurs autres qu'Edge.
+
+### Pour une future installation
+
+En plus des § 7 et 8 : l'outil d'assemblage prend les pages annexes dans `main`, à un commit épinglé (`documentation/PERSIST-01-P5-annex-source.json` de l'infrastructure), et non dans cette branche. Pour que leur harmonisation apparaisse, il faudra faire pointer cette épingle vers un commit qui contient ces 26 pages. Sans cela, elles garderont leur ancienne apparence, sans autre effet.
 
 ## 10. Suite
 
-1. Lot 4 : validation des aperçus, puis intégration.
+1. Pages de connexion et de compte : accord explicite, puis modification séparée dans l'infrastructure.
 2. Chaque lot est présenté en aperçus avant/après, puis validé.
 3. Avant installation : compatibilité avec la dernière référence consolidée et FICHE-02, recette de l'infrastructure, validation personnelle de l'enseignante.
